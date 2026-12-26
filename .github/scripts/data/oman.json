@@ -1,0 +1,2631 @@
+{
+  "country": "oman",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "9 heritage sites & museums · 5 UNESCO sites, Nizwa & Royal Opera House",
+      "short_blurb_ar": "9 مواقع تراثية ومتاحف · 5 مواقع لليونسكو ونزوى ودار الأوبرا",
+      "meta_desc_en": "Verified guide to Oman's heritage and cultural identity: 5 UNESCO World Heritage Sites (Bahla Fort, Aflaj, Land of Frankincense, Bat, Qalhat), National Museum of Oman, and Nizwa Fort.",
+      "meta_desc_ar": "دليل موثّق للتراث والهوية العُمانية: مواقع التراث العالمي الخمسة لليونسكو (قلعة بهلاء، الأفلاج، أرض اللبان، بات، قلهات)، المتحف الوطني العُماني وقلعة نزوى.",
+      "intro_en": [
+        "Oman preserves one of the Arab world's most intact architectural, maritime, and agricultural heritages. Five Omani properties are inscribed on the UNESCO World Heritage List—spanning Bronze Age tombs at Bat, the mud-brick citadel of Bahla Fort, the ancient Aflaj gravity-irrigation channels still watering mountain oases, Dhofar's Land of Frankincense, and the medieval port of Qalhat.",
+        "Heritage stewardship is led by the Ministry of Heritage and Tourism, alongside flagship institutions in Muscat including the National Museum of Oman (facing Al Alam Palace), the Royal Opera House Muscat, and the Sultan Qaboos Grand Mosque.",
+        "Unlike high-rise neighbours, Oman enforces strict low-rise whitewashed architectural standards across Muscat and historic interior towns such as Nizwa and Misfat Al Abriyeen."
+      ],
+      "intro_ar": [
+        "تحافظ سلطنة عُمان على واحد من أكثر الموروثات المعمارية والبحرية والزراعية أصالة وتكاملاً في العالم العربي؛ إذ تضم خمسة مواقع مسجلة على قائمة التراث العالمي لليونسكو، تشمل مدافن بات البرونزية، وقلعة بهلاء الطينية، ونظام ري الأفلاج التاريخي، وأرض اللبان في ظفار، ومدينة قلهات التاريخية.",
+        "وتشرف وزارة التراث والسياحة على صون المواقع الأثرية، إلى جانب صروح ثقافية كبرى في مسقط مثل المتحف الوطني العُماني ودار الأوبرا السلطانية مسقط وجامع السلطان قابوس الأكبر.",
+        "وتتميز السلطنة بالتزامها الصارم بالعمارة التقليدية منخفضة الارتفاع المتناغمة مع الجبال والساحل في مسقط والمدن الداخلية العريقة مثل نزوى."
+      ],
+      "columns_en": [
+        "Heritage Site / Institution",
+        "Designation",
+        "Region",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المؤسسة",
+        "التصنيف",
+        "المحافظة / المنطقة",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Bahla Fort",
+          "name_ar": "قلعة بهلاء",
+          "cols_en": [
+            "UNESCO World Heritage (1987)",
+            "Al Dakhiliyah",
+            "Monumental mud-brick oasis citadel of the Banu Nebhan dynasty & traditional pottery"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1987)",
+            "الداخلية",
+            "قلعة طينية تاريخية كبرى وسور الواحة وحرفة الفخار التقليدي"
+          ],
+          "url": "https://whc.unesco.org/en/list/433/"
+        },
+        {
+          "name_en": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
+          "name_ar": "المواقع الأثرية في بات والخطم والعين",
+          "cols_en": [
+            "UNESCO World Heritage (1988)",
+            "Al Dhahirah",
+            "Most complete collection of 3rd-millennium BCE Bronze Age beehive tombs & towers"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1988)",
+            "الظاهرة",
+            "أكمل مجموعة من مدافن وأبراج العصر البرونزي من الألفية الثالثة قبل الميلاد"
+          ],
+          "url": "https://whc.unesco.org/en/list/434/"
+        },
+        {
+          "name_en": "Land of Frankincense (Dhofar)",
+          "name_ar": "أرض اللبان (ظفار)",
+          "cols_en": [
+            "UNESCO World Heritage (2000)",
+            "Dhofar (Salalah)",
+            "Wadi Dawkah frankincense trees, Al-Baleed & Khor Rori (Sumhuram) ancient trading ports"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2000)",
+            "ظفار (صلالة)",
+            "أشجار اللبان في وادي دوكة وميناءا البليد وسمهرم التاريخيان"
+          ],
+          "url": "https://whc.unesco.org/en/list/1010/"
+        },
+        {
+          "name_en": "Aflaj Irrigation Systems of Oman",
+          "name_ar": "أفلاج عُمان التاريخية",
+          "cols_en": [
+            "UNESCO World Heritage (2006)",
+            "Al Dakhiliyah, Al Batinah & Al Sharqiyah",
+            "Five ancient communal gravity-fed water channels still in active agricultural use"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2006)",
+            "الداخلية والباطنة والشرقية",
+            "خمسة أفلاج تاريخية للري التشاركي ما زالت تعمل حتى اليوم"
+          ],
+          "url": "https://whc.unesco.org/en/list/1207/"
+        },
+        {
+          "name_en": "Ancient City of Qalhat",
+          "name_ar": "مدينة قلهات التاريخية",
+          "cols_en": [
+            "UNESCO World Heritage (2018)",
+            "South Al Sharqiyah (near Sur)",
+            "11th–15th century Indian Ocean trading port & Bibi Maryam Mausoleum"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2018)",
+            "جنوب الشرقية (قرب صور)",
+            "ميناء تجاري تاريخي على المحيط الهندي من القرنين 11–15 وضريح بيبي مريم"
+          ],
+          "url": "https://whc.unesco.org/en/list/1537/"
+        },
+        {
+          "name_en": "National Museum of Oman",
+          "name_ar": "المتحف الوطني العُماني",
+          "cols_en": [
+            "Flagship National Museum",
+            "Old Muscat",
+            "Opened 2016; 14 permanent galleries spanning Oman's maritime, Aflaj, silver & Islamic heritage"
+          ],
+          "cols_ar": [
+            "المتحف الوطني الرئيسي",
+            "مسقط القديمة",
+            "افتُتح 2016؛ يضم 14 قاعة دائمة توثّق التاريخ البحري والأفلاج والفضيات"
+          ],
+          "url": "https://www.nm.gov.om/"
+        },
+        {
+          "name_en": "Royal Opera House Muscat (ROHM)",
+          "name_ar": "دار الأوبرا السلطانية مسقط",
+          "cols_en": [
+            "National Performing Arts Landmark",
+            "Shatti Al-Qurm, Muscat",
+            "Opened 2011; first opera house in the Arabian Peninsula showcasing Omani architecture"
+          ],
+          "cols_ar": [
+            "صرح الفنون الأدائية الوطني",
+            "شاطئ القرم، مسقط",
+            "افتُتحت 2011؛ أول دار أوبرا في شبه الجزيرة العربية بطراز معماري عُماني فريد"
+          ],
+          "url": "https://www.rohmuscat.org.om/"
+        },
+        {
+          "name_en": "Nizwa Fort & Traditional Souq",
+          "name_ar": "قلعة نزوى وسوق نزوى التقليدي",
+          "cols_en": [
+            "Historic 17th-Century Citadel",
+            "Nizwa, Al Dakhiliyah",
+            "Iconic round fortress tower, historic Friday livestock auction & silver/pottery souq"
+          ],
+          "cols_ar": [
+            "قلعة تاريخية من القرن السابع عشر",
+            "نزوى، الداخلية",
+            "البرج الدائري الشهير وسوق الجمعة التراثي وسوق الفضيات والفخار"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Sultan Qaboos Grand Mosque",
+          "name_ar": "جامع السلطان قابوس الأكبر",
+          "cols_en": [
+            "National Architectural Landmark",
+            "Bawshar, Muscat",
+            "Inaugurated 2001; hand-woven Persian carpet, Swarovski chandelier & open morning visits"
+          ],
+          "cols_ar": [
+            "معلم معماري وديني وطني",
+            "بوشر، مسقط",
+            "افتُتح 2001؛ يضم سجادة يدوية ضخمة ومكتبة إسلامية ويفتح أبوابه للزوار صباحاً"
+          ],
+          "url": "https://experienceoman.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Five UNESCO World Heritage Sites",
+          "text": "Oman holds 5 inscribed UNESCO World Heritage Sites (Bahla Fort, Bat/Al-Khutm/Al-Ayn, Land of Frankincense, Aflaj Irrigation Systems, and Qalhat)."
+        },
+        {
+          "title": "Ministry of Heritage and Tourism",
+          "text": "Oversees fort restorations, archaeological parks, and Experience Oman (experienceoman.om)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "خمسة مواقع في اليونسكو",
+          "text": "تمتلك سلطنة عُمان 5 مواقع مسجلة في قائمة التراث العالمي لليونسكو."
+        },
+        {
+          "title": "وزارة التراث والسياحة",
+          "text": "تتولى الإشراف على القلاع والحصون والمتنزهات الأثرية ومنصة «اكتشف عُمان»."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage — Oman (5 Sites)",
+          "title_ar": "اليونسكو — مواقع التراث العالمي في سلطنة عُمان",
+          "url": "https://whc.unesco.org/en/statesparties/om/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "National Museum of Oman",
+          "title_ar": "المتحف الوطني العُماني",
+          "url": "https://www.nm.gov.om/",
+          "org": "National Museum Oman"
+        },
+        {
+          "title_en": "Royal Opera House Muscat",
+          "title_ar": "دار الأوبرا السلطانية مسقط",
+          "url": "https://www.rohmuscat.org.om/",
+          "org": "ROHM"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "7 accredited schools · BSM, TAISM, ABA, Cheltenham & Sultan's School",
+      "short_blurb_ar": "7 مدارس دولية معتمدة · البريطانية والأمريكية وABA وشلتنهام",
+      "meta_desc_en": "Verified directory of accredited international schools in Muscat, Oman: British School Muscat, TAISM, ABA Oman International School, The Sultan's School, Cheltenham Muscat, and Downe House Muscat.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في مسقط، عُمان: المدرسة البريطانية مسقط، الأمريكية الدولية، ABA، مدرسة السلطان، شلتنهام مسقط، وداون هاوس مسقط.",
+      "intro_en": [
+        "Oman's international school sector is concentrated in Muscat—primarily across Madinat Al Sultan Qaboos, Al Ghubrah, Al Hail, and Al Bandar—and is licensed by the Ministry of Education (MOE).",
+        "Longstanding flagship non-profit schools include British School Muscat (BSM, founded 1971, rated Outstanding by BSO), The American International School of Muscat (TAISM), and ABA Oman International School (a full IB Continuum school), alongside respected bilingual and UK independent school entrants such as The Sultan's School, Cheltenham Muscat, and Downe House Muscat.",
+        "Families should confirm current international accreditations (BSO, CIS, NEASC, IBO, or AEFE) and admissions timelines directly with each school."
+      ],
+      "intro_ar": [
+        "يتركز قطاع المدارس الدولية في سلطنة عُمان في العاصمة مسقط (مدينة السلطان قابوس والغبرة والحيل)، وتخضع جميع المدارس لترخيص وإشراف وزارة التربية والتعليم العُمانية.",
+        "وتتصدر القطاع مدارس عريقة غير ربحية منها المدرسة البريطانية مسقط (BSM منذ 1971)، والمدرسة الأمريكية الدولية مسقط (TAISM)، ومدرسة ABA الدولية (بكالوريا دولية شاملة)، إلى جانب مدرسة السلطان وفروع المدارس البريطانية مثل شلتنهام مسقط وداون هاوس مسقط.",
+        "ويُنصح أولياء الأمور بالتحقق من الاعتمادات الدولية (BSO، CIS، NEASC، IBO، AEFE) ومواعيد التسجيل مباشرة عبر كل مدرسة."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Accreditation",
+        "Area"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الاعتماد",
+        "المنطقة"
+      ],
+      "entries": [
+        {
+          "name_en": "British School Muscat (BSM)",
+          "name_ar": "المدرسة البريطانية مسقط (BSM)",
+          "cols_en": [
+            "British (EYFS to A-Level · Not-for-profit)",
+            "BSO Outstanding, COBIS · Founded 1971",
+            "Madinat Al Sultan Qaboos, Muscat"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level · غير ربحية)",
+            "تقييم ممتاز BSO، COBIS · تأسست 1971",
+            "مدينة السلطان قابوس، مسقط"
+          ],
+          "url": "https://www.britishschoolmuscat.com/"
+        },
+        {
+          "name_en": "ABA Oman International School",
+          "name_ar": "مدرسة ABA عُمان الدولية",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP · Not-for-profit)",
+            "IBO, CIS, NEASC · Founded 1987",
+            "Madinat Al Irfan, Muscat"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة (PYP, MYP, DP)",
+            "IBO، CIS، NEASC · تأسست 1987",
+            "مدينة العرفان، مسقط"
+          ],
+          "url": "https://www.abaoman.org/"
+        },
+        {
+          "name_en": "The American International School of Muscat (TAISM)",
+          "name_ar": "المدرسة الأمريكية الدولية مسقط (TAISM)",
+          "cols_en": [
+            "American (AP · Not-for-profit)",
+            "NEASC · Founded 1998",
+            "Al Ghubrah, Muscat"
+          ],
+          "cols_ar": [
+            "أمريكي (AP · غير ربحية)",
+            "NEASC · تأسست 1998",
+            "الغبرة، مسقط"
+          ],
+          "url": "https://www.taism.com/"
+        },
+        {
+          "name_en": "The Sultan's School",
+          "name_ar": "مدرسة السلطان",
+          "cols_en": [
+            "Bilingual (Omani MOE, IGCSE & IB Diploma)",
+            "IBO, CIS · Founded 1977",
+            "Al Hail South, Muscat"
+          ],
+          "cols_ar": [
+            "ثنائي اللغة (IGCSE وبكالوريا دولية)",
+            "IBO، CIS · تأسست 1977",
+            "الحيل الجنوبية، مسقط"
+          ],
+          "url": "https://www.sultansschool.org/"
+        },
+        {
+          "name_en": "Cheltenham Muscat",
+          "name_ar": "شلتنهام مسقط (Cheltenham Muscat)",
+          "cols_en": [
+            "British (UK independent school partner)",
+            "MOE Licensed · Cheltenham College UK",
+            "Al Bandar / Seeb, Muscat"
+          ],
+          "cols_ar": [
+            "بريطاني (شراكة كلية شلتنهام البريطانية)",
+            "مرخصة من وزارة التربية والتعليم",
+            "السيب، مسقط"
+          ],
+          "url": "https://cheltenhammuscat.com/"
+        },
+        {
+          "name_en": "Downe House Muscat",
+          "name_ar": "داون هاوس مسقط (Downe House Muscat)",
+          "cols_en": [
+            "British (Girls' senior & co-ed prep)",
+            "MOE Licensed · Downe House UK",
+            "Al Bandar / Seeb, Muscat"
+          ],
+          "cols_ar": [
+            "بريطاني (فرع داون هاوس البريطانية)",
+            "مرخصة من وزارة التربية والتعليم",
+            "السيب، مسقط"
+          ],
+          "url": "https://downehousemuscat.com/"
+        },
+        {
+          "name_en": "Lycée Français de Mascate (LFM)",
+          "name_ar": "المدرسة الفرنسية في مسقط (LFM)",
+          "cols_en": [
+            "French National Curriculum (Baccalauréat)",
+            "AEFE Accredited",
+            "Airport Heights, Muscat"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "معتمدة من AEFE",
+            "مرتفعات المطار، مسقط"
+          ],
+          "url": "https://www.lfmascate.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MOE Licensing & Oversight",
+          "text": "Private and international schools in Oman are licensed and supervised by the Ministry of Education (home.moe.gov.om)."
+        },
+        {
+          "title": "Not-for-Profit Flagships",
+          "text": "BSM, TAISM, and ABA are community-governed not-for-profit schools with decades-long university placement records."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ترخيص وزارة التربية والتعليم",
+          "text": "تخضع جميع المدارس الخاصة والدولية في السلطنة لترخيص وإشراف وزارة التربية والتعليم."
+        },
+        {
+          "title": "مدارس غير ربحية راسخة",
+          "text": "تُدار مدارس BSM وTAISM وABA كمؤسسات تعليمية غير ربحية ذات سجل أكاديمي ممتد لعقود."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "British School Muscat",
+          "title_ar": "المدرسة البريطانية مسقط",
+          "url": "https://www.britishschoolmuscat.com/",
+          "org": "BSM"
+        },
+        {
+          "title_en": "ABA Oman International School",
+          "title_ar": "مدرسة ABA عُمان الدولية",
+          "url": "https://www.abaoman.org/",
+          "org": "ABA Oman"
+        },
+        {
+          "title_en": "The American International School of Muscat",
+          "title_ar": "المدرسة الأمريكية الدولية مسقط",
+          "url": "https://www.taism.com/",
+          "org": "TAISM"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "7 ITC freehold communities · Al Mouj, Muscat Bay & Sultan Haitham City",
+      "short_blurb_ar": "7 مجمعات تملك حر (ITC) · الموج وخليج مسقط ومدينة السلطان هيثم",
+      "meta_desc_en": "Verified guide to freehold property in Oman's Integrated Tourism Complexes (ITCs): Al Mouj Muscat, Muscat Bay, Muscat Hills, Jebel Sifah, Hawana Salalah, and property residency.",
+      "meta_desc_ar": "دليل موثّق للعقارات والتملك الحر للأجانب في المجمعات السياحية المتكاملة (ITC) في عُمان: الموج مسقط، خليج مسقط، جبل سيفة، هوانا صلالة ومدينة السلطان هيثم.",
+      "intro_en": [
+        "Foreign freehold property ownership in Oman is structured through government-designated Integrated Tourism Complexes (ITCs), established under Royal Decree No. 12 of 2006 and regulated by the Ministry of Housing and Urban Planning (MHUP) and Ministry of Heritage and Tourism.",
+        "Inside licensed ITCs—led by Al Mouj Muscat (a flagship waterfront marina and golf community), Muscat Bay, Muscat Hills, Jebel Sifah, The Sustainable City – Yiti, and Hawana Salalah—non-Omani buyers of any nationality may purchase 100% freehold residential units and qualify for renewable family residency permits upon handover.",
+        "Looking ahead, Oman is also developing Sultan Haitham City west of Muscat as its flagship smart, sustainable new urban centre under Oman Vision 2040."
+      ],
+      "intro_ar": [
+        "يُنظَّم التملك الحر للعقارات لغير العُمانيين في سلطنة عُمان عبر «المجمعات السياحية المتكاملة» (ITC) المعتمدة بموجب المرسوم السلطاني رقم 12 لسنة 2006 تحت إشراف وزارة الإسكان والتخطيط العمراني ووزارة التراث والسياحة.",
+        "داخل هذه المجمعات — وأبرزها الموج مسقط وخليج مسقط وتلال مسقط وجبل سيفة والمدينة المستدامة يتي وهوانا صلالة — يحق للأجانب من جميع الجنسيات التملك الحر بنسبة 100% والتقدم لإقامة عائلية قابلة للتجديد عند استلام الوحدة.",
+        "كما تطوّر السلطنة «مدينة السلطان هيثم» غرب مسقط كأبرز مدينة ذكية ومستدامة جديدة ضمن رؤية عُمان 2040."
+      ],
+      "columns_en": [
+        "Community / ITC",
+        "Tenure (Foreign)",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المجمع / المشروع",
+        "نظام التملك (للأجانب)",
+        "الموقع",
+        "الطابع العام"
+      ],
+      "entries": [
+        {
+          "name_en": "Al Mouj Muscat",
+          "name_ar": "الموج مسقط (Al Mouj Muscat)",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "Seeb / Muscat Coast",
+            "Oman's flagship waterfront community: 400-berth marina, Greg Norman golf course, villas & apartments"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "ساحل السيب / مسقط",
+            "المجمع الساحلي الرائد في عُمان: مارينا بـ 400 مرسى، ملعب غولف وفلل وشقق"
+          ],
+          "url": "https://www.almouj.com/"
+        },
+        {
+          "name_en": "Muscat Bay",
+          "name_ar": "خليج مسقط (Muscat Bay)",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "Qantab, Muscat",
+            "Secluded cove bordered by Al Hajar mountains and Gulf of Oman; Jumeirah Muscat Bay resort & villas"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "قنتب، مسقط",
+            "خليج هادئ بين جبال الحجر وبحر عُمان يضم منتجع جميرا وفلل فاخرة"
+          ],
+          "url": "https://www.muscatbay.com/"
+        },
+        {
+          "name_en": "Muscat Hills",
+          "name_ar": "تلال مسقط (Muscat Hills)",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "Airport Heights, Muscat",
+            "Oman's first green golf-course freehold residential enclave near Muscat International Airport"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "مرتفعات المطار، مسقط",
+            "أول مجمع سكني للتملك الحر حول ملعب غولف عشبي قرب مطار مسقط الدولي"
+          ],
+          "url": "https://www.muscathills.com/"
+        },
+        {
+          "name_en": "Jebel Sifah",
+          "name_ar": "جبل سيفة (Jebel Sifah)",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "45 min SE of Muscat",
+            "Muriya waterfront marina, Harradine golf course, beach villas & weekend residences"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "45 دقيقة جنوب شرق مسقط",
+            "مارينا وملعب غولف وفلل شاطئية مطوّرة من شركة موريا"
+          ],
+          "url": "https://www.jebelsifah.com/"
+        },
+        {
+          "name_en": "Hawana Salalah",
+          "name_ar": "هوانا صلالة (Hawana Salalah)",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "Salalah, Dhofar",
+            "Oman's largest southern resort & freehold lagoon community benefiting from the Khareef monsoon"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "صلالة، ظفار",
+            "أكبر مجمع سياحي وسكني للتملك الحر في جنوب السلطنة يتميز بموسم الخريف"
+          ],
+          "url": "https://www.hawanasalalah.com/"
+        },
+        {
+          "name_en": "The Sustainable City – Yiti",
+          "name_ar": "المدينة المستدامة — يتي",
+          "cols_en": [
+            "Freehold ITC (100%)",
+            "Yiti, Muscat Coast",
+            "Net-zero carbon coastal community developed with Omran & Diamond Developers"
+          ],
+          "cols_ar": [
+            "تملك حر ITC (100%)",
+            "يتي، ساحل مسقط",
+            "مجتمع ساحلي مستدام منخفض الانبعاثات بالشراكة بين عُمران ودايموند ديفلوبرز"
+          ],
+          "url": "https://www.thesustainablecity-yiti.com/"
+        },
+        {
+          "name_en": "Sultan Haitham City",
+          "name_ar": "مدينة السلطان هيثم",
+          "cols_en": [
+            "Flagship Master-Planned Smart City",
+            "Seeb, Greater Muscat",
+            "Oman Vision 2040 future city for 100,000 residents with designated freehold & mixed-use districts"
+          ],
+          "cols_ar": [
+            "المدينة الذكية الرائدة",
+            "السيب، مسقط الكبرى",
+            "مدينة رؤية عُمان 2040 المستقبلية لـ 100 ألف نسمة بأحياء سكنية ومتكاملة"
+          ],
+          "url": "https://www.housing.gov.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "ITC Property Residency",
+          "text": "Non-Omani owners of completed ITC freehold units are eligible for renewable Omani residency permits for themselves and first-degree family members, alongside Oman's 5- and 10-year Investor Residency Programme (OMR 250,000 / OMR 500,000 tiers)."
+        },
+        {
+          "title": "Ministry of Housing & Urban Planning",
+          "text": "Title deeds (Mulkiya) are issued and registered by the Ministry of Housing and Urban Planning (housing.gov.om)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإقامة العقارية وإقامة المستثمر",
+          "text": "يؤهل تملك وحدة مكتملة في مجمع سياحي متكامل (ITC) للحصول على إقامة متجددة للمالك وأسرته، إلى جانب برنامج إقامة المستثمر لمدة 5 و10 سنوات."
+        },
+        {
+          "title": "تسجيل سندات الملكية",
+          "text": "تتولى وزارة الإسكان والتخطيط العمراني إصدار وتوثيق سندات الملكية العقارية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Housing and Urban Planning Oman",
+          "title_ar": "وزارة الإسكان والتخطيط العمراني — عُمان",
+          "url": "https://www.housing.gov.om/",
+          "org": "MHUP Oman"
+        },
+        {
+          "title_en": "Al Mouj Muscat Official Website",
+          "title_ar": "الموج مسقط — الموقع الرسمي",
+          "url": "https://www.almouj.com/",
+          "org": "Al Mouj Muscat"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "7 acclaimed venues · The Chedi, Six Senses, Mandarin Oriental & Omani",
+      "short_blurb_ar": "7 مطاعم بارزة · ذا تشيدي وسيكس سينسز وماندارين أورينتال والمطبخ العُماني",
+      "meta_desc_en": "Verified guide to fine dining in Oman: The Restaurant at The Chedi Muscat, Sense on the Edge at Six Senses Zighy Bay, Essenza at Mandarin Oriental Muscat, Bait Al Luban, and Ubhar.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الفاخرة في عُمان: مطعم ذا تشيدي مسقط، سينس أون ذي إيدج في سيكس سينسز، ماندارين أورينتال مسقط، بيت اللبان وأوبار.",
+      "intro_en": [
+        "Oman's fine dining scene is defined by dramatic natural settings—clifftop terraces in Musandam and Jabal Akhdar, minimalist beachfront pavilions in Muscat, and heritage Omani houses along Mutrah Corniche—rather than crowded nightclub-style venues.",
+        "Destination hotel dining is led by The Chedi Muscat (The Restaurant & The Beach Restaurant), Six Senses Zighy Bay's clifftop Sense on the Edge (293 metres above sea level), Mandarin Oriental, Muscat (which opened on Shatti Al-Qurm beach in 2024 with Essenza), and Al Bustan Palace, a Ritz-Carlton Hotel.",
+        "For authentic, elevated Omani cuisine—including slow-cooked shuwa, kingfish mashuai, and frankincense-infused desserts—Bait Al Luban in Mutrah and Ubhar in Muscat are the country's most respected culinary ambassadors."
+      ],
+      "intro_ar": [
+        "يتميز مشهد المطاعم الفاخرة في سلطنة عُمان بارتباطه بالطبيعة الخلابة — من شرفات الجبال في مسندم والجبل الأخضر إلى الشواطئ الهادئة في مسقط والبيوت التراثية على كورنيش مطرح.",
+        "وتتصدر مطاعم الفنادق الكبرى كل من فندق ذا تشيدي مسقط، ومطعم «سينس أون ذي إيدج» الجبلي في منتجع سيكس سينسز زيغي باي (بارتفاع 293 متراً)، وفندق ماندارين أورينتال مسقط، وقصر البستان ريتز كارلتون.",
+        "ولتذوق المطبخ العُماني الأصيل مثل الشواء العُماني والمشوي والحلويات المنكّهة باللبان، يبرز مطعم «بيت اللبان» في مطرح ومطعم «أوبار» في مسقط."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "الموقع",
+        "أبرز التفاصيل"
+      ],
+      "entries": [
+        {
+          "name_en": "Sense on the Edge",
+          "name_ar": "سينس أون ذي إيدج (Sense on the Edge)",
+          "cols_en": [
+            "Contemporary Fine Tasting Menu",
+            "Six Senses Zighy Bay, Musandam",
+            "Clifftop fine dining 293m above the Gulf of Oman; Forbes Travel Guide listed resort"
+          ],
+          "cols_ar": [
+            "قوائم تذوق معاصرة فاخرة",
+            "سيكس سينسز زيغي باي، مسندم",
+            "مطعم على قمة جبلية بارتفاع 293 متراً فوق بحر عُمان"
+          ],
+          "url": "https://www.sixsenses.com/en/resorts/zighy-bay/dining"
+        },
+        {
+          "name_en": "The Restaurant & The Beach Restaurant",
+          "name_ar": "مطعم ذا تشيدي ومطعم الشاطئ (The Chedi)",
+          "cols_en": [
+            "Seafood, Mediterranean, Asian & Omani",
+            "The Chedi Muscat, Al Ghubrah",
+            "Iconic Jean-Michel Gathy architecture, open kitchens & beachfront fine dining"
+          ],
+          "cols_ar": [
+            "مأكولات بحرية ومتوسطية وآسيوية وعُمانية",
+            "فندق ذا تشيدي مسقط، الغبرة",
+            "عمارة أيقونية ومطابخ مفتوحة وتجربة طعام راقية على الشاطئ"
+          ],
+          "url": "https://www.ghmhotels.com/en/muscat/dining/"
+        },
+        {
+          "name_en": "Essenza",
+          "name_ar": "إسينزا (Essenza)",
+          "cols_en": [
+            "Fine Italian",
+            "Mandarin Oriental, Muscat (Shatti Al-Qurm)",
+            "Flagship Italian fine dining at Muscat's newest beachfront Mandarin Oriental"
+          ],
+          "cols_ar": [
+            "إيطالي فاخر",
+            "ماندارين أورينتال، مسقط (شاطئ القرم)",
+            "المطعم الإيطالي الرئيسي في أحدث فنادق ماندارين أورينتال بمسقط"
+          ],
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm/dine"
+        },
+        {
+          "name_en": "Al Angham",
+          "name_ar": "الأنغام (Al Angham)",
+          "cols_en": [
+            "Royal Omani Heritage Cuisine",
+            "Royal Opera House Muscat",
+            "Fine Omani gastronomy set in ornate traditional Omani woodwork inside the Opera Galleria"
+          ],
+          "cols_ar": [
+            "مطبخ عُماني تراثي راقٍ",
+            "دار الأوبرا السلطانية مسقط",
+            "تجربة طهي عُمانية فاخرة بتصميم خشبي تقليدي داخل أوبرا جاليريا"
+          ],
+          "url": "https://www.rohmuscat.org.om/"
+        },
+        {
+          "name_en": "Bait Al Luban",
+          "name_ar": "بيت اللبان",
+          "cols_en": [
+            "Traditional Omani",
+            "Mutrah Corniche, Muscat",
+            "Restored heritage house serving shuwa, frankincense water & authentic Omani dishes"
+          ],
+          "cols_ar": [
+            "عُماني تقليدي أصيل",
+            "كورنيش مطرح، مسقط",
+            "بيت تراثي مرمم يقدم الشواء العُماني وماء اللبان والأطباق المحلية الأصيلة"
+          ],
+          "url": "https://www.baitalluban.com/"
+        },
+        {
+          "name_en": "Al Qalaa",
+          "name_ar": "القلعة (Al Qalaa)",
+          "cols_en": [
+            "Elevated Middle Eastern & Omani Grill",
+            "Anantara Al Jabal Al Akhdar Resort",
+            "Mountain-top fine dining at 2,000m elevation overlooking the Hajar Canyon"
+          ],
+          "cols_ar": [
+            "مشويات شرق أوسطية وعُمانية راقية",
+            "منتجع أنانتارا الجبل الأخضر",
+            "تجربة طعام جبلية على ارتفاع 2,000 متر بإطلالة على أخاديد الجبل الأخضر"
+          ],
+          "url": "https://www.anantara.com/en/jabal-akhdar/restaurants"
+        },
+        {
+          "name_en": "China Mood",
+          "name_ar": "تشاينا مود (China Mood)",
+          "cols_en": [
+            "Fine Chinese",
+            "Al Bustan Palace, a Ritz-Carlton Hotel",
+            "Longstanding Muscat fine-dining institution known for refined regional Chinese cuisine"
+          ],
+          "cols_ar": [
+            "صيني فاخر",
+            "فندق قصر البستان، ريتز كارلتون",
+            "أحد أعرق مطاعم الطهي الصيني الرفيع في مسقط"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/dining/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Alcohol Licensing",
+          "text": "Alcoholic beverages in Oman are served strictly in licensed hotels and select licensed venues; independent traditional Omani restaurants (such as Bait Al Luban and Al Angham) are alcohol-free."
+        },
+        {
+          "title": "Omani Culinary Signatures",
+          "text": "Shuwa (spiced lamb slow-cooked underground in banana leaves), Omani halwa, and cardamom-infused Kahwa are central to Omani hospitality."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضوابط التقديم",
+          "text": "يقتصر تقديم المشروبات الكحولية في عُمان على الفنادق والمنشآت المرخصة، فيما تلتزم المطاعم العُمانية التقليدية بعدم تقديمها."
+        },
+        {
+          "title": "أبرز الأطباق العُمانية",
+          "text": "يمثل الشواء العُماني والحلوى العُمانية والقهوة بالهيل أبرز رموز الضيافة والمائدة العُمانية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Forbes Travel Guide — Six Senses Zighy Bay",
+          "title_ar": "دليل فوربس للسفر — سيكس سينسز زيغي باي",
+          "url": "https://www.forbestravelguide.com/hotels/muscat-oman/six-senses-zighy-bay-resort",
+          "org": "Forbes Travel Guide"
+        },
+        {
+          "title_en": "The Chedi Muscat — Dining",
+          "title_ar": "فندق ذا تشيدي مسقط — المطاعم",
+          "url": "https://www.ghmhotels.com/en/muscat/dining/",
+          "org": "GHM Hotels"
+        },
+        {
+          "title_en": "Mandarin Oriental, Muscat — Dining",
+          "title_ar": "ماندارين أورينتال، مسقط — المطاعم",
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm/dine",
+          "org": "Mandarin Oriental"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "6 zones & authorities · OPAZ, Duqm SEZAD, Sohar & Salalah",
+      "short_blurb_ar": "6 مناطق وهيئات أعمال · أوباز والدقم وصحار وصلالة",
+      "meta_desc_en": "Verified guide to Oman's special economic and free zones under OPAZ: Special Economic Zone at Duqm (SEZAD), Sohar Freezone, Salalah Free Zone, Al Mazunah Free Zone, and Invest Oman.",
+      "meta_desc_ar": "دليل موثّق للمناطق الاقتصادية الخاصة والمناطق الحرة في عُمان تحت إشراف هيئة أوباز (OPAZ): المنطقة الاقتصادية الخاصة بالدقم، المنطقة الحرة بصحار، صلالة، والمزيونة.",
+      "intro_en": [
+        "Oman's special economic and free zones are consolidated under a single unified regulator: the Public Authority for Special Economic Zones and Free Zones (OPAZ), established by Royal Decree No. 105 of 2020. Sitting directly on the Arabian Sea and Indian Ocean outside the Strait of Hormuz, Oman's port-linked zones offer a strategic maritime advantage.",
+        "OPAZ oversees the massive Special Economic Zone at Duqm (SEZAD — spanning ~2,000 km², focusing on green hydrogen, maritime, logistics, and heavy industry), Sohar Freezone (linked to Port of Sohar), Salalah Free Zone (on major East–West shipping lanes), and Al Mazunah Free Zone.",
+        "On the mainland, Oman's Foreign Capital Investment Law (Royal Decree No. 50 of 2019) permits 100% foreign ownership across most commercial sectors through MOCIIP's Oman Business Platform and Invest Oman."
+      ],
+      "intro_ar": [
+        "تتوحّد المناطق الاقتصادية الخاصة والمناطق الحرة في سلطنة عُمان تحت مظلة الهيئة العامة للمناطق الاقتصادية الخاصة والمناطق الحرة (OPAZ) المنشأة بالمرسوم السلطاني رقم 105 لسنة 2020، مستفيدةً من موقع عُمان الاستراتيجي على بحر العرب والمحيط الهندي خارج مضيق هرمز.",
+        "وتشرف الهيئة على المنطقة الاقتصادية الخاصة بالدقم (بمساحة نحو 2,000 كم² للهيدروجين الأخضر واللوجستيات والصناعة)، والمنطقة الحرة بصحار، والمنطقة الحرة بصلالة، والمنطقة الحرة بالمزيونة.",
+        "وفي البر الرئيسي، يسمح قانون استثمار رأس المال الأجنبي (المرسوم 50/2019) بالتملك الأجنبي بنسبة 100% في معظم القطاعات عبر منصة عُمان للأعمال و«استثمر في عُمان»."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Focus Sectors",
+        "Key Incentives",
+        "Location"
+      ],
+      "columns_ar": [
+        "المنطقة / الجهة",
+        "القطاعات المستهدفة",
+        "أبرز الحوافز",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "Special Economic Zone at Duqm (SEZAD)",
+          "name_ar": "المنطقة الاقتصادية الخاصة بالدقم (SEZAD)",
+          "cols_en": [
+            "Green hydrogen, renewable energy, drydock, petrochemicals & logistics",
+            "100% foreign ownership; up to 30-year corporate tax exemption; long-term usufruct land leases",
+            "Duqm, Al Wusta (Arabian Sea)"
+          ],
+          "cols_ar": [
+            "الهيدروجين الأخضر والطاقة المتجددة والحوض الجاف واللوجستيات",
+            "تملك أجنبي 100%؛ إعفاء ضريبي حتى 30 عاماً؛ حق انتفاع طويل الأمد للأراضي",
+            "الدقم، الوسطى (بحر العرب)"
+          ],
+          "url": "https://www.duqm.gov.om/"
+        },
+        {
+          "name_en": "SOHAR Port and Freezone",
+          "name_ar": "ميناء صحار والمنطقة الحرة",
+          "cols_en": [
+            "Metals, food processing, automotive logistics & manufacturing",
+            "100% foreign ownership; up to 25-year tax holiday; 0% import/re-export duties",
+            "Sohar, North Al Batinah"
+          ],
+          "cols_ar": [
+            "المعادن والصناعات الغذائية واللوجستيات والتصنيع",
+            "تملك أجنبي 100%؛ إعفاء ضريبي حتى 25 عاماً؛ إعفاء جمركي للاستيراد وإعادة التصدير",
+            "صحار، شمال الباطنة"
+          ],
+          "url": "https://www.soharportandfreezone.om/"
+        },
+        {
+          "name_en": "Salalah Free Zone (SFZ)",
+          "name_ar": "المنطقة الحرة بصلالة (SFZ)",
+          "cols_en": [
+            "Chemicals, pharmaceuticals, food & Indian Ocean transshipment",
+            "100% foreign ownership; up to 30-year corporate tax holiday; adjacent to Port of Salalah",
+            "Salalah, Dhofar"
+          ],
+          "cols_ar": [
+            "الكيماويات والأدوية والأغذية والشحن عبر المحيط الهندي",
+            "تملك أجنبي 100%؛ إعفاء ضريبي حتى 30 عاماً؛ مجاورة لميناء صلالة",
+            "صلالة، ظفار"
+          ],
+          "url": "https://www.sfzco.com/"
+        },
+        {
+          "name_en": "Al Mazunah Free Zone",
+          "name_ar": "المنطقة الحرة بالمزيونة",
+          "cols_en": [
+            "Cross-border trade, warehousing & light assembly (Yemen/Horn of Africa gateway)",
+            "100% foreign ownership; up to 30-year tax exemption; customs-free transit",
+            "Al Mazunah, Dhofar"
+          ],
+          "cols_ar": [
+            "التجارة العابرة للحدود والتخزين والتجميع الخفيف",
+            "تملك أجنبي 100%؛ إعفاء ضريبي حتى 30 عاماً؛ عبور معفى من الجمارك",
+            "المزيونة، ظفار"
+          ],
+          "url": "https://opaz.gov.om/en"
+        },
+        {
+          "name_en": "OPAZ (Public Authority for Special Economic Zones & Free Zones)",
+          "name_ar": "الهيئة العامة للمناطق الاقتصادية الخاصة والمناطق الحرة (OPAZ)",
+          "cols_en": [
+            "Unified regulator & One-Stop Shop for all Omani SEZs & free zones",
+            "Established by Royal Decree 105/2020; unified digital licensing & investor services",
+            "Muscat (HQ)"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية الموحدة والنافذة الواحدة لجميع المناطق الخاصة والحرة",
+            "أُنشئت بالمرسوم 105/2020؛ تراخيص رقمية موحدة وخدمات للمستثمرين",
+            "مسقط (المقر الرئيسي)"
+          ],
+          "url": "https://opaz.gov.om/en"
+        },
+        {
+          "name_en": "Invest Oman & Oman Business Platform (MOCIIP Mainland)",
+          "name_ar": "استثمر في عُمان ومنصة عُمان للأعمال (البر الرئيسي)",
+          "cols_en": [
+            "100% foreign ownership in most mainland commercial & service activities",
+            "15% standard corporate tax; 5% VAT; US–Oman Free Trade Agreement access",
+            "Nationwide (Online)"
+          ],
+          "cols_ar": [
+            "تملك أجنبي 100% في معظم الأنشطة التجارية والخدمية",
+            "ضريبة شركات 15%؛ ضريبة قيمة مضافة 5%؛ اتفاقية التجارة الحرة مع الولايات المتحدة",
+            "كافة أنحاء السلطنة"
+          ],
+          "url": "https://investoman.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "US–Oman Free Trade Agreement",
+          "text": "Oman holds a bilateral Free Trade Agreement with the United States, allowing qualifying Oman-manufactured goods duty-free entry to the US market."
+        },
+        {
+          "title": "Tax Baseline",
+          "text": "Standard mainland corporate income tax is 15% and VAT is 5%; OPAZ free zones offer multi-decade corporate tax holidays subject to Omanisation and substance rules."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اتفاقية التجارة الحرة مع الولايات المتحدة",
+          "text": "تربط عُمان اتفاقية تجارة حرة ثنائية مع الولايات المتحدة تتيح نفاذ المنتجات المؤهلة دون رسوم جمركية."
+        },
+        {
+          "title": "النظام الضريبي",
+          "text": "تبلغ ضريبة الشركات في البر الرئيسي 15% وضريبة القيمة المضافة 5%، مع إعفاءات ضريبية طويلة الأمد في المناطق الحرة التابعة لأوباز."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "OPAZ — Public Authority for Special Economic Zones and Free Zones",
+          "title_ar": "الهيئة العامة للمناطق الاقتصادية الخاصة والمناطق الحرة (OPAZ)",
+          "url": "https://opaz.gov.om/en",
+          "org": "OPAZ Oman"
+        },
+        {
+          "title_en": "Invest Oman Official Portal",
+          "title_ar": "استثمر في عُمان — البوابة الرسمية",
+          "url": "https://investoman.om/",
+          "org": "MOCIIP Oman"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "5 MOH-regulated hospitals & wellness sanctuaries · Six Senses & Muscat",
+      "short_blurb_ar": "5 مستشفيات ومنتجعات عافية مرخصة من وزارة الصحة",
+      "meta_desc_en": "Verified guide to MOH-regulated aesthetics, dermatology and holistic longevity resorts in Oman: Six Senses Zighy Bay, Anantara Jabal Akhdar, and accredited Muscat hospitals.",
+      "meta_desc_ar": "دليل موثّق لمراكز وعيادات التجميل والجلدية ومنتجعات العافية المرخصة في سلطنة عُمان.",
+      "intro_en": [
+        "Medical aesthetics and dermatology in Oman are regulated by the Ministry of Health (MOH) Directorate General of Private Health Establishments, which licenses all private clinics, hospitals, dermatologists, and plastic surgeons.",
+        "Clinical dermatology and reconstructive aesthetics are concentrated within major private hospitals in Muscat—including Muscat Private Hospital, Aster Royal Al Raffah Hospital, Burjeel Hospital Muscat, and Starcare Hospital.",
+        "On the holistic wellness and longevity side, Oman stands out regionally for serene nature-led retreats—most notably Six Senses Zighy Bay in Musandam (offering Six Senses Wellness Screening & longevity programmes) and Anantara Al Jabal Al Akhdar Resort."
+      ],
+      "intro_ar": [
+        "تخضع خدمات الطب التجميلي والأمراض الجلدية في سلطنة عُمان لرقابة المديرية العامة للمؤسسات الصحية الخاصة بوزارة الصحة العُمانية، المسؤولة عن ترخيص العيادات والمستشفيات والأطباء.",
+        "وتتركز خدمات الجلدية وجراحة التجميل والترميم السريرية في مستشفيات مسقط الخاصة مثل مستشفى مسقط الخاص، ومستشفى أستر رويال الرفاعة، ومستشفى برجيل مسقط، ومستشفى ستاركير.",
+        "وعلى صعيد العافية وطول العمر الشامل، تتفرد عُمان بمنتجعات طبيعية هادئة أبرزها سيكس سينسز زيغي باي في مسندم وأنانتارا الجبل الأخضر."
+      ],
+      "columns_en": [
+        "Institution / Retreat",
+        "Specialty",
+        "Location",
+        "Regulatory / Clinical Note"
+      ],
+      "columns_ar": [
+        "المؤسسة / المنتجع",
+        "التخصص",
+        "الموقع",
+        "ملاحظة تنظيمية / طبية"
+      ],
+      "entries": [
+        {
+          "name_en": "Six Senses Zighy Bay — Wellness & Longevity Spa",
+          "name_ar": "سيكس سينسز زيغي باي — سبا العافية وطول العمر",
+          "cols_en": [
+            "Holistic longevity, wellness screening & biohacking",
+            "Dibba, Musandam Peninsula",
+            "Internationally acclaimed mountain-and-sea wellness sanctuary"
+          ],
+          "cols_ar": [
+            "برامج طول العمر والفحوصات الوقائية والعافية الشاملة",
+            "دبا، شبه جزيرة مسندم",
+            "منتجع عافية عالمي بين الجبال والبحر"
+          ],
+          "url": "https://www.sixsenses.com/en/resorts/zighy-bay/wellness-spa"
+        },
+        {
+          "name_en": "Muscat Private Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى مسقط الخاص — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Clinical dermatology, laser & aesthetic surgery",
+            "Bawshar, Muscat",
+            "JCI-accredited & MOH-licensed private tertiary hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر وجراحة التجميل",
+            "بوشر، مسقط",
+            "مستشفى خاص معتمد من JCI ومرخص من وزارة الصحة"
+          ],
+          "url": "https://www.muscatprivatehospital.com/"
+        },
+        {
+          "name_en": "Aster Royal Al Raffah Hospital — Dermatology & Cosmetology",
+          "name_ar": "مستشفى أستر رويال الرفاعة — الجلدية والتجميل",
+          "cols_en": [
+            "Medical dermatology, laser & reconstructive care",
+            "Al Ghubrah, Muscat",
+            "MOH-licensed tertiary private hospital (Aster DM Healthcare)"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر والترميم",
+            "الغبرة، مسقط",
+            "مستشفى خاص مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.aster.om/"
+        },
+        {
+          "name_en": "Burjeel Hospital Muscat — Dermatology & Aesthetics",
+          "name_ar": "مستشفى برجيل مسقط — الجلدية والتجميل",
+          "cols_en": [
+            "Dermatology, cosmetic procedures & plastic surgery",
+            "Al Khuwair, Muscat",
+            "MOH-licensed multi-specialty private hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والتجميل الطبي وجراحة التجميل",
+            "الخوير، مسقط",
+            "مستشفى خاص متعدد التخصصات مرخص من وزارة الصحة"
+          ],
+          "url": "https://burjeel.com/burjeelhospitalmuscat/"
+        },
+        {
+          "name_en": "Anantara Spa at Al Jabal Al Akhdar",
+          "name_ar": "سبا أنانتارا الجبل الأخضر",
+          "cols_en": [
+            "High-altitude wellness, hammam & rose-water therapies",
+            "Saiq Plateau, Jabal Akhdar",
+            "Mountain-top restorative spa using local Jabal Akhdar Damask rose"
+          ],
+          "cols_ar": [
+            "عافية جبلية وحمام تقليدي وعلاجات ماء الورد الجبلي",
+            "هضبة سيق، الجبل الأخضر",
+            "سبا جبلي يستفيد من ورد الجبل الأخضر الدمشقي"
+          ],
+          "url": "https://www.anantara.com/en/jabal-akhdar/spa"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MOH Licensing",
+          "text": "All dermatology and aesthetic clinics in Oman must hold active licensing from the Ministry of Health (moh.gov.om)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ترخيص وزارة الصحة العُمانية",
+          "text": "تخضع جميع عيادات الجلدية والتجميل لترخيص ورقابة وزارة الصحة العُمانية (moh.gov.om)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Health Oman",
+          "title_ar": "وزارة الصحة — سلطنة عُمان",
+          "url": "https://www.moh.gov.om/",
+          "org": "MOH Oman"
+        },
+        {
+          "title_en": "Six Senses Zighy Bay — Wellness & Spa",
+          "title_ar": "سيكس سينسز زيغي باي — العافية والسبا",
+          "url": "https://www.sixsenses.com/en/resorts/zighy-bay/wellness-spa",
+          "org": "Six Senses"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "7 major public & private hospitals · Royal, SQUH & Muscat Private",
+      "short_blurb_ar": "7 مستشفيات حكومية وخاصة كبرى · السلطاني والجامعة ومسقط الخاص",
+      "meta_desc_en": "Verified directory of leading hospitals in Oman: The Royal Hospital, Sultan Qaboos University Hospital, Khoula Hospital, Muscat Private Hospital, Aster Royal Al Raffah, and Burjeel Muscat.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في عُمان: المستشفى السلطاني، مستشفى جامعة السلطان قابوس، مستشفى خولة، مستشفى مسقط الخاص، أستر رويال الرفاعة وبرجيل مسقط.",
+      "intro_en": [
+        "Oman's healthcare system is led by the Ministry of Health (MOH) and recognised internationally for broad clinical access and strong public tertiary referral centres in Muscat. The Royal Hospital (Bawshar) serves as Oman's flagship national referral centre for cardiology, oncology, and complex surgery, alongside Khoula Hospital (national trauma, neurosurgery, and orthopaedics) and Sultan Qaboos University Hospital (SQUH).",
+        "In the private sector, Muscat Private Hospital (JCI accredited), Aster Royal Al Raffah Hospital, Burjeel Hospital Muscat, and Starcare Hospital provide multi-specialty surgical, maternity, and outpatient care for residents and visitors.",
+        "Outside Muscat, regional referral care is anchored by Sohar Hospital, Nizwa Hospital, and Sultan Qaboos Hospital in Salalah."
+      ],
+      "intro_ar": [
+        "تقود وزارة الصحة العُمانية منظومة الرعاية الصحية الوطنية بمستشفيات مرجعية كبرى في مسقط؛ أبرزها المستشفى السلطاني (المركز المرجعي الوطني للقلب والأورام والجراحة المتقدمة)، ومستشفى خولة (للحوادث وجراحة الأعصاب والعظام)، ومستشفى جامعة السلطان قابوس الأكاديمي.",
+        "وفي القطاع الخاص، تقدم مستشفيات معتمدة مثل مستشفى مسقط الخاص (معتمد من JCI)، ومستشفى أستر رويال الرفاعة، ومستشفى برجيل مسقط، ومستشفى ستاركير خدمات جراحية وطبية متكاملة.",
+        "وخارج مسقط، تتوزع المستشفيات المرجعية الإقليمية في صحار ونزوى ومستشفى السلطان قابوس بصلالة."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Sector & Specialty",
+        "Location",
+        "Accreditation / Note"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "القطاع والتخصص",
+        "الموقع",
+        "الاعتماد / ملاحظة"
+      ],
+      "entries": [
+        {
+          "name_en": "The Royal Hospital",
+          "name_ar": "المستشفى السلطاني",
+          "cols_en": [
+            "Public · National Tertiary, Cardiac & Oncology Referral",
+            "Bawshar, Muscat",
+            "Flagship MOH national referral hospital & National Oncology Center"
+          ],
+          "cols_ar": [
+            "حكومي · مركز مرجعي وطني للقلب والأورام والجراحة",
+            "بوشر، مسقط",
+            "المستشفى المرجعي الأول بوزارة الصحة والمركز الوطني للأورام"
+          ],
+          "url": "https://www.moh.gov.om/"
+        },
+        {
+          "name_en": "Sultan Qaboos University Hospital (SQUH)",
+          "name_ar": "مستشفى جامعة السلطان قابوس",
+          "cols_en": [
+            "Public Academic · Teaching & Tertiary Care",
+            "Al Khoud, Muscat",
+            "Accreditation Canada Diamond accredited teaching hospital"
+          ],
+          "cols_ar": [
+            "حكومي أكاديمي · تعليمي ورعاية ثلاثية",
+            "الخوض، مسقط",
+            "مستشفى جامعي حاصل على الاعتماد الكندي الماسي"
+          ],
+          "url": "https://www.squh.edu.om/"
+        },
+        {
+          "name_en": "Khoula Hospital",
+          "name_ar": "مستشفى خولة",
+          "cols_en": [
+            "Public · National Trauma, Orthopaedics, Burns & Neurosurgery",
+            "Wattayah, Muscat",
+            "Oman's primary national trauma and reconstructive surgery referral centre"
+          ],
+          "cols_ar": [
+            "حكومي · المركز الوطني للحوادث والعظام والأعصاب والحروق",
+            "الوطية، مسقط",
+            "المركز المرجعي الوطني الأول لجراحة الحوادث والعظام والأعصاب"
+          ],
+          "url": "https://www.moh.gov.om/"
+        },
+        {
+          "name_en": "Muscat Private Hospital",
+          "name_ar": "مستشفى مسقط الخاص",
+          "cols_en": [
+            "Private · Multi-Specialty & Surgery",
+            "Bawshar, Muscat",
+            "JCI accredited private tertiary hospital (managed with Allied Medical)"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة",
+            "بوشر، مسقط",
+            "مستشفى خاص معتمد دولياً من JCI"
+          ],
+          "url": "https://www.muscatprivatehospital.com/"
+        },
+        {
+          "name_en": "Aster Royal Al Raffah Hospital",
+          "name_ar": "مستشفى أستر رويال الرفاعة",
+          "cols_en": [
+            "Private · Tertiary, Cardiac & Multi-Specialty",
+            "Al Ghubrah, Muscat",
+            "Flagship private hospital of Aster DM Healthcare in Oman"
+          ],
+          "cols_ar": [
+            "خاص · رعاية ثلاثية وقلب وتخصصات متعددة",
+            "الغبرة، مسقط",
+            "المستشفى الرائد لمجموعة أستر للرعاية الصحية في عُمان"
+          ],
+          "url": "https://www.aster.om/"
+        },
+        {
+          "name_en": "Burjeel Hospital Muscat",
+          "name_ar": "مستشفى برجيل مسقط",
+          "cols_en": [
+            "Private · Multi-Specialty & Surgical",
+            "Al Khuwair, Muscat",
+            "MOH-licensed private hospital offering orthopaedics, surgery & internal medicine"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة",
+            "الخوير، مسقط",
+            "مستشفى خاص مرخص من وزارة الصحة لجراحة العظام والتخصصات الدقيقة"
+          ],
+          "url": "https://burjeel.com/burjeelhospitalmuscat/"
+        },
+        {
+          "name_en": "Starcare Hospital Muscat",
+          "name_ar": "مستشفى ستاركير مسقط",
+          "cols_en": [
+            "Private · General, Orthopaedics & Maternity",
+            "Al Seeb, Muscat",
+            "JCI-accredited private hospital serving Muscat & Al Batinah"
+          ],
+          "cols_ar": [
+            "خاص · جراحة وعظام وولادة وتخصصات عامة",
+            "السيب، مسقط",
+            "مستشفى خاص معتمد من JCI يخدم مسقط والباطنة"
+          ],
+          "url": "https://www.starcarehospitals.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Number 9999",
+          "text": "Dial 9999 anywhere in Oman for Royal Oman Police, Ambulance, and Civil Defence emergencies (24/7)."
+        },
+        {
+          "title": "Regional Referral Hospitals",
+          "text": "Outside Muscat, MOH operates major public hospitals in Salalah (Sultan Qaboos Hospital), Sohar, and Nizwa."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "رقم الطوارئ 9999",
+          "text": "اتصل على 9999 في جميع أنحاء سلطنة عُمان لشرطة عُمان السلطانية والإسعاف والدفاع المدني."
+        },
+        {
+          "title": "المستشفيات المرجعية بالمحافظات",
+          "text": "تدير وزارة الصحة مستشفيات مرجعية كبرى في صلالة (مستشفى السلطان قابوس) وصحار ونزوى."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Oman Government Portal — Emergency Contact Guide",
+          "title_ar": "البوابة الرسمية لسلطنة عُمان — دليل أرقام الطوارئ",
+          "url": "https://gov.om/en/emergency-numbers1",
+          "org": "Government of Oman"
+        },
+        {
+          "title_en": "GOV.UK — List of Medical Facilities in Oman",
+          "title_ar": "قائمة المنشآت الطبية في سلطنة عُمان",
+          "url": "https://www.gov.uk/government/publications/oman-list-of-medical-facilities/list-of-medical-facilitiespractitioners-in-oman-updated-march-2021",
+          "org": "UK FCDO"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 heritage craft pillars · Amouage, Khanjar silvercraft & Jabal Akhdar rose",
+      "short_blurb_ar": "6 ركائز لأناقة التراث العُماني · أمواج والخنجر العُماني وورد الجبل الأخضر",
+      "meta_desc_en": "Independent guide to Oman's heritage elegance and quiet luxury: Amouage haute parfumerie, Omani silver khanjar craft, Kashmiri-woven mussar & dishdasha, frankincense, and Royal Opera House Muscat.",
+      "meta_desc_ar": "دليل مستقل للعراقة وأناقة التراث في عُمان: دار أمواج للعطور الراقية، صياغة الخنجر العُماني الفضي، المصر والدشداشة العُمانية، اللبان الظفاري ودار الأوبرا.",
+      "intro_en": [
+        "Oman is arguably the purest expression of quiet, unhurried heritage luxury in the Arabian Peninsula. Its most famous global ambassador is Amouage—founded in Muscat in 1983 as 'The Gift of Kings' to revive Arabian haute parfumerie using rare Dhofari Sacra frankincense, myrrh, and Jabal Akhdar Damask rose.",
+        "Omani formal dress carries extraordinary artisanal depth: the embroidered Omani dishdasha, the finely hand-embroidered Kashmiri-wool mussar (turban), and the hand-wrought silver khanjar (traditional curved dagger inscribed on UNESCO's Intangible Cultural Heritage list in 2022), crafted by master silversmiths in Nizwa and Mutrah.",
+        "That same understated refinement defines Omani architecture, dhow boatbuilding in Sur, and classical concerts at the Royal Opera House Muscat."
+      ],
+      "intro_ar": [
+        "تجسّد سلطنة عُمان أحد أنقى نماذج الفخامة التراثية الهادئة في شبه الجزيرة العربية؛ ويبرز في مقدمة سفرائها العالميين دار «أمواج» (Amouage) للعطور الراقية التي تأسست في مسقط عام 1983 معتمدةً على اللبان الظفاري النادر وورد الجبل الأخضر.",
+        "كما يحمل الزي العُماني الرسمي إرثاً حرفياً رفيعاً يجمع الدشداشة العُمانية والمِصَر الصوفي المطرز يدوياً والخنجر العُماني الفضي (المسجل على قائمة التراث الثقافي غير المادي لليونسكو عام 2022) الذي يصوغه الحرفيون في نزوى ومطرح.",
+        "وتنسحب هذه الذائقة الهادئة على العمارة العُمانية وصناعة السفن الخشبية في صور والأمسيات الكلاسيكية في دار الأوبرا السلطانية مسقط."
+      ],
+      "columns_en": [
+        "House / Tradition",
+        "Heritage Domain",
+        "Location",
+        "Significance"
+      ],
+      "columns_ar": [
+        "الدار / التقليد",
+        "مجال التراث",
+        "الموقع",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Amouage — High Perfumery House & Visitors' Centre",
+          "name_ar": "دار أمواج للعطور الراقية ومركز الزوار",
+          "cols_en": [
+            "Omani Haute Parfumerie",
+            "Al Seeb, Muscat",
+            "Founded 1983; globally revered fragrance house built around Dhofari frankincense & Omani rose"
+          ],
+          "cols_ar": [
+            "العطور العُمانية الراقية",
+            "السيب، مسقط",
+            "تأسست 1983؛ دار عطور عالمية ترتكز على اللبان الظفاري وورد الجبل الأخضر"
+          ],
+          "url": "https://www.amouage.com/"
+        },
+        {
+          "name_en": "Omani Khanjar Silvercraft (UNESCO 2022)",
+          "name_ar": "صياغة الخنجر العُماني الفضي (اليونسكو 2022)",
+          "cols_en": [
+            "Master Silversmithing & National Emblem",
+            "Nizwa & Mutrah Souqs",
+            "Inscribed on UNESCO Intangible Cultural Heritage list; hand-engraved silver ceremonial dagger"
+          ],
+          "cols_ar": [
+            "صياغة الفضة التراثية والرمز الوطني",
+            "أسواق نزوى ومطرح",
+            "مسجل في التراث الثقافي غير المادي لليونسكو؛ تحفة فضية منقوشة يدوياً"
+          ],
+          "url": "https://ich.unesco.org/"
+        },
+        {
+          "name_en": "Dhofar Hojari Frankincense Harvest (Wadi Dawkah)",
+          "name_ar": "حصاد اللبان الحوجري الظفاري (وادي دوكة)",
+          "cols_en": [
+            "Ancient Aromatic Resin Heritage",
+            "Dhofar (Salalah)",
+            "World's highest-grade Boswellia sacra resin harvested along UNESCO Land of Frankincense"
+          ],
+          "cols_ar": [
+            "تراث اللبان العُماني الفاخر",
+            "ظفار (صلالة)",
+            "أجود أنواع اللبان الحوجري في العالم من مواقع أرض اللبان المسجلة في اليونسكو"
+          ],
+          "url": "https://whc.unesco.org/en/list/1010/"
+        },
+        {
+          "name_en": "Jabal Akhdar Damask Rose Distillation",
+          "name_ar": "تقطير ماء الورد في الجبل الأخضر",
+          "cols_en": [
+            "Mountain Botanical Craft",
+            "Al Jabal Al Akhdar (March–May)",
+            "Terraced mountain villages distilling artisanal rose water in traditional clay kilns (Al-Dehjan)"
+          ],
+          "cols_ar": [
+            "تقطير الورد الجبلي التراثي",
+            "الجبل الأخضر (مارس–مايو)",
+            "قرى جبلية مدرّجة تقطّر ماء الورد العُماني بطرق تقليدية عريقة"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Sur Traditional Dhow Shipyard",
+          "name_ar": "مصنع السفن التقليدية في صور",
+          "cols_en": [
+            "Maritime Timber Craft",
+            "Sur, South Al Sharqiyah",
+            "Last active traditional wooden dhow (Ghanjah & Sambuk) boatbuilding yard on the Arabian Peninsula"
+          ],
+          "cols_ar": [
+            "صناعة السفن الخشبية التقليدية",
+            "صور، جنوب الشرقية",
+            "آخر مصنع نشط لبناء السفن الخشبية التقليدية (الغنجه والسمبوك) في شبه الجزيرة"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Royal Opera House Muscat — Cultural Patronage",
+          "name_ar": "دار الأوبرا السلطانية مسقط — رعاية الفنون",
+          "cols_en": [
+            "Classical Music, Opera & Architectural Craft",
+            "Shatti Al-Qurm, Muscat",
+            "International symphony, opera & traditional Omani music seasons in a marble-and-teak palace"
+          ],
+          "cols_ar": [
+            "الموسيقى الكلاسيكية والأوبرا والعمارة",
+            "شاطئ القرم، مسقط",
+            "مواسم موسيقية وأوبرالية عالمية وعُمانية في صرح معماري من الرخام وخشب الساج"
+          ],
+          "url": "https://www.rohmuscat.org.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO Intangible Heritage — Al-Khanjar",
+          "text": "In 2022, UNESCO inscribed 'Al-Khanjar, craft skills and social practices' on the Representative List of the Intangible Cultural Heritage of Humanity."
+        },
+        {
+          "title": "Amouage Manufactory Visits",
+          "text": "Amouage's Muscat Manufactory & Visitors' Centre offers guided visits into its maceration, bottling, and fragrance heritage."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الخنجر العُماني في اليونسكو (2022)",
+          "text": "أدرجت اليونسكو عام 2022 مهارات صناعة الخنجر العُماني والممارسات الاجتماعية المرتبطة به في قائمة التراث الثقافي غير المادي."
+        },
+        {
+          "title": "زيارة مصنع أمواج بمسقط",
+          "text": "يستقبل مركز زوار أمواج في مسقط الضيوف في جولات تعريفية حول صناعة وتعتيق العطور العُمانية الفاخرة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Amouage Official Website",
+          "title_ar": "دار أمواج للعطور — الموقع الرسمي",
+          "url": "https://www.amouage.com/",
+          "org": "Amouage"
+        },
+        {
+          "title_en": "Experience Oman — Culture & Heritage",
+          "title_ar": "اكتشف عُمان — الثقافة والتراث",
+          "url": "https://experienceoman.om/",
+          "org": "Ministry of Heritage & Tourism Oman"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "7 verified ultra-luxury resorts, private banks & executive aviation",
+      "short_blurb_ar": "7 منتجعات فائقة الفخامة ومصارف خاصة وطيران تنفيذي موثّقة",
+      "meta_desc_en": "Verified guide to luxury and private services in Oman: Six Senses Zighy Bay, The Chedi Muscat, Mandarin Oriental Muscat, Al Bustan Palace, Anantara Jabal Akhdar, Bank Muscat Private, and Muscat Private Jet Terminal.",
+      "meta_desc_ar": "دليل موثّق للخدمات الفاخرة والخاصة في عُمان: سيكس سينسز زيغي باي، ذا تشيدي مسقط، ماندارين أورينتال، قصر البستان، أنانتارا الجبل الأخضر، وبنك مسقط الخاصة.",
+      "intro_en": [
+        "Oman is celebrated globally for some of the most distinctive nature-immersed luxury resorts in the Middle East—combining mountain canyons, secluded fjords, and tranquil beachfronts with warm, understated Omani hospitality.",
+        "Flagship sanctuaries include Six Senses Zighy Bay (Musandam), The Chedi Muscat, Mandarin Oriental, Muscat, Al Bustan Palace (a Ritz-Carlton Hotel), Anantara Al Jabal Al Akhdar Resort (at 2,000m elevation), and Alila Jabal Akhdar.",
+        "Private banking is anchored by Bank Muscat Private Banking (Al Jawhar / Private), National Bank of Oman (NBO Sadara), and Bank Dhofar, while private aviation uses the dedicated Executive / VIP Terminal at Muscat International Airport (MCT)."
+      ],
+      "intro_ar": [
+        "تشتهر سلطنة عُمان عالمياً بامتلاكها نخبة من أرقى المنتجعات الفاخرة المندمجة مع الطبيعة في الشرق الأوسط، بين الأخاديد الجبلية والخلجان الهادئة والشواطئ البكر والضيافة العُمانية الراقية.",
+        "وتتصدر هذه الوجهات منتجع سيكس سينسز زيغي باي في مسندم، وذا تشيدي مسقط، وماندارين أورينتال مسقط، وقصر البستان ريتز كارلتون، وأنانتارا الجبل الأخضر، وأليلا الجبل الأخضر.",
+        "وفي المصرفية الخاصة، يتصدر بنك مسقط (المصرفية الخاصة) والبنك الوطني العُماني (صدارة)، فيما يخدم الطيران الخاص مبنى الطيران التنفيذي في مطار مسقط الدولي."
+      ],
+      "columns_en": [
+        "Provider / Resort",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المزود / المنتجع",
+        "الفئة",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Six Senses Zighy Bay",
+          "name_ar": "سيكس سينسز زيغي باي (Six Senses Zighy Bay)",
+          "cols_en": [
+            "Ultra-Luxury Fjord Pool-Villa Resort",
+            "Musandam Peninsula",
+            "Private pool villas, paragliding arrival option, Sense on the Edge dining & private dhow cruises"
+          ],
+          "cols_ar": [
+            "منتجع فلل خاصة فائق الفخامة",
+            "شبه جزيرة مسندم",
+            "فلل بمسابح خاصة وإمكانية الوصول بالمظلة ورحلات السفن التقليدية الخاصة"
+          ],
+          "url": "https://www.sixsenses.com/en/resorts/zighy-bay"
+        },
+        {
+          "name_en": "The Chedi Muscat",
+          "name_ar": "فندق ذا تشيدي مسقط (The Chedi)",
+          "cols_en": [
+            "Iconic Architectural Beachfront Resort",
+            "Al Ghubrah, Muscat",
+            "103m Long Pool, Zen gardens, private beach & GHM minimalist luxury"
+          ],
+          "cols_ar": [
+            "منتجع شاطئي معماري أيقوني",
+            "الغبرة، مسقط",
+            "أطول مسبح في المنطقة (103 أمتار) وحدائق هادئة وشاطئ خاص"
+          ],
+          "url": "https://www.ghmhotels.com/en/muscat/"
+        },
+        {
+          "name_en": "Mandarin Oriental, Muscat",
+          "name_ar": "ماندارين أورينتال، مسقط",
+          "cols_en": [
+            "Flagship Beachfront Luxury Hotel & Residences",
+            "Shatti Al-Qurm, Muscat",
+            "Opened 2024; sea-view suites, The Spa at Mandarin Oriental & branded residences"
+          ],
+          "cols_ar": [
+            "فندق ومساكن فاخرة على الشاطئ",
+            "شاطئ القرم، مسقط",
+            "افتُتح 2024؛ أجنحة مطلة على البحر وسبا ماندارين أورينتال ومساكن فاخرة"
+          ],
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm"
+        },
+        {
+          "name_en": "Al Bustan Palace, a Ritz-Carlton Hotel",
+          "name_ar": "فندق قصر البستان، ريتز كارلتون",
+          "cols_en": [
+            "Palatial Beachfront Resort",
+            "Al Bustan, Muscat",
+            "1 km private beach nestled between Hajar cliffs & Gulf of Oman; 38m domed atrium"
+          ],
+          "cols_ar": [
+            "منتجع قصر شاطئي تاريخي",
+            "البستان، مسقط",
+            "شاطئ خاص بطول كيلومتر بين الجبال والبحر وبهو ذو قبة بارتفاع 38 متراً"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/overview/"
+        },
+        {
+          "name_en": "Anantara Al Jabal Al Akhdar Resort",
+          "name_ar": "منتجع أنانتارا الجبل الأخضر",
+          "cols_en": [
+            "High-Altitude Cliff-Edge Luxury Resort",
+            "Jabal Akhdar (2,000m)",
+            "One of the highest five-star resorts in the Middle East; private cliff-edge pool villas"
+          ],
+          "cols_ar": [
+            "منتجع جبلي فاخر على حافة الأخدود",
+            "الجبل الأخضر (ارتفاع 2,000 متر)",
+            "من أعلى منتجعات الخمس نجوم في الشرق الأوسط بفلل خاصة على حافة الجبل"
+          ],
+          "url": "https://www.anantara.com/en/jabal-akhdar"
+        },
+        {
+          "name_en": "Bank Muscat Private Banking",
+          "name_ar": "بنك مسقط — المصرفية الخاصة",
+          "cols_en": [
+            "Private Banking & Wealth Management",
+            "Muscat",
+            "Oman's largest bank; dedicated private banking, wealth advisory & international real estate"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة وإدارة الثروات",
+            "مسقط",
+            "أكبر بنك في سلطنة عُمان؛ خدمات مصرفية خاصة واستشارات ثروات"
+          ],
+          "url": "https://www.bankmuscat.com/en/private-banking/Pages/default.aspx"
+        },
+        {
+          "name_en": "Muscat International Airport — Private Aviation / Jetex FBO",
+          "name_ar": "صالة الطيران الخاص — مطار مسقط الدولي",
+          "cols_en": [
+            "Private Jet FBO & VIP Handling",
+            "Muscat International Airport (MCT)",
+            "Dedicated VIP terminal, customs/immigration clearance & private jet ground support"
+          ],
+          "cols_ar": [
+            "صالة الطيران الخاص وكبار الشخصيات",
+            "مطار مسقط الدولي (MCT)",
+            "مبنى خاص للطائرات التنفيذية وإنهاء سريع للإجراءات والمناولة الأرضية"
+          ],
+          "url": "https://www.muscatairport.co.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Al Mouj Marina Yachting",
+          "text": "Al Mouj Marina in Muscat is Oman's premier 400-berth superyacht and leisure marina with charter access to the Daymaniyat Islands Marine Reserve."
+        },
+        {
+          "title": "Central Bank of Oman Regulation",
+          "text": "All private banks in Oman are supervised by the Central Bank of Oman (cbo.gov.om)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مارينا الموج لليخوت",
+          "text": "تضم مارينا الموج مسقط 400 مرسى لليخوت والقوارب وتنطلق منها الرحلات نحو محمية جزر الديمانيات."
+        },
+        {
+          "title": "رقابة البنك المركزي العُماني",
+          "text": "تخضع جميع البنوك الخاصة لترخيص وإشراف البنك المركزي العُماني."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Six Senses Zighy Bay",
+          "title_ar": "سيكس سينسز زيغي باي",
+          "url": "https://www.sixsenses.com/en/resorts/zighy-bay",
+          "org": "Six Senses"
+        },
+        {
+          "title_en": "Bank Muscat Private Banking",
+          "title_ar": "بنك مسقط — المصرفية الخاصة",
+          "url": "https://www.bankmuscat.com/en/private-banking/Pages/default.aspx",
+          "org": "Bank Muscat"
+        },
+        {
+          "title_en": "Mandarin Oriental, Muscat",
+          "title_ar": "ماندارين أورينتال، مسقط",
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm",
+          "org": "Mandarin Oriental"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "8 major cities & regions · Muscat, Salalah, Nizwa, Sohar & Musandam",
+      "short_blurb_ar": "8 مدن ومناطق رئيسية · مسقط وصلالة ونزوى وصحار ومسندم",
+      "meta_desc_en": "Guide to Oman's major cities and regions: Muscat (Mutrah, Qurum, Al Mouj), Salalah (Dhofar), Nizwa & Jabal Akhdar, Sohar, Sur, Duqm, and Khasab (Musandam).",
+      "meta_desc_ar": "دليل المدن والمناطق الرئيسية في سلطنة عُمان: مسقط (مطرح والقرم والموج)، صلالة (ظفار)، نزوى والجبل الأخضر، صحار، صور، الدقم، وخصب (مسندم).",
+      "intro_en": [
+        "Oman is divided into eleven governorates encompassing the most dramatic geographic diversity in the Arabian Peninsula: dramatic fjord-like cliffs in Musandam, whitewashed coastal Muscat, the 3,000-metre Al Hajar mountain range, the golden dunes of Sharqiyah Sands, and the monsoon-green southern mountains of Dhofar.",
+        "Muscat stretches along 50 km of coastline from historic Old Muscat and Mutrah through Qurum, Shatti Al-Qurm, and Al Khuwair to modern Al Mouj and Seeb. Inland, Nizwa serves as the cultural capital of Al Dakhiliyah and gateway to Jabal Akhdar and Jabal Shams.",
+        "In the south, Salalah transforms during the June–September Khareef monsoon into a misty green highland retreat unique in the Gulf, while Sohar and Duqm anchor Oman's industrial and maritime corridors."
+      ],
+      "intro_ar": [
+        "تنقسم سلطنة عُمان إلى إحدى عشرة محافظة تتميز بأكبر تنوع جغرافي في شبه الجزيرة العربية: من الأخوار البحرية في مسندم، إلى مسقط الساحلية البيضاء، وسلسلة جبال الحجر الشاهقة، ورمال الشرقية الذهبية، وجبال ظفار الخضراء في موسم الخريف.",
+        "تمتد مسقط على نحو 50 كيلومتراً من مسقط القديمة ومطرح مروراً بالقرم وشاطئ القرم والخوير حتى الموج والسيب. وفي الداخل تُعد نزوى العاصمة التاريخية للداخلية وبوابة الجبل الأخضر وجبل شمس.",
+        "وفي الجنوب تتحول صلالة خلال موسم الخريف (يونيو–سبتمبر) إلى واحة خضراء فريدة في الخليج، فيما تتصدر صحار والدقم الممرات الصناعية والمينائية."
+      ],
+      "columns_en": [
+        "City / District",
+        "Governorate",
+        "Character",
+        "Key Landmarks"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "المحافظة",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Muscat (Old Muscat, Mutrah, Qurum & Al Mouj)",
+          "name_ar": "مسقط (مسقط القديمة ومطرح والقرم والموج)",
+          "cols_en": [
+            "Muscat",
+            "Low-rise whitewashed coastal capital",
+            "Al Alam Palace, Mutrah Corniche & Souq, Royal Opera House, Grand Mosque & Al Mouj"
+          ],
+          "cols_ar": [
+            "مسقط",
+            "عاصمة ساحلية بيضاء منخفضة الارتفاع",
+            "قصر العلم، كورنيش وسوق مطرح، دار الأوبرا، الجامع الأكبر والموج"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Salalah & Dhofar Coast",
+          "name_ar": "صلالة وساحل ظفار",
+          "cols_en": [
+            "Dhofar",
+            "Southern monsoon-green frankincense capital",
+            "Land of Frankincense (UNESCO), Wadi Darbat, Al Mughsail & Khareef season"
+          ],
+          "cols_ar": [
+            "ظفار",
+            "عاصمة اللبان والخريف في جنوب السلطنة",
+            "أرض اللبان (اليونسكو)، وادي دربات، شاطئ المغسيل وموسم الخريف"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Nizwa & Al Jabal Al Akhdar",
+          "name_ar": "نزوى والجبل الأخضر",
+          "cols_en": [
+            "Al Dakhiliyah",
+            "Historic interior capital & cool 2,000m mountain plateau",
+            "Nizwa Fort & Souq, Bahla Fort (UNESCO), terraced rose villages & Jabal Shams"
+          ],
+          "cols_ar": [
+            "الداخلية",
+            "العاصمة التاريخية للداخلية وهضبة الجبل الأخضر المرتفعة",
+            "قلعة وسوق نزوى، قلعة بهلاء (اليونسكو)، قرى الورد المدرجة وجبل شمس"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Sohar",
+          "name_ar": "صحار",
+          "cols_en": [
+            "North Al Batinah",
+            "Historic maritime city & northern industrial/port hub",
+            "Port of Sohar, Sohar Freezone & Sohar Fort"
+          ],
+          "cols_ar": [
+            "شمال الباطنة",
+            "مدينة بحرية تاريخية ومركز صناعي ومينائي شمالي",
+            "ميناء صحار، المنطقة الحرة بصحار وقلعة صحار"
+          ],
+          "url": "https://www.soharportandfreezone.om/"
+        },
+        {
+          "name_en": "Sur & Ras Al Jinz",
+          "name_ar": "صور ورأس الجنز",
+          "cols_en": [
+            "South Al Sharqiyah",
+            "Traditional dhow-building town & green turtle reserve",
+            "Sur Dhow Yard, Ancient City of Qalhat (UNESCO) & Ras Al Jinz Turtle Reserve"
+          ],
+          "cols_ar": [
+            "جنوب الشرقية",
+            "مدينة صناعة السفن ومحمية السلاحف الخضراء",
+            "مصنع السفن بصور، قلهات (اليونسكو) ومحمية رأس الجنز"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Khasab & Musandam Peninsula",
+          "name_ar": "خصب وشبه جزيرة مسندم",
+          "cols_en": [
+            "Musandam",
+            "Dramatic northern coastal fjords (Khors) on the Strait of Hormuz",
+            "Khor Sham dhow cruises, Khasab Castle & Six Senses Zighy Bay"
+          ],
+          "cols_ar": [
+            "مسندم",
+            "أخوار بحرية جبلية شاهقة على مضيق هرمز",
+            "رحلات السفن في خور شم، قلعة خصب ومنتجع سيكس سينسز زيغي باي"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Duqm",
+          "name_ar": "الدقم",
+          "cols_en": [
+            "Al Wusta",
+            "Planned Arabian Sea industrial, logistics & green-hydrogen city",
+            "SEZAD, Port of Duqm & Duqm Rock Garden"
+          ],
+          "cols_ar": [
+            "الوسطى",
+            "مدينة صناعية ولوجستية وهيدروجين أخضر على بحر العرب",
+            "المنطقة الاقتصادية الخاصة بالدقم، ميناء الدقم وحديقة الصخور"
+          ],
+          "url": "https://www.duqm.gov.om/"
+        },
+        {
+          "name_en": "Bidiyah & Sharqiyah Sands",
+          "name_ar": "بدية ورمال الشرقية",
+          "cols_en": [
+            "North Al Sharqiyah",
+            "Iconic golden desert dunes & Bedouin desert camps",
+            "Desert camps, dune exploration & Wadi Bani Khalid oasis"
+          ],
+          "cols_ar": [
+            "شمال الشرقية",
+            "كثبان رملية ذهبية ومخيمات صحراوية أصيلة",
+            "مخيمات رمال الشرقية وواحة وادي بني خالد"
+          ],
+          "url": "https://experienceoman.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Eleven Governorates",
+          "text": "Oman is organised into 11 governorates (Muhafazat), connected by modern multi-lane expressways linking Muscat, Sohar, Nizwa, Sur, and Salalah."
+        },
+        {
+          "title": "Khareef Season (Salalah)",
+          "text": "From late June to early September, the Khareef southwest monsoon brings cool mist, waterfalls, and lush greenery to Salalah and Dhofar."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "إحدى عشرة محافظة",
+          "text": "تتألف السلطنة من 11 محافظة ترتبط بشبكة طرق سريعة حديثة بين مسقط وصحار ونزوى وصور وصلالة."
+        },
+        {
+          "title": "موسم خريف ظفار",
+          "text": "يمتد من أواخر يونيو إلى أوائل سبتمبر، حيث تغطي السحب الموسمية والأمطار الخفيفة جبال صلالة بالخضرة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Experience Oman — Official Tourism Portal",
+          "title_ar": "اكتشف عُمان — البوابة الرسمية للسياحة",
+          "url": "https://experienceoman.om/",
+          "org": "Ministry of Heritage & Tourism Oman"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "6 verified shopping destinations · Opera Galleria, Mall of Oman & Mutrah Souq",
+      "short_blurb_ar": "6 وجهات تسوق موثّقة · أوبرا جاليريا ومول عُمان وسوق مطرح",
+      "meta_desc_en": "Verified guide to boutiques, luxury shopping and traditional souqs in Oman: Royal Opera House Opera Galleria, Mall of Oman, Oman Avenues Mall, Al Mouj Walk, Mutrah Souq, and Nizwa Souq.",
+      "meta_desc_ar": "دليل موثّق للبوتيكات والتسوق الفاخر والأسواق التراثية في عُمان: أوبرا جاليريا، مول عُمان، عُمان أفنيوز مول، ممشى الموج، سوق مطرح وسوق نزوى.",
+      "intro_en": [
+        "Shopping in Oman balances contemporary modern malls in Muscat with two of the Arabian Peninsula's most atmospheric traditional souqs. For curated luxury boutiques, Omani haute parfumerie (Amouage), fine watches, and bespoke craft, Opera Galleria at the Royal Opera House Muscat is the capital's most refined address.",
+        "Large-scale international retail is anchored by Mall of Oman (Majid Al Futtaim's flagship in Bawshar, featuring 350+ stores and Snow Oman), Oman Avenues Mall, City Centre Muscat, and the waterfront promenade of The Walk at Al Mouj Muscat.",
+        "For authentic frankincense, silver khanjars, Omani halwa, pashmina mussars, and 21K gold, Mutrah Souq on the Muscat waterfront and Nizwa Souq in the interior remain unmissable."
+      ],
+      "intro_ar": [
+        "يجمع التسوق في سلطنة عُمان بين المجمعات التجارية الحديثة في مسقط وأعرق الأسواق التقليدية في شبه الجزيرة العربية. وتُعد «أوبرا جاليريا» في دار الأوبرا السلطانية مسقط العنوان الأرقى للبوتيكات الفاخرة وعطور أمواج والساعات والحرف الرفيعة.",
+        "وتتصدر المجمعات الكبرى مول عُمان (أكثر من 350 متجراً وعُمان للثلج)، وعُمان أفنيوز مول، وسيتي سنتر مسقط، وممشى الموج مسقط البحري.",
+        "أما للبان الظفاري والخناجر الفضية والحلوى العُمانية والذهب، فيظل سوق مطرح وسوق نزوى الوجهة الأصيلة."
+      ],
+      "columns_en": [
+        "Destination",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "الفئة",
+        "الموقع",
+        "أبرز العلامات والمزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Opera Galleria (Royal Opera House Muscat)",
+          "name_ar": "أوبرا جاليريا (دار الأوبرا السلطانية مسقط)",
+          "cols_en": [
+            "Boutique Luxury Gallery",
+            "Shatti Al-Qurm, Muscat",
+            "50+ curated luxury boutiques, Amouage, fine jewellery, Omani arts & Al Angham dining"
+          ],
+          "cols_ar": [
+            "جاليري بوتيكات فاخرة",
+            "شاطئ القرم، مسقط",
+            "أكثر من 50 بوتيكاً فاخراً وعطور أمواج ومجوهرات راقية وفنون عُمانية"
+          ],
+          "url": "https://www.rohmuscat.org.om/"
+        },
+        {
+          "name_en": "Mall of Oman",
+          "name_ar": "مول عُمان (Mall of Oman)",
+          "cols_en": [
+            "Flagship Mega-Mall",
+            "Bawshar, Muscat",
+            "Oman's largest mall (~350 stores), international fashion flagships, dining & Snow Oman"
+          ],
+          "cols_ar": [
+            "أكبر مجمع تجاري في عُمان",
+            "بوشر، مسقط",
+            "أكثر من 350 متجراً عالمياً ومطاعم ومجمع «عُمان للثلج»"
+          ],
+          "url": "https://www.mallofoman.com/"
+        },
+        {
+          "name_en": "The Walk — Al Mouj Muscat",
+          "name_ar": "الممشى (The Walk) — الموج مسقط",
+          "cols_en": [
+            "Waterfront Open-Air Boutique Promenade",
+            "Al Mouj, Seeb",
+            "Marina-side independent boutiques, specialty cafés & waterfront restaurants"
+          ],
+          "cols_ar": [
+            "ممشى بوتيكات بحري مفتوح",
+            "الموج، السيب",
+            "بوتيكات مستقلة ومقاهٍ ومطاعم مطلة على المارينا"
+          ],
+          "url": "https://www.almouj.com/"
+        },
+        {
+          "name_en": "Oman Avenues Mall",
+          "name_ar": "عُمان أفنيوز مول",
+          "cols_en": [
+            "Major Retail & Lifestyle Mall",
+            "Bawshar, Muscat",
+            "International fashion, electronics, beauty & family dining in central Muscat"
+          ],
+          "cols_ar": [
+            "مجمع تسوق رئيسي",
+            "بوشر، مسقط",
+            "متاجر أزياء عالمية وتجميل ومطاعم في قلب مسقط"
+          ],
+          "url": "https://www.omanavenuesmall.om/"
+        },
+        {
+          "name_en": "Mutrah Souq",
+          "name_ar": "سوق مطرح التقليدي",
+          "cols_en": [
+            "Historic Covered Traditional Souq",
+            "Mutrah Corniche, Muscat",
+            "One of Arabia's oldest covered markets: frankincense, gold, silver khanjars, textiles & spices"
+          ],
+          "cols_ar": [
+            "سوق تقليدي تاريخي مسقوف",
+            "كورنيش مطرح، مسقط",
+            "من أقدم الأسواق العربية المسقوفة للبان والذهب والخناجر الفضية والأقمشة"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Nizwa Souq",
+          "name_ar": "سوق نزوى التقليدي",
+          "cols_en": [
+            "Historic Interior Market",
+            "Nizwa, Al Dakhiliyah",
+            "Renowned for Omani halwa, Bahla pottery, dates, silvercraft & Friday morning auction"
+          ],
+          "cols_ar": [
+            "سوق داخلي تاريخي",
+            "نزوى، الداخلية",
+            "يشتهر بالحلوى العُمانية وفخار بهلاء والتمور والفضيات وهبطة الجمعة"
+          ],
+          "url": "https://experienceoman.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "5% VAT & Tax-Free Shopping",
+          "text": "Oman applies a 5% VAT rate on standard retail purchases; tourist VAT refund services operate at Muscat International Airport via Planet Tax Free."
+        },
+        {
+          "title": "Consumer Protection Authority",
+          "text": "Retail pricing and product authenticity are supervised by the Consumer Protection Authority (cpa.gov.om, toll-free 80077997)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضريبة القيمة المضافة 5%",
+          "text": "تبلغ ضريبة القيمة المضافة 5% في السلطنة مع خدمة استرداد الضريبة للسياح في مطار مسقط الدولي."
+        },
+        {
+          "title": "هيئة حماية المستهلك",
+          "text": "تشرف هيئة حماية المستهلك (cpa.gov.om) على شفافية الأسعار وحقوق المستهلكين."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Mall of Oman",
+          "title_ar": "مول عُمان",
+          "url": "https://www.mallofoman.com/",
+          "org": "Majid Al Futtaim"
+        },
+        {
+          "title_en": "Experience Oman — Shopping & Souqs",
+          "title_ar": "اكتشف عُمان — التسوق والأسواق التقليدية",
+          "url": "https://experienceoman.om/",
+          "org": "Ministry of Heritage & Tourism Oman"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "7 essential rules · Modesty, wadi safety, drones & 9999",
+      "short_blurb_ar": "7 قواعد أساسية · الحشمة وسلامة الأودية والدرونز و9999",
+      "meta_desc_en": "Practical visitor and resident guidelines for Oman: modest dress code, alcohol & photography rules, wadi flash-flood safety, drone permits, Ramadan etiquette, and 9999 emergency number.",
+      "meta_desc_ar": "دليل عملي لقواعد المدن وآدابها في عُمان: قواعد اللباس المحتشم، ضوابط الكحول والتصوير، سلامة الأودية، تصاريح الدرونز، آداب رمضان ورقم الطوارئ 9999.",
+      "intro_en": [
+        "Oman is widely regarded as one of the safest, politest, and most welcoming countries in the world. Public etiquette emphasises calm courtesy, modest dress—particularly outside beach resorts and in mountain or rural villages—and deep respect for Omani traditions and natural environments.",
+        "Official travel and emergency guidance is published by the Foreign Ministry of Oman (fm.gov.om) and the Oman Government Portal (gov.om). One practical local rule every visitor must heed is wadi flash-flood safety: never cross flowing wadis during rainstorms, as heavy penalties and severe danger apply.",
+        "Below are the seven key practical rules for residents and visitors in Oman."
+      ],
+      "intro_ar": [
+        "تُعد سلطنة عُمان من أكثر دول العالم أماناً وترحيباً بالزوار، وتقوم الآداب العامة فيها على الهدوء والاحترام المتبادل واللباس المحتشم — لا سيما في القرى الجبلية والأحياء التقليدية — والمحافظة على البيئة الطبيعية.",
+        "وتنشر وزارة الخارجية العُمانية (fm.gov.om) والبوابة الرسمية (gov.om) الإرشادات الرسمية للزوار. ومن أهم القواعد العملية في عُمان الالتزام بتعليمات السلامة عند جريان الأودية وعدم المجازفة بعبورها أثناء الأمطار.",
+        "يُلخّص الجدول أدناه سبع قواعد عملية أساسية للمقيمين والزوار."
+      ],
+      "columns_en": [
+        "Topic",
+        "Rule / Custom in Oman",
+        "Key Details",
+        "Reference"
+      ],
+      "columns_ar": [
+        "المحور",
+        "القاعدة / العرف في عُمان",
+        "تفاصيل مهمة",
+        "المرجع"
+      ],
+      "entries": [
+        {
+          "name_en": "Dress Code & Village Modesty",
+          "name_ar": "قواعد اللباس والحشمة في القرى",
+          "cols_en": [
+            "Modest attire covering shoulders and knees in malls, souqs, wadis & villages",
+            "Even at public wadi swimming spots (e.g. Wadi Shab), cover up respectfully when walking through villages; women need headscarf/long sleeves inside Sultan Qaboos Grand Mosque",
+            "Foreign Ministry / Experience Oman"
+          ],
+          "cols_ar": [
+            "لباس محتشم يغطي الكتفين والركبتين في المجمعات والأسواق والأودية والقرى",
+            "مراعاة الحشمة عند المرور بالقرى الجبلية وارتداء غطاء الرأس واللباس الساتر للنساء داخل جامع السلطان قابوس الأكبر",
+            "وزارة الخارجية / اكتشف عُمان"
+          ],
+          "url": "https://www.fm.gov.om/ar/visitors/travel-advice-for-visitors/"
+        },
+        {
+          "name_en": "Alcohol & Zero-Tolerance Driving",
+          "name_ar": "ضوابط الكحول والقيادة",
+          "cols_en": [
+            "Served only in licensed hotels & restaurants (age 21+); zero tolerance for drink-driving",
+            "Public intoxication is a criminal offence; non-Muslim residents require a permit for home purchases",
+            "ROP / Foreign Ministry"
+          ],
+          "cols_ar": [
+            "يقتصر تقديمها على الفنادق والمطاعم المرخصة (21 عاماً فأكثر)؛ وتُمنع القيادة تحت تأثير الكحول قطعياً",
+            "السكر العلني مخالفة قانونية جسيمة",
+            "شرطة عُمان السلطانية"
+          ],
+          "url": "https://www.fm.gov.om/ar/visitors/travel-advice-for-visitors/"
+        },
+        {
+          "name_en": "Photography & Drone Restrictions",
+          "name_ar": "قوانين التصوير والطائرات المسيرة (الدرونز)",
+          "cols_en": [
+            "Always ask before photographing local residents; never photograph royal palaces, military, police or security buildings",
+            "Importing or flying drones without prior Civil Aviation Authority (CAA) Oman permission is strictly prohibited",
+            "CAA / ROP"
+          ],
+          "cols_ar": [
+            "الاستئذان قبل تصوير الأشخاص وعدم تصوير القصور والمنشآت العسكرية والأمنية",
+            "يُحظر إدخال أو تشغيل الدرونز دون تصريح مسبق من هيئة الطيران المدني العُمانية",
+            "هيئة الطيران المدني / الشرطة"
+          ],
+          "url": "https://www.caa.gov.om/"
+        },
+        {
+          "name_en": "Emergency Number 9999",
+          "name_ar": "رقم الطوارئ الموحد 9999",
+          "cols_en": [
+            "9999 for Royal Oman Police, Ambulance & Civil Defence nationwide",
+            "Operates 24/7 in Arabic and English; 1444 for Ministry of Health",
+            "Gov.om"
+          ],
+          "cols_ar": [
+            "9999 لشرطة عُمان السلطانية والإسعاف والدفاع المدني في كافة المحافظات",
+            "يعمل على مدار الساعة بالعربية والإنجليزية؛ والرقم 1444 لوزارة الصحة",
+            "البوابة الرسمية Gov.om"
+          ],
+          "url": "https://gov.om/en/emergency-numbers1"
+        },
+        {
+          "name_en": "Wadi Flash-Flood & Mountain Driving Safety",
+          "name_ar": "سلامة الأودية والقيادة الجبلية",
+          "cols_en": [
+            "Never attempt to cross flooded wadis (illegal and dangerous); 4WD mandatory for Jabal Akhdar police checkpoint",
+            "Check Oman Meteorology (met.gov.om) alerts before desert or mountain trips",
+            "ROP / CAA"
+          ],
+          "cols_ar": [
+            "عدم المجازفة بعبور الأودية الجارية أبداً؛ والسيارة ذات الدفع الرباعي (4WD) إلزامية لصعود الجبل الأخضر",
+            "متابعة تنبيهات الأرصاد العُمانية قبل الرحلات الجبلية والصحراوية",
+            "الشرطة / الأرصاد"
+          ],
+          "url": "https://gov.om/en/emergency-numbers1"
+        },
+        {
+          "name_en": "Ramadan Etiquette",
+          "name_ar": "آداب شهر رمضان",
+          "cols_en": [
+            "No eating, drinking or smoking in public during daylight fasting hours",
+            "Violations carry legal penalties; hotels serve non-fasting guests discreetly indoors",
+            "Experience Oman"
+          ],
+          "cols_ar": [
+            "يُمنع الأكل والشرب والتدخين علناً خلال ساعات الصيام النهارية",
+            "توفر الفنادق خدمة الطعام للنزلاء داخل قاعات مغلقة نهاراً",
+            "اكتشف عُمان"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Currency, Workweek & Electricity",
+          "name_ar": "العملة وأسبوع العمل والكهرباء",
+          "cols_en": [
+            "Omani rial (OMR, pegged at OMR 0.385 = USD 1; 1,000 baisa); official weekend is Friday–Saturday",
+            "Type G (UK three-pin) sockets, 240V / 50Hz; Omantel, Ooredoo Oman & Vodafone Oman 5G",
+            "CBO"
+          ],
+          "cols_ar": [
+            "الريال العُماني (مربوط بالدولار عند 0.385 ريال = 1000 بيسة)؛ العطلة الرسمية الجمعة والسبت",
+            "مقابس نوع G بجهد 240 فولت / 50 هرتز؛ تغطية 5G عبر عُمانتل وأريدُ وفودافون عُمان",
+            "البنك المركزي العُماني"
+          ],
+          "url": "https://cbo.gov.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Jabal Akhdar 4WD Checkpoint",
+          "text": "Royal Oman Police operate a mandatory checkpoint at the base of Jabal Akhdar; only 4WD vehicles are permitted to ascend the steep mountain road."
+        },
+        {
+          "title": "Cleanliness & Car-Wash Rule",
+          "text": "Oman takes civic pride in clean streets—and ROP can fine vehicles driven in Muscat covered in heavy mud/dirt."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "نقطة تفتيش الجبل الأخضر (4WD)",
+          "text": "تُلزم شرطة عُمان السلطانية بوجود مركبة دفع رباعي (4WD) لصعود طريق الجبل الأخضر الشديد الانحدار."
+        },
+        {
+          "title": "النظافة العامة والمظهر الحضاري",
+          "text": "تحرص السلطنة بشدة على النظافة الحضرية والحفاظ على البيئة في المدن والأودية والشواطئ."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Gov.om — Sultanate of Oman Emergency Contact Guide",
+          "title_ar": "البوابة الرسمية — دليل أرقام الطوارئ بسلطنة عُمان",
+          "url": "https://gov.om/en/emergency-numbers1",
+          "org": "Government of Oman"
+        },
+        {
+          "title_en": "Foreign Ministry of Oman — Travel Advice for Visitors",
+          "title_ar": "وزارة الخارجية العُمانية — إرشادات سياحية للزائرين",
+          "url": "https://www.fm.gov.om/ar/visitors/travel-advice-for-visitors/",
+          "org": "Foreign Ministry Oman"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "5 verified academic & industrial hubs · SQU, MTCIT & PDO",
+      "short_blurb_ar": "5 مراكز أكاديمية وتقنية موثّقة · جامعة السلطان قابوس وMTCIT",
+      "meta_desc_en": "Verified guide to robotics in Oman: Sultan Qaboos University mechatronics & robotics labs, University of Technology and Applied Sciences, MTCIT National AI & Digital Future Program, and industrial energy automation.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في عُمان: مختبرات جامعة السلطان قابوس، جامعة التقنية والعلوم التطبيقية، البرنامج الوطني للذكاء الاصطناعي (MTCIT)، وأتمتة قطاع الطاقة.",
+      "intro_en": [
+        "Robotics in Oman is anchored in university engineering laboratories, national STEM programmes under the Ministry of Transport, Communications and Information Technology (MTCIT), and industrial automation across the Sultanate's energy and port sectors.",
+        "Sultan Qaboos University (SQU) and the University of Technology and Applied Sciences (UTAS) lead academic mechatronics, autonomous systems, and agricultural/marine robotics research, while the Oman Innovation Park (Innovation Park Muscat) supports applied deep-tech startups.",
+        "In industry, Petroleum Development Oman (PDO) and OQ deploy autonomous inspection drones and field-monitoring robotics across oil, gas, and solar assets."
+      ],
+      "intro_ar": [
+        "يرتكز مجال الروبوتات في سلطنة عُمان على المختبرات الهندسية الجامعية، والبرامج الوطنية التي تقودها وزارة النقل والاتصالات وتقنية المعلومات (MTCIT)، والأتمتة الصناعية في قطاعي الطاقة والموانئ.",
+        "وتقود جامعة السلطان قابوس وجامعة التقنية والعلوم التطبيقية الأبحاث الأكاديمية في الميكاترونكس والأنظمة الذاتية، فيما يدعم مجمع الابتكار مسقط الشركات التقنية الناشئة.",
+        "وفي القطاع الصناعي، تستخدم شركة تنمية نفط عُمان (PDO) ومجموعة أوكيو (OQ) الطائرات المسيرة وأنظمة الفحص الروبوتية في منشآت الطاقة."
+      ],
+      "columns_en": [
+        "Institution",
+        "Domain",
+        "Location",
+        "Verified Activity"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "المجال",
+        "الموقع",
+        "النشاط الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "Sultan Qaboos University (SQU) — College of Engineering",
+          "name_ar": "جامعة السلطان قابوس — كلية الهندسة",
+          "cols_en": [
+            "Academic Mechatronics, Control & Autonomous Robotics",
+            "Al Khoud, Muscat",
+            "Leading Omani research in robotics, autonomous systems, computer vision & smart agriculture"
+          ],
+          "cols_ar": [
+            "الميكاترونكس والتحكم والروبوتات الأكاديمية",
+            "الخوض، مسقط",
+            "أبرز أبحاث الروبوتات والأنظمة الذاتية والرؤية الحاسوبية والزراعة الذكية في عُمان"
+          ],
+          "url": "https://www.squ.edu.om/engineering"
+        },
+        {
+          "name_en": "MTCIT — National Program for AI & Advanced Digital Technologies",
+          "name_ar": "وزارة النقل والاتصالات — البرنامج الوطني للذكاء الاصطناعي والتقنيات المتقدمة",
+          "cols_en": [
+            "National Policy, AI & Advanced Tech Adoption (2024–2026)",
+            "Muscat",
+            "Coordinates national AI, robotics pilots, space tech & digital economy acceleration"
+          ],
+          "cols_ar": [
+            "السياسة الوطنية والذكاء الاصطناعي والتقنيات المتقدمة (2024–2026)",
+            "مسقط",
+            "ينسّق تبني الذكاء الاصطناعي والروبوتات وتقنيات الفضاء والاقتصاد الرقمي"
+          ],
+          "url": "https://mtcit.gov.om/sectors/ai/publications"
+        },
+        {
+          "name_en": "Innovation Park Muscat (MOHERI)",
+          "name_ar": "مجمع الابتكار مسقط",
+          "cols_en": [
+            "R&D Park & Deep-Tech Incubation",
+            "Al Khoud (adjacent to SQU), Muscat",
+            "National R&D hub focused on energy, food/biotech, health & engineering innovation"
+          ],
+          "cols_ar": [
+            "مجمع البحث والتطوير والابتكار",
+            "الخوض (بجوار جامعة السلطان قابوس)، مسقط",
+            "مركز وطني للأبحاث والابتكار في الطاقة والهندسة والغذاء والصحة"
+          ],
+          "url": "https://www.ipm.om/"
+        },
+        {
+          "name_en": "University of Technology and Applied Sciences (UTAS)",
+          "name_ar": "جامعة التقنية والعلوم التطبيقية",
+          "cols_en": [
+            "Applied Engineering & Youth Robotics",
+            "Muscat & nationwide campuses",
+            "National applied-engineering university running robotics workshops & national competitions"
+          ],
+          "cols_ar": [
+            "الهندسة التطبيقية وروبوتات الشباب",
+            "مسقط وفروع المحافظات",
+            "جامعة وطنية تطبيقية تنظم مختبرات ومسابقات وطنية في الروبوتات"
+          ],
+          "url": "https://www.utas.edu.om/"
+        },
+        {
+          "name_en": "Petroleum Development Oman (PDO) — Industrial Automation & Drones",
+          "name_ar": "شركة تنمية نفط عُمان (PDO) — الأتمتة وفحص المنشآت",
+          "cols_en": [
+            "Energy Field Robotics & Autonomous Inspection",
+            "Muscat & Interior Concession",
+            "Deploys drone and robotic inspection across oilfield pipelines and renewable solar plants"
+          ],
+          "cols_ar": [
+            "روبوتات فحص حقول الطاقة والمحطات الشمسية",
+            "مسقط ومناطق الامتياز",
+            "توظيف الدرونز والروبوتات في فحص خطوط النفط ومحطات الطاقة الشمسية"
+          ],
+          "url": "https://www.pdo.co.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MTCIT 2024–2026 Implementation Cycle",
+          "text": "MTCIT's National Program for AI & Advanced Digital Technologies runs through end-2026, targeting applied automation in logistics, ports, health, and energy."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "البرنامج التنفيذي للذكاء الاصطناعي (2024–2026)",
+          "text": "تقود وزارة النقل والاتصالات وتقنية المعلومات تطبيق الأتمتة والذكاء الاصطناعي في اللوجستيات والموانئ والصحة والطاقة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MTCIT Oman — National Program for AI & Advanced Digital Technologies",
+          "title_ar": "وزارة النقل والاتصالات وتقنية المعلومات — البرنامج الوطني للذكاء الاصطناعي",
+          "url": "https://mtcit.gov.om/sectors/ai/publications",
+          "org": "MTCIT Oman"
+        },
+        {
+          "title_en": "Sultan Qaboos University — College of Engineering",
+          "title_ar": "جامعة السلطان قابوس — كلية الهندسة",
+          "url": "https://www.squ.edu.om/engineering",
+          "org": "SQU"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Nascent sector led by MTCIT AI Program & SQU",
+      "short_blurb_ar": "دليل سياقي · قطاع ناشئ يرتكز على برنامج MTCIT وجامعة السلطان قابوس",
+      "meta_desc_en": "Honest context guide to embodied AI and humanoids in Oman: current focus on MTCIT's Oman AI & Digital Future Program (2024–2026), SQU research, and applied industrial automation.",
+      "meta_desc_ar": "دليل سياقي موضوعي حول الذكاء الاصطناعي المجسّد والروبوتات البشرية في عُمان: واقع القطاع وتركيز برنامج MTCIT وجامعة السلطان قابوس.",
+      "context_note_en": "Editorial note: Oman does not currently host commercial humanoid-robot manufacturers. This guide documents the verified national AI policy, academic research, and industrial automation foundations active in the Sultanate.",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد حالياً في سلطنة عُمان شركات لتصنيع الروبوتات البشرية تجارياً. توثّق هذه الصفحة السياسات الوطنية والأبحاث الجامعية القائمة اليوم.",
+      "intro_en": [
+        "Embodied AI and humanoid robotics remain at an early exploratory stage in Oman, with no domestic humanoid-hardware OEMs. Instead, Oman's national technology roadmap—MTCIT's National Program for AI and Advanced Digital Technologies (2024–2026)—prioritises practical AI adoption in logistics, ports (Duqm, Sohar, Salalah), energy, agriculture, and healthcare.",
+        "Foundational perception and autonomous-systems research is carried out at Sultan Qaboos University (SQU) and Innovation Park Muscat, while enterprise cloud and AI compute are hosted domestically through providers such as Oman Data Park.",
+        "As physical AI matures regionally, Oman's most natural near-term adoption paths lie in autonomous port logistics, green-hydrogen/solar-plant inspection in Duqm, and arid-climate precision agriculture."
+      ],
+      "intro_ar": [
+        "لا يزال الذكاء الاصطناعي المجسّد والروبوتات البشرية في مرحلة استكشافية مبكرة في سلطنة عُمان، دون وجود مصانع محلية للروبوتات البشرية. وتضع خارطة الطريق الوطنية (البرنامج الوطني للذكاء الاصطناعي 2024–2026) الأولوية للتطبيقات العملية في اللوجستيات والموانئ والطاقة والزراعة والصحة.",
+        "وتُجرى الأبحاث التأسيسية في جامعة السلطان قابوس ومجمع الابتكار مسقط، فيما تتولى جهات مثل عُمان داتا بارك استضافة البنية السحابية والحوسبة داخل السلطنة.",
+        "وتتمثل أقرب مسارات التبني الواقعية في عُمان في أتمتة الموانئ وفحص محطات الطاقة الشمسية والهيدروجين الأخضر في الدقم والزراعة الذكية."
+      ],
+      "columns_en": [
+        "Ecosystem Pillar",
+        "Role",
+        "Location",
+        "Status"
+      ],
+      "columns_ar": [
+        "الركيزة",
+        "الدور",
+        "الموقع",
+        "الوضع الحالي"
+      ],
+      "entries": [
+        {
+          "name_en": "MTCIT — Oman AI & Digital Future Program (2024–2026)",
+          "name_ar": "وزارة النقل والاتصالات — برنامج الذكاء الاصطناعي والمستقبل الرقمي",
+          "cols_en": [
+            "National AI execution, governance & sector pilots",
+            "Muscat",
+            "Active national programme (2024–2026)"
+          ],
+          "cols_ar": [
+            "التنفيذ الوطني للذكاء الاصطناعي والحوكمة والتجارب القطاعية",
+            "مسقط",
+            "برنامج وطني تنفيذي نشط (2024–2026)"
+          ],
+          "url": "https://mtcit.gov.om/media-4/news-announcements-11/news-85/oman-ai-digital-future-program-20242026-171"
+        },
+        {
+          "name_en": "Sultan Qaboos University (SQU) — AI & Robotics Research",
+          "name_ar": "جامعة السلطان قابوس — أبحاث الذكاء الاصطناعي والروبوتات",
+          "cols_en": [
+            "Academic computer vision, robotics & autonomous systems",
+            "Muscat",
+            "Active national university research"
+          ],
+          "cols_ar": [
+            "أبحاث الرؤية الحاسوبية والروبوتات والأنظمة الذاتية",
+            "مسقط",
+            "أبحاث جامعية وطنية نشطة"
+          ],
+          "url": "https://www.squ.edu.om/"
+        },
+        {
+          "name_en": "Oman Data Park (ODP)",
+          "name_ar": "عُمان داتا بارك (ODP)",
+          "cols_en": [
+            "In-country cloud, GPU hosting & sovereign data centres",
+            "Knowledge Oasis Muscat & Duqm",
+            "Active national cloud & AI infrastructure provider"
+          ],
+          "cols_ar": [
+            "السحابة المحلية ومراكز البيانات واستضافة الذكاء الاصطناعي",
+            "واحة المعرفة مسقط والدقم",
+            "مزود وطني فاعل للبنية السحابية والبيانات"
+          ],
+          "url": "https://www.omandatapark.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Practical Sector Focus",
+          "text": "Oman prioritises high-ROI applied AI in maritime logistics, renewable energy, and public services over consumer humanoid showcases."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التركيز على التطبيقات العملية",
+          "text": "تضع عُمان الأولوية لتطبيقات الذكاء الاصطناعي ذات العائد العملي في الموانئ والطاقة المتجددة والخدمات العامة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MTCIT — Oman AI & Digital Future Program (2024–2026)",
+          "title_ar": "وزارة النقل والاتصالات — برنامج الذكاء الاصطناعي والمستقبل الرقمي",
+          "url": "https://mtcit.gov.om/media-4/news-announcements-11/news-85/oman-ai-digital-future-program-20242026-171",
+          "org": "MTCIT Oman"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Traditional gold, Omani silver & MOCIIP hallmarking",
+      "short_blurb_ar": "دليل سياقي · سوق تقليدي للذهب والفضة العُمانية ودمغ MOCIIP",
+      "meta_desc_en": "Honest context guide to lab-grown diamonds in Oman: dominance of hallmarked 21K/22K gold, traditional Omani silvercraft and natural diamonds, plus MOCIIP hallmarking rules.",
+      "meta_desc_ar": "دليل سياقي حول الألماس المزروع مخبرياً في عُمان: هيمنة الذهب المدموغ والفضيات العُمانية والألماس الطبيعي وضوابط وزارة التجارة والصناعة وترويج الاستثمار.",
+      "context_note_en": "Editorial note: Oman's jewellery culture is overwhelmingly centred on 21K/22K gold, heirloom Omani silvercraft, and natural diamonds. There is no standalone lab-grown diamond retail district in Muscat; this page documents the real market and hallmarking authorities.",
+      "context_note_ar": "ملاحظة تحريرية: تتركز ثقافة المجوهرات في عُمان بقوة حول الذهب عيار 21 و22 والفضيات العُمانية التراثية والألماس الطبيعي، ولا يوجد سوق تجزئة مستقل للألماس المزروع مخبرياً. توثّق هذه الصفحة الجهات التنظيمية ومعايير التحقق الفعلية.",
+      "intro_en": [
+        "Oman has a deeply traditional precious-metals culture, defined by 21K and 22K gold bridal jewellery sold in Mutrah Gold Souq and Ruwi, alongside centuries-old Omani silverwork (khanjars, heavy bracelets, and Bedouin necklaces). Natural diamonds represent the established fine-jewellery tier in Muscat malls and luxury boutiques.",
+        "Lab-grown diamonds remain a very small niche in Oman, encountered mainly via international fashion jewellers or cross-border e-commerce rather than dedicated domestic boutiques.",
+        "Precious-metals hallmarking and gemstone trade compliance are overseen by the Ministry of Commerce, Industry and Investment Promotion (MOCIIP) Directorate General for Standards and Metrology, alongside Consumer Protection Authority (CPA) rules requiring truthful invoice disclosure."
+      ],
+      "intro_ar": [
+        "تتميز سلطنة عُمان بثقافة عريقة في المعادن الثمينة يهيمن عليها الذهب عيار 21 و22 في سوق الذهب بمطرح وروي، إلى جانب الفضيات العُمانية التقليدية والألماس الطبيعي في البوتيكات والمجمعات الحديثة.",
+        "ويظل الألماس المزروع مخبرياً شريحة محدودة جداً في السوق العُمانية، وتخضع جميع معاملات المعادن الثمينة والأحجار الكريمة لرقابة المديرية العامة للمواصفات والمقاييس بوزارة التجارة والصناعة وترويج الاستثمار (MOCIIP) وهيئة حماية المستهلك.",
+        "ويُنصح المشترون دائماً بطلب شهادة GIA أو IGI أصلية وإفصاح خطي واضح في الفاتورة."
+      ],
+      "columns_en": [
+        "Institution / Hub",
+        "Role in Oman's Jewellery Sector",
+        "Location",
+        "Key Note"
+      ],
+      "columns_ar": [
+        "الجهة / المركز",
+        "الدور في قطاع المجوهرات",
+        "الموقع",
+        "ملاحظة أساسية"
+      ],
+      "entries": [
+        {
+          "name_en": "MOCIIP — Directorate General for Standards & Metrology (Hallmarking)",
+          "name_ar": "وزارة التجارة والصناعة — المديرية العامة للمواصفات والمقاييس",
+          "cols_en": [
+            "Official Assay, Hallmarking & Precious Metals Control",
+            "Muscat",
+            "Regulates precious-metal purity hallmarking and commercial compliance across Oman"
+          ],
+          "cols_ar": [
+            "فحص ودمغ المعادن الثمينة والرقابة القياسية",
+            "مسقط",
+            "تشرف على فحص ودمغ المعادن الثمينة والالتزام التجاري في السلطنة"
+          ],
+          "url": "https://www.tejarah.gov.om/"
+        },
+        {
+          "name_en": "Mutrah Gold Souq & Ruwi Jewellery District",
+          "name_ar": "سوق الذهب بمطرح وحي المجوهرات في روي",
+          "cols_en": [
+            "Traditional Gold, Silver & Natural Diamond Hub",
+            "Muscat",
+            "Concentrated retail hubs for hallmarked 21K/22K gold, Omani silver & natural diamonds"
+          ],
+          "cols_ar": [
+            "مراكز الذهب والفضة والألماس الطبيعي",
+            "مسقط",
+            "أبرز الأسواق للذهب المدموغ والفضيات العُمانية والألماس الطبيعي"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "GIA & IGI Certification (Consumer Standard)",
+          "name_ar": "شهادات GIA وIGI الدولية",
+          "cols_en": [
+            "Independent Natural vs. Lab-Grown Grading",
+            "Global / Accepted in Oman",
+            "Insist on an original GIA or IGI report clearly specifying Natural or Laboratory-Grown origin"
+          ],
+          "cols_ar": [
+            "تصنيف الألماس والتمييز بين الطبيعي والمخبري",
+            "عالمي / معتمد في عُمان",
+            "يُنصح بطلب شهادة GIA أو IGI أصلية تحدد منشأ الألماس بوضوح"
+          ],
+          "url": "https://www.gia.edu/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Truthful Invoice Disclosure",
+          "text": "Under Omani Consumer Protection Law, jewellers must accurately state carat weight, metal purity, and whether any diamond is natural or synthetic."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإفصاح الصريح في الفاتورة",
+          "text": "بموجب قانون حماية المستهلك العُماني، يلتزم البائع ببيان العيار والوزن وما إذا كان الألماس طبيعياً أم مزروعاً مخبرياً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Commerce, Industry and Investment Promotion (MOCIIP)",
+          "title_ar": "وزارة التجارة والصناعة وترويج الاستثمار",
+          "url": "https://www.tejarah.gov.om/",
+          "org": "MOCIIP Oman"
+        },
+        {
+          "title_en": "Consumer Protection Authority Oman",
+          "title_ar": "هيئة حماية المستهلك — سلطنة عُمان",
+          "url": "https://www.cpa.gov.om/",
+          "org": "CPA Oman"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 national pillars · MTCIT AI Program, PDPL 6/2022 & Oman Data Park",
+      "short_blurb_ar": "5 ركائز وطنية · برنامج MTCIT وقانون حماية البيانات 6/2022 وعُمان داتا بارك",
+      "meta_desc_en": "Verified guide to sovereign AI and data governance in Oman: MTCIT National Program for AI (2024–2026), Personal Data Protection Law (Royal Decree 6/2022), Oman Data Park, and Oman National CERT.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي وحوكمة البيانات في عُمان: البرنامج الوطني للذكاء الاصطناعي (MTCIT)، قانون حماية البيانات الشخصية (المرسوم 6/2022)، وعُمان داتا بارك.",
+      "intro_en": [
+        "Oman's sovereign AI framework is steered by the Ministry of Transport, Communications and Information Technology (MTCIT) through the National Program for Artificial Intelligence and Advanced Digital Technologies (2024–2026) under Oman Vision 2040.",
+        "Data sovereignty is anchored by Oman's Personal Data Protection Law (Royal Decree No. 6 of 2022), enforced by MTCIT, alongside the national Cloud First Policy and cybersecurity standards overseen by the Oman National CERT (OCERT).",
+        "In-country sovereign cloud and AI compute hosting is led by Oman Data Park (operating Tier-3 data centres in Knowledge Oasis Muscat and Duqm) and Omani telecom cloud platforms (Omantel & Ooredoo Oman), complemented by growing green-energy data-centre investments in Duqm and Salalah."
+      ],
+      "intro_ar": [
+        "تقود وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) منظومة الذكاء الاصطناعي السيادي في عُمان عبر البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة (2024–2026) ضمن رؤية عُمان 2040.",
+        "وترتكز سيادة البيانات على قانون حماية البيانات الشخصية (المرسوم السلطاني رقم 6 لسنة 2022) وسياسة السحابة الوطنية ومعايير الأمن السيبراني التي يشرف عليها المركز الوطني للسلامة المعلوماتية (OCERT).",
+        "وعلى مستوى البنية التحتية، توفر عُمان داتا بارك (في واحة المعرفة مسقط والدقم) وشركات الاتصالات الوطنية استضافة سحابية وحوسبة للذكاء الاصطناعي داخل حدود السلطنة."
+      ],
+      "columns_en": [
+        "Authority / Infrastructure",
+        "Layer",
+        "Operator",
+        "Verified Scope"
+      ],
+      "columns_ar": [
+        "الجهة / البنية التحتية",
+        "الطبقة",
+        "المشغّل",
+        "النطاق الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "MTCIT — National Program for AI & Advanced Digital Technologies",
+          "name_ar": "وزارة النقل والاتصالات — البرنامج الوطني للذكاء الاصطناعي",
+          "cols_en": [
+            "National AI Strategy, Ethics & Execution (2024–2026)",
+            "MTCIT Oman",
+            "Drives public-sector AI governance, national AI policy & sectoral deployment"
+          ],
+          "cols_ar": [
+            "الاستراتيجية الوطنية وحوكمة الذكاء الاصطناعي (2024–2026)",
+            "وزارة النقل والاتصالات",
+            "يقود حوكمة الذكاء الاصطناعي الحكومي والسياسات الوطنية والتطبيق القطاعي"
+          ],
+          "url": "https://mtcit.gov.om/sectors/ai/publications"
+        },
+        {
+          "name_en": "Personal Data Protection Law (Royal Decree No. 6 of 2022)",
+          "name_ar": "قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022)",
+          "cols_en": [
+            "National Data Privacy & Sovereignty Law",
+            "MTCIT Oman",
+            "Regulates personal data consent, cross-border transfers & sensitive data protection"
+          ],
+          "cols_ar": [
+            "القانون الوطني لحماية وسيادة البيانات",
+            "وزارة النقل والاتصالات",
+            "ينظم موافقة البيانات الشخصية ونقل البيانات عبر الحدود وحماية البيانات الحساسة"
+          ],
+          "url": "https://mtcit.gov.om/"
+        },
+        {
+          "name_en": "Oman Data Park (ODP) — Sovereign Cloud & AI Hosting",
+          "name_ar": "عُمان داتا بارك — السحابة السيادية واستضافة الذكاء الاصطناعي",
+          "cols_en": [
+            "In-Country Cloud & GPU Data Centres",
+            "Oman Data Park",
+            "Oman's premier sovereign cloud & managed cybersecurity provider in Muscat & Duqm"
+          ],
+          "cols_ar": [
+            "مراكز بيانات وسحابة سيادية داخل السلطنة",
+            "عُمان داتا بارك",
+            "أكبر مزود وطني للخدمات السحابية السيادية والأمن السيبراني في مسقط والدقم"
+          ],
+          "url": "https://www.omandatapark.com/"
+        },
+        {
+          "name_en": "Oman National CERT (OCERT)",
+          "name_ar": "المركز الوطني للسلامة المعلوماتية (OCERT)",
+          "cols_en": [
+            "National Cybersecurity & Critical Infrastructure",
+            "MTCIT / OCERT",
+            "Monitors national cyber resilience, cloud security & incident response across Oman"
+          ],
+          "cols_ar": [
+            "الأمن السيبراني الوطني وحماية البنية الحساسة",
+            "المركز الوطني للسلامة المعلوماتية",
+            "يشرف على السلامة المعلوماتية وأمن السحابة والاستجابة للحوادث السيبرانية"
+          ],
+          "url": "https://cert.gov.om/"
+        },
+        {
+          "name_en": "Omantel & Equinix — MC1 Carrier-Neutral Data Centre",
+          "name_ar": "عُمانتل وإكوينيكس — مركز بيانات MC1",
+          "cols_en": [
+            "Subsea Cable & Sovereign Interconnection Hub",
+            "Barka / Muscat",
+            "Connects 20+ international subsea cables linking Asia, Europe, Africa & the Gulf"
+          ],
+          "cols_ar": [
+            "محور الكابلات البحرية والربط الإقليمي",
+            "بركاء / مسقط",
+            "يربط أكثر من 20 كابلاً بحرياً دولياً بين آسيا وأوروبا وأفريقيا والخليج"
+          ],
+          "url": "https://www.omantel.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Subsea Cable Gateway",
+          "text": "Oman's geographic position on the Arabian Sea makes Muscat, Barka, and Salalah a premier subsea-cable interconnection hub for regional AI data traffic."
+        },
+        {
+          "title": "PDPL Royal Decree 6/2022",
+          "text": "Oman's Personal Data Protection Law and its Executive Regulations govern consent, breach notification, and cross-border data transfers."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "بوابة الكابلات البحرية الدولية",
+          "text": "يجعل موقع عُمان على بحر العرب من مسقط وبركاء وصلالة محوراً رئيسياً لربط الكابلات البحرية وحركة بيانات الذكاء الاصطناعي."
+        },
+        {
+          "title": "قانون حماية البيانات الشخصية",
+          "text": "ينظم المرسوم السلطاني 6/2022 ولائحته التنفيذية حماية البيانات ونقلها عبر الحدود."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MTCIT Oman — National AI Program Publications",
+          "title_ar": "وزارة النقل والاتصالات وتقنية المعلومات — إصدارات البرنامج الوطني للذكاء الاصطناعي",
+          "url": "https://mtcit.gov.om/sectors/ai/publications",
+          "org": "MTCIT Oman"
+        },
+        {
+          "title_en": "Oman National CERT (OCERT)",
+          "title_ar": "المركز الوطني للسلامة المعلوماتية",
+          "url": "https://cert.gov.om/",
+          "org": "OCERT"
+        },
+        {
+          "title_en": "Oman Data Park",
+          "title_ar": "عُمان داتا بارك",
+          "url": "https://www.omandatapark.com/",
+          "org": "Oman Data Park"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "5 verified venues & heritage events · Al Fulaij, OCRF & Royal Camel Corps",
+      "short_blurb_ar": "5 ميادين وفعاليات تراثية موثّقة · ميدان الفليج والاتحاد العُماني للهجن",
+      "meta_desc_en": "Verified guide to camel racing and camel traditions in Oman: Oman Camel Racing Federation (OCRF), Al Fulaij Racetrack in Barka, Al Bashaer Track in Adam, and Royal Camel Corps.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن والتقاليد في سلطنة عُمان: الاتحاد العُماني لسباقات الهجن، ميدان الفليج في بركاء، ميدان البشائر في أدم، والهجانة السلطانية.",
+      "intro_en": [
+        "Oman is universally revered across the Arabian Peninsula as the historic cradle of the finest purebred racing camels (Al-Omaniyat). Camel racing is deeply embedded in Omani rural and national heritage, governed officially by the Oman Camel Racing Federation (OCRF) alongside the Royal Camel Corps (Al Hajana Al Sultaniyah).",
+        "The national season runs from October to April across regional desert tracks—anchored by the flagship Al Fulaij Racetrack in Barka (west of Muscat) and the Al Bashaer Racetrack in Adam (Al Dakhiliyah), culminating in the Annual Royal Camel Racing Festival and H.M. the Sultan's Cup.",
+        "Alongside formal robot-jockey races, Oman preserves the unique heritage tradition of Al-Ardha—paired human-ridden ceremonial camel runs performed during Eid and national festivals across Wilayats."
+      ],
+      "intro_ar": [
+        "تُعرف سلطنة عُمان في سائر شبه الجزيرة العربية بوصفها الموطن الأصيل لأنقى سلالات هجن السباق العربية («العُمانيات»). وتتجذر سباقات الهجن في التراث الوطني العُماني تحت إشراف الاتحاد العُماني لسباقات الهجن والهجانة السلطانية.",
+        "يمتد الموسم الوطني من أكتوبر إلى أبريل عبر عدة ميادين في المحافظات، تتصدرها مضامير الفليج في ولاية بركاء وميدان البشائر في ولاية أدم، ويُختتم بالمهرجان السنوي لسباقات الهجن وكأس جلالة السلطان.",
+        "وإلى جانب السباقات التنافسية بالراكب الآلي، تحفظ السلطنة تقليد «عرضة الهجن» الشعبي الأصيل الذي يُقام في الأعياد والمناسبات الوطنية بمختلف الولايات."
+      ],
+      "columns_en": [
+        "Venue / Event / Body",
+        "Category",
+        "Location / Timing",
+        "Verified Details"
+      ],
+      "columns_ar": [
+        "الميدان / المهرجان / الجهة",
+        "الفئة",
+        "الموقع / التوقيت",
+        "التفاصيل الموثّقة"
+      ],
+      "entries": [
+        {
+          "name_en": "Al Fulaij Camel Racetrack (Barka)",
+          "name_ar": "ميدان الفليج لسباقات الهجن (بركاء)",
+          "cols_en": [
+            "Flagship National Racetrack",
+            "Barka (50 min west of Muscat)",
+            "Premier OCRF championship track hosting the Annual Festival & H.M. the Sultan's Cup"
+          ],
+          "cols_ar": [
+            "الميدان الوطني الرئيسي",
+            "بركاء (50 دقيقة غرب مسقط)",
+            "المضمار الأبرز للاتحاد العُماني ومستضيف المهرجان السنوي وكأس جلالة السلطان"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Al Bashaer Camel Racetrack (Adam)",
+          "name_ar": "ميدان البشائر لسباقات الهجن (أدم)",
+          "cols_en": [
+            "Major Interior Championship Track",
+            "Adam, Al Dakhiliyah",
+            "Hosts the annual Al Bashaer Camel Racing Festival drawing elite GCC racing camels"
+          ],
+          "cols_ar": [
+            "ميدان بطولات رئيسي بالداخلية",
+            "أدم، محافظة الداخلية",
+            "يستضيف مهرجان البشائر السنوي لسباقات الهجن بمشاركة خليجية واسعة"
+          ],
+          "url": "https://experienceoman.om/"
+        },
+        {
+          "name_en": "Oman Camel Racing Federation (OCRF)",
+          "name_ar": "الاتحاد العُماني لسباقات الهجن",
+          "cols_en": [
+            "Official National Governing Body",
+            "Muscat / Nationwide",
+            "Organises national racing calendars, regional qualifiers, registration & safety rules"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية الوطنية الرسمية",
+            "مسقط / كافة المحافظات",
+            "ينظم جدول الموسم الرسمي والتصفيات الإقليمية وتسجيل الملاك ولوائح السلامة"
+          ],
+          "url": "https://www.omannews.gov.om/"
+        },
+        {
+          "name_en": "Royal Camel Corps (Al Hajana Al Sultaniyah)",
+          "name_ar": "الهجانة السلطانية",
+          "cols_en": [
+            "Royal Heritage & Breeding Authority",
+            "Barka / Muscat",
+            "Custodian of Omani purebred camel bloodlines, ceremonial displays & heritage festivals"
+          ],
+          "cols_ar": [
+            "الهيئة السلطانية لتراث وسلالات الهجن",
+            "بركاء / مسقط",
+            "تحفظ سلالات الهجن العُمانية الأصيلة وتشارك في المهرجانات التراثية"
+          ],
+          "url": "https://www.omannews.gov.om/"
+        },
+        {
+          "name_en": "Al-Ardha Traditional Camel Running",
+          "name_ar": "عرضة الهجن التقليدية",
+          "cols_en": [
+            "Intangible Heritage Festival Tradition",
+            "Bidiyah, Ibra, Sinaw & nationwide (Eid & Winter)",
+            "Ceremonial paired sprint of ornately decorated camels ridden by skilled adult riders"
+          ],
+          "cols_ar": [
+            "تقليد تراثي شعبي أصيل",
+            "بدية وإبراء وسناو ومختلف الولايات",
+            "ركض استعراضي ثنائي للهجن المزينة يمتطيها ركبية مهرة في الأعياد والمهرجانات"
+          ],
+          "url": "https://experienceoman.om/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Omani Bloodlines Across the GCC",
+          "text": "Omani purebred racing camels (Al-Omaniyat) are prized across the UAE, Qatar, and Saudi Arabia for speed and desert endurance."
+        },
+        {
+          "title": "Free Public Admission",
+          "text": "Spectator admission to Al Fulaij and regional Omani camel racetracks during the October–April season is free."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مكانة السلالات العُمانية خليجياً",
+          "text": "تحظى الهجن العُمانية الأصيلة بمكانة رفيعة في ميادين الإمارات وقطر والسعودية لسرعتها وقدرتها على التحمل."
+        },
+        {
+          "title": "دخول مجاني للجمهور",
+          "text": "الدخول لمشاهدة السباقات في ميدان الفليج والميادين الإقليمية خلال موسم أكتوبر–أبريل مجاني للزوار."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Oman News Agency (ONA) — Camel Racing & Heritage",
+          "title_ar": "وكالة الأنباء العُمانية — سباقات الهجن والتراث",
+          "url": "https://www.omannews.gov.om/",
+          "org": "ONA"
+        },
+        {
+          "title_en": "Experience Oman — Camel Racing & Traditions",
+          "title_ar": "اكتشف عُمان — سباقات الهجن والتقاليد",
+          "url": "https://experienceoman.om/",
+          "org": "Ministry of Heritage & Tourism Oman"
+        }
+      ]
+    }
+  }
+}
