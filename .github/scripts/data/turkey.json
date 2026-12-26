@@ -1,0 +1,3032 @@
+{
+  "country": "turkey",
+  "updated": "2026-12-26",
+  "country_meta_tr": {
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "intro": "Başkenti Ankara olan Türkiye, Avrupa ile Asya arasında köprü konumunda olup 22 UNESCO Dünya Mirası alanına, MICHELIN yıldızlı gastronomiye, 19 serbest bölgeye ve köklü üniversite ile sağlık kurumlarına ev sahipliği yapar. 17 doğrulanmış rehberin tamamı resmi ve bağımsız kaynaklarla hazırlanmıştır.",
+    "photo": "İstanbul Boğazı ve Tarihi Yarımada"
+  },
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "10 flagship heritage sites & museums · 22 UNESCO World Heritage Sites including Istanbul, Cappadocia, Ephesus & Göbekli Tepe",
+      "short_blurb_ar": "10 مواقع تراثية ومتاحف بارزة · 22 موقعاً لليونسكو منها إسطنبول وكبادوكيا وأفسس وغوبيكلي تيبي",
+      "short_blurb_tr": "10 öne çıkan miras alanı ve müze · İstanbul, Kapadokya, Efes ve Göbekli Tepe dâhil 22 UNESCO alanı",
+      "meta_desc_en": "Verified guide to Türkiye's heritage and museums: highlights from its 22 UNESCO World Heritage Sites (Historic Areas of Istanbul, Cappadocia, Ephesus, Göbekli Tepe, Pamukkale, Troy, Sardis) plus Topkapı Palace and Istanbul Modern.",
+      "meta_desc_ar": "دليل موثّق لتراث تركيا ومتاحفها: أبرز مواقع التراث العالمي الـ 22 لليونسكو (إسطنبول التاريخية، كبادوكيا، أفسس، غوبيكلي تيبي، باموق قلعة وطروادة) وقصر طوب قابي.",
+      "meta_desc_tr": "Türkiye'nin kültürel mirası ve müzeleri için doğrulanmış rehber: 22 UNESCO Dünya Mirası alanından öne çıkanlar (İstanbul, Kapadokya, Efes, Göbekli Tepe, Pamukkale, Troya) ve büyük müzeler.",
+      "intro_en": [
+        "Türkiye holds 22 properties inscribed on the UNESCO World Heritage List—spanning Neolithic sanctuaries such as Göbekli Tepe, Bronze Age Troy and Hattusha, Greco-Roman Ephesus and Aphrodisias, Byzantine-Ottoman Istanbul, and the rock-cut valleys of Cappadocia.",
+        "Sites and national museums are administered by the Ministry of Culture and Tourism (muze.gov.tr) and the Directorate of National Palaces (Topkapı, Dolmabahçe)."
+      ],
+      "intro_ar": [
+        "تضم تركيا 22 موقعاً مسجلاً على قائمة التراث العالمي لليونسكو، تمتد من معبد غوبيكلي تيبي من العصر الحجري الحديث وطروادة وأفسس إلى إسطنبول التاريخية وكبادوكيا وباموق قلعة.",
+        "وتتولى وزارة الثقافة والسياحة التركية وإدارة القصور الوطنية إدارة المتاحف والمواقع الأثرية الكبرى."
+      ],
+      "intro_tr": [
+        "Türkiye, UNESCO Dünya Mirası Listesi'nde yer alan 22 varlıkla (Göbekli Tepe, İstanbul'un Tarihi Alanları, Kapadokya, Efes, Pamukkale, Troya ve diğerleri) bölgenin en zengin arkeolojik ve mimari miraslarından birine sahiptir.",
+        "Ören yerleri ve devlet müzeleri T.C. Kültür ve Turizm Bakanlığı (muze.gov.tr) ile Milli Saraylar Başkanlığı tarafından yönetilmektedir."
+      ],
+      "columns_en": [
+        "Site / Museum",
+        "Designation",
+        "Province / City",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المتحف",
+        "التصنيف",
+        "الولاية / المدينة",
+        "أبرز المعالم"
+      ],
+      "columns_tr": [
+        "Alan / Müze",
+        "Statü",
+        "İl / Şehir",
+        "Öne Çıkanlar"
+      ],
+      "entries": [
+        {
+          "name_en": "Historic Areas of Istanbul",
+          "name_ar": "المناطق التاريخية في إسطنبول",
+          "name_tr": "İstanbul'un Tarihi Alanları",
+          "cols_en": [
+            "UNESCO World Heritage (1985)",
+            "Istanbul",
+            "Hagia Sophia, Topkapı Palace, Süleymaniye Mosque, Hippodrome, and Theodosian Land Walls"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1985)",
+            "إسطنبول",
+            "آيا صوفيا وقصر طوب قابي وجامع السليمانية والأسوار التاريخية"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (1985)",
+            "İstanbul",
+            "Ayasofya, Topkapı Sarayı, Süleymaniye Camii ve Tarihi Yarımada surları"
+          ],
+          "url": "https://whc.unesco.org/en/list/356/"
+        },
+        {
+          "name_en": "Göreme National Park and the Rock Sites of Cappadocia",
+          "name_ar": "متنزه غوريميه الوطني ومواقع كبادوكيا الصخرية",
+          "name_tr": "Göreme Millî Parkı ve Kapadokya",
+          "cols_en": [
+            "UNESCO Mixed Heritage (1985)",
+            "Nevşehir",
+            "Volcanic fairy chimneys, Byzantine rock-cut churches, and underground cities"
+          ],
+          "cols_ar": [
+            "تراث عالمي مختلط لليونسكو (1985)",
+            "نوشهر",
+            "المداخن الصخرية البركانية والكنائس المنحوتة في الصخر والمدن تحت الأرض"
+          ],
+          "cols_tr": [
+            "UNESCO Karma Mirası (1985)",
+            "Nevşehir",
+            "Peribacaları, kaya oyma kiliseler ve yeraltı şehirleri"
+          ],
+          "url": "https://whc.unesco.org/en/list/357/"
+        },
+        {
+          "name_en": "Ephesus",
+          "name_ar": "مدينة أفسس الأثرية",
+          "name_tr": "Efes Antik Kenti",
+          "cols_en": [
+            "UNESCO World Heritage (2015)",
+            "İzmir",
+            "Library of Celsus, Great Theatre, Temple of Artemis site, and House of the Virgin Mary"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2015)",
+            "إزمير",
+            "مكتبة سيلسوس والمسرح الكبير وموقع معبد أرتميس"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2015)",
+            "İzmir",
+            "Celsus Kütüphanesi, Büyük Tiyatro ve Artemis Tapınağı alanı"
+          ],
+          "url": "https://whc.unesco.org/en/list/1018/"
+        },
+        {
+          "name_en": "Göbekli Tepe",
+          "name_ar": "غوبيكلي تيبي",
+          "name_tr": "Göbekli Tepe",
+          "cols_en": [
+            "UNESCO World Heritage (2018)",
+            "Şanlıurfa",
+            "11,500-year-old Pre-Pottery Neolithic T-shaped megalithic enclosures"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2018)",
+            "شانلي أورفا",
+            "أقدم معبد حجري ميغاليثي معروف في العالم يعود لأكثر من 11,500 عام"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2018)",
+            "Şanlıurfa",
+            "11.500 yıllık Neolitik dönem T biçimli dikilitaş yapıları"
+          ],
+          "url": "https://whc.unesco.org/en/list/1572/"
+        },
+        {
+          "name_en": "Hierapolis–Pamukkale",
+          "name_ar": "هيرابوليس — باموق قلعة",
+          "name_tr": "Hierapolis–Pamukkale",
+          "cols_en": [
+            "UNESCO Mixed Heritage (1988)",
+            "Denizli",
+            "White travertine thermal terraces crowned by the Greco-Roman spa city of Hierapolis"
+          ],
+          "cols_ar": [
+            "تراث عالمي مختلط لليونسكو (1988)",
+            "دنيزلي",
+            "المدرجات الكلسية الحرارية البيضاء ومدينة هيرابوليس الرومانية"
+          ],
+          "cols_tr": [
+            "UNESCO Karma Mirası (1988)",
+            "Denizli",
+            "Beyaz traverten terasları ve Hierapolis antik kenti"
+          ],
+          "url": "https://whc.unesco.org/en/list/485/"
+        },
+        {
+          "name_en": "Archaeological Site of Troy",
+          "name_ar": "موقع طروادة الأثري",
+          "name_tr": "Troya Antik Kenti",
+          "cols_en": [
+            "UNESCO World Heritage (1998)",
+            "Çanakkale",
+            "Nine archaeological settlement layers spanning 4,000 years plus the award-winning Troy Museum"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1998)",
+            "جناق قلعة",
+            "تسع طبقات أثرية تمتد لأربعة آلاف عام إلى جانب متحف طروادة"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (1998)",
+            "Çanakkale",
+            "4.000 yıllık dokuz yerleşim katmanı ve Troya Müzesi"
+          ],
+          "url": "https://whc.unesco.org/en/list/849/"
+        },
+        {
+          "name_en": "Museum of Anatolian Civilizations",
+          "name_ar": "متحف حضارات الأناضول",
+          "name_tr": "Anadolu Medeniyetleri Müzesi",
+          "cols_en": [
+            "National Museum",
+            "Ankara",
+            "Housed in a 15th-century Ottoman covered bazaar; premier Hittite, Phrygian, and Urartian collection"
+          ],
+          "cols_ar": [
+            "متحف وطني",
+            "أنقرة",
+            "مجموعات أثرية رائدة لحضارات الحيثيين والفريجيين والأناضول"
+          ],
+          "cols_tr": [
+            "Devlet Müzesi",
+            "Ankara",
+            "15. yüzyıl bedesteninde Hitit, Frig ve Urartu eserleri koleksiyonu"
+          ],
+          "url": "https://muze.gov.tr/"
+        },
+        {
+          "name_en": "Istanbul Modern",
+          "name_ar": "متحف إسطنبول للفن الحديث",
+          "name_tr": "İstanbul Modern",
+          "cols_en": [
+            "Contemporary Art Museum",
+            "Karaköy, Istanbul",
+            "Renzo Piano-designed Bosphorus-front museum of modern and contemporary Turkish and global art"
+          ],
+          "cols_ar": [
+            "متحف الفن المعاصر",
+            "قره كوي، إسطنبول",
+            "متحف مطل على البوسفور بتصميم رينزو بيانو للفن الحديث والمعاصر"
+          ],
+          "cols_tr": [
+            "Çağdaş Sanat Müzesi",
+            "Karaköy, İstanbul",
+            "Renzo Piano tasarımı Boğaz kıyısındaki modern ve çağdaş sanat müzesi"
+          ],
+          "url": "https://www.istanbulmodern.org/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "22 UNESCO Properties",
+          "text": "Türkiye has 20 cultural and 2 mixed (Göreme–Cappadocia and Hierapolis–Pamukkale) UNESCO World Heritage Sites."
+        },
+        {
+          "title": "Official MuseumPass",
+          "text": "The Ministry of Culture and Tourism's MuseumPass Türkiye provides single-ticket access to 350+ state museums and archaeological sites."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "22 موقعاً للتراث العالمي",
+          "text": "تضم تركيا 20 موقعاً ثقافياً وموقعين مختلطين (كبادوكيا وباموق قلعة) على قائمة اليونسكو."
+        },
+        {
+          "title": "بطاقة المتاحف الرسمية",
+          "text": "تتيح بطاقة MuseumPass Türkiye دخول أكثر من 350 متحفاً وموقعاً أثرياً تابعاً للوزارة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "22 UNESCO Mirası",
+          "text": "Türkiye'de 20 kültürel ve 2 karma (Kapadokya ve Pamukkale) olmak üzere toplam 22 UNESCO Dünya Mirası alanı bulunmaktadır."
+        },
+        {
+          "title": "MüzeKart / MuseumPass",
+          "text": "Kültür ve Turizm Bakanlığı'nın MüzeKart ve MuseumPass kartları 350'den fazla müze ve ören yerine giriş sağlar."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Türkiye",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – تركيا",
+          "title_tr": "UNESCO Dünya Mirası – Türkiye",
+          "url": "https://whc.unesco.org/en/statesparties/tr/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Turkish Museums Official Portal (muze.gov.tr)",
+          "title_ar": "البوابة الرسمية للمتاحف التركية",
+          "title_tr": "T.C. Kültür ve Turizm Bakanlığı – Müze Portalı",
+          "url": "https://muze.gov.tr/",
+          "org": "MoCT Türkiye"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "6 accredited international & historic schools · IICS (1911), BISI, MEF International, Lycée Pierre Loti & Robert College",
+      "short_blurb_ar": "6 مدارس دولية وتاريخية معتمدة · IICS إسطنبول، البريطانية الدولية، MEF، بيير لوتي وروبرت كوليدج",
+      "short_blurb_tr": "6 akredite uluslararası ve köklü okul · IICS (1911), BISI, MEF, Pierre Loti ve Robert Kolej",
+      "meta_desc_en": "Verified guide to international schools in Türkiye (Istanbul & Ankara): IICS, British International School Istanbul (BISI), MEF International School, Lycée Français Pierre Loti, BLIS Ankara, and Robert College.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية في تركيا (إسطنبول وأنقرة): المدرسة الدولية المجتمعية IICS، البريطانية الدولية BISI، مدرسة MEF، ليسيه بيير لوتي وروبرت كوليدج.",
+      "meta_desc_tr": "Türkiye'deki (İstanbul ve Ankara) uluslararası okullar rehberi: IICS, BISI, MEF Uluslararası Okulu, Pierre Loti Fransız Lisesi, BLIS Ankara ve Robert Kolej.",
+      "intro_en": [
+        "Istanbul and Ankara host well-established international schools offering the full IB Continuum, British IGCSE/A-Level, American AP, and French Baccalauréat pathways, alongside historic bilingual institutions such as Robert College (founded 1863)."
+      ],
+      "intro_ar": [
+        "تضم إسطنبول وأنقرة مدارس دولية راسخة تقدم مناهج البكالوريا الدولية والبريطانية والأمريكية والفرنسية، إلى جانب مؤسسات ثنائية اللغة عريقة مثل كلية روبرت (1863)."
+      ],
+      "intro_tr": [
+        "İstanbul ve Ankara'da IB, İngiliz IGCSE/A-Level, Amerikan AP ve Fransız Bakaloryası sunan köklü uluslararası okulların yanı sıra Robert Kolej (1863) gibi tarihi eğitim kurumları yer almaktadır."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "City",
+        "Accreditation / Notes"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "المدينة",
+        "الاعتماد والملاحظات"
+      ],
+      "columns_tr": [
+        "Okul",
+        "Müfredat",
+        "Şehir",
+        "Akreditasyon / Bilgi"
+      ],
+      "entries": [
+        {
+          "name_en": "Istanbul International Community School (IICS)",
+          "name_ar": "المدرسة المجتمعية الدولية في إسطنبول (IICS)",
+          "name_tr": "İstanbul Uluslararası Topluluk Okulu (IICS)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "Istanbul (Hisar & Marmara)",
+            "Founded 1911; non-profit NEASC and CIS accredited IB World School"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية الكاملة",
+            "إسطنبول",
+            "تأسست عام 1911؛ مدرسة غير ربحية معتمدة من NEASC وCIS"
+          ],
+          "cols_tr": [
+            "IB (PYP, MYP, DP)",
+            "İstanbul",
+            "1911'de kuruldu; NEASC ve CIS akrediteli kâr amacı gütmeyen IB okulu"
+          ],
+          "url": "https://www.iics.k12.tr/"
+        },
+        {
+          "name_en": "British International School Istanbul (BISI)",
+          "name_ar": "المدرسة البريطانية الدولية في إسطنبول (BISI)",
+          "name_tr": "British International School İstanbul (BISI)",
+          "cols_en": [
+            "British (IGCSE) & IB Diploma",
+            "Zekeriyaköy & Etiler, Istanbul",
+            "COBIS and CIS accredited international school for foreign passport holders"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE) والبكالوريا الدولية",
+            "إسطنبول",
+            "مدرسة دولية معتمدة من COBIS وCIS"
+          ],
+          "cols_tr": [
+            "İngiliz (IGCSE) & IB Diploma",
+            "İstanbul",
+            "COBIS ve CIS akrediteli uluslararası okul"
+          ],
+          "url": "https://www.bis.k12.tr/"
+        },
+        {
+          "name_en": "MEF International School (Istanbul & Izmir)",
+          "name_ar": "مدرسة MEF الدولية",
+          "name_tr": "MEF Uluslararası Okulu (İstanbul & İzmir)",
+          "cols_en": [
+            "Cambridge / IB Diploma",
+            "Ulus (Istanbul) & İzmir",
+            "CIS and NEASC accredited international campuses"
+          ],
+          "cols_ar": [
+            "كامبريدج / البكالوريا الدولية",
+            "إسطنبول وإزمير",
+            "حرم جامعي دولي معتمد من CIS وNEASC"
+          ],
+          "cols_tr": [
+            "Cambridge / IB Diploma",
+            "İstanbul & İzmir",
+            "CIS ve NEASC akrediteli uluslararası kampüsler"
+          ],
+          "url": "https://www.mefis.k12.tr/"
+        },
+        {
+          "name_en": "Lycée Français Pierre Loti d'Istanbul",
+          "name_ar": "ليسيه بيير لوتي الفرنسي في إسطنبول",
+          "name_tr": "İstanbul Pierre Loti Fransız Lisesi",
+          "cols_en": [
+            "French National (Baccalauréat)",
+            "Beyoğlu & Tarabya, Istanbul",
+            "AEFE-managed French curriculum lycée operating across two Istanbul campuses"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "بيوغلو وطرابيا، إسطنبول",
+            "مدرسة فرنسية تابعة لشبكة AEFE عبر فرعين في إسطنبول"
+          ],
+          "cols_tr": [
+            "Fransız Ulusal Müfredatı (Bakalorya)",
+            "Beyoğlu & Tarabya, İstanbul",
+            "AEFE ağına bağlı iki kampüslü Fransız lisesi"
+          ],
+          "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-pierre-loti"
+        },
+        {
+          "name_en": "Bilkent Laboratory & International School (BLIS)",
+          "name_ar": "مدرسة بيلكنت الدولية (BLIS)",
+          "name_tr": "Bilkent Laboratuvar ve Uluslararası Okulu (BLIS)",
+          "cols_en": [
+            "IB Diploma / IGCSE / Turkish Track",
+            "Ankara",
+            "Affiliated with Bilkent University; CIS and NEASC accredited"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية / IGCSE",
+            "أنقرة",
+            "تابعة لجامعة بيلكنت ومعتمدة من CIS وNEASC"
+          ],
+          "cols_tr": [
+            "IB Diploma / IGCSE / MEB",
+            "Ankara",
+            "Bilkent Üniversitesi bünyesinde CIS ve NEASC akrediteli okul"
+          ],
+          "url": "https://w3.bilkent.edu.tr/bilkent/"
+        },
+        {
+          "name_en": "Robert College of Istanbul",
+          "name_ar": "كلية روبرت في إسطنبول",
+          "name_tr": "Robert Kolej",
+          "cols_en": [
+            "Turkish–American Bilingual High School (AP)",
+            "Arnavutköy, Istanbul",
+            "Founded 1863; historic selective bilingual secondary school on the Bosphorus"
+          ],
+          "cols_ar": [
+            "ثانوية ثنائية اللغة تركية أمريكية (AP)",
+            "أرناؤوط كوي، إسطنبول",
+            "تأسست عام 1863؛ أعرق ثانوية ثنائية اللغة على البوسفور"
+          ],
+          "cols_tr": [
+            "Türkçe–İngilizce Çift Dilli Lise (AP)",
+            "Arnavutköy, İstanbul",
+            "1863'te kurulan Boğaziçi'ndeki köklü çift dilli lise"
+          ],
+          "url": "https://website.robcol.k12.tr/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Passport Eligibility Rule",
+          "text": "Under Turkish Ministry of National Education (MEB) regulations, purely international schools (such as IICS and BISI) admit students holding foreign passports, while dual-track schools (like BLIS and Robert College) admit Turkish nationals."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قاعدة الجنسية في المدارس الدولية",
+          "text": "وفق لوائح وزارة التعليم التركية، تقبل المدارس الدولية الخالصة (مثل IICS وBISI) حاملي الجوازات الأجنبية، بينما تقبل المدارس ثنائية المسار المواطنين الأتراك."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Kabul Kuralları",
+          "text": "MEB yönetmeliği gereği salt milletlerarası okullar (IICS, BISI gibi) yabancı uyruklu öğrencileri kabul ederken, karma programlı okullar Türk vatandaşlarına da açıktır."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "IICS Istanbul",
+          "title_ar": "مدرسة IICS إسطنبول",
+          "title_tr": "IICS İstanbul",
+          "url": "https://www.iics.k12.tr/",
+          "org": "IICS"
+        },
+        {
+          "title_en": "Lycée Français Pierre Loti",
+          "title_ar": "ليسيه بيير لوتي",
+          "title_tr": "Pierre Loti Fransız Lisesi",
+          "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-pierre-loti",
+          "org": "AEFE"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "5 prime urban & coastal corridors · Bosphorus (Bebek/Nişantaşı), Bodrum Peninsula, Antalya, İzmir & Tapu (TKGM) rules",
+      "short_blurb_ar": "5 مناطق عقارية رئيسية · البوسفور (بيبيك ونيشانتاشي)، بودروم، أنطاليا، إزمير وضوابط الطابو",
+      "short_blurb_tr": "5 önde gelen gayrimenkul bölgesi · Boğaziçi, Bodrum Yarımadası, Antalya, İzmir ve TKGM tapu kuralları",
+      "meta_desc_en": "Verified guide to Türkiye's residential property market: Bosphorus & Nişantaşı (Istanbul), Bodrum Peninsula, İzmir–Urla/Çeşme, Antalya, and official Tapu (TKGM) foreign ownership rules.",
+      "meta_desc_ar": "دليل موثّق للسوق العقاري في تركيا: البوسفور ونيشانتاشي في إسطنبول، شبه جزيرة بودروم، إزمير، أنطاليا وقواعد الطابو لتملك الأجانب.",
+      "meta_desc_tr": "Türkiye gayrimenkul ve yerleşim rehberi: İstanbul Boğaziçi ve Nişantaşı, Bodrum Yarımadası, İzmir–Urla/Çeşme, Antalya ve TKGM tapu düzenlemeleri.",
+      "intro_en": [
+        "Türkiye's residential real estate spans historic Bosphorus yalı estates and central Istanbul districts (Nişantaşı, Bebek, Etiler, Levent, Beykoz), Aegean villa enclaves across the Bodrum Peninsula and İzmir's Urla/Çeşme coast, and Mediterranean communities in Antalya.",
+        "Title deeds (Tapu) are registered exclusively by the General Directorate of Land Registry and Cadastre (TKGM), with mandatory independent valuation reports for foreign buyers."
+      ],
+      "intro_ar": [
+        "يمتد السوق العقاري السكني في تركيا بين أحياء البوسفور ونيشانتاشي وإيتيلر في إسطنبول، وشبه جزيرة بودروم وساحل إزمير على بحر إيجة، وأنطاليا على المتوسط.",
+        "وتتولى المديرية العامة للسجل العقاري والمساحة (TKGM) إصدار سندات الملكية (الطابو) مع إلزامية تقرير التقييم العقاري المستقل للمشترين الأجانب."
+      ],
+      "intro_tr": [
+        "Türkiye'nin önde gelen konut bölgeleri İstanbul Boğaziçi ve Nişantaşı, Ege'de Bodrum Yarımadası ile İzmir Urla/Çeşme kıyıları ve Akdeniz'de Antalya çevresinde yoğunlaşmaktadır.",
+        "Tapu tescil işlemleri münhasıran Tapu ve Kadastro Genel Müdürlüğü (TKGM) tarafından yürütülür; yabancı alıcılar için bağımsız gayrimenkul değerleme raporu zorunludur."
+      ],
+      "columns_en": [
+        "Authority / District",
+        "Type",
+        "Region",
+        "Profile"
+      ],
+      "columns_ar": [
+        "الجهة / المنطقة",
+        "النوع",
+        "الإقليم",
+        "النبذة"
+      ],
+      "columns_tr": [
+        "Kurum / Bölge",
+        "Tür",
+        "Bölge",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "General Directorate of Land Registry and Cadastre (TKGM)",
+          "name_ar": "المديرية العامة للسجل العقاري والطابو (TKGM)",
+          "name_tr": "Tapu ve Kadastro Genel Müdürlüğü (TKGM)",
+          "cols_en": [
+            "National Registry",
+            "Nationwide",
+            "Official title deed (Tapu) authority and Web-Tapu digital verification portal"
+          ],
+          "cols_ar": [
+            "السجل العقاري الوطني",
+            "على مستوى البلاد",
+            "الجهة الرسمية لسندات الملكية (الطابو) وبوابة Web-Tapu الرقمية"
+          ],
+          "cols_tr": [
+            "Resmi Tapu Kurumu",
+            "Türkiye Geneli",
+            "Resmi tapu tescil makamı ve Web-Tapu doğrulama sistemi"
+          ],
+          "url": "https://www.tkgm.gov.tr/"
+        },
+        {
+          "name_en": "Invest in Türkiye – Real Estate & Citizenship Guidelines",
+          "name_ar": "مكتب الاستثمار التركي — قواعد الاستثمار العقاري",
+          "name_tr": "Invest in Türkiye – Gayrimenkul Rehberi",
+          "cols_en": [
+            "Presidential Investment Office",
+            "Nationwide",
+            "Official foreign investment rules, citizenship-by-investment USD 400,000 real estate threshold"
+          ],
+          "cols_ar": [
+            "مكتب الاستثمار الرئاسي",
+            "على مستوى البلاد",
+            "القواعد الرسمية للاستثمار الأجنبي وحد الـ 400 ألف دولار للجنسية عبر العقار"
+          ],
+          "cols_tr": [
+            "Cumhurbaşkanlığı Yatırım Ofisi",
+            "Türkiye Geneli",
+            "Yabancı yatırımcı kuralları ve 400.000 ABD doları gayrimenkul yatırım eşiği"
+          ],
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx"
+        },
+        {
+          "name_en": "Istanbul Bosphorus, Nişantaşı & Levent",
+          "name_ar": "البوسفور ونيشانتاشي وليفنت (إسطنبول)",
+          "name_tr": "İstanbul Boğaziçi, Nişantaşı ve Levent",
+          "cols_en": [
+            "Prime Urban Corridors",
+            "Istanbul",
+            "Historic waterfront yalıs (Bebek, Yeniköy, Kandilli), Nişantaşı apartments, and Levent/Maslak towers"
+          ],
+          "cols_ar": [
+            "أرقى الأحياء الحضرية",
+            "إسطنبول",
+            "قصور البوسفور وشقق نيشانتاشي وأبراج ليفنت ومسلك"
+          ],
+          "cols_tr": [
+            "Seçkin Kent Bölgeleri",
+            "İstanbul",
+            "Boğaziçi yalıları (Bebek, Yeniköy), Nişantaşı ve Levent/Maslak kuleleri"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "Bodrum Peninsula (Yalıkavak, Türkbükü & Cennet Koyu)",
+          "name_ar": "شبه جزيرة بودروم (ياليكافاك وتوركبوكو)",
+          "name_tr": "Bodrum Yarımadası (Yalıkavak, Türkbükü)",
+          "cols_en": [
+            "Aegean Luxury Coastal Enclave",
+            "Muğla",
+            "Superyacht marinas, branded residences (Mandarin Oriental, Amanruya, Maxx Royal), and stone villas"
+          ],
+          "cols_ar": [
+            "وجهة ساحلية فاخرة على إيجة",
+            "موغلا",
+            "مراسي اليخوت الفاخرة والمساكن ذات العلامات العالمية والفيلات الحجرية"
+          ],
+          "cols_tr": [
+            "Ege Lüks Kıyı Bölgesi",
+            "Muğla",
+            "Süperyat marinaları, markalı konutlar ve taş villalar"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "İzmir – Urla & Çeşme",
+          "name_ar": "إزمير — أورلا وتشيشمي",
+          "name_tr": "İzmir – Urla ve Çeşme",
+          "cols_en": [
+            "Aegean Lifestyle & Vineyard Coast",
+            "İzmir",
+            "Fast-growing gastronomy, vineyard, and low-rise coastal residential corridor"
+          ],
+          "cols_ar": [
+            "ساحل إيجة والكروم",
+            "إزمير",
+            "منطقة سكنية ساحلية منخفضة الارتفاع تشتهر بالكروم والمطاعم الحاصلة على ميشلان"
+          ],
+          "cols_tr": [
+            "Ege Yaşam ve Bağ Rotası",
+            "İzmir",
+            "Gastronomi, bağcılık ve alçak katlı kıyı yerleşimleriyle öne çıkan bölge"
+          ],
+          "url": "https://goturkiye.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Citizenship Threshold",
+          "text": "Under Turkish regulations, foreign nationals purchasing real estate valued at USD 400,000 or more (with a 3-year no-sale annotation at TKGM) may apply for Turkish citizenship."
+        },
+        {
+          "title": "Area Cap",
+          "text": "Foreign individuals may acquire up to 30 hectares nationwide and up to 10% of private land within any single district."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حد الجنسية عبر العقار",
+          "text": "يتيح شراء عقار بقيمة لا تقل عن 400 ألف دولار أمريكي مع قيد عدم بيع لمدة 3 سنوات التقدم للحصول على الجنسية التركية وفق الضوابط الرسمية."
+        },
+        {
+          "title": "الحد المساحي",
+          "text": "يحق للأفراد الأجانب تملك ما يصل إلى 30 هكتاراً على مستوى البلاد وبحد أقصى 10% من الأراضي الخاصة في أي منطقة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Vatandaşlık Eşiği",
+          "text": "TKGM nezdinde 3 yıl satmama şerhiyle en az 400.000 ABD doları değerinde taşınmaz edinen yabancı uyruklular Türk vatandaşlığına başvurabilir."
+        },
+        {
+          "title": "Alan Sınırı",
+          "text": "Yabancı gerçek kişiler ülke genelinde en fazla 30 hektara kadar taşınmaz edinebilir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Invest in Türkiye – Acquiring Property",
+          "title_ar": "مكتب الاستثمار التركي – تملك العقار",
+          "title_tr": "Invest in Türkiye – Gayrimenkul Edinimi",
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx",
+          "org": "Invest in Türkiye"
+        },
+        {
+          "title_en": "TKGM – Land Registry and Cadastre",
+          "title_ar": "المديرية العامة للطابو والمساحة",
+          "title_tr": "Tapu ve Kadastro Genel Müdürlüğü",
+          "url": "https://www.tkgm.gov.tr/",
+          "org": "TKGM"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "8 MICHELIN-starred restaurants (2026 Guide) · Two 2-Star (TURK Fatih Tutak & Vino Locale) + Cappadocia's first Star",
+      "short_blurb_ar": "8 مطاعم حاصلة على نجوم ميشلان 2026 · مطعمان بنجمتين (تورك فاتح توتاك وفينو لوكالي) وأول نجمة في كبادوكيا",
+      "short_blurb_tr": "8 MICHELIN yıldızlı restoran (2026 Rehberi) · İki 2 Yıldızlı (TURK Fatih Tutak & Vino Locale) + Kapadokya'nın ilk yıldızı",
+      "meta_desc_en": "Verified guide to fine dining in Türkiye from the MICHELIN Guide Türkiye 2026: Two-Star TURK Fatih Tutak (Istanbul) and Vino Locale (Izmir), plus One-Star Neolokal, Araf, Revithia (Cappadocia), Mezra Yalıkavak, Mikla, and Teruar Urla.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الراقية في تركيا وفق دليل ميشلان تركيا 2026: تورك فاتح توتاك وفينو لوكالي (نجمتان)، نيولوكال، أراف، ريفيثيا (كبادوكيا)، ميزرا ياليكافاك وميكلا.",
+      "meta_desc_tr": "2026 MICHELIN Rehberi Türkiye'den doğrulanmış fine dining rehberi: 2 Yıldızlı TURK Fatih Tutak (İstanbul) ve Vino Locale (İzmir) ile 1 Yıldızlı Neolokal, Araf, Revithia, Mezra Yalıkavak, Mikla ve Teruar Urla.",
+      "intro_en": [
+        "The MICHELIN Guide Türkiye 2026 (announced December 2025) expanded to four regions—Istanbul, İzmir, Muğla (Bodrum), and Cappadocia for the first time—totalling two Two-MICHELIN-Star restaurants, 15 One-MICHELIN-Star restaurants, and 39 Bib Gourmands.",
+        "Izmir's Vino Locale rose to Two MICHELIN Stars alongside Istanbul's TURK Fatih Tutak, while Revithia earned Cappadocia's very first MICHELIN Star."
+      ],
+      "intro_ar": [
+        "توسّع دليل ميشلان تركيا 2026 ليشمل أربع مناطق هي إسطنبول وإزمير وموغلا (بودروم) وكبادوكيا لأول مرة، بإجمالي مطعمين بنجمتين و15 مطعماً بنجمة واحدة و39 مطعم بيب غورماند.",
+        "وصعد مطعم فينو لوكالي في إزمير إلى نجمتي ميشلان إلى جانب تورك فاتح توتاك في إسطنبول، فيما حصد مطعم ريفيثيا أول نجمة ميشلان في تاريخ كبادوكيا."
+      ],
+      "intro_tr": [
+        "2026 MICHELIN Rehberi Türkiye seçkisi İstanbul, İzmir ve Muğla'nın ardından ilk kez Kapadokya'yı da kapsayarak iki 2 Yıldızlı, on beş 1 Yıldızlı ve 39 Bib Gourmand restorana ulaştı.",
+        "İzmir'deki Vino Locale, İstanbul'daki TURK Fatih Tutak'ın yanında 2 MICHELIN Yıldızı'na yükselirken, Revithia Kapadokya'nın ilk MICHELIN Yıldızı'nı kazandı."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "MICHELIN 2026 Distinction",
+        "City / Region",
+        "Culinary Profile"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "تصنيف ميشلان 2026",
+        "المدينة / المنطقة",
+        "الطابع"
+      ],
+      "columns_tr": [
+        "Restoran",
+        "2026 MICHELIN Derecesi",
+        "Şehir / Bölge",
+        "Mutfak Profili"
+      ],
+      "entries": [
+        {
+          "name_en": "TURK Fatih Tutak",
+          "name_ar": "تورك فاتح توتاك (TURK Fatih Tutak)",
+          "name_tr": "TURK Fatih Tutak",
+          "cols_en": [
+            "Two MICHELIN Stars + Green Star",
+            "Bomonti, Istanbul",
+            "Chef Fatih Tutak's modern micro-seasonal interpretation of Anatolian culinary memory"
+          ],
+          "cols_ar": [
+            "نجمتا ميشلان + النجمة الخضراء",
+            "إسطنبول",
+            "رؤية معاصرة وموسمية للمطبخ الأناضولي بإشراف الشيف فاتح توتاك"
+          ],
+          "cols_tr": [
+            "2 MICHELIN Yıldızı + Yeşil Yıldız",
+            "Bomonti, İstanbul",
+            "Şef Fatih Tutak'ın modern Anadolu gastronomisi yorumu"
+          ],
+          "url": "https://turkft.com/"
+        },
+        {
+          "name_en": "Vino Locale",
+          "name_ar": "فينو لوكالي (Vino Locale)",
+          "name_tr": "Vino Locale",
+          "cols_en": [
+            "Two MICHELIN Stars (Promoted 2026)",
+            "Urla, İzmir",
+            "Chef Ozan Kumbasar's terroir-driven Aegean tasting menu; first Two-Star in İzmir"
+          ],
+          "cols_ar": [
+            "نجمتا ميشلان (ترقية 2026)",
+            "أورلا، إزمير",
+            "قائمة تذوق من إقليم إيجة بإشراف الشيف أوزان كومباسار؛ أول مطعم بنجمتين في إزمير"
+          ],
+          "cols_tr": [
+            "2 MICHELIN Yıldızı (2026'da yükseldi)",
+            "Urla, İzmir",
+            "Şef Ozan Kumbasar'ın Ege teruarına dayalı tadım menüsü; İzmir'in ilk 2 yıldızlı restoranı"
+          ],
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+        },
+        {
+          "name_en": "Neolokal",
+          "name_ar": "نيولوكال (Neolokal)",
+          "name_tr": "Neolokal",
+          "cols_en": [
+            "One MICHELIN Star + Green Star + 2026 Sommelier Award",
+            "Salt Galata, Istanbul",
+            "Chef Maksut Aşkar's sustainability-led revival of Anatolian culinary heritage"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان + النجمة الخضراء + جائزة السوميلييه 2026",
+            "غلاطة، إسطنبول",
+            "إحياء مستدام لتراث الطهي الأناضولي في مبنى سولت غلاطة"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı + Yeşil Yıldız + 2026 Sommelier Ödülü",
+            "Salt Galata, İstanbul",
+            "Şef Maksut Aşkar'ın sürdürülebilir Anadolu mutfağı yorumu"
+          ],
+          "url": "https://www.neolokal.com/"
+        },
+        {
+          "name_en": "Araf",
+          "name_ar": "أراف (Araf)",
+          "name_tr": "Araf",
+          "cols_en": [
+            "One MICHELIN Star (New 2026)",
+            "Istanbul",
+            "Intimate open-fire counter restaurant by Chefs Kenan & Pınar Korgan Çetinkaya"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان (جديد 2026)",
+            "إسطنبول",
+            "مطعم حميمي للطهي على النار المفتوحة بإشراف الشيف كنان وبينار تشيتينكايا"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı (2026 yeni)",
+            "İstanbul",
+            "Şefler Kenan ve Pınar Korgan Çetinkaya'nın açık ateş mutfağı"
+          ],
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+        },
+        {
+          "name_en": "Revithia",
+          "name_ar": "ريفيثيا (Revithia)",
+          "name_tr": "Revithia",
+          "cols_en": [
+            "One MICHELIN Star (New 2026)",
+            "Kayakapı, Cappadocia",
+            "Cappadocia's first MICHELIN-starred restaurant; Chef Duran Özdemir revives ancestral regional recipes"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان (جديد 2026)",
+            "كبادوكيا",
+            "أول مطعم حاصل على نجمة ميشلان في كبادوكيا لإحياء الوصفات الأناضولية العريقة"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı (2026 yeni)",
+            "Kayakapı, Kapadokya",
+            "Kapadokya'nın ilk MICHELIN yıldızlı restoranı; Şef Duran Özdemir'in yöresel mirası"
+          ],
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+        },
+        {
+          "name_en": "Mezra Yalıkavak",
+          "name_ar": "ميزرا ياليكافاك",
+          "name_tr": "Mezra Yalıkavak",
+          "cols_en": [
+            "One MICHELIN Star (New 2026)",
+            "Yalıkavak, Muğla (Bodrum)",
+            "Farm-to-fire cooking with protected Turkish produce led by Chef Serhat Doğramacı"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان (جديد 2026)",
+            "ياليكافاك، بودروم",
+            "مطبخ من المزرعة إلى النار باستخدام منتجات تركية محلية بإشراف الشيف سرحات دوغراماجي"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı (2026 yeni)",
+            "Yalıkavak, Muğla (Bodrum)",
+            "Şef Serhat Doğramacı'nın çiftlikten sofraya odun ateşi mutfağı"
+          ],
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+        },
+        {
+          "name_en": "Mikla",
+          "name_ar": "ميكلا (Mikla)",
+          "name_tr": "Mikla",
+          "cols_en": [
+            "One MICHELIN Star",
+            "Beyoğlu, Istanbul",
+            "Pioneering 'New Anatolian Kitchen' atop The Marmara Pera overlooking the Golden Horn"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان",
+            "بيوغلو، إسطنبول",
+            "رائد المطبخ الأناضولي الجديد بإطلالة بانورامية على القرن الذهبي"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı",
+            "Beyoğlu, İstanbul",
+            "The Marmara Pera'nın terasında 'Yeni Anadolu Mutfağı'nın öncüsü"
+          ],
+          "url": "https://www.miklarestaurant.com/"
+        },
+        {
+          "name_en": "Teruar Urla",
+          "name_ar": "تيروار أورلا (Teruar Urla)",
+          "name_tr": "Teruar Urla",
+          "cols_en": [
+            "One MICHELIN Star + Green Star + 2026 Service Award",
+            "Urla, İzmir",
+            "Vineyard boutique-hotel restaurant by Chef Osman Serdaroğlu celebrating Aegean terroir"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان + النجمة الخضراء + جائزة الخدمة 2026",
+            "أورلا، إزمير",
+            "مطعم وفندق بوتيكي وسط الكروم يحتفي بمنتجات إقليم إيجة"
+          ],
+          "cols_tr": [
+            "1 MICHELIN Yıldızı + Yeşil Yıldız + 2026 Servis Ödülü",
+            "Urla, İzmir",
+            "Şef Osman Serdaroğlu'nun Ege teruarını öne çıkaran restoranı"
+          ],
+          "url": "https://teruarurla.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MICHELIN 2026 Expansion",
+          "text": "Cappadocia debuted in the 2026 Guide with 18 selected establishments, including 1 One-Star (Revithia) and 5 Bib Gourmands."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "توسع دليل ميشلان 2026",
+          "text": "دخلت كبادوكيا دليل ميشلان لأول مرة في نسخة 2026 بـ 18 مطعماً مختاراً منها مطعم بنجمة واحدة و5 بيب غورماند."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "2026 MICHELIN Genişlemesi",
+          "text": "Kapadokya, 2026 seçkisinde 1 Yıldızlı Revithia ve 5 Bib Gourmand dâhil 18 restoranla rehbere ilk kez girdi."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MICHELIN Guide Türkiye 2026 Official Selection",
+          "title_ar": "دليل ميشلان تركيا 2026 – القائمة الرسمية",
+          "title_tr": "MICHELIN Rehberi Türkiye 2026 Resmi Seçkisi",
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
+          "org": "MICHELIN Guide"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "6 free zones & technology development hubs · 19 Turkish Free Zones (ESBAŞ, Mersin, Istanbul) & Technoparks",
+      "short_blurb_ar": "6 مناطق حرة ومجمعات تكنولوجية · 19 منطقة حرة تركية (إيجة، مرسين، إسطنبول) ومناطق التطوير التكنولوجي",
+      "short_blurb_tr": "6 serbest bölge ve teknoloji geliştirme merkezi · 19 Serbest Bölge (ESBAŞ, Mersin, İSBİ) ve Teknoparklar",
+      "meta_desc_en": "Verified guide to Türkiye's 19 Free Zones and Technology Development Zones (Technoparks): Invest in Türkiye, Aegean Free Zone (ESBAŞ), Mersin Free Zone, Istanbul Industry & Trade Free Zone, and Teknopark İstanbul.",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة التركية الـ 19 ومناطق التطوير التكنولوجي: مكتب الاستثمار التركي، المنطقة الحرة بإيجة (ESBAŞ)، مرسين، إسطنبول وتكنوبارك إسطنبول.",
+      "meta_desc_tr": "Türkiye'deki 19 Serbest Bölge ve Teknoloji Geliştirme Bölgeleri rehberi: Invest in Türkiye, Ege Serbest Bölgesi (ESBAŞ), Mersin, İSBİ ve Teknopark İstanbul.",
+      "intro_en": [
+        "Türkiye operates 19 statutory Free Zones regulated by the Ministry of Trade—offering 100% corporate income tax exemption on export-manufacturing earnings, customs/VAT exemptions, and EU Customs Union access—alongside over 100 Technology Development Zones (Technoparks) providing R&D and software tax exemptions."
+      ],
+      "intro_ar": [
+        "تضم تركيا 19 منطقة حرة منظمة من قبل وزارة التجارة — تمنح إعفاءً كاملاً من ضريبة الشركات على أرباح التصنيع التصديري وإعفاءات جمركية ووصولاً إلى الاتحاد الجمركي الأوروبي — إلى جانب أكثر من 100 منطقة تطوير تكنولوجي (تكنوبارك)."
+      ],
+      "intro_tr": [
+        "Türkiye, Ticaret Bakanlığı denetiminde 19 Serbest Bölge (ihracat odaklı üretimde %100 kurumlar vergisi ve gümrük muafiyeti) ile 100'den fazla Teknoloji Geliştirme Bölgesi (Teknopark) işletmektedir."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Type",
+        "Location",
+        "Focus & Incentives"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "النوع",
+        "الموقع",
+        "التخصص والحوافز"
+      ],
+      "columns_tr": [
+        "Bölge / Kurum",
+        "Tür",
+        "Konum",
+        "Odak ve Teşvikler"
+      ],
+      "entries": [
+        {
+          "name_en": "Invest in Türkiye (Investment Zones Portal)",
+          "name_ar": "مكتب الاستثمار التركي (بوابة المناطق الاستثمارية)",
+          "name_tr": "Invest in Türkiye (Yatırım Bölgeleri)",
+          "cols_en": [
+            "National Investment Agency",
+            "Ankara / Istanbul",
+            "Official guide to Türkiye's 19 Free Zones, Organized Industrial Zones (OIZs), and Technoparks"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار الوطنية",
+            "أنقرة / إسطنبول",
+            "الدليل الرسمي للمناطق الحرة الـ 19 والمناطق الصناعية المنظمة والتكنوبارك"
+          ],
+          "cols_tr": [
+            "Ulusal Yatırım Ofisi",
+            "Ankara / İstanbul",
+            "19 Serbest Bölge, OSB ve Teknoparklar için resmi yatırımcı portalı"
+          ],
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/investment-zones.aspx"
+        },
+        {
+          "name_en": "Aegean Free Zone (ESBAŞ)",
+          "name_ar": "المنطقة الحرة بإيجة (ESBAŞ)",
+          "name_tr": "Ege Serbest Bölgesi (ESBAŞ)",
+          "cols_en": [
+            "Industrial Free Zone",
+            "İzmir",
+            "Türkiye's highest-volume industrial free zone; aerospace, automotive, and electronics manufacturing"
+          ],
+          "cols_ar": [
+            "منطقة حرة صناعية",
+            "إزمير",
+            "أكبر منطقة حرة صناعية في تركيا من حيث حجم التجارة في الطيران والسيارات والإلكترونيات"
+          ],
+          "cols_tr": [
+            "Sanayi Serbest Bölgesi",
+            "İzmir",
+            "Havacılık, otomotiv ve elektronik üretiminde Türkiye'nin önde gelen serbest bölgesi"
+          ],
+          "url": "https://www.esbas.com.tr/en/"
+        },
+        {
+          "name_en": "Mersin Free Zone (MESBAŞ)",
+          "name_ar": "المنطقة الحرة بمرسين (MESBAŞ)",
+          "name_tr": "Mersin Serbest Bölgesi (MESBAŞ)",
+          "cols_en": [
+            "Port Free Zone",
+            "Mersin (Mediterranean)",
+            "Türkiye's first free zone (1987); direct deep-water Mediterranean port access"
+          ],
+          "cols_ar": [
+            "منطقة حرة بحرية",
+            "مرسين (المتوسط)",
+            "أول منطقة حرة في تركيا (1987) باتصال مباشر بميناء مرسين الدولي"
+          ],
+          "cols_tr": [
+            "Liman Serbest Bölgesi",
+            "Mersin",
+            "Türkiye'nin ilk serbest bölgesi (1987); doğrudan Akdeniz liman bağlantısı"
+          ],
+          "url": "https://www.mesbas.com.tr/"
+        },
+        {
+          "name_en": "Istanbul Industry & Trade Free Zone (DESBAŞ)",
+          "name_ar": "منطقة إسطنبول الحرة للصناعة والتجارة (DESBAŞ)",
+          "name_tr": "İstanbul Endüstri ve Ticaret Serbest Bölgesi (DESBAŞ)",
+          "cols_en": [
+            "Industrial & Logistics Free Zone",
+            "Tuzla, Istanbul",
+            "High-tech manufacturing, maritime, and regional distribution near Sabiha Gökçen Airport"
+          ],
+          "cols_ar": [
+            "منطقة حرة صناعية ولوجستية",
+            "توزلا، إسطنبول",
+            "التصنيع عالي التقنية والصناعات البحرية واللوجستيات قرب مطار صبيحة كوكجن"
+          ],
+          "cols_tr": [
+            "Sanayi ve Lojistik Serbest Bölgesi",
+            "Tuzla, İstanbul",
+            "Yüksek teknoloji üretimi, denizcilik ve bölgesel dağıtım merkezi"
+          ],
+          "url": "https://www.desbas.com.tr/en/"
+        },
+        {
+          "name_en": "Teknopark İstanbul",
+          "name_ar": "تكنوبارك إسطنبول",
+          "name_tr": "Teknopark İstanbul",
+          "cols_en": [
+            "Technology Development Zone",
+            "Pendik, Istanbul",
+            "Flagship R&D, defence-tech, aerospace, robotics, and software technopark"
+          ],
+          "cols_ar": [
+            "منطقة تطوير تكنولوجي",
+            "بنديك، إسطنبول",
+            "مجمع رائد للبحث والتطوير والبرمجيات والطيران والروبوتات"
+          ],
+          "cols_tr": [
+            "Teknoloji Geliştirme Bölgesi",
+            "Pendik, İstanbul",
+            "Ar-Ge, savunma teknolojileri, havacılık, robotik ve yazılım merkezi"
+          ],
+          "url": "https://www.teknoparkistanbul.com.tr/en"
+        },
+        {
+          "name_en": "İTÜ ARI Teknokent",
+          "name_ar": "إيتو آري تكنوكينت (جامعة إسطنبول التقنية)",
+          "name_tr": "İTÜ ARI Teknokent",
+          "cols_en": [
+            "University Technopark",
+            "Maslak, Istanbul",
+            "Istanbul Technical University's R&D and startup innovation park"
+          ],
+          "cols_ar": [
+            "مجمع تكنولوجي جامعي",
+            "مسلك، إسطنبول",
+            "مجمع البحث والتطوير والشركات الناشئة التابع لجامعة إسطنبول التقنية"
+          ],
+          "cols_tr": [
+            "Üniversite Teknokenti",
+            "Maslak, İstanbul",
+            "İstanbul Teknik Üniversitesi'nin Ar-Ge ve girişimcilik merkezi"
+          ],
+          "url": "https://www.ariteknokent.com.tr/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "EU Customs Union",
+          "text": "Türkiye has been part of the EU Customs Union since 1995, enabling tariff-free industrial exports from Turkish Free Zones and OIZs into the European Union."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الاتحاد الجمركي الأوروبي",
+          "text": "ترتبط تركيا بالاتحاد الجمركي الأوروبي منذ عام 1995، ما يتيح تصدير السلع الصناعية إلى الاتحاد الأوروبي دون رسوم جمركية."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "AB Gümrük Birliği",
+          "text": "1995'ten bu yana AB Gümrük Birliği üyesi olan Türkiye'den Avrupa Birliği'ne sanayi ürünleri gümrük vergisiz ihraç edilebilmektedir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Invest in Türkiye – Investment Zones",
+          "title_ar": "مكتب الاستثمار التركي – المناطق الاستثمارية",
+          "title_tr": "Invest in Türkiye – Yatırım Bölgeleri",
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/investment-zones.aspx",
+          "org": "Invest in Türkiye"
+        },
+        {
+          "title_en": "Teknopark İstanbul",
+          "title_ar": "تكنوبارك إسطنبول",
+          "title_tr": "Teknopark İstanbul",
+          "url": "https://www.teknoparkistanbul.com.tr/en",
+          "org": "Teknopark İstanbul"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "5 JCI-accredited hospital dermatology & aesthetic surgery centres · HealthTürkiye authorised providers",
+      "short_blurb_ar": "5 مراكز مستشفيات معتمدة من JCI للجلدية والتجميل · مرخصة ضمن بوابة HealthTürkiye",
+      "short_blurb_tr": "5 JCI akrediteli hastane dermatoloji ve estetik cerrahi merkezi · HealthTürkiye yetkili kurumları",
+      "meta_desc_en": "Verified guide to hospital-grade dermatology, aesthetic, and reconstructive surgery in Türkiye: Ministry of Health HealthTürkiye authorisation, American Hospital, Koç University Hospital, Acıbadem, Anadolu Medical Center, and Memorial.",
+      "meta_desc_ar": "دليل موثّق لطب الجلدية والتجميل الطبي في تركيا: المرافق المعتمدة في بوابة HealthTürkiye والمستشفيات الحاصلة على JCI مثل أجيبادم وكوتش والأمريكي وميموريال.",
+      "meta_desc_tr": "Türkiye'de hastane tabanlı dermatoloji ve estetik cerrahi rehberi: Sağlık Bakanlığı HealthTürkiye yetkisi ve JCI akrediteli hastaneler.",
+      "intro_en": [
+        "Türkiye is one of the world's largest destinations for dermatology, hair restoration, and reconstructive/aesthetic surgery. Because volume attracts unregulated brokers, patients should always verify that a facility holds an official International Health Tourism Authorization Certificate from the Turkish Ministry of Health (HealthTürkiye / USHAŞ) and prioritise JCI-accredited hospital departments."
+      ],
+      "intro_ar": [
+        "تُعد تركيا من أكبر الوجهات العالمية لطب الجلدية وزراعة الشعر وجراحات التجميل والترميم. ويُنصح المرضى بالتحقق دائماً من حصول المنشأة على شهادة ترخيص السياحة الصحية الرسمية من وزارة الصحة التركية (HealthTürkiye) وتفضيل أقسام المستشفيات المعتمدة من JCI."
+      ],
+      "intro_tr": [
+        "Türkiye dermatoloji, saç ekimi ve estetik/rekonstrüktif cerrahide dünyanın önde gelen merkezlerindendir. Hastaların mutlaka T.C. Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Belgesi (HealthTürkiye) doğrulaması yapması ve JCI akrediteli hastane bölümlerini tercih etmesi önerilir."
+      ],
+      "columns_en": [
+        "Institution / Portal",
+        "Specialty",
+        "City",
+        "Verification"
+      ],
+      "columns_ar": [
+        "المؤسسة / البوابة",
+        "التخصص",
+        "المدينة",
+        "الاعتماد"
+      ],
+      "columns_tr": [
+        "Kurum / Portal",
+        "Uzmanlık",
+        "Şehir",
+        "Doğrulama"
+      ],
+      "entries": [
+        {
+          "name_en": "HealthTürkiye (Official Ministry of Health / USHAŞ Portal)",
+          "name_ar": "بوابة HealthTürkiye الرسمية (وزارة الصحة التركية)",
+          "name_tr": "HealthTürkiye (Resmi Sağlık Turizmi Portalı)",
+          "cols_en": [
+            "Official Verification Registry",
+            "Nationwide",
+            "Verify International Health Tourism Authorization Certificates before booking any clinic"
+          ],
+          "cols_ar": [
+            "سجل التحقق الرسمي",
+            "على مستوى البلاد",
+            "التحقق الرسمي من ترخيص السياحة الصحية لأي عيادة أو مستشفى قبل الحجز"
+          ],
+          "cols_tr": [
+            "Resmi Yetki Doğrulama",
+            "Türkiye Geneli",
+            "Klinik ve hastanelerin uluslararası sağlık turizmi yetki belgesini doğrulama portalı"
+          ],
+          "url": "https://www.healthturkiye.com/"
+        },
+        {
+          "name_en": "American Hospital Istanbul (Vehbi Koç Foundation)",
+          "name_ar": "المستشفى الأمريكي في إسطنبول (مؤسسة وهبي كوتش)",
+          "name_tr": "Amerikan Hastanesi (Vehbi Koç Vakfı)",
+          "cols_en": [
+            "Hospital Dermatology & Plastic Surgery",
+            "Nişantaşı, Istanbul",
+            "JCI-accredited non-profit foundation hospital founded in 1920"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل بمستشفى معتمد",
+            "نيشانتاشي، إسطنبول",
+            "مستشفى وقفي غير ربحي معتمد من JCI منذ عام 1920"
+          ],
+          "cols_tr": [
+            "Hastane Dermatoloji ve Plastik Cerrahi",
+            "Nişantaşı, İstanbul",
+            "1920'de kurulan JCI akrediteli vakıf hastanesi"
+          ],
+          "url": "https://www.amerikanhastanesi.org/en"
+        },
+        {
+          "name_en": "Koç University Hospital – Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى جامعة كوتش — الجلدية وجراحة التجميل",
+          "name_tr": "Koç Üniversitesi Hastanesi",
+          "cols_en": [
+            "Academic Dermatology & Reconstructive Surgery",
+            "Topkapı, Istanbul",
+            "Flagship university research hospital of Koç University School of Medicine"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل وترميم جامعية",
+            "طوب قابي، إسطنبول",
+            "المستشفى الجامعي البحثي لكلية الطب بجامعة كوتش"
+          ],
+          "cols_tr": [
+            "Akademik Dermatoloji ve Rekonstrüktif Cerrahi",
+            "Topkapı, İstanbul",
+            "Koç Üniversitesi Tıp Fakültesi eğitim ve araştırma hastanesi"
+          ],
+          "url": "https://www.kuh.ku.edu.tr/en"
+        },
+        {
+          "name_en": "Acıbadem Healthcare Group – Aesthetic & Dermatology",
+          "name_ar": "مجموعة أجيبادم الصحية — الجلدية والتجميل",
+          "name_tr": "Acıbadem Sağlık Grubu",
+          "cols_en": [
+            "Multi-Hospital Dermatology & Plastic Surgery",
+            "Istanbul & Nationwide",
+            "JCI-accredited private hospital group (IHH Healthcare)"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل عبر شبكة مستشفيات",
+            "إسطنبول وعلى مستوى البلاد",
+            "مجموعة مستشفيات خاصة معتمدة من JCI"
+          ],
+          "cols_tr": [
+            "Çok Merkezli Dermatoloji ve Estetik",
+            "İstanbul ve Türkiye Geneli",
+            "JCI akrediteli özel hastane grubu"
+          ],
+          "url": "https://www.acibademinternational.com/"
+        },
+        {
+          "name_en": "Memorial Health Group – Dermatology & Aesthetics",
+          "name_ar": "مجموعة مستشفيات ميموريال — الجلدية والتجميل",
+          "name_tr": "Memorial Sağlık Grubu",
+          "cols_en": [
+            "Hospital Dermatology & Plastic Surgery",
+            "Şişli, Bahçelievler & Ataşehir, Istanbul",
+            "First Turkish hospital group to receive JCI accreditation"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل",
+            "إسطنبول",
+            "أول مجموعة مستشفيات تركية نالت اعتماد JCI"
+          ],
+          "cols_tr": [
+            "Hastane Dermatoloji ve Estetik Cerrahi",
+            "İstanbul",
+            "Türkiye'de JCI akreditasyonu alan ilk hastane grubu"
+          ],
+          "url": "https://www.memorial.com.tr/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Mandatory Health Tourism Certificate",
+          "text": "Under Turkish law, any clinic or intermediary treating international patients must display an active Ministry of Health International Health Tourism Authorization Certificate."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "شهادة السياحة الصحية الإلزامية",
+          "text": "يُلزم القانون التركي كل عيادة أو وسيط يعالج مرضى دوليين بالحصول على شهادة ترخيص رسمية من وزارة الصحة التركية."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Zorunlu Sağlık Turizmi Yetki Belgesi",
+          "text": "Yabancı hasta kabul eden tüm klinik ve aracı kurumların Sağlık Bakanlığı yetki belgesine sahip olması yasal zorunluluktur."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "HealthTürkiye Official Portal",
+          "title_ar": "بوابة HealthTürkiye الرسمية",
+          "title_tr": "HealthTürkiye Resmi Portalı",
+          "url": "https://www.healthturkiye.com/",
+          "org": "USHAŞ / MoH Türkiye"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "6 flagship JCI & academic hospitals · Koç University, American Hospital, Anadolu (Johns Hopkins), Acıbadem, Memorial & Florence Nightingale",
+      "short_blurb_ar": "6 مستشفيات رائدة ومعتمدة من JCI · جامعة كوتش، الأمريكي، أناضولو (جونز هوبكنز)، أجيبادم وميموريال",
+      "short_blurb_tr": "6 öncü JCI ve üniversite hastanesi · Koç Üniversitesi, Amerikan, Anadolu (Johns Hopkins), Acıbadem, Memorial",
+      "meta_desc_en": "Verified guide to Türkiye's top hospitals: Koç University Hospital, American Hospital Istanbul, Anadolu Medical Center (Johns Hopkins affiliated), Acıbadem, Memorial, and Florence Nightingale.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في تركيا: مستشفى جامعة كوتش، المستشفى الأمريكي، مركز أناضولو الطبي، أجيبادم، ميموريال وفلورنس نايتنجيل.",
+      "meta_desc_tr": "Türkiye'nin önde gelen hastaneleri rehberi: Koç Üniversitesi Hastanesi, Amerikan Hastanesi, Anadolu Sağlık Merkezi, Acıbadem, Memorial ve Florence Nightingale.",
+      "intro_en": [
+        "Türkiye holds one of the highest counts of Joint Commission International (JCI)-accredited hospitals in EMEA, anchored in Istanbul by non-profit academic foundations (Vehbi Koç Foundation, Anadolu Foundation) and major private tertiary groups."
+      ],
+      "intro_ar": [
+        "تضم تركيا واحداً من أعلى أعداد المستشفيات المعتمدة من اللجنة الدولية المشتركة (JCI) في أوروبا والشرق الأوسط، وتتصدر إسطنبول هذا المشهد بمستشفيات وقفية وجامعية ومجموعات خاصة رائدة."
+      ],
+      "intro_tr": [
+        "Türkiye, EMEA bölgesinde en fazla JCI akreditasyonlu hastaneye sahip ülkelerden biridir; İstanbul vakıf üniversitesi hastaneleri ve büyük özel sağlık gruplarıyla öne çıkmaktadır."
+      ],
+      "columns_en": [
+        "Hospital / Group",
+        "Accreditation / Affiliation",
+        "Location",
+        "Core Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى / المجموعة",
+        "الاعتماد / الشراكة",
+        "الموقع",
+        "أبرز التخصصات"
+      ],
+      "columns_tr": [
+        "Hastane / Grup",
+        "Akreditasyon / İşbirliği",
+        "Konum",
+        "Öne Çıkan Branşlar"
+      ],
+      "entries": [
+        {
+          "name_en": "Anadolu Medical Center",
+          "name_ar": "مركز أناضولو الطبي",
+          "name_tr": "Anadolu Sağlık Merkezi",
+          "cols_en": [
+            "JCI + OECI + Johns Hopkins Medicine Affiliated",
+            "Gebze / Istanbul",
+            "Non-profit foundation hospital renowned for oncology, bone-marrow transplant, and robotic surgery"
+          ],
+          "cols_ar": [
+            "معتمد JCI وOECI · شريك جونز هوبكنز",
+            "إسطنبول / غيبزة",
+            "مستشفى وقفي رائد في الأورام وزراعة نخاع العظم والجراحة الروبوتية"
+          ],
+          "cols_tr": [
+            "JCI + OECI + Johns Hopkins Medicine İşbirliği",
+            "Gebze / İstanbul",
+            "Onkoloji, kemik iliği nakli ve robotik cerrahide öncü vakıf hastanesi"
+          ],
+          "url": "https://www.anadolumedicalcenter.com/"
+        },
+        {
+          "name_en": "Koç University Hospital",
+          "name_ar": "مستشفى جامعة كوتش",
+          "name_tr": "Koç Üniversitesi Hastanesi",
+          "cols_en": [
+            "Academic Research Hospital (Vehbi Koç Foundation)",
+            "Topkapı, Istanbul",
+            "Tertiary surgical, oncology, transplant, and gamma-knife centre"
+          ],
+          "cols_ar": [
+            "مستشفى جامعي بحثي (مؤسسة وهبي كوتش)",
+            "طوب قابي، إسطنبول",
+            "مركز تخصصي متقدم للجراحة والأورام وزراعة الأعضاء"
+          ],
+          "cols_tr": [
+            "Eğitim ve Araştırma Hastanesi (Vehbi Koç Vakfı)",
+            "Topkapı, İstanbul",
+            "Cerrahi, onkoloji, organ nakli ve ileri tanı merkezi"
+          ],
+          "url": "https://www.kuh.ku.edu.tr/en"
+        },
+        {
+          "name_en": "American Hospital Istanbul",
+          "name_ar": "المستشفى الأمريكي في إسطنبول",
+          "name_tr": "Amerikan Hastanesi",
+          "cols_en": [
+            "JCI Accredited (Vehbi Koç Foundation)",
+            "Nişantaşı, Istanbul",
+            "Founded 1920; multi-specialty tertiary hospital with international patient services"
+          ],
+          "cols_ar": [
+            "معتمد JCI (مؤسسة وهبي كوتش)",
+            "نيشانتاشي، إسطنبول",
+            "تأسس عام 1920؛ مستشفى تخصصي متعدد التخصصات في قلب إسطنبول"
+          ],
+          "cols_tr": [
+            "JCI Akrediteli (Vehbi Koç Vakfı)",
+            "Nişantaşı, İstanbul",
+            "1920'den bu yana hizmet veren çok branşlı özel hastane"
+          ],
+          "url": "https://www.amerikanhastanesi.org/en"
+        },
+        {
+          "name_en": "Acıbadem Healthcare Group",
+          "name_ar": "مجموعة أجيبادم الصحية",
+          "name_tr": "Acıbadem Sağlık Grubu",
+          "cols_en": [
+            "JCI Accredited Network",
+            "Istanbul, Ankara, Bodrum & Nationwide",
+            "Flagship tertiary centres for oncology, neurosurgery, cardiology, and sports medicine (FIFA Centre)"
+          ],
+          "cols_ar": [
+            "شبكة معتمدة من JCI",
+            "إسطنبول وأنقرة وبودروم",
+            "مراكز متقدمة للأورام وجراحة الأعصاب والقلب والطب الرياضي (معتمد من فيفا)"
+          ],
+          "cols_tr": [
+            "JCI Akrediteli Ağ",
+            "İstanbul, Ankara, Bodrum ve Türkiye Geneli",
+            "Onkoloji, beyin cerrahisi, kardiyoloji ve FIFA akrediteli spor hekimliği"
+          ],
+          "url": "https://www.acibademinternational.com/"
+        },
+        {
+          "name_en": "Memorial Health Group",
+          "name_ar": "مجموعة مستشفيات ميموريال",
+          "name_tr": "Memorial Sağlık Grubu",
+          "cols_en": [
+            "JCI Accredited Network",
+            "Istanbul, Ankara, Antalya",
+            "Recognised for liver/kidney transplantation, IVF, cardiology, and oncology"
+          ],
+          "cols_ar": [
+            "شبكة معتمدة من JCI",
+            "إسطنبول وأنقرة وأنطاليا",
+            "تشتهر بزراعة الكبد والكلى والخصوبة والقلب والأورام"
+          ],
+          "cols_tr": [
+            "JCI Akrediteli Ağ",
+            "İstanbul, Ankara, Antalya",
+            "Karaciğer/böbrek nakli, tüp bebek, kardiyoloji ve onkoloji"
+          ],
+          "url": "https://www.memorial.com.tr/en"
+        },
+        {
+          "name_en": "Group Florence Nightingale Hospitals",
+          "name_ar": "مستشفيات فلورنس نايتنجيل",
+          "name_tr": "Group Florence Nightingale Hastaneleri",
+          "cols_en": [
+            "JCI Accredited Network",
+            "Şişli, Gayrettepe & Kadıköy, Istanbul",
+            "Cardiac surgery, spine surgery, and organ transplantation pioneer in Türkiye"
+          ],
+          "cols_ar": [
+            "شبكة معتمدة من JCI",
+            "إسطنبول",
+            "رواد جراحة القلب والعمود الفقري وزراعة الأعضاء في تركيا"
+          ],
+          "cols_tr": [
+            "JCI Akrediteli Ağ",
+            "İstanbul",
+            "Kalp cerrahisi, omurga cerrahisi ve organ nakli öncüsü"
+          ],
+          "url": "https://www.groupflorence.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Number",
+          "text": "Türkiye's unified emergency number for ambulance, police, and fire is 112."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "رقم الطوارئ الموحد",
+          "text": "رقم الطوارئ الموحد للإسعاف والشرطة والإطفاء في تركيا هو 112."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Acil Çağrı Numarası",
+          "text": "Türkiye genelinde ambulans, polis ve itfaiye için tek acil çağrı numarası 112'dir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Anadolu Medical Center",
+          "title_ar": "مركز أناضولو الطبي",
+          "title_tr": "Anadolu Sağlık Merkezi",
+          "url": "https://www.anadolumedicalcenter.com/",
+          "org": "Anadolu Foundation"
+        },
+        {
+          "title_en": "HealthTürkiye Official Portal",
+          "title_ar": "بوابة HealthTürkiye",
+          "title_tr": "HealthTürkiye Resmi Portalı",
+          "url": "https://www.healthturkiye.com/",
+          "org": "USHAŞ"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 historic palaces, museums & grand hotels · Çırağan Palace, Pera Palace (1892), Sakıp Sabancı Museum & Pera Museum",
+      "short_blurb_ar": "6 قصور ومتاحف وفنادق تاريخية · قصر تشيراغان، بيرا بالاس (1892)، متحف صاقب صابانجي ومتحف بيرا",
+      "short_blurb_tr": "6 tarihi saray, müze ve grand otel · Çırağan Sarayı, Pera Palace (1892), Sakıp Sabancı Müzesi ve Pera Müzesi",
+      "meta_desc_en": "Verified guide to Türkiye's historic institutions, Bosphorus palaces, and cultural foundations: Çırağan Palace Kempinski, Pera Palace Hotel (1892), Sakıp Sabancı Museum, Pera Museum, and İKSV.",
+      "meta_desc_ar": "دليل موثّق للقصور والمؤسسات الثقافية العريقة في تركيا: قصر تشيراغان، فندق بيرا بالاس (1892)، متحف صاقب صابانجي، متحف بيرا ومؤسسة إسطنبول للثقافة والفنون.",
+      "meta_desc_tr": "Türkiye'nin köklü kurumları ve kültürel vakıfları rehberi: Çırağan Sarayı, Pera Palace (1892), Sakıp Sabancı Müzesi, Pera Müzesi ve İKSV.",
+      "intro_en": [
+        "Istanbul's heritage patronage culture links 19th-century Ottoman Bosphorus palaces and Orient Express grand hotels with major private family cultural foundations—such as the Sabancı, Koç, and Eczacıbaşı foundations—supporting museums, biennials, and classical music."
+      ],
+      "intro_ar": [
+        "تربط ثقافة العراقة والرعاية الفنية في إسطنبول بين قصور البوسفور العثمانية وفنادق قطار الشرق السريع التاريخية ومؤسسات العائلات الثقافية الكبرى مثل صابانجي وكوتش وإجزاجي باشي."
+      ],
+      "intro_tr": [
+        "İstanbul'un köklü kültür ve sanat hamiliği geleneği, 19. yüzyıl Boğaziçi sarayları ve tarihi otellerinin yanı sıra Sabancı, Koç ve Eczacıbaşı gibi vakıfların desteklediği müze ve festivallerle yaşamaktadır."
+      ],
+      "columns_en": [
+        "Institution / Landmark",
+        "Founded",
+        "Location",
+        "Heritage Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة / المعلم",
+        "التأسيس",
+        "الموقع",
+        "الطابع التراثي"
+      ],
+      "columns_tr": [
+        "Kurum / Yapı",
+        "Kuruluş",
+        "Konum",
+        "Miras Profili"
+      ],
+      "entries": [
+        {
+          "name_en": "Çırağan Palace Kempinski",
+          "name_ar": "قصر تشيراغان كمبينسكي",
+          "name_tr": "Çırağan Palace Kempinski",
+          "cols_en": [
+            "1871 Ottoman Imperial Palace",
+            "Beşiktaş, Istanbul",
+            "Only Ottoman imperial palace and hotel directly on the European shore of the Bosphorus"
+          ],
+          "cols_ar": [
+            "قصر عثماني إمبراطوري 1871",
+            "بشكتاش، إسطنبول",
+            "القصر العثماني الإمبراطوري الفندقي الوحيد مباشرة على ضفة البوسفور الأوروبية"
+          ],
+          "cols_tr": [
+            "1871 Osmanlı Sarayı",
+            "Beşiktaş, İstanbul",
+            "Boğaziçi kıyısındaki tek Osmanlı imparatorluk sarayı oteli"
+          ],
+          "url": "https://www.kempinski.com/en/ciragan-palace"
+        },
+        {
+          "name_en": "Pera Palace Hotel",
+          "name_ar": "فندق بيرا بالاس",
+          "name_tr": "Pera Palace Hotel",
+          "cols_en": [
+            "1892",
+            "Beyoğlu, Istanbul",
+            "Historic Orient Express grand hotel preserving Atatürk's Room 101 museum"
+          ],
+          "cols_ar": [
+            "1892",
+            "بيوغلو، إسطنبول",
+            "فندق قطار الشرق السريع التاريخي الذي يضم متحف الغرفة 101"
+          ],
+          "cols_tr": [
+            "1892",
+            "Beyoğlu, İstanbul",
+            "Orient Express yolcuları için kurulan tarihi otel ve Atatürk Müze Odası"
+          ],
+          "url": "https://perapalace.com/en/"
+        },
+        {
+          "name_en": "Sakıp Sabancı Museum (Atlı Köşk)",
+          "name_ar": "متحف صاقب صابانجي",
+          "name_tr": "Sakıp Sabancı Müzesi (Atlı Köşk)",
+          "cols_en": [
+            "1925 Villa / 2002 Museum",
+            "Emirgan, Istanbul",
+            "Bosphorus mansion holding one of the finest Ottoman calligraphy and painting collections"
+          ],
+          "cols_ar": [
+            "قصر 1925 / متحف 2002",
+            "إميرغان، إسطنبول",
+            "قصر مطل على البوسفور يضم أرقى مجموعات الخط العثماني والفنون"
+          ],
+          "cols_tr": [
+            "1925 Köşk / 2002 Müze",
+            "Emirgan, İstanbul",
+            "Osmanlı hat sanatı ve resim koleksiyonlarıyla tanınan Boğaziçi müzesi"
+          ],
+          "url": "https://www.sakipsabancimuzesi.org/en"
+        },
+        {
+          "name_en": "Pera Museum (Suna and İnan Kıraç Foundation)",
+          "name_ar": "متحف بيرا",
+          "name_tr": "Pera Müzesi (Suna ve İnan Kıraç Vakfı)",
+          "cols_en": [
+            "1893 Hotel Bristol / 2005 Museum",
+            "Tepebaşı, Istanbul",
+            "Houses Osman Hamdi Bey's 'The Tortoise Trainer' and Orientalist paintings"
+          ],
+          "cols_ar": [
+            "مبنى 1893 / متحف 2005",
+            "بيوغلو، إسطنبول",
+            "يضم لوحة مدرب السلاحف الشهيرة لعثمان حمدي بك ومجموعات الاستشراق"
+          ],
+          "cols_tr": [
+            "1893 Bristol Oteli / 2005 Müze",
+            "Tepebaşı, İstanbul",
+            "Osman Hamdi Bey'in Kaplumbağa Terbiyecisi eserine ev sahipliği yapan müze"
+          ],
+          "url": "https://www.peramuseum.org/"
+        },
+        {
+          "name_en": "İKSV (Istanbul Foundation for Culture and Arts)",
+          "name_ar": "مؤسسة إسطنبول للثقافة والفنون (İKSV)",
+          "name_tr": "İKSV (İstanbul Kültür Sanat Vakfı)",
+          "cols_en": [
+            "1973",
+            "Şişhane, Istanbul",
+            "Organiser of the Istanbul Biennial, Istanbul Music Festival, and Istanbul Film Festival"
+          ],
+          "cols_ar": [
+            "1973",
+            "إسطنبول",
+            "الجهة المنظمة لبينالي إسطنبول ومهرجانات الموسيقى والسينما الدولية"
+          ],
+          "cols_tr": [
+            "1973",
+            "Şişhane, İstanbul",
+            "İstanbul Bienali, Müzik ve Film Festivallerini düzenleyen kültür vakfı"
+          ],
+          "url": "https://www.iksv.org/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Bosphorus Yalı Heritage",
+          "text": "Over 600 historic wooden waterfront mansions (yalıs) line the European and Asian shores of the Bosphorus under strict heritage-preservation status."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تراث قصور البوسفور (اليالي)",
+          "text": "تصطف أكثر من 600 قصر خشبي تاريخي على ضفتي البوسفور الأوروبية والآسيوية ضمن حماية تراثية صارمة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Boğaziçi Yalı Mirası",
+          "text": "Boğaziçi'nin iki yakasında koruma altında 600'den fazla tarihi yalı yer almaktadır."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Sakıp Sabancı Museum",
+          "title_ar": "متحف صاقب صابانجي",
+          "title_tr": "Sakıp Sabancı Müzesi",
+          "url": "https://www.sakipsabancimuzesi.org/en",
+          "org": "SSM"
+        },
+        {
+          "title_en": "İKSV – Istanbul Foundation for Culture and Arts",
+          "title_ar": "مؤسسة إسطنبول للثقافة والفنون",
+          "title_tr": "İKSV",
+          "url": "https://www.iksv.org/en",
+          "org": "İKSV"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "6 ultra-luxury hotels & superyacht hubs · Four Seasons Bosphorus, Peninsula Istanbul, Mandarin Oriental Bodrum, Amanruya & Yalıkavak Marina",
+      "short_blurb_ar": "6 فنادق فائقة الفخامة ومراسٍ · فورسيزونز البوسفور، بينينسولا إسطنبول، ماندارين أورينتال بودروم ومارينا ياليكافاك",
+      "short_blurb_tr": "6 ultra lüks otel ve süperyat marinası · Four Seasons Bosphorus, The Peninsula, Mandarin Oriental Bodrum ve Yalıkavak Marina",
+      "meta_desc_en": "Verified guide to luxury hospitality and yachting in Türkiye: The Peninsula Istanbul, Four Seasons Hotel Istanbul at the Bosphorus, Mandarin Oriental Bodrum, Amanruya, and Yalıkavak Marina.",
+      "meta_desc_ar": "دليل موثّق للضيافة الفاخرة ومراسي اليخوت في تركيا: بينينسولا إسطنبول، فورسيزونز البوسفور، ماندارين أورينتال بودروم، أمانرويا ومارينا ياليكافاك.",
+      "meta_desc_tr": "Türkiye lüks konaklama ve yatçılık rehberi: The Peninsula İstanbul, Four Seasons Bosphorus, Mandarin Oriental Bodrum, Amanruya ve Yalıkavak Marina.",
+      "intro_en": [
+        "Türkiye is one of the Mediterranean's premier luxury-hospitality and superyacht destinations, uniting landmark Bosphorus palaces in Istanbul with Aegean cove resorts and 5-Gold-Anchor superyacht marinas on the Bodrum Peninsula and Göcek."
+      ],
+      "intro_ar": [
+        "تُعد تركيا من أبرز وجهات الضيافة الفاخرة واليخوت الفائقة في حوض المتوسط، حيث تجمع بين فنادق قصور البوسفور في إسطنبول ومنتجعات ومراسي اليخوت في بودروم وغوتشيك."
+      ],
+      "intro_tr": [
+        "Türkiye, İstanbul Boğaziçi'ndeki saray otelleri ile Bodrum ve Göcek'teki ultra lüks koy tesisleri ve süperyat marinalarıyla Akdeniz'in önde gelen lüks destinasyonlarından biridir."
+      ],
+      "columns_en": [
+        "Property / Marina",
+        "Category",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنشأة / المرسى",
+        "الفئة",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_tr": [
+        "Tesis / Marina",
+        "Kategori",
+        "Konum",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "The Peninsula Istanbul",
+          "name_ar": "فندق بينينسولا إسطنبول",
+          "name_tr": "The Peninsula İstanbul",
+          "cols_en": [
+            "Ultra-Luxury Bosphorus Hotel",
+            "Karaköy, Istanbul",
+            "Four restored historic waterfront buildings with private Bosphorus boat pier and Gallada restaurant"
+          ],
+          "cols_ar": [
+            "فندق فائق الفخامة على البوسفور",
+            "قره كوي، إسطنبول",
+            "أربعة مبانٍ تاريخية مرممة بمرسى خاص على البوسفور"
+          ],
+          "cols_tr": [
+            "Ultra Lüks Boğaziçi Oteli",
+            "Karaköy, İstanbul",
+            "Özel iskelesiyle Boğaz kıyısında dört tarihi yapıdan oluşan otel"
+          ],
+          "url": "https://www.peninsula.com/en/istanbul/5-star-luxury-hotel-bosphorus"
+        },
+        {
+          "name_en": "Four Seasons Hotel Istanbul at the Bosphorus",
+          "name_ar": "فندق فورسيزونز إسطنبول البوسفور",
+          "name_tr": "Four Seasons Hotel Istanbul at the Bosphorus",
+          "cols_en": [
+            "Ultra-Luxury Palace Hotel",
+            "Beşiktaş, Istanbul",
+            "Restored 19th-century Ottoman palace directly along the European Bosphorus waterfront"
+          ],
+          "cols_ar": [
+            "فندق قصر فاخر",
+            "بشكتاش، إسطنبول",
+            "قصر عثماني مرمم من القرن التاسع عشر على ضفة البوسفور"
+          ],
+          "cols_tr": [
+            "Ultra Lüks Saray Oteli",
+            "Beşiktaş, İstanbul",
+            "Boğaz kıyısında restore edilmiş 19. yüzyıl Osmanlı sarayı"
+          ],
+          "url": "https://www.fourseasons.com/bosphorus/"
+        },
+        {
+          "name_en": "Mandarin Oriental, Bodrum",
+          "name_ar": "ماندارين أورينتال بودروم",
+          "name_tr": "Mandarin Oriental, Bodrum",
+          "cols_en": [
+            "Ultra-Luxury Aegean Resort",
+            "Paradise Bay (Cennet Koyu), Bodrum",
+            "Two private beaches, hillside villas, and branded residences on the northern Bodrum Peninsula"
+          ],
+          "cols_ar": [
+            "منتجع فاخر على بحر إيجة",
+            "خليج الجنة، بودروم",
+            "شاطئان خاصان وفيلات مطلة على البحر ومساكن فاخرة"
+          ],
+          "cols_tr": [
+            "Ultra Lüks Ege Tatil Köyü",
+            "Cennet Koyu, Bodrum",
+            "İki özel plaj, villalar ve markalı rezidanslar"
+          ],
+          "url": "https://www.mandarinoriental.com/en/bodrum/paradise-bay"
+        },
+        {
+          "name_en": "Amanruya",
+          "name_ar": "منتجع أمانرويا (Amanruya)",
+          "name_tr": "Amanruya",
+          "cols_en": [
+            "Ultra-Luxury Sanctuary",
+            "Bodrum Peninsula",
+            "36 stone-pavilion villas with private pools set in pine-and-olive hills overlooking the Aegean"
+          ],
+          "cols_ar": [
+            "ملاذ فائق الفخامة",
+            "شبه جزيرة بودروم",
+            "36 جناحاً حجرياً بمسابح خاصة وسط غابات الصنوبر والزيتون"
+          ],
+          "cols_tr": [
+            "Ultra Lüks Butik Tesis",
+            "Bodrum Yarımadası",
+            "Çam ve zeytin ağaçları içinde özel havuzlu 36 taş villa"
+          ],
+          "url": "https://www.aman.com/resorts/amanruya"
+        },
+        {
+          "name_en": "Yalıkavak Marina",
+          "name_ar": "مارينا ياليكافاك",
+          "name_tr": "Yalıkavak Marina",
+          "cols_en": [
+            "5-Gold-Anchor Superyacht Marina",
+            "Yalıkavak, Bodrum",
+            "620-berth international superyacht marina accommodating vessels up to 140 metres"
+          ],
+          "cols_ar": [
+            "مرسى يخوت فائقة 5 مراسي ذهبية",
+            "ياليكافاك، بودروم",
+            "مرسى دولي يضم 620 رصيفاً ويستقبل اليخوت الفائقة حتى 140 متراً"
+          ],
+          "cols_tr": [
+            "5 Altın Çıpalı Süperyat Marinası",
+            "Yalıkavak, Bodrum",
+            "140 metreye kadar süperyatları ağırlayabilen 620 bağlama kapasiteli marina"
+          ],
+          "url": "https://yalikavakmarina.com.tr/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Executive Aviation",
+          "text": "Istanbul Airport (IST) and Atatürk Airport General Aviation Terminal (ISL) handle private jet FBO clearances alongside Milas–Bodrum (BJV) and Dalaman (DLM) in summer."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الطيران الخاص",
+          "text": "تخدم مطارات إسطنبول الدولي وصالة الطيران العام بمطار أتاتورك ومطارا بودروم ودالامان رحلات الطائرات الخاصة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Özel Havacılık",
+          "text": "İstanbul Havalimanı (IST), Atatürk Genel Havacılık Terminali (ISL) ile yaz sezonunda Milas–Bodrum (BJV) ve Dalaman (DLM) özel jetlere hizmet verir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Yalıkavak Marina",
+          "title_ar": "مارينا ياليكافاك",
+          "title_tr": "Yalıkavak Marina",
+          "url": "https://yalikavakmarina.com.tr/",
+          "org": "Yalıkavak Marina"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "7 major cities & regions · Istanbul, Ankara, İzmir, Bodrum, Antalya, Cappadocia & Gaziantep",
+      "short_blurb_ar": "7 مدن ومناطق رئيسية · إسطنبول، أنقرة، إزمير، بودروم، أنطاليا، كبادوكيا وغازي عنتاب",
+      "short_blurb_tr": "7 büyük şehir ve bölge · İstanbul, Ankara, İzmir, Bodrum, Antalya, Kapadokya ve Gaziantep",
+      "meta_desc_en": "Verified guide to Türkiye's key cities and regions: Istanbul (Nişantaşı, Bebek, Kadıköy, Beyoğlu), Ankara, İzmir, Bodrum, Antalya, Cappadocia, and Gaziantep.",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن والمناطق التركية: إسطنبول، أنقرة، إزمير، بودروم، أنطاليا، كبادوكيا وغازي عنتاب.",
+      "meta_desc_tr": "Türkiye'nin önde gelen şehir ve bölgeleri rehberi: İstanbul, Ankara, İzmir, Bodrum, Antalya, Kapadokya ve Gaziantep.",
+      "intro_en": [
+        "Türkiye spans 81 provinces bridging Europe and Asia—from the transcontinental metropolis of Istanbul and the administrative capital Ankara to the Aegean hubs of İzmir and Bodrum, Mediterranean Antalya, central Anatolian Cappadocia, and UNESCO Creative City of Gastronomy Gaziantep."
+      ],
+      "intro_ar": [
+        "تضم تركيا 81 ولاية تربط بين أوروبا وآسيا، من إسطنبول العابرة للقارتين والعاصمة الإدارية أنقرة إلى إزمير وبودروم على إيجة وأنطاليا على المتوسط وكبادوكيا وغازي عنتاب."
+      ],
+      "intro_tr": [
+        "81 ilden oluşan Türkiye, kıtaları birleştiren İstanbul ve başkent Ankara'dan Ege'nin İzmir ve Bodrum'una, Akdeniz'de Antalya'ya, Kapadokya'ya ve gastronomi kenti Gaziantep'e uzanır."
+      ],
+      "columns_en": [
+        "City / Region",
+        "Geography",
+        "Role",
+        "Key Highlights"
+      ],
+      "columns_ar": [
+        "المدينة / المنطقة",
+        "الجغرافيا",
+        "الدور",
+        "أبرز المعالم"
+      ],
+      "columns_tr": [
+        "Şehir / Bölge",
+        "Coğrafya",
+        "Rol",
+        "Öne Çıkanlar"
+      ],
+      "entries": [
+        {
+          "name_en": "Istanbul",
+          "name_ar": "إسطنبول",
+          "name_tr": "İstanbul",
+          "cols_en": [
+            "Marmara (Europe & Asia)",
+            "Economic, cultural & aviation metropolis",
+            "Historic Peninsula, Beyoğlu, Nişantaşı, Bebek, Kadıköy, and Istanbul Airport (IST)"
+          ],
+          "cols_ar": [
+            "مرمرة (أوروبا وآسيا)",
+            "العاصمة الاقتصادية والثقافية",
+            "شبه الجزيرة التاريخية وبيوغلو ونيشانتاشي وبيبيك وكاديكوي"
+          ],
+          "cols_tr": [
+            "Marmara (Avrupa & Asya)",
+            "Ekonomi, kültür ve havacılık merkezi",
+            "Tarihi Yarımada, Beyoğlu, Nişantaşı, Bebek, Kadıköy"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "Ankara",
+          "name_ar": "أنقرة",
+          "name_tr": "Ankara",
+          "cols_en": [
+            "Central Anatolia",
+            "National capital & defence/tech hub",
+            "Anıtkabir, Museum of Anatolian Civilizations, METU, Bilkent, and Çankaya"
+          ],
+          "cols_ar": [
+            "وسط الأناضول",
+            "العاصمة السياسية ومركز الدفاع والجامعات",
+            "أنيتكابير ومتحف حضارات الأناضول وجامعة الشرق الأوسط التقنية وبيلكنت"
+          ],
+          "cols_tr": [
+            "İç Anadolu",
+            "Başkent, savunma ve üniversite merkezi",
+            "Anıtkabir, Anadolu Medeniyetleri Müzesi, ODTÜ, Bilkent ve Çankaya"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "İzmir",
+          "name_ar": "إزمير",
+          "name_tr": "İzmir",
+          "cols_en": [
+            "Aegean Coast",
+            "Third-largest city & trade/gastronomy hub",
+            "Ephesus gateway, Urla wine & MICHELIN corridor, ESBAŞ Free Zone, Alsancak"
+          ],
+          "cols_ar": [
+            "ساحل إيجة",
+            "ثالث أكبر مدن تركيا ومركز تجارة وطهي",
+            "بوابة أفسس وأورلا الحائزة على نجوم ميشلان والمنطقة الحرة بإيجة"
+          ],
+          "cols_tr": [
+            "Ege Kıyısı",
+            "Üçüncü büyük şehir, ticaret ve gastronomi merkezi",
+            "Efes kapısı, Urla bağ ve MICHELIN rotası, ESBAŞ"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "Bodrum (Muğla)",
+          "name_ar": "بودروم (موغلا)",
+          "name_tr": "Bodrum (Muğla)",
+          "cols_en": [
+            "South Aegean",
+            "Premier yachting & resort peninsula",
+            "Bodrum Castle, Yalıkavak Marina, luxury bays, and MICHELIN restaurants"
+          ],
+          "cols_ar": [
+            "جنوب إيجة",
+            "أبرز شبه جزيرة لليخوت والمنتجعات",
+            "قلعة بودروم ومارينا ياليكافاك والمنتجعات الفاخرة ومطاعم ميشلان"
+          ],
+          "cols_tr": [
+            "Güney Ege",
+            "Önde gelen yatçılık ve tatil yarımadası",
+            "Bodrum Kalesi, Yalıkavak Marina ve MICHELIN restoranları"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "Antalya",
+          "name_ar": "أنطاليا",
+          "name_tr": "Antalya",
+          "cols_en": [
+            "Mediterranean Coast",
+            "Year-round coastal tourism & golf capital",
+            "Kaleiçi old town, Belek golf resorts, Perge, and Aspendos"
+          ],
+          "cols_ar": [
+            "ساحل المتوسط",
+            "عاصمة السياحة الساحلية والغولف",
+            "المدينة القديمة كاليتشي ومنتجعات بيليك وأسبندوس"
+          ],
+          "cols_tr": [
+            "Akdeniz Kıyısı",
+            "Dört mevsim turizm ve golf başkenti",
+            "Kaleiçi, Belek golf tesisleri, Perge ve Aspendos"
+          ],
+          "url": "https://goturkiye.com/"
+        },
+        {
+          "name_en": "Cappadocia (Nevşehir)",
+          "name_ar": "كبادوكيا (نوشهر)",
+          "name_tr": "Kapadokya (Nevşehir)",
+          "cols_en": [
+            "Central Anatolia",
+            "UNESCO geological & boutique cave-hotel region",
+            "Göreme, Uçhisar, Ürgüp, hot-air balloons, and Revithia (MICHELIN Star 2026)"
+          ],
+          "cols_ar": [
+            "وسط الأناضول",
+            "إقليم اليونسكو وفنادق الكهوف البوتيكية",
+            "غوريميه وأوتش حصار ومناطيد الهواء الساخن ومطعم ريفيثيا"
+          ],
+          "cols_tr": [
+            "İç Anadolu",
+            "UNESCO mirası ve mağara oteller bölgesi",
+            "Göreme, Uçhisar, Ürgüp, sıcak hava balonları ve Revithia"
+          ],
+          "url": "https://whc.unesco.org/en/list/357/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "High-Speed Rail (YHT)",
+          "text": "TCDD high-speed trains link Istanbul, Ankara, Eskişehir, Konya, and Sivas in comfort."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "القطار فائق السرعة (YHT)",
+          "text": "تربط القطارات فائقة السرعة إسطنبول بأنقرة وإسكي شهير وقونية."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Yüksek Hızlı Tren (YHT)",
+          "text": "TCDD YHT hatları İstanbul, Ankara, Eskişehir, Konya ve Sivas'ı hızlı demiryoluyla birbirine bağlar."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "GoTürkiye – Official Tourism Portal",
+          "title_ar": "البوابة الرسمية للسياحة التركية",
+          "title_tr": "GoTürkiye Resmi Turizm Portalı",
+          "url": "https://goturkiye.com/",
+          "org": "TGA"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "6 iconic retail destinations · İstinyePark, Zorlu Center, Abdi İpekçi (Nişantaşı), Grand Bazaar (1461) & Galataport",
+      "short_blurb_ar": "6 وجهات تسوق بارزة · إستينيا بارك، زورلو سنتر، نيشانتاشي، البازار الكبير (1461) وغلاطة بورت",
+      "short_blurb_tr": "6 simge alışveriş noktası · İstinyePark, Zorlu Center, Nişantaşı, Kapalıçarşı (1461) ve Galataport",
+      "meta_desc_en": "Verified guide to luxury shopping and historic bazaars in Türkiye: İstinyePark, Zorlu Center, Nişantaşı (Abdi İpekçi Street), Galataport Istanbul, and the Grand Bazaar (1461).",
+      "meta_desc_ar": "دليل موثّق للتسوق الفاخر والأسواق التاريخية في تركيا: إستينيا بارك، زورلو سنتر، نيشانتاشي، غلاطة بورت والبازار الكبير (1461).",
+      "meta_desc_tr": "Türkiye lüks alışveriş ve tarihi çarşı rehberi: İstinyePark, Zorlu Center, Nişantaşı (Abdi İpekçi), Galataport İstanbul ve Kapalıçarşı (1461).",
+      "intro_en": [
+        "Istanbul pairs open-air European luxury retail plazas (İstinyePark, Zorlu Center, and Nişantaşı's Abdi İpekçi Street) with the 15th-century Grand Bazaar and Spice Bazaar, plus the contemporary Bosphorus cruise promenade of Galataport."
+      ],
+      "intro_ar": [
+        "تجمع إسطنبول بين مراكز التسوق الفاخرة المفتوحة (إستينيا بارك، زورلو سنتر، شارع عبدي إيبكجي في نيشانتاشي) والبازار الكبير التاريخي منذ القرن الخامس عشر وممشى غلاطة بورت الحديث."
+      ],
+      "intro_tr": [
+        "İstanbul, İstinyePark, Zorlu Center ve Nişantaşı Abdi İpekçi Caddesi gibi lüks alışveriş noktalarını 1461 tarihli Kapalıçarşı, Mısır Çarşısı ve Galataport rıhtımıyla birleştirir."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "columns_tr": [
+        "Mekân",
+        "Tür",
+        "Konum",
+        "Öne Çıkanlar"
+      ],
+      "entries": [
+        {
+          "name_en": "İstinyePark",
+          "name_ar": "إستينيا بارك",
+          "name_tr": "İstinyePark",
+          "cols_en": [
+            "Luxury Mall & Open-Air Park",
+            "Sarıyer, Istanbul",
+            "Flagship international luxury houses (Hermès, Chanel, Louis Vuitton, Dior) and gourmet bazaar"
+          ],
+          "cols_ar": [
+            "مركز تسوق فاخر ومفتوح",
+            "ساريير، إسطنبول",
+            "أبرز دور الأزياء العالمية الفاخرة وسوق للأطعمة الفاخرة"
+          ],
+          "cols_tr": [
+            "Lüks Alışveriş Merkezi",
+            "Sarıyer, İstanbul",
+            "Uluslararası lüks markaların amiral mağazaları ve açık hava parkı"
+          ],
+          "url": "https://www.istinyepark.com.tr/en"
+        },
+        {
+          "name_en": "Zorlu Center",
+          "name_ar": "زورلو سنتر",
+          "name_tr": "Zorlu Center",
+          "cols_en": [
+            "Luxury Mixed-Use & Performing Arts",
+            "Beşiktaş, Istanbul",
+            "Luxury boutiques, Apple flagship store, Raffles Istanbul, and Zorlu PSM concert halls"
+          ],
+          "cols_ar": [
+            "مجمع فاخر ومسرح فنون",
+            "بشكتاش، إسطنبول",
+            "بوتيكات فاخرة وفندق رافلز إسطنبول ومركز زورلو للفنون الأدائية"
+          ],
+          "cols_tr": [
+            "Lüks Yaşam ve Kültür Merkezi",
+            "Beşiktaş, İstanbul",
+            "Lüks butikler, Raffles İstanbul ve Zorlu PSM gösteri sanatları merkezi"
+          ],
+          "url": "https://www.zorlucenter.com/en"
+        },
+        {
+          "name_en": "Galataport Istanbul",
+          "name_ar": "غلاطة بورت إسطنبول",
+          "name_tr": "Galataport İstanbul",
+          "cols_en": [
+            "Waterfront Cruise & Design Promenade",
+            "Karaköy, Istanbul",
+            "1.2-kilometre Bosphorus promenade housing Istanbul Modern, Turkish designers, and dining"
+          ],
+          "cols_ar": [
+            "واجهة بحرية وميناء رحلات وتسوق",
+            "قره كوي، إسطنبول",
+            "ممشى بطول 1.2 كم على البوسفور يضم إسطنبول مودرن ومصممين أتراك ومطاعم"
+          ],
+          "cols_tr": [
+            "Boğaziçi Kruvaziyer ve Yaşam Rıhtımı",
+            "Karaköy, İstanbul",
+            "1,2 km'lik Boğaz rıhtımı, İstanbul Modern, yerli tasarımcılar ve restoranlar"
+          ],
+          "url": "https://www.galataport.com/en"
+        },
+        {
+          "name_en": "Grand Bazaar (Kapalıçarşı)",
+          "name_ar": "البازار الكبير (المسقوف)",
+          "name_tr": "Kapalıçarşı",
+          "cols_en": [
+            "Historic Covered Market (1461)",
+            "Fatih, Istanbul",
+            "Over 60 covered streets and 3,000+ shops for gold, hand-knotted carpets, ceramics, and textiles"
+          ],
+          "cols_ar": [
+            "سوق تاريخي مسقوف (1461)",
+            "الفاتح، إسطنبول",
+            "أكثر من 60 شارعاً مسقوفاً و3000 متجر للذهب والسجاد اليدوي والخزف"
+          ],
+          "cols_tr": [
+            "Tarihi Kapalı Çarşı (1461)",
+            "Fatih, İstanbul",
+            "60'tan fazla sokak ve 3.000'i aşkın dükkânda altın, halı, seramik ve zanaat"
+          ],
+          "url": "https://goturkiye.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT Refund (Tax-Free)",
+          "text": "Non-resident visitors can claim VAT refunds (KDV) on eligible Tax-Free purchases at Istanbul Airport and other international departure terminals."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "استرداد ضريبة القيمة المضافة",
+          "text": "يمكن للزوار غير المقيمين استرداد ضريبة القيمة المضافة (KDV) على المشتريات المؤهلة عند المغادرة من مطار إسطنبول والمطارات الدولية."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "KDV İadesi (Tax-Free)",
+          "text": "Türkiye'de ikamet etmeyen ziyaretçiler, anlaşmalı mağazalardan yaptıkları alışverişlerde uluslararası havalimanlarından KDV iadesi alabilir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Galataport Istanbul",
+          "title_ar": "غلاطة بورت إسطنبول",
+          "title_tr": "Galataport İstanbul",
+          "url": "https://www.galataport.com/en",
+          "org": "Galataport"
+        },
+        {
+          "title_en": "Zorlu Center",
+          "title_ar": "زورلو سنتر",
+          "title_tr": "Zorlu Center",
+          "url": "https://www.zorlucenter.com/en",
+          "org": "Zorlu"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "6 official visitor & transport portals · Türkiye e-Visa, Turkish Airlines, Istanbul Airport, CBRT & TCDD Rail",
+      "short_blurb_ar": "6 بوابات رسمية للزوار والنقل · التأشيرة الإلكترونية، الخطوط التركية، مطار إسطنبول والبنك المركزي",
+      "short_blurb_tr": "6 resmi ziyaretçi ve ulaşım portalı · e-Vize, Türk Hava Yolları, İGA İstanbul Havalimanı, TCMB ve TCDD",
+      "meta_desc_en": "Verified practical guide to visiting Türkiye: official e-Visa portal (evisa.gov.tr), Turkish Airlines, Istanbul Airport (IST), Central Bank (TRY), Istanbulkart transit, and IMEI phone registration rules.",
+      "meta_desc_ar": "دليل عملي موثّق لزيارة تركيا: بوابة التأشيرة الإلكترونية الرسمية، الخطوط الجوية التركية، مطار إسطنبول، البنك المركزي التركي وقواعد تسجيل الهواتف.",
+      "meta_desc_tr": "Türkiye pratik şehir ve ziyaretçi rehberi: resmi e-Vize portalı (evisa.gov.tr), Türk Hava Yolları, İstanbul Havalimanı, TCMB ve telefon IMEI kayıt kuralları.",
+      "intro_en": [
+        "Many nationalities enter Türkiye visa-free for tourism, while eligible visa-required nationalities apply directly through the official Ministry of Foreign Affairs e-Visa portal (evisa.gov.tr). The currency is the Turkish Lira (TRY), and contactless cards are accepted almost universally.",
+        "Long-stay visitors using a foreign-purchased mobile phone with a Turkish SIM card should note Türkiye's BTK IMEI registration rule after 120 days."
+      ],
+      "intro_ar": [
+        "يدخل مواطنو العديد من الدول إلى تركيا دون تأشيرة للسياحة، بينما يتقدم المؤهلون عبر البوابة الرسمية للتأشيرة الإلكترونية (evisa.gov.tr). العملة الرسمية هي الليرة التركية (TRY)، وتُقبل البطاقات اللاتلامسية في كل مكان تقريباً."
+      ],
+      "intro_tr": [
+        "Vizeye tabi ülke vatandaşları başvurularını resmi Dışişleri Bakanlığı portalı (evisa.gov.tr) üzerinden yapabilir. Resmi para birimi Türk Lirası'dır (TRY) ve temassız kart kullanımı son derece yaygındır."
+      ],
+      "columns_en": [
+        "Authority / Service",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / الخدمة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "columns_tr": [
+        "Kurum / Hizmet",
+        "Kategori",
+        "Kapsam",
+        "Resmi Bilgi"
+      ],
+      "entries": [
+        {
+          "name_en": "Republic of Türkiye Official e-Visa Portal",
+          "name_ar": "البوابة الرسمية للتأشيرة الإلكترونية التركية",
+          "name_tr": "T.C. Resmi e-Vize Portalı",
+          "cols_en": [
+            "Visas & Entry",
+            "Nationwide",
+            "Official Ministry of Foreign Affairs portal for electronic tourist and business visas"
+          ],
+          "cols_ar": [
+            "التأشيرات والدخول",
+            "على مستوى البلاد",
+            "البوابة الرسمية لوزارة الخارجية التركية لإصدار التأشيرات الإلكترونية"
+          ],
+          "cols_tr": [
+            "Vize ve Giriş",
+            "Türkiye Geneli",
+            "Dışişleri Bakanlığı resmi elektronik vize başvuru portalı"
+          ],
+          "url": "https://www.evisa.gov.tr/en/"
+        },
+        {
+          "name_en": "Turkish Airlines",
+          "name_ar": "الخطوط الجوية التركية",
+          "name_tr": "Türk Hava Yolları (THY)",
+          "cols_en": [
+            "National Flag Carrier",
+            "Istanbul (IST) Global Hub",
+            "Star Alliance carrier flying to more countries than any other airline worldwide"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "مطار إسطنبول الدولي",
+            "عضو تحالف ستار وتصل إلى أكبر عدد من الدول في العالم"
+          ],
+          "cols_tr": [
+            "Bayrak Taşıyıcı Havayolu",
+            "İstanbul (IST) Merkezi",
+            "Dünyada en fazla ülkeye uçan Star Alliance üyesi havayolu"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Turkish_Airlines"
+        },
+        {
+          "name_en": "İGA Istanbul Airport (IST)",
+          "name_ar": "مطار إسطنبول الدولي (IST)",
+          "name_tr": "İGA İstanbul Havalimanı (IST)",
+          "cols_en": [
+            "Global Aviation Hub",
+            "Istanbul",
+            "Connected to central Istanbul via the M11 high-speed airport metro line"
+          ],
+          "cols_ar": [
+            "مطار دولي رئيسي",
+            "إسطنبول",
+            "يرتبط بقلب إسطنبول عبر خط المترو السريع M11"
+          ],
+          "cols_tr": [
+            "Küresel Havacılık Merkezi",
+            "İstanbul",
+            "M11 hızlı metro hattıyla şehir merkezine bağlı ana havalimanı"
+          ],
+          "url": "https://www.istairport.com/en/"
+        },
+        {
+          "name_en": "Central Bank of the Republic of Türkiye (CBRT / TCMB)",
+          "name_ar": "البنك المركزي للجمهورية التركية",
+          "name_tr": "Türkiye Cumhuriyet Merkez Bankası (TCMB)",
+          "cols_en": [
+            "Currency & Monetary Policy",
+            "Nationwide",
+            "Official Turkish Lira (TRY) exchange rates and banking statistics"
+          ],
+          "cols_ar": [
+            "العملة والسياسة النقدية",
+            "على مستوى البلاد",
+            "أسعار الصرف الرسمية لليرة التركية والإحصاءات المصرفية"
+          ],
+          "cols_tr": [
+            "Para Birimi ve Merkez Bankası",
+            "Türkiye Geneli",
+            "Resmi Türk Lirası (TRY) döviz kurları ve para politikası"
+          ],
+          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb+en"
+        },
+        {
+          "name_en": "Metro İstanbul & Istanbulkart",
+          "name_ar": "مترو إسطنبول وبطاقة إسطنبول كارت",
+          "name_tr": "Metro İstanbul ve İstanbulkart",
+          "cols_en": [
+            "Urban Transit",
+            "Istanbul",
+            "Extensive metro, tram, Marmaray cross-Bosphorus rail, and ferry network"
+          ],
+          "cols_ar": [
+            "النقل الحضري",
+            "إسطنبول",
+            "شبكة مترو وترام ومرمراي العابر للبوسفور والعبارات البحرية"
+          ],
+          "cols_tr": [
+            "Kent İçi Ulaşım",
+            "İstanbul",
+            "Metro, tramvay, Marmaray ve vapur ağını kapsayan toplu taşıma sistemi"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Istanbul_Metro"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Working Week & Language",
+          "text": "Türkiye operates a Monday–Friday working week. Turkish is the official language; English is widely spoken in business, universities, and hospitality."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أيام العمل واللغة",
+          "text": "أيام العمل الرسمية من الإثنين إلى الجمعة. التركية هي اللغة الرسمية وتُستخدم الإنجليزية على نطاق واسع في الأعمال والسياحة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Çalışma Haftası",
+          "text": "Resmi çalışma günleri Pazartesi–Cuma'dır; acil çağrı numarası 112'dir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Türkiye e-Visa Official Portal",
+          "title_ar": "بوابة التأشيرة الإلكترونية التركية",
+          "title_tr": "T.C. Resmi e-Vize Portalı",
+          "url": "https://www.evisa.gov.tr/en/",
+          "org": "MFA Türkiye"
+        },
+        {
+          "title_en": "İGA Istanbul Airport",
+          "title_ar": "مطار إسطنبول الدولي",
+          "title_tr": "İGA İstanbul Havalimanı",
+          "url": "https://www.istairport.com/en/",
+          "org": "İGA"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "6 leading robotics universities & autonomous-systems leaders · METU, ITU, Koç, Sabancı, Baykar & TÜBİTAK",
+      "short_blurb_ar": "6 جامعات ومراكز رائدة للروبوتات والأنظمة الذاتية · ODTÜ، İTÜ، جامعة كوتش، سابانجي وتوبيتاك",
+      "short_blurb_tr": "6 öncü robotik üniversitesi ve teknoloji kurumu · ODTÜ, İTÜ, Koç, Sabancı, Baykar ve TÜBİTAK",
+      "meta_desc_en": "Verified guide to robotics in Türkiye: METU Center for Robotics and AI (ROMER), Istanbul Technical University (ITU), Koç University, Sabancı University, Baykar autonomous systems, and TÜBİTAK.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في تركيا: مركز الروبوتات والذكاء الاصطناعي في ODTÜ، جامعة إسطنبول التقنية، جامعة كوتش، سابانجي، بايكار وتوبيتاك.",
+      "meta_desc_tr": "Türkiye robotik rehberi: ODTÜ ROMER, İTÜ, Koç Üniversitesi, Sabancı Üniversitesi, Baykar otonom sistemler ve TÜBİTAK.",
+      "intro_en": [
+        "Türkiye has one of the strongest robotics, industrial automation, and autonomous-aerial-systems ecosystems in the wider Middle East and Europe, supported by world-class engineering universities (METU ROMER, ITU, Koç, Sabancı), automotive factory automation in Bursa and Kocaeli, and global leadership in unmanned aerial vehicles (UAVs)."
+      ],
+      "intro_ar": [
+        "تمتلك تركيا واحدة من أقوى منظومات الروبوتات والأتمتة الصناعية والأنظمة الجوية ذاتية القيادة في المنطقة، بدعم من جامعاتها الهندسية الرائدة وقطاع تصنيع السيارات والطائرات المسيّرة."
+      ],
+      "intro_tr": [
+        "Türkiye; ODTÜ ROMER, İTÜ, Koç ve Sabancı üniversitelerindeki araştırma merkezleri, Bursa–Kocaeli otomotiv otomasyonu ve insansız hava araçlarındaki küresel konumuyla bölgenin en güçlü robotik ekosistemlerinden birine sahiptir."
+      ],
+      "columns_en": [
+        "Institution / Company",
+        "Type",
+        "City",
+        "Robotics Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة / الشركة",
+        "النوع",
+        "المدينة",
+        "مجال الروبوتات"
+      ],
+      "columns_tr": [
+        "Kurum / Şirket",
+        "Tür",
+        "Şehir",
+        "Robotik Odağı"
+      ],
+      "entries": [
+        {
+          "name_en": "METU – Center for Robotics and Artificial Intelligence (ROMER)",
+          "name_ar": "جامعة الشرق الأوسط التقنية (ODTÜ) — مركز الروبوتات والذكاء الاصطناعي (ROMER)",
+          "name_tr": "ODTÜ – Robotik ve Yapay Zekâ Teknolojileri Merkezi (ROMER)",
+          "cols_en": [
+            "National Research Centre",
+            "Ankara",
+            "Interdisciplinary centre for autonomous field robotics, human-robot interaction, and embodied intelligence"
+          ],
+          "cols_ar": [
+            "مركز أبحاث وطني",
+            "أنقرة",
+            "مركز متعدد التخصصات للروبوتات الميدانية الذاتية والتفاعل بين الإنسان والروبوت"
+          ],
+          "cols_tr": [
+            "Ulusal Araştırma Merkezi",
+            "Ankara",
+            "Otonom saha robotları, insan-robot etkileşimi ve fiziksel yapay zekâ araştırmaları"
+          ],
+          "url": "https://romer.metu.edu.tr/"
+        },
+        {
+          "name_en": "Istanbul Technical University (ITU) – Control & Automation",
+          "name_ar": "جامعة إسطنبول التقنية (İTÜ) — التحكم والأتمتة",
+          "name_tr": "İstanbul Teknik Üniversitesi (İTÜ)",
+          "cols_en": [
+            "Public Engineering University",
+            "Istanbul",
+            "Founded 1773; autonomous vehicles, swarm robotics, and industrial control engineering"
+          ],
+          "cols_ar": [
+            "جامعة هندسية حكومية",
+            "إسطنبول",
+            "تأسست عام 1773؛ أبحاث المركبات الذاتية وأسراب الروبوتات والتحكم الصناعي"
+          ],
+          "cols_tr": [
+            "Devlet Teknik Üniversitesi",
+            "İstanbul",
+            "1773 kuruluşlu; otonom araçlar, sürü robotları ve endüstriyel otomasyon"
+          ],
+          "url": "https://www.itu.edu.tr/en"
+        },
+        {
+          "name_en": "Koç University – Robotics & Mechatronics Lab (RML)",
+          "name_ar": "جامعة كوتش — مختبر الروبوتات والميكاترونكس",
+          "name_tr": "Koç Üniversitesi – Robotik ve Mekatronik Laboratuvarı",
+          "cols_en": [
+            "Private Research University",
+            "Istanbul",
+            "Haptics, surgical/medical robotics, and soft-robotics research"
+          ],
+          "cols_ar": [
+            "جامعة بحثية خاصة",
+            "إسطنبول",
+            "أبحاث الروبوتات الجراحية والطبية واللمس الحسي والروبوتات اللينة"
+          ],
+          "cols_tr": [
+            "Vakıf Araştırma Üniversitesi",
+            "İstanbul",
+            "Cerrahi/tıbbi robotik, haptik ve yumuşak robotik araştırmaları"
+          ],
+          "url": "https://www.ku.edu.tr/en/"
+        },
+        {
+          "name_en": "Sabancı University – Integrated Manufacturing (SU IMC)",
+          "name_ar": "جامعة سابانجي — مركز التصنيع المتكامل",
+          "name_tr": "Sabancı Üniversitesi – Tümleşik Üretim Merkezi (SU IMC)",
+          "cols_en": [
+            "Private Research University",
+            "Tuzla, Istanbul",
+            "Industrial robotics, composite manufacturing automation, and Industry 4.0"
+          ],
+          "cols_ar": [
+            "جامعة بحثية خاصة",
+            "إسطنبول",
+            "الروبوتات الصناعية وأتمتة التصنيع والثورة الصناعية الرابعة"
+          ],
+          "cols_tr": [
+            "Vakıf Araştırma Üniversitesi",
+            "Tuzla, İstanbul",
+            "Endüstriyel robotik, kompozit üretim otomasyonu ve Endüstri 4.0"
+          ],
+          "url": "https://www.sabanciuniv.edu/en"
+        },
+        {
+          "name_en": "Baykar (Autonomous Aerial Systems)",
+          "name_ar": "بايكار (الأنظمة الجوية ذاتية القيادة)",
+          "name_tr": "Baykar (Otonom İnsansız Sistemler)",
+          "cols_en": [
+            "Aerospace & Autonomous Systems",
+            "Istanbul",
+            "Global manufacturer of autonomous unmanned aerial vehicles (TB2, Akıncı, Kızılelma)"
+          ],
+          "cols_ar": [
+            "طيران وأنظمة ذاتية القيادة",
+            "إسطنبول",
+            "شركة عالمية رائدة في تصنيع الطائرات المسيّرة ذاتية القيادة"
+          ],
+          "cols_tr": [
+            "Havacılık ve Otonom Sistemler",
+            "İstanbul",
+            "TB2, Akıncı ve Kızılelma otonom insansız hava araçları üreticisi"
+          ],
+          "url": "https://baykartech.com/en/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "TEKNOFEST Robotics",
+          "text": "Türkiye hosts TEKNOFEST, one of the world's largest aviation, space, and robotics festivals with hundreds of thousands of student robotics competitors annually."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مهرجان تكنوفيست",
+          "text": "تستضيف تركيا سنوياً مهرجان تكنوفيست، أحد أكبر مهرجانات الطيران والفضاء والروبوتات في العالم."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "TEKNOFEST Robotik",
+          "text": "Türkiye, her yıl yüz binlerce öğrencinin robotik ve otonom sistem yarışmalarına katıldığı TEKNOFEST'e ev sahipliği yapmaktadır."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "METU ROMER – Center for Robotics and AI",
+          "title_ar": "مركز ROMER للروبوتات والذكاء الاصطناعي في ODTÜ",
+          "title_tr": "ODTÜ ROMER",
+          "url": "https://romer.metu.edu.tr/",
+          "org": "METU"
+        },
+        {
+          "title_en": "Baykar Technologies",
+          "title_ar": "بايكار للتكنولوجيا",
+          "title_tr": "Baykar Teknoloji",
+          "url": "https://baykartech.com/en/",
+          "org": "Baykar"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "short_blurb_en": "Active emerging sector · METU ROMER, Koç KUIS AI Center, Togg mobility & AkınRobotics service/humanoid prototypes",
+      "short_blurb_ar": "قطاع ناشئ نشط · مركز ROMER ومركز KUIS للذكاء الاصطناعي وأبحاث الروبوتات الخدمية والمركبات الذكية",
+      "short_blurb_tr": "Gelişen aktif sektör · ODTÜ ROMER, Koç KUIS AI, Togg mobilite ve AkınRobotics insansı/servis robotları",
+      "meta_desc_en": "Verified guide to embodied AI in Türkiye: METU ROMER, Koç University İş Bank AI Center (KUIS AI), Togg connected mobility, and domestic humanoid/service robot builder AkınRobotics.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي المجسّد في تركيا: مركز ROMER في ODTÜ، مركز KUIS للذكاء الاصطناعي، توغ للتنقل الذكي وشركة أكين روبوتيكس.",
+      "meta_desc_tr": "Türkiye'de fiziksel yapay zekâ rehberi: ODTÜ ROMER, Koç Üniversitesi İş Bankası Yapay Zekâ Merkezi (KUIS AI), Togg ve AkınRobotics.",
+      "intro_en": [
+        "Unlike most Middle Eastern markets where embodied AI remains purely theoretical, Türkiye combines deep academic research at METU ROMER and Koç University's KUIS AI Center with domestic physical-AI hardware efforts spanning autonomous aerial vehicles, connected electric mobility (Togg), and Konya-based humanoid/service robot maker AkınRobotics."
+      ],
+      "intro_ar": [
+        "تجمع تركيا في مجال الذكاء الاصطناعي المجسّد بين الأبحاث الأكاديمية المتقدمة في ODTÜ ROMER ومركز KUIS بجامعة كوتش، والمشاريع المحلية في الأنظمة الجوية الذاتية والتنقل الكهربائي المتصل (توغ) ونماذج الروبوتات الخدمية والبشرية."
+      ],
+      "intro_tr": [
+        "Türkiye, ODTÜ ROMER ve Koç Üniversitesi KUIS AI Merkezi'ndeki akademik araştırmaları; otonom hava araçları, bağlantılı elektrikli mobilite (Togg) ve Konya merkezli AkınRobotics'in servis/insansı robot çalışmalarıyla birleştirmektedir."
+      ],
+      "columns_en": [
+        "Institution / Builder",
+        "Role",
+        "City",
+        "Embodied AI Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة / المطور",
+        "الدور",
+        "المدينة",
+        "مجال الذكاء المجسّد"
+      ],
+      "columns_tr": [
+        "Kurum / Geliştirici",
+        "Rol",
+        "Şehir",
+        "Fiziksel YZ Odağı"
+      ],
+      "entries": [
+        {
+          "name_en": "Koç University & İş Bank Artificial Intelligence Center (KUIS AI)",
+          "name_ar": "مركز الذكاء الاصطناعي بجامعة كوتش وبنك إيش (KUIS AI)",
+          "name_tr": "Koç Üniversitesi & İş Bankası Yapay Zekâ Merkezi (KUIS AI)",
+          "cols_en": [
+            "Flagship AI Research Centre",
+            "Istanbul",
+            "Computer vision, robot learning, multimodal foundation models, and physical perception"
+          ],
+          "cols_ar": [
+            "مركز أبحاث ذكاء اصطناعي رائد",
+            "إسطنبول",
+            "الرؤية الحاسوبية وتعلم الروبوتات والنماذج متعددة الوسائط"
+          ],
+          "cols_tr": [
+            "Öncü Yapay Zekâ Merkezi",
+            "İstanbul",
+            "Bilgisayarlı görü, robot öğrenmesi ve çok modlu temel modeller"
+          ],
+          "url": "https://ai.ku.edu.tr/"
+        },
+        {
+          "name_en": "METU ROMER (Robotics & AI)",
+          "name_ar": "مركز ROMER بجامعة الشرق الأوسط التقنية",
+          "name_tr": "ODTÜ ROMER",
+          "cols_en": [
+            "Academic Research Centre",
+            "Ankara",
+            "Legged/wheeled field autonomy, visual-inertial navigation, and dexterous manipulation"
+          ],
+          "cols_ar": [
+            "مركز أبحاث جامعي",
+            "أنقرة",
+            "الروبوتات الميدانية المستقلة والملاحة البصرية والمعالجة الدقيقة"
+          ],
+          "cols_tr": [
+            "Akademik Araştırma Merkezi",
+            "Ankara",
+            "Otonom saha robotları, görsel navigasyon ve manipülasyon"
+          ],
+          "url": "https://romer.metu.edu.tr/"
+        },
+        {
+          "name_en": "AkınRobotics",
+          "name_ar": "أكين روبوتيكس (AkınRobotics)",
+          "name_tr": "AkınRobotics",
+          "cols_en": [
+            "Domestic Robot Manufacturer",
+            "Konya",
+            "Turkish robotics builder producing humanoid and hospitality/service robots (Mini Ada, Arat)"
+          ],
+          "cols_ar": [
+            "مصنّع روبوتات محلي",
+            "قونية",
+            "شركة تركية تصمم وتنتج روبوتات خدمية وبشرية (ميني آدا وأرات)"
+          ],
+          "cols_tr": [
+            "Yerli Robot Üreticisi",
+            "Konya",
+            "İnsansı ve servis/karşılama robotları (Mini Ada, Arat) üreten yerli tesis"
+          ],
+          "url": "https://www.akinrobotics.com/en/"
+        },
+        {
+          "name_en": "Togg (Türkiye's Automobile Joint Venture Group)",
+          "name_ar": "توغ (Togg) للتنقل الذكي",
+          "name_tr": "Togg",
+          "cols_en": [
+            "Connected EV & ADAS Mobility",
+            "Gemlik, Bursa",
+            "Domestic electric-vehicle maker developing connected-mobility and driver-assistance software"
+          ],
+          "cols_ar": [
+            "المركبات الكهربائية وأنظمة القيادة الذكية",
+            "بورصة",
+            "الشركة التركية للسيارات الكهربائية وأنظمة مساعدة السائق المتصلة"
+          ],
+          "cols_tr": [
+            "Bağlantılı Elektrikli Mobilite",
+            "Gemlik, Bursa",
+            "Yerli elektrikli araç ve sürücü destek yazılım ekosistemi"
+          ],
+          "url": "https://www.togg.com.tr/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Industrial Base",
+          "text": "Türkiye's status as Europe's fourth-largest motor-vehicle producer provides an active supply chain for actuators, sensors, and embedded compute."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "القاعدة الصناعية",
+          "text": "تمنح مكانة تركيا كأحد أكبر منتجي السيارات في أوروبا سلسلة توريد قوية للمستشعرات والمحركات والبرمجيات المدمجة."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Sanayi Altyapısı",
+          "text": "Türkiye'nin Avrupa'nın önde gelen otomotiv üretim merkezlerinden biri olması sensör, aktüatör ve gömülü sistem tedarik zincirini güçlendirmektedir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "KUIS AI Center – Koç University",
+          "title_ar": "مركز KUIS للذكاء الاصطناعي",
+          "title_tr": "KUIS AI – Koç Üniversitesi",
+          "url": "https://ai.ku.edu.tr/",
+          "org": "Koç University"
+        },
+        {
+          "title_en": "AkınRobotics",
+          "title_ar": "أكين روبوتيكس",
+          "title_tr": "AkınRobotics",
+          "url": "https://www.akinrobotics.com/en/",
+          "org": "AkınRobotics"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Emerging niche · World's top gold-jewellery exporter; natural diamonds dominate Istanbul's Grand Bazaar & Kuyumcukent",
+      "short_blurb_ar": "قطاع ناشئ · من أكبر مصدّري المجوهرات الذهبية عالمياً مع هيمنة الألماس الطبيعي في إسطنبول",
+      "short_blurb_tr": "Gelişen niş · Dünyanın önde gelen altın mücevher ihracatçısı; Kapalıçarşı ve Kuyumcukent'te doğal pırlanta ağırlıklı",
+      "meta_desc_en": "Honest overview of lab-grown diamonds in Türkiye: global gold-jewellery manufacturing hub (Istanbul Grand Bazaar, Kuyumcukent, Jewellery Exporters' Association), natural diamond dominance, and GIA/HRD certification.",
+      "meta_desc_ar": "نظرة موثّقة حول الألماس المصنّع مخبرياً في تركيا: مركز إسطنبول العالمي لصناعة المجوهرات الذهبية، وهيمنة الألماس الطبيعي وشهادات GIA وHRD.",
+      "meta_desc_tr": "Türkiye'de laboratuvar üretimi pırlantalar hakkında gerçekçi özet: İstanbul mücevher üretim merkezi, doğal pırlanta ağırlığı ve GIA/HRD sertifikasyonu.",
+      "context_note_en": "Editorial note: Türkiye (led by Istanbul's Grand Bazaar and Kuyumcukent) is one of the world's top five gold-jewellery manufacturing and export hubs. Domestic retail remains strongly anchored in gold and GIA/HRD-certified natural diamonds, with lab-grown diamonds representing a small, growing urban niche.",
+      "context_note_ar": "ملاحظة تحريرية: تُعد تركيا من أكبر خمسة مراكز عالمية لصناعة وتصدير المجوهرات الذهبية، ويهيمن الذهب والألماس الطبيعي المعتمد من GIA وHRD على السوق المحلي، بينما يبقى الألماس المصنّع مخبرياً قطاعاً ناشئاً محدوداً.",
+      "context_note_tr": "Editoryal not: Türkiye dünyanın önde gelen altın mücevher üretim ve ihracat merkezlerindendir. İç pazarda altın ve GIA/HRD sertifikalı doğal pırlanta belirgin biçimde ağırlığını korurken, laboratuvar üretimi pırlanta küçük ancak büyüyen bir niş oluşturmaktadır.",
+      "intro_en": [
+        "Türkiye's jewellery industry is organised through the Jewellery Exporters' Association (JTR) and Borsa Istanbul's Precious Metals Market. Buyers evaluating natural or lab-grown diamonds rely on international certification from GIA or HRD Antwerp (which operates an Istanbul laboratory)."
+      ],
+      "intro_ar": [
+        "تُنظم صناعة المجوهرات التركية عبر جمعية مصدّري المجوهرات (JTR) وسوق المعادن الثمينة في بورصة إسطنبول، وتُعتمد شهادات GIA وHRD Antwerp (التي تملك مختبراً في إسطنبول)."
+      ],
+      "intro_tr": [
+        "Sektör Mücevher İhracatçıları Birliği (MİB/JTR) ve Borsa İstanbul Kıymetli Madenler Piyasası çevresinde örgütlenmiştir; pırlanta doğrulamasında GIA ve İstanbul'da laboratuvarı bulunan HRD Antwerp öne çıkar."
+      ],
+      "columns_en": [
+        "Institution / Lab",
+        "Role",
+        "Location",
+        "Scope"
+      ],
+      "columns_ar": [
+        "المؤسسة / المختبر",
+        "الدور",
+        "الموقع",
+        "النطاق"
+      ],
+      "columns_tr": [
+        "Kurum / Laboratuvar",
+        "Rol",
+        "Konum",
+        "Kapsam"
+      ],
+      "entries": [
+        {
+          "name_en": "HRD Antwerp (Istanbul Laboratory)",
+          "name_ar": "مختبر HRD أنتويرب — إسطنبول",
+          "name_tr": "HRD Antwerp (İstanbul Laboratuvarı)",
+          "cols_en": [
+            "Diamond Grading Lab",
+            "Istanbul",
+            "European gemological authority operating a grading & screening lab in Istanbul for natural and lab-grown diamonds"
+          ],
+          "cols_ar": [
+            "مختبر تصنيف ألماس",
+            "إسطنبول",
+            "هيئة أوروبية رائدة تدير مختبراً في إسطنبول لفحص وتصنيف الألماس الطبيعي والمخبري"
+          ],
+          "cols_tr": [
+            "Pırlanta Derecelendirme Laboratuvarı",
+            "İstanbul",
+            "Doğal ve laboratuvar üretimi pırlantalar için İstanbul'da hizmet veren Avrupa otoritesi"
+          ],
+          "url": "https://hrdantwerp.com/"
+        },
+        {
+          "name_en": "Gemological Institute of America (GIA)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "name_tr": "Gemological Institute of America (GIA)",
+          "cols_en": [
+            "International Grading Standard",
+            "Global",
+            "Widely requested certification across Istanbul fine-jewellery retailers"
+          ],
+          "cols_ar": [
+            "معيار تصنيف دولي",
+            "عالمي",
+            "الشهادة الأكثر طلباً لدى متاجر المجوهرات الفاخرة في إسطنبول"
+          ],
+          "cols_tr": [
+            "Uluslararası Derecelendirme Standardı",
+            "Küresel",
+            "İstanbul lüks mücevher mağazalarında yaygın kabul gören sertifika"
+          ],
+          "url": "https://www.gia.edu/laboratory-grown-diamond"
+        },
+        {
+          "name_en": "Borsa İstanbul – Precious Metals and Diamond Market",
+          "name_ar": "بورصة إسطنبول — سوق المعادن الثمينة والألماس",
+          "name_tr": "Borsa İstanbul – Kıymetli Madenler ve Taşlar Piyasası",
+          "cols_en": [
+            "Regulated Exchange",
+            "Istanbul",
+            "Official exchange supervising precious metals and rough/polished diamond trading in Türkiye"
+          ],
+          "cols_ar": [
+            "بورصة منظمة",
+            "إسطنبول",
+            "السوق الرسمي المنظم لتداول المعادن الثمينة والألماس في تركيا"
+          ],
+          "cols_tr": [
+            "Düzenlenmiş Borsa",
+            "İstanbul",
+            "Türkiye'de kıymetli maden ve elmas ticaretinin resmi piyasası"
+          ],
+          "url": "https://www.borsaistanbul.com/en/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Local Testing",
+          "text": "Having an official HRD Antwerp laboratory directly in Istanbul makes independent natural-vs-lab verification straightforward."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الفحص المحلي",
+          "text": "يتيح وجود مختبر HRD أنتويرب مباشرة في إسطنبول التحقق المستقل بسهولة بين الألماس الطبيعي والمخبري."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "Yerel Doğrulama",
+          "text": "HRD Antwerp'in İstanbul'daki laboratuvarı sayesinde doğal ve laboratuvar üretimi pırlanta ayrımı yerel olarak doğrulanabilmektedir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "HRD Antwerp",
+          "title_ar": "مختبر HRD أنتويرب",
+          "title_tr": "HRD Antwerp",
+          "url": "https://hrdantwerp.com/",
+          "org": "HRD Antwerp"
+        },
+        {
+          "title_en": "Borsa İstanbul",
+          "title_ar": "بورصة إسطنبول",
+          "title_tr": "Borsa İstanbul",
+          "url": "https://www.borsaistanbul.com/en/",
+          "org": "Borsa İstanbul"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 national AI & data pillars · TÜBİTAK BİLGEM & AI Institute, TRUBA Supercomputer, KVKK & Turkcell Data Centers",
+      "short_blurb_ar": "5 ركائز وطنية للذكاء الاصطناعي · معهد الذكاء الاصطناعي في توبيتاك، حاسوب TRUBA الفائق وهيئة حماية البيانات KVKK",
+      "short_blurb_tr": "5 ulusal YZ ve veri sütunu · TÜBİTAK BİLGEM ve YZ Enstitüsü, TRUBA Süper Bilgisayar, KVKK ve Turkcell Veri Merkezleri",
+      "meta_desc_en": "Verified guide to sovereign AI and digital infrastructure in Türkiye: TÜBİTAK Artificial Intelligence Institute, TRUBA National HPC, Personal Data Protection Authority (KVKK), and Turkcell Tier III data centres.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي والبنية الرقمية في تركيا: معهد توبيتاك للذكاء الاصطناعي، مركز الحوسبة الفائقة TRUBA، هيئة حماية البيانات KVKK ومراكز بيانات توركسيل.",
+      "meta_desc_tr": "Türkiye egemen yapay zekâ ve dijital altyapı rehberi: TÜBİTAK Yapay Zekâ Enstitüsü, TRUBA ulusal süper bilgisayarı, KVKK ve Turkcell veri merkezleri.",
+      "intro_en": [
+        "Türkiye's sovereign AI strategy is anchored by the National Artificial Intelligence Strategy (updated 2024–2025 action plan), TÜBİTAK BİLGEM's Artificial Intelligence Institute, the TRUBA national high-performance computing (HPC) infrastructure (part of EuroHPC), and statutory data governance under the Personal Data Protection Authority (KVKK, Law No. 6698)."
+      ],
+      "intro_ar": [
+        "ترتكز سياسة الذكاء الاصطناعي السيادي في تركيا على الاستراتيجية الوطنية للذكاء الاصطناعي ومعهد الذكاء الاصطناعي التابع لمؤسسة توبيتاك (TÜBİTAK) والبنية الوطنية للحوسبة الفائقة (TRUBA) وهيئة حماية البيانات الشخصية (KVKK)."
+      ],
+      "intro_tr": [
+        "Türkiye'nin egemen yapay zekâ ekosistemi; Ulusal Yapay Zekâ Stratejisi, TÜBİTAK BİLGEM Yapay Zekâ Enstitüsü, EuroHPC ortağı TRUBA ulusal süper bilgisayar altyapısı ve 6698 sayılı Kanun kapsamındaki KVKK üzerine kuruludur."
+      ],
+      "columns_en": [
+        "Institution / Pillar",
+        "Role",
+        "Location",
+        "Mandate"
+      ],
+      "columns_ar": [
+        "الجهة / الركيزة",
+        "الدور",
+        "الموقع",
+        "الاختصاص"
+      ],
+      "columns_tr": [
+        "Kurum / Altyapı",
+        "Rol",
+        "Konum",
+        "Görev Alanı"
+      ],
+      "entries": [
+        {
+          "name_en": "TÜBİTAK BİLGEM – Artificial Intelligence Institute (YZE)",
+          "name_ar": "معهد الذكاء الاصطناعي في توبيتاك (TÜBİTAK YZE)",
+          "name_tr": "TÜBİTAK BİLGEM – Yapay Zekâ Enstitüsü (YZE)",
+          "cols_en": [
+            "National AI Research Institute",
+            "Gebze / Ankara",
+            "Leads national Turkish-language AI models, public-sector AI R&D, and ecosystem coordination"
+          ],
+          "cols_ar": [
+            "معهد أبحاث ذكاء اصطناعي وطني",
+            "غيبزة / أنقرة",
+            "يقود تطوير نماذج اللغة التركية وأبحاث الذكاء الاصطناعي الوطنية"
+          ],
+          "cols_tr": [
+            "Ulusal YZ Araştırma Enstitüsü",
+            "Gebze / Ankara",
+            "Türkçe dil modelleri ve ulusal yapay zekâ Ar-Ge projelerini koordine eder"
+          ],
+          "url": "https://tubitak.gov.tr/en"
+        },
+        {
+          "name_en": "TÜBİTAK ULAKBİM – TRUBA (National HPC Centre)",
+          "name_ar": "مركز الحوسبة الفائقة الوطني TRUBA (توبيتاك)",
+          "name_tr": "TÜBİTAK ULAKBİM – TRUBA (Ulusal Süper Bilgisayar)",
+          "cols_en": [
+            "Sovereign HPC & EuroHPC Partner",
+            "Ankara",
+            "Operates ARF supercomputer and national GPU/HPC research infrastructure"
+          ],
+          "cols_ar": [
+            "حوسبة فائقة سيادية · شريك EuroHPC",
+            "أنقرة",
+            "يدير الحاسوب الفائق ARF والبنية الوطنية للحوسبة البحثية"
+          ],
+          "cols_tr": [
+            "Ulusal Süper Bilgisayar & EuroHPC Ortağı",
+            "Ankara",
+            "ARF süper bilgisayarı ve ulusal yüksek başarımlı hesaplama altyapısı"
+          ],
+          "url": "https://tubitak.gov.tr/en"
+        },
+        {
+          "name_en": "Personal Data Protection Authority (KVKK)",
+          "name_ar": "هيئة حماية البيانات الشخصية التركية (KVKK)",
+          "name_tr": "Kişisel Verileri Koruma Kurumu (KVKK)",
+          "cols_en": [
+            "Data Protection Regulator",
+            "Ankara",
+            "Enforces Law No. 6698 (amended 2024) and publishes generative-AI data-protection guidelines"
+          ],
+          "cols_ar": [
+            "هيئة تنظيم حماية البيانات",
+            "أنقرة",
+            "تطبق القانون رقم 6698 وتصدر إرشادات الذكاء الاصطناعي التوليدي وحماية البيانات"
+          ],
+          "cols_tr": [
+            "Veri Koruma Otoritesi",
+            "Ankara",
+            "6698 sayılı KVKK'yı uygular ve üretken yapay zekâ rehberleri yayımlar"
+          ],
+          "url": "https://marluc.co.uk/ai-governance/tr-kvkk-generative-ai-personal-data-guide"
+        },
+        {
+          "name_en": "Turkcell Data Centers",
+          "name_ar": "مراكز بيانات توركسيل",
+          "name_tr": "Turkcell Veri Merkezleri",
+          "cols_en": [
+            "Tier III Sovereign Cloud & Colocation",
+            "Gebze, Ankara, İzmir & Çorlu",
+            "Türkiye's largest domestic carrier-grade data-centre and sovereign cloud operator"
+          ],
+          "cols_ar": [
+            "مراكز بيانات وسحابة محلية Tier III",
+            "غيبزة، أنقرة، إزمير وتشورو",
+            "أكبر مشغل وطني لمراكز البيانات والحوسبة السحابية المحلية في تركيا"
+          ],
+          "cols_tr": [
+            "Tier III Yerli Bulut ve Veri Merkezi",
+            "Gebze, Ankara, İzmir ve Çorlu",
+            "Türkiye'nin en büyük yerli veri merkezi ve bulut altyapı ağı"
+          ],
+          "url": "https://www.turkcell.com.tr/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "2024 KVKK Cross-Border Reform",
+          "text": "Türkiye amended Law No. 6698 in 2024 to align cross-border data transfers with EU GDPR-style Standard Contractual Clauses (SCCs)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تحديث قانون حماية البيانات 2024",
+          "text": "حدّثت تركيا قانون حماية البيانات عام 2024 لمواءمة قواعد نقل البيانات عبر الحدود مع المعايير الأوروبية."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "2024 KVKK Reformu",
+          "text": "2024 yılında 6698 sayılı Kanun'da yapılan değişiklikle yurt dışına veri aktarım mekanizmaları AB standart sözleşme modeline uyumlu hâle getirildi."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "TÜBİTAK Artificial Intelligence Institute",
+          "title_ar": "معهد توبيتاك للذكاء الاصطناعي",
+          "title_tr": "TÜBİTAK Yapay Zekâ Enstitüsü",
+          "url": "https://tubitak.gov.tr/en",
+          "org": "TÜBİTAK"
+        },
+        {
+          "title_en": "KVKK – Personal Data Protection Authority",
+          "title_ar": "هيئة حماية البيانات الشخصية KVKK",
+          "title_tr": "KVKK Resmi Sitesi",
+          "url": "https://marluc.co.uk/ai-governance/tr-kvkk-generative-ai-personal-data-guide",
+          "org": "KVKK"
+        }
+      ]
+    },
+    "camel-racing": {
+      "is_context_page": true,
+      "short_blurb_en": "Distinct Aegean tradition · Yörük Camel Wrestling (Deve Güreşleri) in Selçuk/Aydın rather than Arabian desert racing",
+      "short_blurb_ar": "تقليد إيجي فريد · مهرجانات مصارعة الجمال (ديفي غوريشليري) في سلجوق وآيدن بدلاً من سباقات الهجن الصحراوية",
+      "short_blurb_tr": "Özgün Ege geleneği · Arap çöl yarışları yerine Selçuk ve Aydın'da Yörük Deve Güreşleri kültürü",
+      "meta_desc_en": "Honest context on camel traditions in Türkiye: Arabian desert camel racing is not practised; Türkiye's centuries-old camel heritage is Aegean Yörük Camel Wrestling (Deve Güreşleri), centred on Selçuk (Ephesus) and Aydın.",
+      "meta_desc_ar": "نظرة موثّقة على تقاليد الإبل في تركيا: لا توجد سباقات هجن صحراوية على النمط الخليجي، بل تنفرد منطقة إيجة بتقليد مهرجانات مصارعة الجمال التراثية في سلجوق وآيدن.",
+      "meta_desc_tr": "Türkiye'de deve gelenekleri hakkında gerçekçi özet: Çöl deve yarışları yerine Ege ve Akdeniz'de (Selçuk, Aydın) yüzyıllardır süren Yörük Deve Güreşleri geleneği yaşamaktadır.",
+      "context_note_en": "Editorial note: Türkiye does not have Arabian-style desert camel racing tracks. Instead, western Anatolia's Aegean and Mediterranean provinces preserve a distinct 200-year-old Yörük folk tradition: winter Camel Wrestling Festivals (Deve Güreşleri), most famously held each January in Selçuk (near Ephesus) and Aydın.",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد في تركيا مضامير سباقات هجن صحراوية على النمط العربي، بل تحفظ مناطق إيجة في غرب الأناضول تقليداً شعبياً مختلفاً يعود لقرنين وهو مهرجانات مصارعة الجمال الشتوية (Deve Güreşleri) في سلجوق وآيدن.",
+      "context_note_tr": "Editoryal not: Türkiye'de Körfez ülkelerindeki gibi çöl deve yarışı pistleri bulunmamaktadır. Bunun yerine Batı Anadolu'da Yörük kültürünün parçası olan kış dönemi Deve Güreşleri (özellikle Selçuk ve Aydın'da) yaşatılmaktadır.",
+      "intro_en": [
+        "Aegean camel wrestling uses specially bred Tülü camels (hybrids of Bactrian and Dromedary camels) adorned in woven carpets and bells, overseen by the Federation of Camel Culture and Camel Wrestling (DEGÜF) during the winter festival season from November to March."
+      ],
+      "intro_ar": [
+        "تُقام هذه المهرجانات الشتوية بين نوفمبر ومارس بجمال التولو المهجّنة والمزينة بالسجاد اليدوي، وتُعد مناسبة اجتماعية وتراثية في ريف إيجة."
+      ],
+      "intro_tr": [
+        "Kasım–Mart döneminde düzenlenen festivallerde geleneksel kilimlerle süslenmiş Tülü develer yer alır ve etkinlikler Deve Kültürü ve Deve Güreşleri Federasyonu (DEGÜF) çatısında organize edilir."
+      ],
+      "columns_en": [
+        "Cultural Tradition / Festival",
+        "Season",
+        "Region",
+        "Details"
+      ],
+      "columns_ar": [
+        "التقليد / المهرجان",
+        "الموسم",
+        "المنطقة",
+        "التفاصيل"
+      ],
+      "columns_tr": [
+        "Gelenek / Festival",
+        "Sezon",
+        "Bölge",
+        "Detaylar"
+      ],
+      "entries": [
+        {
+          "name_en": "Selçuk Ephesus Camel Wrestling Festival",
+          "name_ar": "مهرجان سلجوق أفسس التراثي للجمال",
+          "name_tr": "Selçuk Efes Deve Güreşleri Festivali",
+          "cols_en": [
+            "Annual Winter Festival (January)",
+            "Selçuk, İzmir",
+            "Türkiye's largest traditional Yörük camel festival held near ancient Ephesus"
+          ],
+          "cols_ar": [
+            "مهرجان شتوي سنوي (يناير)",
+            "سلجوق، إزمير",
+            "أكبر مهرجان تراثي سنوي للجمال في تركيا قرب أفسس التاريخية"
+          ],
+          "cols_tr": [
+            "Yıllık Kış Festivali (Ocak)",
+            "Selçuk, İzmir",
+            "Antik Efes yakınında düzenlenen Türkiye'nin en büyük geleneksel deve güreşi festivali"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Camel_wrestling"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Distinct from Gulf Racing",
+          "text": "In Türkiye, horse racing is governed by the Jockey Club of Turkey (TJK, founded 1950) at major tracks like Veliefendi in Istanbul, while camel events are regional Yörük cultural festivals."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "سباقات الخيل في تركيا",
+          "text": "تُعد سباقات الخيل التي ينظمها نادي الفروسية التركي (TJK) في مضمار ولي أفندي بإسطنبول هي رياضة السباقات الرسمية الكبرى في تركيا."
+        }
+      ],
+      "facts_tr": [
+        {
+          "title": "At Yarışları (TJK)",
+          "text": "Türkiye'de profesyonel yarış sporu 1950'de kurulan Türkiye Jokey Kulübü (TJK) tarafından Veliefendi gibi hipodromlarda yürütülmektedir."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Camel Wrestling – Cultural Overview",
+          "title_ar": "مهرجانات الجمال التراثية في إيجة",
+          "title_tr": "Deve Güreşleri – Kültürel Özet",
+          "url": "https://en.wikipedia.org/wiki/Camel_wrestling",
+          "org": "Reference"
+        }
+      ]
+    }
+  }
+}
