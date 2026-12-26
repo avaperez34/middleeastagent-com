@@ -65,7 +65,17 @@
             "İstanbul",
             "Ayasofya, Topkapı Sarayı, Süleymaniye Camii ve Tarihi Yarımada surları"
           ],
-          "url": "https://whc.unesco.org/en/list/356/"
+          "url": "https://whc.unesco.org/en/list/356/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (1985)",
+            "Istanbul",
+            "Hagia Sophia, le palais Topkapı, la mosquée Süleymaniye, l'hippodrome et les murs de la terre théodosienne"
+          ],
+          "cols_ckb": [
+            "میراتی جیهانیی یونیسکۆ (1985)",
+            "ئیستەنبوڵ",
+            "ئاییا سۆفیا، کۆشکی تۆپکاپی، مزگەوتی سلیمانیە، هیپۆدروم و دیوارەکانی تەئودوسیان"
+          ]
         },
         {
           "name_en": "Göreme National Park and the Rock Sites of Cappadocia",
@@ -86,7 +96,17 @@
             "Nevşehir",
             "Peribacaları, kaya oyma kiliseler ve yeraltı şehirleri"
           ],
-          "url": "https://whc.unesco.org/en/list/357/"
+          "url": "https://whc.unesco.org/en/list/357/",
+          "cols_fr": [
+            "Patrimoine mixte de l'UNESCO (1985)",
+            "Nevshehir",
+            "Les cheminées de fées volcaniques, les églises byzantines taillées dans la roche et les villes souterraines"
+          ],
+          "cols_ckb": [
+            "میراتی تێکەڵی یونیسکۆ (1985)",
+            "نەڤشیر",
+            "مۆمنی جێژنی وولکان، کڵێسا کانی بەردی بایزەنتین و شارە ژێرزەمینەکان"
+          ]
         },
         {
           "name_en": "Ephesus",
@@ -107,7 +127,17 @@
             "İzmir",
             "Celsus Kütüphanesi, Büyük Tiyatro ve Artemis Tapınağı alanı"
           ],
-          "url": "https://whc.unesco.org/en/list/1018/"
+          "url": "https://whc.unesco.org/en/list/1018/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2015)",
+            "Le secteur de l'industrie",
+            "Bibliothèque de Celsus, grand théâtre, site du temple d'Artémis et maison de la Vierge Marie"
+          ],
+          "cols_ckb": [
+            "میراتی جیهانیی یونیسکۆ (2015)",
+            "ئیزمیر",
+            "کتێبخانەی سیلۆس، شانۆی گەورە، شوێنەواری پەرستگای ئارتێمیس و ماڵی مەڕیا پەریوان"
+          ]
         },
         {
           "name_en": "Göbekli Tepe",
@@ -128,7 +158,17 @@
             "Şanlıurfa",
             "11.500 yıllık Neolitik dönem T biçimli dikilitaş yapıları"
           ],
-          "url": "https://whc.unesco.org/en/list/1572/"
+          "url": "https://whc.unesco.org/en/list/1572/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2018)",
+            "Le secteur de la pêche",
+            "Des enceintes mégalithiques en forme de T néolithique pré-potérienne de 11 500 ans"
+          ],
+          "cols_ckb": [
+            "میراتی جیهانیی یونیسکۆ (2018)",
+            "شەنلیورفا",
+            "١١٥٠٠ ساڵان کۆنی کۆشکە مێگالیتیکییەکانی سەردەمی نیۆلۆتیک بە شێوەی T"
+          ]
         },
         {
           "name_en": "Hierapolis–Pamukkale",
@@ -149,7 +189,17 @@
             "Denizli",
             "Beyaz traverten terasları ve Hierapolis antik kenti"
           ],
-          "url": "https://whc.unesco.org/en/list/485/"
+          "url": "https://whc.unesco.org/en/list/485/",
+          "cols_fr": [
+            "Patrimoine mixte de l'UNESCO (1988)",
+            "Denizli",
+            "Terrasse thermales en travertine blanche couronnée par la ville thermale gréco-romaine d'Hiérapolis"
+          ],
+          "cols_ckb": [
+            "میراتی تێکەڵی یونیسکۆ (1988)",
+            "دێنیزلی",
+            "تێراسە گەرمییە سپیەکانی تەڕڤێتین کە لە شارۆچکەی گەرمی یۆنانی-رۆمانیی ییراپولیسەوە تاجکراون"
+          ]
         },
         {
           "name_en": "Archaeological Site of Troy",
@@ -170,7 +220,17 @@
             "Çanakkale",
             "4.000 yıllık dokuz yerleşim katmanı ve Troya Müzesi"
           ],
-          "url": "https://whc.unesco.org/en/list/849/"
+          "url": "https://whc.unesco.org/en/list/849/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (1998)",
+            "Çanakkale",
+            "Neuf colonies archéologiques de 4000 ans, plus le musée de Troy primé"
+          ],
+          "cols_ckb": [
+            "میراتی جیهانیی یونیسکۆ (1998)",
+            "چەناکالێ",
+            "نۆ چینەی شوێنەواری کە چوار هەزار ساڵان تێدەپەڕێت و هەروەها میوزیمێکی ترۆی خەڵات بەدەست هێناوە"
+          ]
         },
         {
           "name_en": "Museum of Anatolian Civilizations",
@@ -191,7 +251,17 @@
             "Ankara",
             "15. yüzyıl bedesteninde Hitit, Frig ve Urartu eserleri koleksiyonu"
           ],
-          "url": "https://muze.gov.tr/"
+          "url": "https://muze.gov.tr/",
+          "cols_fr": [
+            "Musée national",
+            "La ville d'Ankara",
+            "Situé dans un bazaar couvert ottoman du XVe siècle; collection Hittite, Phrygienne et Urartienne de premier plan"
+          ],
+          "cols_ckb": [
+            "مۆزەخانەی نیشتمانی",
+            "ئەنقەرە",
+            "لە سەدەی ١٥ دا لە بازاری عوسمانی داخرابوو، کۆکراوەی سەرەکی هیت، فیریجی و ئوراتی"
+          ]
         },
         {
           "name_en": "Istanbul Modern",
@@ -212,7 +282,17 @@
             "Karaköy, İstanbul",
             "Renzo Piano tasarımı Boğaz kıyısındaki modern ve çağdaş sanat müzesi"
           ],
-          "url": "https://www.istanbulmodern.org/en"
+          "url": "https://www.istanbulmodern.org/en",
+          "cols_fr": [
+            "Musée d'art contemporain",
+            "Karaköy, ville de l'île d'Istanbul",
+            "Musée d'art turc moderne et contemporain et mondial à l'avant du Bosphore, conçu par Renzo Piano"
+          ],
+          "cols_ckb": [
+            "مۆزەخانەی هونەری هاوچەرخ",
+            "کاراکۆی، ئیستەنبوڵ",
+            "مۆسیۆمی مۆدێرن و هاوچەرخانی هونەری تورکی و جیهانی لە بەردەم بۆسفۆر بە دیزاینکردنی رێنزۆ پیانۆ"
+          ]
         }
       ],
       "facts_en": [
@@ -251,14 +331,54 @@
           "title_ar": "اتفاقية التراث العالمي لليونسكو – تركيا",
           "title_tr": "UNESCO Dünya Mirası – Türkiye",
           "url": "https://whc.unesco.org/en/statesparties/tr/",
-          "org": "UNESCO"
+          "org": "UNESCO",
+          "title_fr": "Convention du patrimoine mondial de l'UNESCO - Türkiye",
+          "title_ckb": "کۆنگرەی میراتی جیهانیی یونیسکۆ - تورکیا"
         },
         {
           "title_en": "Turkish Museums Official Portal (muze.gov.tr)",
           "title_ar": "البوابة الرسمية للمتاحف التركية",
           "title_tr": "T.C. Kültür ve Turizm Bakanlığı – Müze Portalı",
           "url": "https://muze.gov.tr/",
-          "org": "MoCT Türkiye"
+          "org": "MoCT Türkiye",
+          "title_fr": "Portal officiel des musées turcs (muze.gov.tr)",
+          "title_ckb": "ماڵپەڕی فەرمی مۆزەخانەکانی تورکیا (muze.gov.tr)"
+        }
+      ],
+      "short_blurb_fr": "10 sites et musées phares · 22 sites du patrimoine mondial de l'UNESCO dont Istanbul, Cappadoce, Éphèse et Göbekli Tepe",
+      "meta_desc_fr": "Guide vérifié du patrimoine et des musées de Turquie: points forts de ses 22 sites du patrimoine mondial de l'UNESCO (zones historiques d'Istanbul, de Cappadocie, d'Éphèse, de Göbekli Tepe, de Pamukkale, de Troie, de Sardes) ainsi que du palais Topkapı et de Istanbul Modern.",
+      "columns_fr": [
+        "Site / musée",
+        "Nom de la société",
+        "Province / ville",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "22 Propriétés de l'UNESCO",
+          "text": "La Turquie compte 20 sites du patrimoine mondial de l'UNESCO culturels et 2 mixtes (Göreme-Cappadocie et Hierapolis-Pamukkale)."
+        },
+        {
+          "title": "Pass officiel du musée",
+          "text": "Le MuseumPass Türkiye du ministère de la Culture et du Tourisme offre un accès à plus de 350 musées et sites archéologiques d'État à billet unique."
+        }
+      ],
+      "short_blurb_ckb": "١٠ شوێنەوار و مۆزەخانەی سەرکردە · ٢٢ شوێنەواری جیهانیی یونیسکۆ لەوانە ئیستەنبوڵ، کەپدۆکیا، ئەفەسوس و گۆبەکلی تیپ",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ میراتی تورکیا و مۆزەخانەکان: دیاردە گرنگەکانی 22 شوێنەواری جیهانیی یونیسکۆ (ناوچە مێژووییەکانی ئەستەنبوڵ، کاپدۆکیا، ئەفەس، گوبەکلی تیپ، پاموکال، تڕۆیا، ساردیس) و کۆشکی تۆپکاپی و ئەستەنبوڵ مۆدێرن.",
+      "columns_ckb": [
+        "شوێن / مۆزەخانە",
+        "ناوبانگ",
+        "پارێزگا / شار",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "22 موڵکەکانی یونیسکۆ",
+          "text": "تورکیا ٢٠ شوێنەواری فەرهەنگی و ٢ شوێنەواری تێکەڵ (گۆرێم-کاپادۆکیا و هێراپولیس-پاموکالێ) ی یونیسکۆ هەیە."
+        },
+        {
+          "title": "پاسی فەرمی موزیۆم",
+          "text": "MuseumPass Türkiye وەزارەتی کولتوور و گەشتوگوزار دەستنیشانی یەک بلیتی بۆ 350+ مۆسیۆمی دەوڵەتی و شوێنەوارانی پێ دەدات."
         }
       ]
     },
@@ -316,7 +436,17 @@
             "İstanbul",
             "1911'de kuruldu; NEASC ve CIS akrediteli kâr amacı gütmeyen IB okulu"
           ],
-          "url": "https://www.iics.k12.tr/"
+          "url": "https://www.iics.k12.tr/",
+          "cols_fr": [
+            "Le continuum IB (PYP, MYP, DP)",
+            "Istanbul (Hisar et Marmara)",
+            "Fondée en 1911; école internationale IB non lucrative accréditée par NEASC et CIS"
+          ],
+          "cols_ckb": [
+            "درێژەی IB (PYP، MYP، DP)",
+            "ئیستەنبول (هیسار و مارمارا)",
+            "دامەزراوە ١٩١١؛ قوتابخانەی جیهانیی IB بە پێدانی مۆڵەتی NEASC و CIS"
+          ]
         },
         {
           "name_en": "British International School Istanbul (BISI)",
@@ -337,7 +467,17 @@
             "İstanbul",
             "COBIS ve CIS akrediteli uluslararası okul"
           ],
-          "url": "https://www.bis.k12.tr/"
+          "url": "https://www.bis.k12.tr/",
+          "cols_fr": [
+            "Diplôme britannique (IGCSE) et IB",
+            "Zekeriyaköy et Etiler, à Istanbul",
+            "École internationale accreditée par le COBIS et le CIS pour les titulaires de passeports étrangers"
+          ],
+          "cols_ckb": [
+            "دیپلومەی بەریتانی (IGCSE) و IB",
+            "زەکەرییەکۆی و ئیتلیر، ئیستەنبوڵ",
+            "قوتابخانەی نێودەوڵەتی مۆڵەتی کۆبیس و CIS بۆ خاوەن پاسپۆرتی بیانی"
+          ]
         },
         {
           "name_en": "MEF International School (Istanbul & Izmir)",
@@ -358,7 +498,17 @@
             "İstanbul & İzmir",
             "CIS ve NEASC akrediteli uluslararası kampüsler"
           ],
-          "url": "https://www.mefis.k12.tr/"
+          "url": "https://www.mefis.k12.tr/",
+          "cols_fr": [
+            "Diplôme de Cambridge / IB",
+            "Ulus (Istanbul) et Izmir",
+            "Campus internationaux accrédités par les CIS et les NEASC"
+          ],
+          "cols_ckb": [
+            "بڕوانامەی كامبریج / IB",
+            "ئولوس (ئستنبول) و ئیزمیر",
+            "کامپۆزە نێودەوڵەتییەکانی CIS و NEASC"
+          ]
         },
         {
           "name_en": "Lycée Français Pierre Loti d'Istanbul",
@@ -379,7 +529,17 @@
             "Beyoğlu & Tarabya, İstanbul",
             "AEFE ağına bağlı iki kampüslü Fransız lisesi"
           ],
-          "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-pierre-loti"
+          "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-pierre-loti",
+          "cols_fr": [
+            "Nationale française (Baccalauréat)",
+            "Beyoğlu et Tarabya, Istanbul",
+            "Lycée français géré par l'AEFE, opérant sur deux campus d'Istanbul"
+          ],
+          "cols_ckb": [
+            "نیشتمانیی فەڕەنسی (باکالۆریات)",
+            "بیئۆغڵو و تارابیا، ئیستەنبوڵ",
+            "لیكسیۆ فەرەنسییەی بەڕێوەبەری AEFE لە دوو کامپۆزی ئیستەنبوڵدا"
+          ]
         },
         {
           "name_en": "Bilkent Laboratory & International School (BLIS)",
@@ -400,7 +560,17 @@
             "Ankara",
             "Bilkent Üniversitesi bünyesinde CIS ve NEASC akrediteli okul"
           ],
-          "url": "https://w3.bilkent.edu.tr/bilkent/"
+          "url": "https://w3.bilkent.edu.tr/bilkent/",
+          "cols_fr": [
+            "Diplôme IB / IGCSE / Cours turc",
+            "La ville d'Ankara",
+            "Affilié à l'Université Bilkent; accrédité par CIS et NEASC"
+          ],
+          "cols_ckb": [
+            "دیبلۆمی IB / IGCSE / Turkish Track",
+            "ئەنقەرە",
+            "پەیوەست بە زانکۆی بلکێنت؛ بە CIS و NEASC ئەكریدیت"
+          ]
         },
         {
           "name_en": "Robert College of Istanbul",
@@ -421,7 +591,17 @@
             "Arnavutköy, İstanbul",
             "1863'te kurulan Boğaziçi'ndeki köklü çift dilli lise"
           ],
-          "url": "https://website.robcol.k12.tr/"
+          "url": "https://website.robcol.k12.tr/",
+          "cols_fr": [
+            "École secondaire bilingue turco-américaine (AP)",
+            "Arnavutköy, ville de Istanbul",
+            "Fondée en 1863; école secondaire bilingue historique sélective sur le Bosphore"
+          ],
+          "cols_ckb": [
+            "خوێندنی باڵای دوو زمانی تورکی-ئەمریکی (AP)",
+            "ئارناڤوتکۆی، ئیستەنبوڵ",
+            "دامەزراوە لە ساڵی ١٨٦٣، قوتابخانەی دوو زمانی هەڵبژاردنی مێژوویی لە دەریای بۆسفۆر"
+          ]
         }
       ],
       "facts_en": [
@@ -448,14 +628,46 @@
           "title_ar": "مدرسة IICS إسطنبول",
           "title_tr": "IICS İstanbul",
           "url": "https://www.iics.k12.tr/",
-          "org": "IICS"
+          "org": "IICS",
+          "title_fr": "IICS Istanbul",
+          "title_ckb": "IICS ئیستەنبوڵ"
         },
         {
           "title_en": "Lycée Français Pierre Loti",
           "title_ar": "ليسيه بيير لوتي",
           "title_tr": "Pierre Loti Fransız Lisesi",
           "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-pierre-loti",
-          "org": "AEFE"
+          "org": "AEFE",
+          "title_fr": "Lycée français Pierre Loti",
+          "title_ckb": "لیكسیۆ فەڕەنسی پیئەر لۆت"
+        }
+      ],
+      "short_blurb_fr": "6 écoles internationales et historiques accréditées · IICS (1911), BISI, MEF International, Lycée Pierre Loti & Robert College",
+      "meta_desc_fr": "Guide vérifié des écoles internationales de Türkiye (Istanbul et Ankara): IICS, British International School Istanbul (BISI), MEF International School, Lycée Français Pierre Loti, BLIS Ankara et Robert College.",
+      "columns_fr": [
+        "École",
+        "Programme de formation",
+        "Ville",
+        "Accréditation / notes"
+      ],
+      "facts_fr": [
+        {
+          "title": "Règle d'admissibilité au passeport",
+          "text": "En vertu des règlements du ministère turc de l'éducation nationale (MEB), les écoles purement internationales (telles que IICS et BISI) admettent les étudiants détenant des passeports étrangers, tandis que les écoles à double voie (telles que BLIS et Robert College) admettent les ressortissants turcs."
+        }
+      ],
+      "short_blurb_ckb": "6 قوتابخانەی نێودەوڵەتی و مێژوویی باوەڕپێکراو · IICS (1911), BISI, MEF International, Lycée Pierre Loti & Robert College",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ قوتابخانەکانی نێودەوڵەتی لە تورکیا (ئەنقەرە و ئیستانبول): IICS، British International School Istanbul (BISI) ، MEF International School، Lycée Français Pierre Loti، BLIS Ankara، و کۆلێژی ڕۆبێرت.",
+      "columns_ckb": [
+        "قوتابخانە",
+        "پرۆگرامی خوێندن",
+        "شار",
+        "ڕەسەندن / تێبینی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "یاسای مافی پاسپۆرت",
+          "text": "بەپێی یاساکانی وەزارەتی پەروەردەی نیشتمانی تورکیا، قوتابخانەکانی بەتەواوی نێودەوڵەتی (وەک IICS و BISI) خوێندکارانی خاوەن پاسپۆرتە بیانییەکان وەردەگرن، لە کاتێکدا قوتابخانەکانی دوو هێڵی (وەک BLIS و کۆلێژی ڕۆبێرت) هاوڵاتیانی تورکی وەردەگرن."
         }
       ]
     },
@@ -516,7 +728,17 @@
             "Türkiye Geneli",
             "Resmi tapu tescil makamı ve Web-Tapu doğrulama sistemi"
           ],
-          "url": "https://www.tkgm.gov.tr/"
+          "url": "https://www.tkgm.gov.tr/",
+          "cols_fr": [
+            "Registre national",
+            "Dans tout le pays",
+            "Autorités de la détention officielle (Tapu) et portail de vérification numérique Web-Tapu"
+          ],
+          "cols_ckb": [
+            "تۆمارى نیشتیمانی",
+            "لە سەرانسەری وڵاتدا",
+            "دەسەڵاتی سندوقی فەرمی خاوەندارێتی (تاپوو) و پورتاڵی دیجیتاڵی دڵنیایی (ویب تاپوو)"
+          ]
         },
         {
           "name_en": "Invest in Türkiye – Real Estate & Citizenship Guidelines",
@@ -537,7 +759,17 @@
             "Türkiye Geneli",
             "Yabancı yatırımcı kuralları ve 400.000 ABD doları gayrimenkul yatırım eşiği"
           ],
-          "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx"
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx",
+          "cols_fr": [
+            "Bureau de l'investissement présidentiel",
+            "Dans tout le pays",
+            "Règles officielles sur les investissements étrangers, citoyenneté par investissement 400 000 USD seuil immobilier"
+          ],
+          "cols_ckb": [
+            "ئۆفیسی سەرمایەداری سەرۆکایەتی",
+            "لە سەرانسەری وڵاتدا",
+            "یاساکانی فەرمی بۆ وەبەرهێنانی بیانی، هاوڵاتیبوون بە وەبەرهێنان ڕێژەیەکی 400 هەزار دۆلار لە موڵک و موڵک"
+          ]
         },
         {
           "name_en": "Istanbul Bosphorus, Nişantaşı & Levent",
@@ -558,7 +790,17 @@
             "İstanbul",
             "Boğaziçi yalıları (Bebek, Yeniköy), Nişantaşı ve Levent/Maslak kuleleri"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Corridors urbains principaux",
+            "Istanbul",
+            "Les chambres historiques de la côte ouest (Bebek, Yeniköy, Kandilli), Nişantaşı et les tours Levent/Maslak"
+          ],
+          "cols_ckb": [
+            "کۆریدۆرە سەرەکییەکانی شار",
+            "ئیستەنبوڵ",
+            "ماڵە مێژووییەکانی دەریا (بەبەک، یەنکیکی، کاندیلی) ، نیشانتاشی و تاوەرەکانی لیڤێنت/ماسلاک"
+          ]
         },
         {
           "name_en": "Bodrum Peninsula (Yalıkavak, Türkbükü & Cennet Koyu)",
@@ -579,7 +821,17 @@
             "Muğla",
             "Süperyat marinaları, markalı konutlar ve taş villalar"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Enclave côtière luxueuse de la mer Égée",
+            "Mougla",
+            "Marines de superyachts, résidences de marque (Mandarin Oriental, Amanruya, Maxx Royal) et villas en pierre"
+          ],
+          "cols_ckb": [
+            "ئێنکلاڤەی کەناراوەکانی ئێکێیا",
+            "موگلا",
+            "دەروازەی سوپر یات، نیشتەجێبوونە مارکەییەکان (ماندارین اورینتال، امانرویا، ماکس شاڵ) و ڤیلای بەردین"
+          ]
         },
         {
           "name_en": "İzmir – Urla & Çeşme",
@@ -600,7 +852,17 @@
             "İzmir",
             "Gastronomi, bağcılık ve alçak katlı kıyı yerleşimleriyle öne çıkan bölge"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "La vie en mer Égée et la côte de la vigne",
+            "Le secteur de l'industrie",
+            "Une gastronomie en pleine croissance, des vignobles et un couloir résidentiel côtier à basse altitude"
+          ],
+          "cols_ckb": [
+            "شێوازی ژیان لە دەریای ئیجیا و کەناری تاکستان",
+            "ئیزمیر",
+            "گستۆنۆمی خێرا، باخچەی مەڕ و کۆریۆری نیشتەجێبوونی کەناراوەی کەم"
+          ]
         }
       ],
       "facts_en": [
@@ -639,14 +901,54 @@
           "title_ar": "مكتب الاستثمار التركي – تملك العقار",
           "title_tr": "Invest in Türkiye – Gayrimenkul Edinimi",
           "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx",
-          "org": "Invest in Türkiye"
+          "org": "Invest in Türkiye",
+          "title_fr": "Investir en Turquie - Acheter des biens immobiliers",
+          "title_ckb": "وەبەرهێنان لە تورکیا - کڕینی موڵک"
         },
         {
           "title_en": "TKGM – Land Registry and Cadastre",
           "title_ar": "المديرية العامة للطابو والمساحة",
           "title_tr": "Tapu ve Kadastro Genel Müdürlüğü",
           "url": "https://www.tkgm.gov.tr/",
-          "org": "TKGM"
+          "org": "TKGM",
+          "title_fr": "TKGM - Registre foncier et cadastre",
+          "title_ckb": "TKGM - تۆماری زەوی و کاستستری"
+        }
+      ],
+      "short_blurb_fr": "5 principaux couloirs urbains et côtiers · Les règles du Bosphore (Bebek/Nişantaşı), de la péninsule de Bodrum, d'Antalya, d'Izmir et de Tapu (TKGM)",
+      "meta_desc_fr": "Guide vérifié du marché immobilier résidentiel de Türkiye: Bosphorus & Nişantaşı (Istanbul), la péninsule de Bodrum, İzmir-Urla/Çeşme, Antalya, et les règles officielles de propriété étrangère de Tapu (TKGM).",
+      "columns_fr": [
+        "Autorités / district",
+        "Type de l'appareil",
+        "Région",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Le seuil de citoyenneté",
+          "text": "En vertu des règlements turcs, les ressortissants étrangers achetant des biens immobiliers d'une valeur de 400 000 USD ou plus (avec une annotation de non-vente de 3 ans chez TKGM) peuvent demander la citoyenneté turque."
+        },
+        {
+          "title": "Captage de la zone",
+          "text": "Les particuliers étrangers peuvent acquérir jusqu'à 30 hectares à l'échelle nationale et jusqu'à 10% de terres privées dans un district."
+        }
+      ],
+      "short_blurb_ckb": "5 کۆریدیاری سەرەکی شار و کەناراوەکان · باسفۆر (Bebek/Nişantaşı), نیمچە دوورگەی بۆدروم, ئانتالیا, İzmir & Tapu (TKGM) یاسا",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ بازاڕی نیشتەجێبوون لە تورکیا: بۆسفۆرس و نیسانتاشی (ئەسطنبول) ، نیمچە دوورگەی بۆدروم، ئیزمیر-ئۆرلا/چێشم، ئانتالیا، و یاساکانی فەرمی خاوەندارێتی بیانی تاپوو (TKGM).",
+      "columns_ckb": [
+        "دەستەبەر/ ناوچەی",
+        "جۆری",
+        "هەرێم",
+        "پێناسە"
+      ],
+      "facts_ckb": [
+        {
+          "title": "ڕێژەی هاوڵاتیبوون",
+          "text": "بەپێی یاساکانی تورکیا، هاوڵاتیانی بیانی کە خانوو و خانوو بە نرخ 400 هەزار دۆلار یان زیاتر دەکڕن (بە تێبینی سێ ساڵ لە TKGM) دەتوانن داوای هاوڵاتییەتی تورکیا بکەن."
+        },
+        {
+          "title": "سەرپەرشتی ناوچەکە",
+          "text": "تاکەکانی بیانی دەتوانن تا 30 هێکتار لە ئاستی وڵاتدا و تا 10% زەوییە تایبەتەکانی لە هەر ناوچەیەکدا بەدەستبهێنن."
         }
       ]
     },
@@ -707,7 +1009,17 @@
             "Bomonti, İstanbul",
             "Şef Fatih Tutak'ın modern Anadolu gastronomisi yorumu"
           ],
-          "url": "https://turkft.com/"
+          "url": "https://turkft.com/",
+          "cols_fr": [
+            "Deux étoiles Michelin + étoile verte",
+            "Bomonti, ville de l'île d'Istanbul",
+            "L'interprétation moderne de la mémoire culinaire anatolienne par le chef Fatih Tutak"
+          ],
+          "cols_ckb": [
+            "دوو ئەستێرەی میخیلین + ئەستێرەی سەوز",
+            "بۆمونتی، ئیستەنبوڵ",
+            "لێکدانەوەی مۆدێرنی فاتیح توتاکی سەروو وەرزی بچووک بۆ بیرەوەری ئاشووری ئەناتۆڵ"
+          ]
         },
         {
           "name_en": "Vino Locale",
@@ -728,7 +1040,17 @@
             "Urla, İzmir",
             "Şef Ozan Kumbasar'ın Ege teruarına dayalı tadım menüsü; İzmir'in ilk 2 yıldızlı restoranı"
           ],
-          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
+          "cols_fr": [
+            "Deux étoiles Michelin (promise en 2026)",
+            "Urla, Izmir",
+            "Le menu de dégustation de la mer Égée par le chef Ozan Kumbasar; premier à deux étoiles à Izmir"
+          ],
+          "cols_ckb": [
+            "دوو ئەستێرەی میخیلین (پڕمواندەی 2026)",
+            "ئۆرلا، ئیزمیر",
+            "مێنوی چێژکردنی دەریای ئیجیا لەلایەن شۆفێر ئۆزان کومباسارەوە، یەکەمین دوو ئەستێرە لە ئیزمیر"
+          ]
         },
         {
           "name_en": "Neolokal",
@@ -749,7 +1071,17 @@
             "Salt Galata, İstanbul",
             "Şef Maksut Aşkar'ın sürdürülebilir Anadolu mutfağı yorumu"
           ],
-          "url": "https://www.neolokal.com/"
+          "url": "https://www.neolokal.com/",
+          "cols_fr": [
+            "Une étoile Michelin + étoile verte + prix Sommelier 2026",
+            "Galata du sel, à Istanbul",
+            "Le réveil du patrimoine culinaire anatolien, dirigé par le chef Maksut Aşkar, est axé sur la durabilité"
+          ],
+          "cols_ckb": [
+            "خەڵاتی یەک ئەستێرەی میخیلین + ئەستێرەی سەوز + 2026 Sommelier",
+            "سالت گالاتا، ئیستەنبوڵ",
+            "ئاوەدانکردنەوەی میراتە خۆراکییەکانی ئەناتۆڵ لەلایەن شفر ماکسوت ئاشکارەوە بە هۆی بەردەوامبوونەوە بەڕێوەدەچێت"
+          ]
         },
         {
           "name_en": "Araf",
@@ -770,7 +1102,17 @@
             "İstanbul",
             "Şefler Kenan ve Pınar Korgan Çetinkaya'nın açık ateş mutfağı"
           ],
-          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
+          "cols_fr": [
+            "Une étoile Michelin (nouvelle 2026)",
+            "Istanbul",
+            "Restaurant à feu ouvert intimé par les chefs Kenan & Pınar Korgan Çetinkaya"
+          ],
+          "cols_ckb": [
+            "ئەستێرەیەکی میخیلین (نوو 2026)",
+            "ئیستەنبوڵ",
+            "چێشتخانەیەكی تایبەت بە ئاگركەوتنەوەیەكی کراوەی لەلایەن شیف كەنان و پینار كۆرگان چەتینكایا"
+          ]
         },
         {
           "name_en": "Revithia",
@@ -791,7 +1133,17 @@
             "Kayakapı, Kapadokya",
             "Kapadokya'nın ilk MICHELIN yıldızlı restoranı; Şef Duran Özdemir'in yöresel mirası"
           ],
-          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
+          "cols_fr": [
+            "Une étoile Michelin (nouvelle 2026)",
+            "Kayakapı, en Cappadocie",
+            "Le premier restaurant de Cappadoce avec une étoile Michelin; le chef Duran Özdemir revient les recettes régionales ancestrales"
+          ],
+          "cols_ckb": [
+            "ئەستێرەیەکی میخیلین (نوو 2026)",
+            "کایاکاپی، کەپدۆکیا",
+            "یەکەم ڕیستۆرانێکی کەپدۆکیا کە ئەستێرەی میخیلین تێدایە، شاف دوران ئۆزدەمیر ڕێسپەری ناوچەیی کۆن زیندوو دەکاتەوە"
+          ]
         },
         {
           "name_en": "Mezra Yalıkavak",
@@ -812,7 +1164,17 @@
             "Yalıkavak, Muğla (Bodrum)",
             "Şef Serhat Doğramacı'nın çiftlikten sofraya odun ateşi mutfağı"
           ],
-          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"
+          "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
+          "cols_fr": [
+            "Une étoile Michelin (nouvelle 2026)",
+            "Yalıkavak, Muğla (Bodrum)",
+            "Cuisine agricole à feu avec des produits turcs protégés dirigée par le chef Serhat Doğramacı"
+          ],
+          "cols_ckb": [
+            "ئەستێرەیەکی میخیلین (نوو 2026)",
+            "یالیکاوک، موگلا (بودروم)",
+            "ئامادەکردنی لە ئوتومبێلێکدا بە بەرهەمە پارێزراوەکانی تورکیا بە سەرۆکایەتی شێف سێرحات دۆغراماکی"
+          ]
         },
         {
           "name_en": "Mikla",
@@ -833,7 +1195,17 @@
             "Beyoğlu, İstanbul",
             "The Marmara Pera'nın terasında 'Yeni Anadolu Mutfağı'nın öncüsü"
           ],
-          "url": "https://www.miklarestaurant.com/"
+          "url": "https://www.miklarestaurant.com/",
+          "cols_fr": [
+            "Une étoile de Michel",
+            "Beyoğlu, ville de Istanbul",
+            "Une \" nouvelle cuisine anatolie \" pionnière au sommet du Marmara Pera, surplombant la Corne d'Or"
+          ],
+          "cols_ckb": [
+            "ئەستێرەیەکی میخیلین",
+            "بیئۆگلو، ئیستەنبوڵ",
+            "پێشەنگانی \"پۆشگای نوێی ئانادۆڵ\" لەسەر لوتکەی مارمارای پێرا و سەرووی زێڕین سینگ"
+          ]
         },
         {
           "name_en": "Teruar Urla",
@@ -854,7 +1226,17 @@
             "Urla, İzmir",
             "Şef Osman Serdaroğlu'nun Ege teruarını öne çıkaran restoranı"
           ],
-          "url": "https://teruarurla.com/"
+          "url": "https://teruarurla.com/",
+          "cols_fr": [
+            "Une étoile Michelin + étoile verte + prix du service 2026",
+            "Urla, Izmir",
+            "Restaurant boutique-hôtel Vineyard par le chef Osman Serdaroğlu célébrant le terroir de la mer Égée"
+          ],
+          "cols_ckb": [
+            "خەڵاتی خزمەتگوزاریی ساڵی 2026 یەک ئەستێرەی میخیلین + ئەستێرەی سەوز",
+            "ئۆرلا، ئیزمیر",
+            "ریستۆرانێکی بوتیک-هوتێلەکانی Vineyard لەلایەن شێف عوسمان سەردارۆگڵۆ بۆ ئاهەنگدان لە تێرۆیرەکانی ئاهەنگەکانی ئاهەنگ"
+          ]
         }
       ],
       "facts_en": [
@@ -881,7 +1263,37 @@
           "title_ar": "دليل ميشلان تركيا 2026 – القائمة الرسمية",
           "title_tr": "MICHELIN Rehberi Türkiye 2026 Resmi Seçkisi",
           "url": "https://guide.michelin.com/tr/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection",
-          "org": "MICHELIN Guide"
+          "org": "MICHELIN Guide",
+          "title_fr": "Guide MICHELIN Türkiye 2026 Sélection officielle",
+          "title_ckb": "MICHELIN Guide Türkiye 2026 هەڵبژاردنی فەرمی"
+        }
+      ],
+      "short_blurb_fr": "8 restaurants avec étoiles MICHELIN (2026 Guide) · Deux étoiles (TURK Fatih Tutak & Vino Locale) + première étoile de Cappadoce",
+      "meta_desc_fr": "Guide vérifié de la gastronomie en Turquie du Guide MICHELIN Türkiye 2026: deux étoiles TURK Fatih Tutak (Istanbul) et Vino Locale (Izmir), plus une étoile Neolokal, Araf, Revithia (Cappadocie), Mezra Yalıkavak, Mikla et Teruar Urla.",
+      "columns_fr": [
+        "Réservoir",
+        "MICHELIN 2026 Distinction",
+        "Ville / région",
+        "Profil culinaire"
+      ],
+      "facts_fr": [
+        {
+          "title": "MICHELIN 2026 Expansion",
+          "text": "La Cappadocie a fait ses débuts dans le Guide 2026 avec 18 établissements sélectionnés, dont 1 One-Star (Revithia) et 5 Bib Gourmands."
+        }
+      ],
+      "short_blurb_ckb": "8 مەیخلین ئەستێرەی خواردنە (2026 Guide) · دوو ئەستێرەی دوو ئەستێرەی (تورکی Fatih Tutak & Vino Locale) + یەکەم ئەستێرەی کەپدۆکیا",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ خواردنێکی جوان لە تورکیا لە ڕێنمایی MICHELIN Guide Türkiye 2026: دوو ئەستێرەی تورک فاتیح توتاک (ئستنبول) و ڤینۆ لۆکال (ئیزمیر) ، هەروەها یەک ئەستێرەی نیۆلۆکال، عەڕاف، رەویتیا (کاپادۆکیا) ، مێزرا یالیکاواک، میکلا و تێروار ئورلا.",
+      "columns_ckb": [
+        "ڕیستۆرانت",
+        "MICHELIN 2026 جیاوازی",
+        "شار/هەرێم",
+        "پێناسەی چێشتخانە"
+      ],
+      "facts_ckb": [
+        {
+          "title": "MICHELIN 2026 فراوانکردن",
+          "text": "کەپدۆکیا یەکەم جار لە گایدی ٢٠٢٦ دا بە ١٨ دامەزراوەی هەڵبژێردراوەوە دەستپێکرد، لەوانە ١ ئەستێرە (Revithia) و ٥ گۆورماندی بیب."
         }
       ]
     },
@@ -939,7 +1351,17 @@
             "Ankara / İstanbul",
             "19 Serbest Bölge, OSB ve Teknoparklar için resmi yatırımcı portalı"
           ],
-          "url": "https://www.invest.gov.tr/en/investmentguide/pages/investment-zones.aspx"
+          "url": "https://www.invest.gov.tr/en/investmentguide/pages/investment-zones.aspx",
+          "cols_fr": [
+            "Agence nationale d'investissement",
+            "Ankara / Istanbul",
+            "Guide officiel des 19 zones libres, des zones industrielles organisées (ZIO) et des technoparts de Turquie"
+          ],
+          "cols_ckb": [
+            "ئاژانسی نیشتمانیی وەبەرهێنان",
+            "ئەنقەرە / ئەستەنبوڵ",
+            "ڕێبەری فەرمی بۆ 19 ناوچەی ئازاد و ناوچەی پیشەسازی ڕێکخراو و پەنابەرانی تورکیا"
+          ]
         },
         {
           "name_en": "Aegean Free Zone (ESBAŞ)",
@@ -960,7 +1382,17 @@
             "İzmir",
             "Havacılık, otomotiv ve elektronik üretiminde Türkiye'nin önde gelen serbest bölgesi"
           ],
-          "url": "https://www.esbas.com.tr/en/"
+          "url": "https://www.esbas.com.tr/en/",
+          "cols_fr": [
+            "Zone libre industrielle",
+            "Le secteur de l'industrie",
+            "La zone industrielle libre de plus grand volume de Turquie; fabrication aérospatiale, automobile et électronique"
+          ],
+          "cols_ckb": [
+            "ناوچەی ئازاد لە بواری پیشەسازی",
+            "ئیزمیر",
+            "ناوچەی ئازادی پیشەسازیی زۆرترین قەبارەی تورکیا؛ بەرهەمهێنانی ئاسمانی و ئۆتۆمبیل و ئەلیکترۆنی"
+          ]
         },
         {
           "name_en": "Mersin Free Zone (MESBAŞ)",
@@ -981,7 +1413,17 @@
             "Mersin",
             "Türkiye'nin ilk serbest bölgesi (1987); doğrudan Akdeniz liman bağlantısı"
           ],
-          "url": "https://www.mesbas.com.tr/"
+          "url": "https://www.mesbas.com.tr/",
+          "cols_fr": [
+            "Zone libre des ports",
+            "Mersin (Méditerranée)",
+            "Première zone libre de Turquie (1987); accès direct aux ports méditerranéens en eau profonde"
+          ],
+          "cols_ckb": [
+            "ناوچەی ئازاد لە بەندەر",
+            "مێرسین (مەدەریای)",
+            "یەکەم ناوچەی ئازاد لە تورکیا (1987)؛ گەیشتنە دەروازەی دەریای ناوەڕاست بە دەروازەی دەریایی دەریایی"
+          ]
         },
         {
           "name_en": "Istanbul Industry & Trade Free Zone (DESBAŞ)",
@@ -1002,7 +1444,17 @@
             "Tuzla, İstanbul",
             "Yüksek teknoloji üretimi, denizcilik ve bölgesel dağıtım merkezi"
           ],
-          "url": "https://www.desbas.com.tr/en/"
+          "url": "https://www.desbas.com.tr/en/",
+          "cols_fr": [
+            "Zone libre de l'industrie et de la logistique",
+            "Tuzla, ville de l'île d'Istanbul",
+            "Fabrication, distribution maritime et régionale de haute technologie près de l'aéroport de Sabiha Gökçen"
+          ],
+          "cols_ckb": [
+            "ناوچەی ئازاد لە بواری پیشەسازی و لۆجستی",
+            "توزلا، ئیستەنبوڵ",
+            "بەرهەمهێنانی تەکنەلۆژیای باڵا، دابەشکردنی دەریایی و ناوچەیی لە نزیک فڕۆکەخانەی سابیا گۆکێن"
+          ]
         },
         {
           "name_en": "Teknopark İstanbul",
@@ -1023,7 +1475,17 @@
             "Pendik, İstanbul",
             "Ar-Ge, savunma teknolojileri, havacılık, robotik ve yazılım merkezi"
           ],
-          "url": "https://www.teknoparkistanbul.com.tr/en"
+          "url": "https://www.teknoparkistanbul.com.tr/en",
+          "cols_fr": [
+            "Zone de développement technologique",
+            "Pendik, ville de l'île d'Istanbul",
+            "Parcs de recherche et développement, de défense, aérospatiale, robotique et logiciels"
+          ],
+          "cols_ckb": [
+            "ناوچەی گەشەپێدانی تەکنەلۆژیا",
+            "پێندیک، ئیستەنبوڵ",
+            "توێژینەوە و گەشەپێدان و تەکنەلۆژیای بەرگری و ئاسمانی و ڕۆبۆتیک و تەکنۆپارکی بەرنامە"
+          ]
         },
         {
           "name_en": "İTÜ ARI Teknokent",
@@ -1044,7 +1506,17 @@
             "Maslak, İstanbul",
             "İstanbul Teknik Üniversitesi'nin Ar-Ge ve girişimcilik merkezi"
           ],
-          "url": "https://www.ariteknokent.com.tr/en"
+          "url": "https://www.ariteknokent.com.tr/en",
+          "cols_fr": [
+            "Parc technologique de l'université",
+            "Maslak, ville de Istanbul",
+            "Le parc de recherche et développement et d'innovation pour les startups de l'Université technique d'Istanbul"
+          ],
+          "cols_ckb": [
+            "تەکنۆپارکی زانکۆ",
+            "ماسلاک، ئیستەنبوڵ",
+            "پارکی توێژینەوە و گەشەپێدان و داهێنانی دەستپێکردن لە زانکۆی تەکنیکی ئیستانبول"
+          ]
         }
       ],
       "facts_en": [
@@ -1071,14 +1543,46 @@
           "title_ar": "مكتب الاستثمار التركي – المناطق الاستثمارية",
           "title_tr": "Invest in Türkiye – Yatırım Bölgeleri",
           "url": "https://www.invest.gov.tr/en/investmentguide/pages/investment-zones.aspx",
-          "org": "Invest in Türkiye"
+          "org": "Invest in Türkiye",
+          "title_fr": "Investir dans la Turquie - Zones d'investissement",
+          "title_ckb": "وەبەرهێنان لە تورکیا - ناوچەکانی وەبەرهێنان"
         },
         {
           "title_en": "Teknopark İstanbul",
           "title_ar": "تكنوبارك إسطنبول",
           "title_tr": "Teknopark İstanbul",
           "url": "https://www.teknoparkistanbul.com.tr/en",
-          "org": "Teknopark İstanbul"
+          "org": "Teknopark İstanbul",
+          "title_fr": "Parcs technologiques à Istanbul",
+          "title_ckb": "تەکنۆپارکی ئیستانبوڵ"
+        }
+      ],
+      "short_blurb_fr": "6 zones libres et centres de développement technologique · 19 zones libres turques (ESBAŞ, Mersin, Istanbul) et technoparts",
+      "meta_desc_fr": "Guide vérifié des 19 zones libres et zones de développement technologique (Technoparks) de Turquie: Investir en Turquie, zone libre de la mer Égée (ESBAŞ), zone libre de Mersin, zone libre de l'industrie et du commerce d'Istanbul et Teknopark Istanbul.",
+      "columns_fr": [
+        "Zone / autorité",
+        "Type de l'appareil",
+        "Localisation",
+        "Concentrer et inciter"
+      ],
+      "facts_fr": [
+        {
+          "title": "Union douanière de l'UE",
+          "text": "La Turquie fait partie de l'Union douanière de l'UE depuis 1995, permettant ainsi des exportations industrielles sans droits de douane depuis les zones franches et les ZOI turques vers l'Union européenne."
+        }
+      ],
+      "short_blurb_ckb": "6 ناوچەی ئازاد و ناوەندی گەشەپێدانی تەکنەلۆژیا · 19 ناوچەی ئازاد لە تورکیا (ESBAŞ، Mersin، ئیستەنبوڵ) & Technoparks",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ 19 ناوچەی ئازاد و ناوچەی گەشەپێدانی تەکنەلۆژی تورکیا (تێکنۆپارک): وەبەرهێنان لە تورکیا، ناوچەی ئازاد لە دەریای ئیجیا (ESBAŞ) ، ناوچەی ئازاد لە مێرسین، ناوچەی ئازاد لە پیشەسازی و بازرگانیی ئیستەنبوڵ و تەکنۆپارکی ئیستەنبوڵ.",
+      "columns_ckb": [
+        "ناوچەی / دەسەڵاتی",
+        "جۆری",
+        "شوێنی",
+        "سەرنج و هاندەر"
+      ],
+      "facts_ckb": [
+        {
+          "title": "یەکێتی گومرگی یەکێتی",
+          "text": "تورکیا لە ساڵی ١٩٩٥وە بەشێکە لە یەکێتی گومرکیی یەکێتی ئەوروپا، کە ڕێگە بە هەناردەکردنی بێ گومرگی پیشەسازی لە ناوچەکانی ئازاد و OIZی تورکیا بۆ یەکێتی ئەوروپا دەدات."
         }
       ]
     },
@@ -1136,7 +1640,17 @@
             "Türkiye Geneli",
             "Klinik ve hastanelerin uluslararası sağlık turizmi yetki belgesini doğrulama portalı"
           ],
-          "url": "https://www.healthturkiye.com/"
+          "url": "https://www.healthturkiye.com/",
+          "cols_fr": [
+            "Registre officiel de vérification",
+            "Dans tout le pays",
+            "Vérifiez les certificats d'autorisation touristique sanitaire internationale avant de réserver une clinique"
+          ],
+          "cols_ckb": [
+            "تۆمارى فەرمى بۆ پشتڕاستکردنەوە",
+            "لە سەرانسەری وڵاتدا",
+            "پێش ئەوەی کڵینیک بکڕیت، بڕوانامەی مۆڵەتی گەشتوگوزاری تەندروستی نێودەوڵەتی بکەرەوە"
+          ]
         },
         {
           "name_en": "American Hospital Istanbul (Vehbi Koç Foundation)",
@@ -1157,7 +1671,17 @@
             "Nişantaşı, İstanbul",
             "1920'de kurulan JCI akrediteli vakıf hastanesi"
           ],
-          "url": "https://www.amerikanhastanesi.org/en"
+          "url": "https://www.amerikanhastanesi.org/en",
+          "cols_fr": [
+            "Hôpital Dermatologie et chirurgie plastique",
+            "Nişantaşı, à Istanbul",
+            "Hôpital de fondation à but non lucratif accrédité par la JCI fondé en 1920"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
+            "نیسانتاشی، ئیستەنبوڵ",
+            "نەخۆشخانەی دامەزراوەی قازانجی نادیار کە لەلایەن JCI akredita کراوە لە ساڵی ١٩٢٠ دامەزراوە"
+          ]
         },
         {
           "name_en": "Koç University Hospital – Dermatology & Plastic Surgery",
@@ -1178,7 +1702,17 @@
             "Topkapı, İstanbul",
             "Koç Üniversitesi Tıp Fakültesi eğitim ve araştırma hastanesi"
           ],
-          "url": "https://www.kuh.ku.edu.tr/en"
+          "url": "https://www.kuh.ku.edu.tr/en",
+          "cols_fr": [
+            "Dermatologie et chirurgie reconstructive",
+            "Topkapı, ville de l'île de Istanbul",
+            "Hôpital universitaire de recherche phare de l'école de médecine de l'université de Koç"
+          ],
+          "cols_ckb": [
+            "پزیشکی دەرمی و نەشتەرگەری ئاوەدانکردنەوە",
+            "تۆپکاپی، ئیستەنبوڵ",
+            "نەخۆشخانەی توێژینەوەی زانکۆی باڵای کۆچی زانکۆی پزیشکی"
+          ]
         },
         {
           "name_en": "Acıbadem Healthcare Group – Aesthetic & Dermatology",
@@ -1199,7 +1733,17 @@
             "İstanbul ve Türkiye Geneli",
             "JCI akrediteli özel hastane grubu"
           ],
-          "url": "https://www.acibademinternational.com/"
+          "url": "https://www.acibademinternational.com/",
+          "cols_fr": [
+            "Dermatologie et chirurgie plastique dans plusieurs hôpitaux",
+            "Istanbul et dans tout le pays",
+            "Groupe hospitalier privé accrédité par la JCI (IHH Healthcare)"
+          ],
+          "cols_ckb": [
+            "دەرماتۆلۆژی و نەشتەرگەری پلاستیکی نەخۆشخانە",
+            "ئیستەنبوڵ و لە ئاستی وڵاتدا",
+            "گروپی نەخۆشخانەی تایبەت (IHH Healthcare) کە لەلایەن JCIەوە akreditated کراوە"
+          ]
         },
         {
           "name_en": "Memorial Health Group – Dermatology & Aesthetics",
@@ -1220,7 +1764,17 @@
             "İstanbul",
             "Türkiye'de JCI akreditasyonu alan ilk hastane grubu"
           ],
-          "url": "https://www.memorial.com.tr/en"
+          "url": "https://www.memorial.com.tr/en",
+          "cols_fr": [
+            "Hôpital Dermatologie et chirurgie plastique",
+            "Şişli, Bahçelievler et Ataşehir, Istanbul",
+            "Première équipe hospitalière turque à recevoir l'accréditation JCI"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
+            "ششیلی، بەحچیلیڤلەر و ئاتاشهیر، ئیستەنبوڵ",
+            "یەکەمین گروپی نەخۆشخانەی تورک کە بڕوانامەی JCI وەرگرتووە"
+          ]
         }
       ],
       "facts_en": [
@@ -1247,7 +1801,37 @@
           "title_ar": "بوابة HealthTürkiye الرسمية",
           "title_tr": "HealthTürkiye Resmi Portalı",
           "url": "https://www.healthturkiye.com/",
-          "org": "USHAŞ / MoH Türkiye"
+          "org": "USHAŞ / MoH Türkiye",
+          "title_fr": "SantéTürkiye Portail officiel",
+          "title_ckb": "تەندروستی تورکیای فەرمی"
+        }
+      ],
+      "short_blurb_fr": "5 centres hospitaliers accrédités en dermatologie et chirurgie esthétique par la JCI · SantéTürkiye prestataires agréés",
+      "meta_desc_fr": "Guide vérifié de la dermatologie, de l'esthétique et de la chirurgie reconstructive hospitalière en Turquie: autorisation du ministère de la SantéTürkiye, hôpital américain, hôpital universitaire de Koç, Acıbadem, centre médical Anadolu et mémorial.",
+      "columns_fr": [
+        "Institution / portail",
+        "Spécialité",
+        "Ville",
+        "Vérification"
+      ],
+      "facts_fr": [
+        {
+          "title": "Certificat obligatoire de tourisme sanitaire",
+          "text": "Selon la loi turque, toute clinique ou intermédiaire traitant des patients internationaux doit présenter un certificat d'autorisation de tourisme international de santé du ministère de la Santé."
+        }
+      ],
+      "short_blurb_ckb": "5 سەنتەری پزیشکی دەرگی و نەشتەرگەری جوانکاری نەخۆشخانە باوەڕپێکراوەکانی JCI · تەندروستی تورکیە دابینکەرانی خاوەن مۆڵەت",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ پزیشکی دەروون و نەشتەرگەری جوانکاری و بنیاتنانی جۆری نەخۆشخانە لە تورکیا: وەزارەتی تەندروستی مۆڵەتی تورکیە، نەخۆشخانەی ئەمریکی، نەخۆشخانەی زانکۆی کۆچ، Acıbadem، ناوەندی پزیشکی ئانادۆڵو و یادگار.",
+      "columns_ckb": [
+        "دامەزراوەی / دەروازە",
+        "تایبەتمەندی",
+        "شار",
+        "چەککردن"
+      ],
+      "facts_ckb": [
+        {
+          "title": "بڕوانامەی گەشتیاری تەندروستیی ناچاری",
+          "text": "بەپێی یاسای تورکی، هەر کلینیک یان ناوەندێک کە نەخۆشانی نێودەوڵەتی چارەسەر دەکات دەبێت بڕوانامەیەکی کارپێکراوی وەزارەتی تەندروستیی گەشتوگوزاری نێودەوڵەتی تەندروستی نیشان بدات."
         }
       ]
     },
@@ -1305,7 +1889,17 @@
             "Gebze / İstanbul",
             "Onkoloji, kemik iliği nakli ve robotik cerrahide öncü vakıf hastanesi"
           ],
-          "url": "https://www.anadolumedicalcenter.com/"
+          "url": "https://www.anadolumedicalcenter.com/",
+          "cols_fr": [
+            "JCI + OECI + Johns Hopkins Medicine Affilié",
+            "Gebze / Istanbul",
+            "Un hôpital à but non lucratif connu pour son oncologie, sa greffe de moelle osseuse et sa chirurgie robotique."
+          ],
+          "cols_ckb": [
+            "جەی سی ئای + ئۆئی سی ئای + جۆن هاپکینز پزیشکی",
+            "گێبزێ / ئیستەنبوڵ",
+            "نەخۆشخانەی دامەزراوەی قازانج نەکراو ناسراو بە ئۆنکۆلۆژی، گواستنەوەی مێشکی ئێسکە و نەشتەرگەری ڕۆبۆتی"
+          ]
         },
         {
           "name_en": "Koç University Hospital",
@@ -1326,7 +1920,17 @@
             "Topkapı, İstanbul",
             "Cerrahi, onkoloji, organ nakli ve ileri tanı merkezi"
           ],
-          "url": "https://www.kuh.ku.edu.tr/en"
+          "url": "https://www.kuh.ku.edu.tr/en",
+          "cols_fr": [
+            "Hôpital de recherche universitaire (fondation Vehbi Koç)",
+            "Topkapı, ville de l'île de Istanbul",
+            "Centre de chirurgie tertiaire, d'oncologie, de greffe et de couteau gamma"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانەی توێژینەوەی ئەکادیمی (زانستی ڤه بی کۆچ)",
+            "تۆپکاپی، ئیستەنبوڵ",
+            "سەنتەری جراحاتی و ئۆنکۆلۆژی و گواستنەوەی و گاما-نیز"
+          ]
         },
         {
           "name_en": "American Hospital Istanbul",
@@ -1347,7 +1951,17 @@
             "Nişantaşı, İstanbul",
             "1920'den bu yana hizmet veren çok branşlı özel hastane"
           ],
-          "url": "https://www.amerikanhastanesi.org/en"
+          "url": "https://www.amerikanhastanesi.org/en",
+          "cols_fr": [
+            "Accrédié par la JCI (fondation Vehbi Koç)",
+            "Nişantaşı, à Istanbul",
+            "Fondé en 1920; hôpital tertiaire multi-spécialités avec services internationaux aux patients"
+          ],
+          "cols_ckb": [
+            "پێدانی مۆڵەتی (بە دامەزراوەی (ڤه بی کۆچ)",
+            "نیسانتاشی، ئیستەنبوڵ",
+            "دامەزراوە ١٩٢٠؛ نەخۆشخانەی ترییە تایبەتمەندییەکان لەگەڵ خزمەتگوزارییەکانی نەخۆشانی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "Acıbadem Healthcare Group",
@@ -1368,7 +1982,17 @@
             "İstanbul, Ankara, Bodrum ve Türkiye Geneli",
             "Onkoloji, beyin cerrahisi, kardiyoloji ve FIFA akrediteli spor hekimliği"
           ],
-          "url": "https://www.acibademinternational.com/"
+          "url": "https://www.acibademinternational.com/",
+          "cols_fr": [
+            "Réseau accrédité de la JCI",
+            "Istanbul, Ankara, Bodrum et à l'échelle nationale",
+            "Centres supérieurs de premier plan pour l'oncologie, la neurochirurgie, la cardiologie et la médecine sportive (Centre de la FIFA)"
+          ],
+          "cols_ckb": [
+            "تۆڕی ڕەسەندراوی JCI",
+            "ئیستەنبوڵ، ئەنقەرە، بۆدروم و لە سەرانسەری وڵات",
+            "سەنتەرە باڵاکانی زانکۆی ئۆنکۆلۆژی، نەشتەرگەری دەمار و مێشک و پزیشکی وەرزش (سینتەری فیفا)"
+          ]
         },
         {
           "name_en": "Memorial Health Group",
@@ -1389,7 +2013,17 @@
             "İstanbul, Ankara, Antalya",
             "Karaciğer/böbrek nakli, tüp bebek, kardiyoloji ve onkoloji"
           ],
-          "url": "https://www.memorial.com.tr/en"
+          "url": "https://www.memorial.com.tr/en",
+          "cols_fr": [
+            "Réseau accrédité de la JCI",
+            "Istanbul, Ankara, Antalya",
+            "Reconnu pour la greffe de foie/reins, la FIV, la cardiologie et l'oncologie"
+          ],
+          "cols_ckb": [
+            "تۆڕی ڕەسەندراوی JCI",
+            "ئیستەنبول، ئەنقەرە، ئانتالیا",
+            "ناسراوە بۆ گواستنەوەی جگەر/ گورچیلە، ئێن ڤی ئێچ، کاردیۆلۆژی و ئۆنکۆلۆژی"
+          ]
         },
         {
           "name_en": "Group Florence Nightingale Hospitals",
@@ -1410,7 +2044,17 @@
             "İstanbul",
             "Kalp cerrahisi, omurga cerrahisi ve organ nakli öncüsü"
           ],
-          "url": "https://www.groupflorence.com/"
+          "url": "https://www.groupflorence.com/",
+          "cols_fr": [
+            "Réseau accrédité de la JCI",
+            "Şişli, Gayrettepe et Kadıköy, Istanbul",
+            "Pionnier de la chirurgie cardiaque, de la colonne vertébrale et de la transplantation d'organes en Turquie"
+          ],
+          "cols_ckb": [
+            "تۆڕی ڕەسەندراوی JCI",
+            "Şişli, Gayrettepe & Kadıköy, ئیستانبوڵ",
+            "پێشمەرگەی نەشتەرگەری دڵ، بڕبڕ و گواستنەوەی ئەندام لە تورکیا"
+          ]
         }
       ],
       "facts_en": [
@@ -1437,14 +2081,46 @@
           "title_ar": "مركز أناضولو الطبي",
           "title_tr": "Anadolu Sağlık Merkezi",
           "url": "https://www.anadolumedicalcenter.com/",
-          "org": "Anadolu Foundation"
+          "org": "Anadolu Foundation",
+          "title_fr": "Centre médical d'Anadolu",
+          "title_ckb": "سەنتەری پزیشکی ئانادۆڵ"
         },
         {
           "title_en": "HealthTürkiye Official Portal",
           "title_ar": "بوابة HealthTürkiye",
           "title_tr": "HealthTürkiye Resmi Portalı",
           "url": "https://www.healthturkiye.com/",
-          "org": "USHAŞ"
+          "org": "USHAŞ",
+          "title_fr": "SantéTürkiye Portail officiel",
+          "title_ckb": "تەندروستی تورکیای فەرمی"
+        }
+      ],
+      "short_blurb_fr": "6 hôpitaux phares de la JCI et des universités · Université de Koç, hôpital américain, Anadolu (Johns Hopkins), Acıbadem, Memorial & Florence Nightingale",
+      "meta_desc_fr": "Guide vérifié des meilleurs hôpitaux de Turquie: hôpital universitaire de Koç, hôpital américain d'Istanbul, centre médical Anadolu (affilié à Johns Hopkins), Acıbadem, Memorial et Florence Nightingale.",
+      "columns_fr": [
+        "Hôpital / groupe",
+        "Accréditation / affiliation",
+        "Localisation",
+        "Spécialités fondamentales"
+      ],
+      "facts_fr": [
+        {
+          "title": "Numéro d'urgence",
+          "text": "Le numéro d'urgence unique de Türkiye pour les ambulances, la police et les pompiers est 112."
+        }
+      ],
+      "short_blurb_ckb": "6 نەخۆشخانەی سەرەکی JCI & Academic · زانکۆی کۆچ، نەخۆشخانەی ئەمریکی، ئانادۆڵ (جۆنز هەپکینز) ، Acıbadem، Memorial & Florence Nightingale",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ نەخۆشخانەکانی تورکیا: نەخۆشخانەی زانکۆی کۆچ، نەخۆشخانەی ئەمریکی ئیستانبول، ناوەندی پزیشکی ئانادۆڵ (بە سەر بە جۆنز هاپکینز) ، ئاکی بادەم، یادگار، و فلۆرانس نائتنگیل.",
+      "columns_ckb": [
+        "نەخۆشخانە / گرووپ",
+        "ڕەسەندن / پێوەندی",
+        "شوێنی",
+        "تایبەتمەندییە سەرەکییەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "ژمارەی فریاکەوتن",
+          "text": "ژمارەی یەکگرتووی فریاکەوتنی تورکیا بۆ فریاکەوتنی، پۆلیس و ئاگرکوژێنەوە ١١٢ە."
         }
       ]
     },
@@ -1502,7 +2178,17 @@
             "Beşiktaş, İstanbul",
             "Boğaziçi kıyısındaki tek Osmanlı imparatorluk sarayı oteli"
           ],
-          "url": "https://www.kempinski.com/en/ciragan-palace"
+          "url": "https://www.kempinski.com/en/ciragan-palace",
+          "cols_fr": [
+            "1871 Palais impérial ottoman",
+            "La ville de Beşiktaş, à Istanbul",
+            "Seul palais et hôtel impérial ottoman directement sur la rive européenne du Bosphore"
+          ],
+          "cols_ckb": [
+            "1871 کۆشکی ئیمپراتۆری عوسمانی",
+            "بێشکتاش، ئیستەنبوڵ",
+            "تەنها کۆشکی ئیمپراتۆری عوسمانی و هۆتێل ڕاستەوخۆ لە کەناری ئەوروپی بۆسفۆر"
+          ]
         },
         {
           "name_en": "Pera Palace Hotel",
@@ -1523,7 +2209,17 @@
             "Beyoğlu, İstanbul",
             "Orient Express yolcuları için kurulan tarihi otel ve Atatürk Müze Odası"
           ],
-          "url": "https://perapalace.com/en/"
+          "url": "https://perapalace.com/en/",
+          "cols_fr": [
+            "1892",
+            "Beyoğlu, ville de Istanbul",
+            "L'hôtel historique Orient Express préservant le musée de la chambre 101 d'Atatürk"
+          ],
+          "cols_ckb": [
+            "1892",
+            "بیئۆگلو، ئیستەنبوڵ",
+            "هۆتێلێکی گەورەی مێژوویی Orient Express کە مۆسیۆمی ژوورەکەی ١٠١ی ئاتاتورک پارێزراوە"
+          ]
         },
         {
           "name_en": "Sakıp Sabancı Museum (Atlı Köşk)",
@@ -1544,7 +2240,17 @@
             "Emirgan, İstanbul",
             "Osmanlı hat sanatı ve resim koleksiyonlarıyla tanınan Boğaziçi müzesi"
           ],
-          "url": "https://www.sakipsabancimuzesi.org/en"
+          "url": "https://www.sakipsabancimuzesi.org/en",
+          "cols_fr": [
+            "1925 Villa / 2002 Musée",
+            "Emirgan, ville de Istanbul",
+            "Maison du Bosphore, où se trouve l'une des plus belles collections de calligraphie et de peinture ottomane"
+          ],
+          "cols_ckb": [
+            "1925 ڤیلا / 2002 مۆزەخانە",
+            "ئیمیرگان، ئیستەنبوڵ",
+            "کۆشکێکی بۆسفۆرس کە یەکێک لە باشترین کۆیلێکسیۆنەکانی خەتەنووس و تابلۆی عوسمانی تێدا هەڵگرتووە"
+          ]
         },
         {
           "name_en": "Pera Museum (Suna and İnan Kıraç Foundation)",
@@ -1565,7 +2271,17 @@
             "Tepebaşı, İstanbul",
             "Osman Hamdi Bey'in Kaplumbağa Terbiyecisi eserine ev sahipliği yapan müze"
           ],
-          "url": "https://www.peramuseum.org/"
+          "url": "https://www.peramuseum.org/",
+          "cols_fr": [
+            "1893 Hôtel Bristol / Musée 2005",
+            "Tepebaşı, ville de Istanbul",
+            "Les maisons des peintures d'Osman Hamdi Bey \"Le formateur de tortues\" et orientalistes"
+          ],
+          "cols_ckb": [
+            "1893 هۆتێل بریستۆڵ / 2005 مۆزەخانە",
+            "تیپه باشی، ئیستەنبوڵ",
+            "خانووەکان \"ڕەوانەکەرى کەرەستەکان\" و تابلۆى ڕۆژهەڵاتگێڕی عوسمان حەمدی بێ"
+          ]
         },
         {
           "name_en": "İKSV (Istanbul Foundation for Culture and Arts)",
@@ -1586,7 +2302,17 @@
             "Şişhane, İstanbul",
             "İstanbul Bienali, Müzik ve Film Festivallerini düzenleyen kültür vakfı"
           ],
-          "url": "https://www.iksv.org/en"
+          "url": "https://www.iksv.org/en",
+          "cols_fr": [
+            "1973",
+            "Şişhane, ville de Istanbul",
+            "Organisateur de la Biennale d'Istanbul, du Festival de musique d'Istanbul et du Festival du film d'Istanbul"
+          ],
+          "cols_ckb": [
+            "1973",
+            "شاشان، ئیستەنبوڵ",
+            "رێکخەری باینالی ئیستەنبول، فێستیڤاڵی مۆسیقای ئیستەنبول و فێستیڤاڵی فیلمی ئیستەنبول"
+          ]
         }
       ],
       "facts_en": [
@@ -1613,14 +2339,46 @@
           "title_ar": "متحف صاقب صابانجي",
           "title_tr": "Sakıp Sabancı Müzesi",
           "url": "https://www.sakipsabancimuzesi.org/en",
-          "org": "SSM"
+          "org": "SSM",
+          "title_fr": "Musée Sakıp Sabancı",
+          "title_ckb": "مۆزەخانەی سەکێپ سابانچی"
         },
         {
           "title_en": "İKSV – Istanbul Foundation for Culture and Arts",
           "title_ar": "مؤسسة إسطنبول للثقافة والفنون",
           "title_tr": "İKSV",
           "url": "https://www.iksv.org/en",
-          "org": "İKSV"
+          "org": "İKSV",
+          "title_fr": "İKSV - Fondation d'Istanbul pour la culture et les arts",
+          "title_ckb": "ئیKSV - دامەزراوەی ئیستەنبوڵ بۆ کولتوور و هونەر"
+        }
+      ],
+      "short_blurb_fr": "6 palais historiques, musées et grands hôtels · Palais Çırağan, Palais Pera (1892), Musée Sakıp Sabancı et Musée Pera",
+      "meta_desc_fr": "Guide vérifié des institutions historiques de la Turquie, des palais du Bosphore et des fondations culturelles: Çırağan Palace Kempinski, Pera Palace Hotel (1892), le musée Sakıp Sabancı, le musée Pera et İKSV.",
+      "columns_fr": [
+        "Institution / Monument historique",
+        "Fondée",
+        "Localisation",
+        "Profil du patrimoine"
+      ],
+      "facts_fr": [
+        {
+          "title": "Patrimoine du Bosphore de Yalı",
+          "text": "Plus de 600 châteaux historiques en bois (yalıs) bordent les rives européennes et asiatiques du Bosphore sous un statut strict de conservation du patrimoine."
+        }
+      ],
+      "short_blurb_ckb": "6 کۆشکی مێژوویی، مۆزەخانەکان و هۆتێلێکی گەورە · کۆشکی چیراگان، کۆشکی پێرا (1892), موزێوی ساکیب سابانچی و موزێوی پێرا",
+      "meta_desc_ckb": "ڕێبەرێکی پشتڕاستکراو بۆ دامەزراوە مێژووییەکانی تورکیا، کۆشکی بۆسفۆر و بنەما کولتوورییەکان: قەڵای چیرایان کامپینسکی، هۆتێل قەڵای پێرا (1892), مۆزەخانەی ساکپ سابانچی، مۆزەخانەی پێرا و ئیکسڤ.",
+      "columns_ckb": [
+        "دامەزراوەی / شوێنەوار",
+        "دامەزراوە",
+        "شوێنی",
+        "پێناسەی میراتی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "میراتی بۆسفۆر یالی",
+          "text": "زیاتر لە 600 خانووی مێژوویی لە دارەوە لە کەناری دەریا (yalıs) کەناری ئەوروپی و ئاسیایی بۆسفۆرس لەژێر باری پارێزگاریی بەماوەڕەوایەتیی تونددا."
         }
       ]
     },
@@ -1678,7 +2436,17 @@
             "Karaköy, İstanbul",
             "Özel iskelesiyle Boğaz kıyısında dört tarihi yapıdan oluşan otel"
           ],
-          "url": "https://www.peninsula.com/en/istanbul/5-star-luxury-hotel-bosphorus"
+          "url": "https://www.peninsula.com/en/istanbul/5-star-luxury-hotel-bosphorus",
+          "cols_fr": [
+            "Hôtel de luxe ultra-luxury Bosphorus",
+            "Karaköy, ville de l'île d'Istanbul",
+            "Quatre bâtiments historiques restaurés au bord de l'eau avec un quai privé du Bosphore et un restaurant Gallada"
+          ],
+          "cols_ckb": [
+            "هۆتێلی \"بۆسفۆرۆس\"",
+            "کاراکۆی، ئیستەنبوڵ",
+            "چوار بینای مێژوویی لە کەنار دەریا کە بە دەروازەی دەریایی بۆسفۆر و رستۆرانی گالادا چاککراوەتەوە"
+          ]
         },
         {
           "name_en": "Four Seasons Hotel Istanbul at the Bosphorus",
@@ -1699,7 +2467,17 @@
             "Beşiktaş, İstanbul",
             "Boğaz kıyısında restore edilmiş 19. yüzyıl Osmanlı sarayı"
           ],
-          "url": "https://www.fourseasons.com/bosphorus/"
+          "url": "https://www.fourseasons.com/bosphorus/",
+          "cols_fr": [
+            "Hôtel du palais ultra-luxury",
+            "La ville de Beşiktaş, à Istanbul",
+            "Palais ottoman du XIXe siècle restauré directement le long du bord de mer du Bosphore européen"
+          ],
+          "cols_ckb": [
+            "هۆتێل \"پالیس \"ی \"ئولترا لوکسوری\"",
+            "بێشکتاش، ئیستەنبوڵ",
+            "کۆشکی عوسمانی سەدەی نۆزدەهەم راستەوخۆ لە کەناری دەریای بۆسفۆر لە ئەوروپا"
+          ]
         },
         {
           "name_en": "Mandarin Oriental, Bodrum",
@@ -1720,7 +2498,17 @@
             "Cennet Koyu, Bodrum",
             "İki özel plaj, villalar ve markalı rezidanslar"
           ],
-          "url": "https://www.mandarinoriental.com/en/bodrum/paradise-bay"
+          "url": "https://www.mandarinoriental.com/en/bodrum/paradise-bay",
+          "cols_fr": [
+            "Resort de luxe ultra-égoïste",
+            "La baie du paradis (Cennet Koyu), Bodrum",
+            "Deux plages privées, des villas sur la colline et des résidences de marque sur la péninsule de Bodrum au nord"
+          ],
+          "cols_ckb": [
+            "کۆڕۆرتێکی زۆر نایاب لە دەریای ئیجیا",
+            "دەریای بەهەشت (سینێت کۆیو) ، بۆدروم",
+            "دوو کەناراو و ڤیلەی سەر تەڕ و نیشتەجێبوونە ناوبانگییەکان لە باکووری نیمچە دوورگەی بۆدروم"
+          ]
         },
         {
           "name_en": "Amanruya",
@@ -1741,7 +2529,17 @@
             "Bodrum Yarımadası",
             "Çam ve zeytin ağaçları içinde özel havuzlu 36 taş villa"
           ],
-          "url": "https://www.aman.com/resorts/amanruya"
+          "url": "https://www.aman.com/resorts/amanruya",
+          "cols_fr": [
+            "Le sanctuaire de luxe",
+            "Peninsule de Bodrum",
+            "36 villas en pierre avec piscines privées sur des collines de pins et d'oliviers surplombant la mer Égée"
+          ],
+          "cols_ckb": [
+            "حەوشەی نایاب",
+            "نیمچە دوورگەی بۆدروم",
+            "٣٦ ڤیلەی بەردین و مەلەوانگە تایبەتەکان لە گردەکانی کێو و زەیتوونەوە کە سەرووی دەریای ئیجیا دەڕوانن"
+          ]
         },
         {
           "name_en": "Yalıkavak Marina",
@@ -1762,7 +2560,17 @@
             "Yalıkavak, Bodrum",
             "140 metreye kadar süperyatları ağırlayabilen 620 bağlama kapasiteli marina"
           ],
-          "url": "https://yalikavakmarina.com.tr/"
+          "url": "https://yalikavakmarina.com.tr/",
+          "cols_fr": [
+            "Marina de superyachts à 5 ancres en or",
+            "Yalıkavak, à Bodrum",
+            "Marine internationale de superyachts de 620 places pour accueillir des navires jusqu'à 140 mètres"
+          ],
+          "cols_ckb": [
+            "ماریناى سوپەریاختى پێنج زێڕین",
+            "یالیکاوک، بۆدروم",
+            "دەروازەی سوپەر یەختی نێودەوڵەتی 620 جێگەیان کە کەشتییە تا 140 مەترەکان دەگرێت"
+          ]
         }
       ],
       "facts_en": [
@@ -1789,7 +2597,37 @@
           "title_ar": "مارينا ياليكافاك",
           "title_tr": "Yalıkavak Marina",
           "url": "https://yalikavakmarina.com.tr/",
-          "org": "Yalıkavak Marina"
+          "org": "Yalıkavak Marina",
+          "title_fr": "Marina de la ville de Yalıkavak",
+          "title_ckb": "مارینا یالیکاوک"
+        }
+      ],
+      "short_blurb_fr": "6 hôtels de luxe et centres de superyachts · Four Seasons Bosphorus, péninsule d'Istanbul, Mandarin Oriental Bodrum, Amanruya et Yalıkavak Marina",
+      "meta_desc_fr": "Guide vérifié de l'hôtellerie de luxe et du yachting en Türkiye: La péninsule d'Istanbul, Four Seasons Hotel Istanbul au Bosphore, Mandarin Oriental Bodrum, Amanruya et Yalıkavak Marina.",
+      "columns_fr": [
+        "Propriété / Marina",
+        "Catégorie",
+        "Localisation",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Aéronautique exécutif",
+          "text": "L'aéroport d'Istanbul (IST) et le terminal d'aviation général de l'aéroport d'Atatürk (ISL) gèrent les autorisations FBO de jets privés aux côtés de Milas-Bodrum (BJV) et Dalaman (DLM) en été."
+        }
+      ],
+      "short_blurb_ckb": "6 هۆتێل و ناوەندە نایابەکانی سوپەر یات · چوار وەرزی بۆسفۆر، نیمچە دوورگەی ئیستانبۆڵ، ماندارین ئۆریۆنتال بۆدروم، امانرویا و یالیکاواک مارینا",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ میوانپەروەری و بەلەم سواری لە تورکیا: نیمچە دوورگەی ئیستەنبول، هۆتێل چوار وەرزی ئیستەنبول لە بۆسفۆر، ماندارین ئۆریۆنتال بۆدروم، امانرویا، و مارینا یالیکاواک.",
+      "columns_ckb": [
+        "موڵک / مارینا",
+        "پۆل",
+        "شوێنی",
+        "پێناسە"
+      ],
+      "facts_ckb": [
+        {
+          "title": "فڕۆکەخانەی جێبەجێکاری",
+          "text": "فڕۆکەخانەی ئیستەنبوڵ (IST) و فڕۆکەخانەی ئەتاتورک (ISL) لە هاویندا مۆڵەتی فڕۆکەخانەی تایبەتەکانی FBO لەگەڵ میلاس بۆدروم (BJV) و دالمان (DLM) بەڕێوەدەبات."
         }
       ]
     },
@@ -1847,7 +2685,17 @@
             "Ekonomi, kültür ve havacılık merkezi",
             "Tarihi Yarımada, Beyoğlu, Nişantaşı, Bebek, Kadıköy"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Marmara (Europe et Asie)",
+            "Métropole économique, culturelle et aérienne",
+            "La péninsule historique, Beyoğlu, Nişantaşı, Bebek, Kadıköy et l'aéroport d'Istanbul (IST)"
+          ],
+          "cols_ckb": [
+            "مارمارا (ئورووپا و ئاسیا)",
+            "شارۆچکەی ئابووری و کولتووری و فڕۆکەخانە",
+            "نیمچە دوورگەی مێژوویی، بیئۆگلو، نیسانتاشی، بیبێک، کادیکۆ و فڕۆکەخانەی ئیستانبوڵ (IST)"
+          ]
         },
         {
           "name_en": "Ankara",
@@ -1868,7 +2716,17 @@
             "Başkent, savunma ve üniversite merkezi",
             "Anıtkabir, Anadolu Medeniyetleri Müzesi, ODTÜ, Bilkent ve Çankaya"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Anatolie centrale",
+            "Capital national et centre de défense/technologie",
+            "Anıtkabir, musée des civilisations anatoliennes, METU, Bilkent et Çankaya"
+          ],
+          "cols_ckb": [
+            "ئەناتۆلیای ناوەندی",
+            "سەرمایەی نیشتمانی و بەرگری/ ناوەندی تەکنەلۆژی",
+            "ئەنیتکابیر، مۆزەخانەی شارستانیەتی ئەناتۆڵ، میتۆ، بیلکنت و چانکایا"
+          ]
         },
         {
           "name_en": "İzmir",
@@ -1889,7 +2747,17 @@
             "Üçüncü büyük şehir, ticaret ve gastronomi merkezi",
             "Efes kapısı, Urla bağ ve MICHELIN rotası, ESBAŞ"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Côte de la mer Égée",
+            "Troisième plus grande ville et centre commercial/gastronomie",
+            "Porte d'Ephèse, couloir Urla wine & MICHELIN, zone libre ESBAŞ, Alsancak"
+          ],
+          "cols_ckb": [
+            "کەناری ئێکێ",
+            "سێیەم گەورەترین شار و ناوەندی بازرگانی و گەسترونۆمی",
+            "دەروازەی ئیفیسۆس، شارەکانی ئۆرلا و کۆریسیۆنی میخلین، ناوچەی ئازاد ESBAŞ، ئەلسانچاک"
+          ]
         },
         {
           "name_en": "Bodrum (Muğla)",
@@ -1910,7 +2778,17 @@
             "Önde gelen yatçılık ve tatil yarımadası",
             "Bodrum Kalesi, Yalıkavak Marina ve MICHELIN restoranları"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Mer Égée du Sud",
+            "Première plaisance et péninsule de villégiature",
+            "Le château de Bodrum, la marina de Yalıkavak, les baies de luxe et les restaurants MICHELIN"
+          ],
+          "cols_ckb": [
+            "باشووری ئێکێیا",
+            "یاری و یاری و دوورگەی وەرزشی",
+            "قەڵای بۆدروم، مارینی یالیکاوک، کەنداوەکانی نایاب و مەیشڵین"
+          ]
         },
         {
           "name_en": "Antalya",
@@ -1931,7 +2809,17 @@
             "Dört mevsim turizm ve golf başkenti",
             "Kaleiçi, Belek golf tesisleri, Perge ve Aspendos"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Côte méditerranéenne",
+            "Tourisme côtier et capitale du golf tout au long de l'année",
+            "La vieille ville de Kaleiçi, les stations de golf Belek, Perge et Aspendos"
+          ],
+          "cols_ckb": [
+            "کەناری دەریای ناوەڕاست",
+            "گەشتوگوزاری کەناراوەکان و سەرمایەی گۆڵف لە ماوەی ساڵدا",
+            "شارۆچکەی کۆنی کالێچی، کۆڕەکانی گۆڵفی بلیک، پرج و ئەسپەندۆس"
+          ]
         },
         {
           "name_en": "Cappadocia (Nevşehir)",
@@ -1952,7 +2840,17 @@
             "UNESCO mirası ve mağara oteller bölgesi",
             "Göreme, Uçhisar, Ürgüp, sıcak hava balonları ve Revithia"
           ],
-          "url": "https://whc.unesco.org/en/list/357/"
+          "url": "https://whc.unesco.org/en/list/357/",
+          "cols_fr": [
+            "Anatolie centrale",
+            "Région géologique et hôtel-caverne boutique de l'UNESCO",
+            "Göreme, Uçhisar, Ürgüp, ballons à air chaud et Revithia (MICHELIN Star 2026)"
+          ],
+          "cols_ckb": [
+            "ئەناتۆلیای ناوەندی",
+            "ناوچەی چۆل و هۆتێلەکانی یۆنەسکۆ",
+            "گورێمە، ئووچیسار، ئورگوب، باڵۆنەکانی گەرمی و ڕێڤیتیا (MICHELIN Star 2026)"
+          ]
         }
       ],
       "facts_en": [
@@ -1979,7 +2877,37 @@
           "title_ar": "البوابة الرسمية للسياحة التركية",
           "title_tr": "GoTürkiye Resmi Turizm Portalı",
           "url": "https://goturkiye.com/",
-          "org": "TGA"
+          "org": "TGA",
+          "title_fr": "GoTürkiye - Portail officiel du tourisme",
+          "title_ckb": "GoTürkiye - دەروازەی فەرمی گەشتوگوزار"
+        }
+      ],
+      "short_blurb_fr": "7 grandes villes et régions · Istanbul, Ankara, Izmir, Bodrum, Antalya, Cappadoce et Gaziantep",
+      "meta_desc_fr": "Guide vérifié des principales villes et régions de Turquie: Istanbul (Nişantaşı, Bebek, Kadıköy, Beyoğlu), Ankara, Izmir, Bodrum, Antalya, Cappadoce et Gaziantep.",
+      "columns_fr": [
+        "Ville / région",
+        "Géographie",
+        "Rôle",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Le train à grande vitesse (YHT)",
+          "text": "Les trains à grande vitesse TCDD relient Istanbul, Ankara, Eskişehir, Konya et Sivas dans le confort."
+        }
+      ],
+      "short_blurb_ckb": "٧ شار و ناوچەی گەورە · ئیستەنبوڵ، ئەنقەرە، ئیزمیر، بۆدروم، ئانتالیا، کەپدۆکیا و گازیانتێپ",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ شار و ناوچەکانی سەرەکی تورکیا: ئیستەنبول (نیسانتاشی، بێبێک، کادیکۆی، بیئۆگلو) ، ئەنقەرە، ئیزمیر، بۆدروم، ئانتالیا، کاپادۆکیا و گازیانتێپ.",
+      "columns_ckb": [
+        "شار/هەرێم",
+        "جوگرافی",
+        "ڕۆڵ",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "هێڵی خێرای بەرز (YHT)",
+          "text": "شەمەندەفەرە خێرایەکانی TCDD لە ئیستەنبول، ئەنقەرە، ئێسکشێر، کۆنیا و سیڤاس بە ئاسوودەیی دەبەستێنن."
         }
       ]
     },
@@ -2037,7 +2965,17 @@
             "Sarıyer, İstanbul",
             "Uluslararası lüks markaların amiral mağazaları ve açık hava parkı"
           ],
-          "url": "https://www.istinyepark.com.tr/en"
+          "url": "https://www.istinyepark.com.tr/en",
+          "cols_fr": [
+            "Le centre commercial de luxe et le parc à ciel ouvert",
+            "Sarıyer, ville de Istanbul",
+            "Des maisons de luxe internationales (Hermès, Chanel, Louis Vuitton, Dior) et un marché gastronomique"
+          ],
+          "cols_ckb": [
+            "مۆڵ و پارکێکی کراوەیی",
+            "سارایەر، ئیستەنبوڵ",
+            "خانوو باڵانچییەکانی لوتکە نێودەوڵەتییەکان (Hermès، Chanel، Louis Vuitton، Dior) و بازاڕی گوورمەت"
+          ]
         },
         {
           "name_en": "Zorlu Center",
@@ -2058,7 +2996,17 @@
             "Beşiktaş, İstanbul",
             "Lüks butikler, Raffles İstanbul ve Zorlu PSM gösteri sanatları merkezi"
           ],
-          "url": "https://www.zorlucenter.com/en"
+          "url": "https://www.zorlucenter.com/en",
+          "cols_fr": [
+            "Luxe à usage mixte et arts du spectacle",
+            "La ville de Beşiktaş, à Istanbul",
+            "Boutiques de luxe, boutique phare d'Apple, Raffles Istanbul et salles de concert Zorlu PSM"
+          ],
+          "cols_ckb": [
+            "خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێن",
+            "بێشکتاش، ئیستەنبوڵ",
+            "بوتیکەکانی لوکس، دوکانە سەرەکییەکانی ئەپڵ، رافڵس ئیستانبۆڵ و هۆڵی کۆنسێرتەکانی زۆرلو PSM"
+          ]
         },
         {
           "name_en": "Galataport Istanbul",
@@ -2079,7 +3027,17 @@
             "Karaköy, İstanbul",
             "1,2 km'lik Boğaz rıhtımı, İstanbul Modern, yerli tasarımcılar ve restoranlar"
           ],
-          "url": "https://www.galataport.com/en"
+          "url": "https://www.galataport.com/en",
+          "cols_fr": [
+            "Croisière et promenade de design au bord de l'eau",
+            "Karaköy, ville de l'île d'Istanbul",
+            "Promenade du Bosphore de 1,2 km, où se trouvent Istanbul Modern, des designers turcs et des restaurants"
+          ],
+          "cols_ckb": [
+            "گەشت و گەشت و گەشت و گەشت و گەشت و گەشت و گەشت",
+            "کاراکۆی، ئیستەنبوڵ",
+            "دەروازەی بۆسفۆرە 1.2 کیلۆمەتری کە شوێنی دانیشتنە لە ئەستەنبوڵ مۆدێرن، دیزاینەرانی تورک و خواردنەوە"
+          ]
         },
         {
           "name_en": "Grand Bazaar (Kapalıçarşı)",
@@ -2100,7 +3058,17 @@
             "Fatih, İstanbul",
             "60'tan fazla sokak ve 3.000'i aşkın dükkânda altın, halı, seramik ve zanaat"
           ],
-          "url": "https://goturkiye.com/"
+          "url": "https://goturkiye.com/",
+          "cols_fr": [
+            "Marché historique couvert (1461)",
+            "Fatih, ville de Istanbul",
+            "Plus de 60 rues couvertes et plus de 3000 magasins d'or, tapis à la main, céramique et textiles"
+          ],
+          "cols_ckb": [
+            "بازاڕی مێژوویی (١٤٦١)",
+            "فاتیح، ئیستەنبوڵ",
+            "زیاتر لە ٦٠ شەقامی پوخت و ٣٠٠٠ دوکان بۆ زێڕ، بەرگ و کەرەستەی کاری دەستی و کەرەستەی تەبایی"
+          ]
         }
       ],
       "facts_en": [
@@ -2127,14 +3095,46 @@
           "title_ar": "غلاطة بورت إسطنبول",
           "title_tr": "Galataport İstanbul",
           "url": "https://www.galataport.com/en",
-          "org": "Galataport"
+          "org": "Galataport",
+          "title_fr": "Galataport à Istanbul",
+          "title_ckb": "گەڵاتاپۆرتی ئیستانبوڵ"
         },
         {
           "title_en": "Zorlu Center",
           "title_ar": "زورلو سنتر",
           "title_tr": "Zorlu Center",
           "url": "https://www.zorlucenter.com/en",
-          "org": "Zorlu"
+          "org": "Zorlu",
+          "title_fr": "Centre Zorlu",
+          "title_ckb": "سەنتەری زۆرلو"
+        }
+      ],
+      "short_blurb_fr": "6 destinations de vente au détail emblématiques · IstinyePark, Zorlu Center, Abdi İpekçi (Nişantaşı), Grand Bazaar (1461) et Galataport",
+      "meta_desc_fr": "Guide vérifié des magasins de luxe et des bazaars historiques de Türkiye: IstinyePark, Zorlu Center, Nişantaşı ( rue Abdi İpekçi), Galataport Istanbul et le Grand Bazaar (1461).",
+      "columns_fr": [
+        "Destination",
+        "Type de l'appareil",
+        "Localisation",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Remboursement de la TVA (exonéré d'impôt)",
+          "text": "Les visiteurs non résidents peuvent demander des remboursements de TVA (KDV) sur les achats exempts d'impôt admissibles à l'aéroport d'Istanbul et à d'autres terminaux de départ internationaux."
+        }
+      ],
+      "short_blurb_ckb": "6 شوێنی دیاری فرۆشیاری · İstinyePark, Zorlu Center, Abdi İpekçi (Nişantaşı), Grand Bazaar (1461) & Galataport",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ کڕینی بازاڕە نایابەکان و بازاڕە مێژووییەکانی تورکیا: İstinyePark, Zorlu Center, Nişantaşı (شەقامی عەبدی ئیپیکچی), Galataport Istanbul, and the Grand Bazaar (1461).",
+      "columns_ckb": [
+        "مەبەست",
+        "جۆری",
+        "شوێنی",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "گەڕاندنەوەی پارەی لە بارەی کرێی زیادکراو (بەدەر لە باج)",
+          "text": "سەردانیکەرانی نیشتەجێ نەبن دەتوانن داوای گەڕاندنەوەی باج لە بارەی کڕینی بێ باج لە فڕۆکەخانەی ئیستەنبوڵ و مەرکەزی دەروازەی نێودەوڵەتیی دیکە بکەن."
         }
       ]
     },
@@ -2193,7 +3193,17 @@
             "Türkiye Geneli",
             "Dışişleri Bakanlığı resmi elektronik vize başvuru portalı"
           ],
-          "url": "https://www.evisa.gov.tr/en/"
+          "url": "https://www.evisa.gov.tr/en/",
+          "cols_fr": [
+            "Visas et entrée",
+            "Dans tout le pays",
+            "Portail officiel du ministère des Affaires étrangères pour les visas touristiques et commerciaux électroniques"
+          ],
+          "cols_ckb": [
+            "ڤیزا و هاتن",
+            "لە سەرانسەری وڵاتدا",
+            "پۆرتالی فەرمی وەزارەتی دەرەوە بۆ ڤیزای گەشتوگوزاری و بازرگانیی ئەلیکترۆنی"
+          ]
         },
         {
           "name_en": "Turkish Airlines",
@@ -2214,7 +3224,17 @@
             "İstanbul (IST) Merkezi",
             "Dünyada en fazla ülkeye uçan Star Alliance üyesi havayolu"
           ],
-          "url": "https://en.wikipedia.org/wiki/Turkish_Airlines"
+          "url": "https://en.wikipedia.org/wiki/Turkish_Airlines",
+          "cols_fr": [
+            "Carrier national du drapeau",
+            "Istanbul (IST) Centre mondial",
+            "Le transporteur Star Alliance qui a volé dans plus de pays que toute autre compagnie aérienne dans le monde"
+          ],
+          "cols_ckb": [
+            "هەڵگری ئاڵای نیشتمانی",
+            "وێبگەی جیهانیی ئیستانبوڵ (IST)",
+            "فڕۆکەخانەی هاوپەیمانی ستار کە لە هەموو وڵاتانی جیهاندا زیاتر گەشت دەکات"
+          ]
         },
         {
           "name_en": "İGA Istanbul Airport (IST)",
@@ -2235,7 +3255,17 @@
             "İstanbul",
             "M11 hızlı metro hattıyla şehir merkezine bağlı ana havalimanı"
           ],
-          "url": "https://www.istairport.com/en/"
+          "url": "https://www.istairport.com/en/",
+          "cols_fr": [
+            "Hub de l'aviation mondiale",
+            "Istanbul",
+            "Connecte au centre d'Istanbul par la ligne de métro aéroportuaire à grande vitesse M11"
+          ],
+          "cols_ckb": [
+            "ناوەندی فڕۆکەوانی جیهانی",
+            "ئیستەنبوڵ",
+            "پەیوەندی بە ناوەندی ئیستانبوڵەوە بە ڕێگای هێڵی میترۆی خێرای فڕۆکەخانەی M11ەوە"
+          ]
         },
         {
           "name_en": "Central Bank of the Republic of Türkiye (CBRT / TCMB)",
@@ -2256,7 +3286,17 @@
             "Türkiye Geneli",
             "Resmi Türk Lirası (TRY) döviz kurları ve para politikası"
           ],
-          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb+en"
+          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb+en",
+          "cols_fr": [
+            "Politique monétaire",
+            "Dans tout le pays",
+            "Taux de change officiels de la Lire turque (TRY) et statistiques bancaires"
+          ],
+          "cols_ckb": [
+            "دراو و سیاسەتی دراو",
+            "لە سەرانسەری وڵاتدا",
+            "ئاماری گشتی و ئاماری ئاڵوگۆڕی لیرا تورکی (TRY)"
+          ]
         },
         {
           "name_en": "Metro İstanbul & Istanbulkart",
@@ -2277,7 +3317,17 @@
             "İstanbul",
             "Metro, tramvay, Marmaray ve vapur ağını kapsayan toplu taşıma sistemi"
           ],
-          "url": "https://en.wikipedia.org/wiki/Istanbul_Metro"
+          "url": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+          "cols_fr": [
+            "Transit urbain",
+            "Istanbul",
+            "Un réseau étendu de métro, de tramway, de chemin de fer à travers le Bosphore et de ferry de Marmaray"
+          ],
+          "cols_ckb": [
+            "هاتوچۆی شار",
+            "ئیستەنبوڵ",
+            "تۆڕی میترۆ و ترامای فراوان، هێڵی ئاسن و ئاسن و هێڵی فەریمی مارماری"
+          ]
         }
       ],
       "facts_en": [
@@ -2304,14 +3354,46 @@
           "title_ar": "بوابة التأشيرة الإلكترونية التركية",
           "title_tr": "T.C. Resmi e-Vize Portalı",
           "url": "https://www.evisa.gov.tr/en/",
-          "org": "MFA Türkiye"
+          "org": "MFA Türkiye",
+          "title_fr": "Portal officiel du visa électronique Türkiye",
+          "title_ckb": "ماڵپەڕی فەرمی ویزای ئەلیکترۆنی تورکیە"
         },
         {
           "title_en": "İGA Istanbul Airport",
           "title_ar": "مطار إسطنبول الدولي",
           "title_tr": "İGA İstanbul Havalimanı",
           "url": "https://www.istairport.com/en/",
-          "org": "İGA"
+          "org": "İGA",
+          "title_fr": "Aéroport de İGA Istanbul",
+          "title_ckb": "فڕۆکەخانەی ئیجیا ئیستانبوڵ"
+        }
+      ],
+      "short_blurb_fr": "6 portails officiels de visiteurs et de transport · Türkiye e-Visa, Turkish Airlines, Aéroport d'Istanbul, CBRT et TCDD Rail",
+      "meta_desc_fr": "Guide pratique vérifié pour visiter Türkiye: portail officiel de visa électronique (evisa.gov.tr), Turkish Airlines, aéroport d'Istanbul (IST), banque centrale (TRY), transit Istanbulkart et règles d'enregistrement par téléphone IMEI.",
+      "columns_fr": [
+        "Autorités / Service",
+        "Catégorie",
+        "Couverture",
+        "Direction officielle"
+      ],
+      "facts_fr": [
+        {
+          "title": "Semaine de travail et langue",
+          "text": "Türkiye opère une semaine de travail du lundi au vendredi. Le turc est la langue officielle; l'anglais est largement parlé dans les affaires, les universités et l'hôtellerie."
+        }
+      ],
+      "short_blurb_ckb": "6 پۆرتالی فەرمی بۆ سەردانیکەران و گواستنەوە · Türkiye e-Visa، Turkish Airlines، فڕۆکەخانەی ئەستەنبوڵ، CBRT & TCDD Rail",
+      "meta_desc_ckb": "ڕێنماییەکی کردەیی بۆ سەردانی تورکیا: دەروازەی فەرمی ویزای ئەلیکترۆنی (evisa.gov.tr) ، Turkish Airlines، فڕۆکەخانەی ئیستانبۆڵ (IST) ، بانکی ناوەندی (TRY) ، گواستنەوەی ئیستانبۆڵکارت و یاساکانی تۆمارکردنی تەلەفۆن IMEI.",
+      "columns_ckb": [
+        "دەستەبەر / خزمەتگوزاری",
+        "پۆل",
+        "پوختەی",
+        "ڕێنماییە فەرمیەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "هەفتەی کار و زمان",
+          "text": "تورکیا هەفتەی کار لە دووشەممە تا هەینی بەڕێوەدەبات. زمانی تورکی زمانی فەرمییە؛ زمانی ئینگلیزی بە شێوەیەکی بەرفراوان لە بازرگانی و زانکۆکان و میواندارییەکاندا قسە دەکرێت."
         }
       ]
     },
@@ -2369,7 +3451,17 @@
             "Ankara",
             "Otonom saha robotları, insan-robot etkileşimi ve fiziksel yapay zekâ araştırmaları"
           ],
-          "url": "https://romer.metu.edu.tr/"
+          "url": "https://romer.metu.edu.tr/",
+          "cols_fr": [
+            "Centre national de recherche",
+            "La ville d'Ankara",
+            "Centre interdisciplinaire de robotique de terrain autonome, interaction homme-robot et intelligence incarnée"
+          ],
+          "cols_ckb": [
+            "سەنتەری نەتەوەیی بۆ توێژینەوە",
+            "ئەنقەرە",
+            "سەنتەری نێوەدادی بۆ ڕۆبۆتیکی بواری خۆبەڕێوەبەری، هەماهەنگی مرۆڤ و ڕۆبۆت و زیرەکی بەرجەستە"
+          ]
         },
         {
           "name_en": "Istanbul Technical University (ITU) – Control & Automation",
@@ -2390,7 +3482,17 @@
             "İstanbul",
             "1773 kuruluşlu; otonom araçlar, sürü robotları ve endüstriyel otomasyon"
           ],
-          "url": "https://www.itu.edu.tr/en"
+          "url": "https://www.itu.edu.tr/en",
+          "cols_fr": [
+            "Université d'ingénierie publique",
+            "Istanbul",
+            "Fondée en 1773; véhicules autonomes, robotique de la mouche et ingénierie de contrôle industriel"
+          ],
+          "cols_ckb": [
+            "زانکۆی گشتی ئەندازیاری",
+            "ئیستەنبوڵ",
+            "دامەزراوە لە ساڵی ١٧٧٣، ئۆتۆمبێلی خۆبەڕێوەبەری، ڕۆبۆتیکی کۆمەڵ و ئەندازیاری کۆنترۆڵکردنی پیشەسازی"
+          ]
         },
         {
           "name_en": "Koç University – Robotics & Mechatronics Lab (RML)",
@@ -2411,7 +3513,17 @@
             "İstanbul",
             "Cerrahi/tıbbi robotik, haptik ve yumuşak robotik araştırmaları"
           ],
-          "url": "https://www.ku.edu.tr/en/"
+          "url": "https://www.ku.edu.tr/en/",
+          "cols_fr": [
+            "Université privée de recherche",
+            "Istanbul",
+            "La recherche sur la robotique chirurgicale/médicale et la robotique douce"
+          ],
+          "cols_ckb": [
+            "زانکۆی تایبەت بۆ توێژینەوە",
+            "ئیستەنبوڵ",
+            "ھاپتیک، ڕۆبۆتیکەی نەشتەرگەری/دوا و توێژینەوەی ڕۆبۆتیکەی نەرم"
+          ]
         },
         {
           "name_en": "Sabancı University – Integrated Manufacturing (SU IMC)",
@@ -2432,7 +3544,17 @@
             "Tuzla, İstanbul",
             "Endüstriyel robotik, kompozit üretim otomasyonu ve Endüstri 4.0"
           ],
-          "url": "https://www.sabanciuniv.edu/en"
+          "url": "https://www.sabanciuniv.edu/en",
+          "cols_fr": [
+            "Université privée de recherche",
+            "Tuzla, ville de l'île d'Istanbul",
+            "Robotique industrielle, automatisation de la fabrication composite et Industrie 4.0"
+          ],
+          "cols_ckb": [
+            "زانکۆی تایبەت بۆ توێژینەوە",
+            "توزلا، ئیستەنبوڵ",
+            "ڕۆبۆتیکی پیشەسازی، ئۆتۆماتیزاسی بەرهەمهێنانی پێکهاتەکان و پیشەسازی 4.0"
+          ]
         },
         {
           "name_en": "Baykar (Autonomous Aerial Systems)",
@@ -2453,7 +3575,17 @@
             "İstanbul",
             "TB2, Akıncı ve Kızılelma otonom insansız hava araçları üreticisi"
           ],
-          "url": "https://baykartech.com/en/"
+          "url": "https://baykartech.com/en/",
+          "cols_fr": [
+            "Systèmes aéronautiques et autonomes",
+            "Istanbul",
+            "Fabricant mondial de véhicules aériens sans pilote autonomes (TB2, Akıncı, Kızılelma)"
+          ],
+          "cols_ckb": [
+            "سیستەمی ئاسمانی و خۆبەڕێوەبەری",
+            "ئیستەنبوڵ",
+            "بەرهەمهێنەری جیهانی فڕۆکە بێ فڕۆکەوانییە خۆبەڕێوەبەرییەکان (TB2، Akıncı، Kızılelma)"
+          ]
         }
       ],
       "facts_en": [
@@ -2480,14 +3612,46 @@
           "title_ar": "مركز ROMER للروبوتات والذكاء الاصطناعي في ODTÜ",
           "title_tr": "ODTÜ ROMER",
           "url": "https://romer.metu.edu.tr/",
-          "org": "METU"
+          "org": "METU",
+          "title_fr": "METU ROMER - Centre de robotique et d'IA",
+          "title_ckb": "METU ROMER - سەنتەری ڕۆبۆتیک و ئاید"
         },
         {
           "title_en": "Baykar Technologies",
           "title_ar": "بايكار للتكنولوجيا",
           "title_tr": "Baykar Teknoloji",
           "url": "https://baykartech.com/en/",
-          "org": "Baykar"
+          "org": "Baykar",
+          "title_fr": "Les technologies Baykar",
+          "title_ckb": "تەکنەلۆژیای بایکار"
+        }
+      ],
+      "short_blurb_fr": "6 universités de robotique et leaders des systèmes autonomes · METU, ITU, Koç, Sabancı, Baykar et TÜBİTAK",
+      "meta_desc_fr": "Guide vérifié de la robotique en Turquie: METU Centre de robotique et d'IA (ROMER), Université technique d'Istanbul (ITU), Université Koç, Université Sabancı, systèmes autonomes Baykar et TÜBİTAK.",
+      "columns_fr": [
+        "Institution / société",
+        "Type de l'appareil",
+        "Ville",
+        "La robotique est mise au point"
+      ],
+      "facts_fr": [
+        {
+          "title": "TEKNOFEST Robotics",
+          "text": "Türkiye accueille TEKNOFEST, l'un des plus grands festivals mondiaux de l'aviation, de l'espace et de la robotique avec des centaines de milliers de concurrents étudiants en robotique chaque année."
+        }
+      ],
+      "short_blurb_ckb": "6 زانکۆی پێشەنگی ڕۆبۆتیک و سەرکردەکانی سیستەمی خۆبەڕێوەبەری · METU، ITU، Koç, Sabancı, Baykar & TÜBİTAK",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ ڕۆبۆتیک لە تورکیا: سەنتەری METU بۆ ڕۆبۆتیک و ئاید (ROMER) ، زانکۆی تەکنیکی ئیستانبول (ITU) ، زانکۆی کۆچ، زانکۆی سابانچی، سیستەمی خۆبەڕێوەبەری بایکار و TÜBİTAK.",
+      "columns_ckb": [
+        "دامەزراو / کۆمپانیایەک",
+        "جۆری",
+        "شار",
+        "ڕۆبۆتیک فۆکوس"
+      ],
+      "facts_ckb": [
+        {
+          "title": "تەکنۆفێست ڕۆبۆتیک",
+          "text": "تورکیا میوانداری TEKNOFEST دەکات، یەکێک لە گەورەترین فێستیڤاڵەکانی فڕۆکەوانی و گەردوون و ڕۆبۆتیک لە جیهاندا کە ساڵانە سەدان هەزار خوێندکار لە کێبڕکێی ڕۆبۆتیکدا بەشدارن."
         }
       ]
     },
@@ -2545,7 +3709,17 @@
             "İstanbul",
             "Bilgisayarlı görü, robot öğrenmesi ve çok modlu temel modeller"
           ],
-          "url": "https://ai.ku.edu.tr/"
+          "url": "https://ai.ku.edu.tr/",
+          "cols_fr": [
+            "Centre de recherche sur l'IA",
+            "Istanbul",
+            "La vision par ordinateur, l'apprentissage par robot, les modèles de fondations multimodal et la perception physique"
+          ],
+          "cols_ckb": [
+            "سەنتەری توێژینەوەی ئای ئای",
+            "ئیستەنبوڵ",
+            "بینینی کۆمپیوتەر، فێربوونی ڕۆبۆت، مۆدێلەکانی بنەمای فرە مۆدێل و تێبینی فیزیکی"
+          ]
         },
         {
           "name_en": "METU ROMER (Robotics & AI)",
@@ -2566,7 +3740,17 @@
             "Ankara",
             "Otonom saha robotları, görsel navigasyon ve manipülasyon"
           ],
-          "url": "https://romer.metu.edu.tr/"
+          "url": "https://romer.metu.edu.tr/",
+          "cols_fr": [
+            "Centre de recherche universitaire",
+            "La ville d'Ankara",
+            "Autonomie de champ à jambes/roues, navigation visuelle-inertieuse et manipulation habile"
+          ],
+          "cols_ckb": [
+            "سەنتەری توێژینەوەی ئەکادیمی",
+            "ئەنقەرە",
+            "خۆسەربوونی مەیدانی بە پێی و چرایەکان، ناوبژیوانی بینایی و بێ هێوربوون و دەستکاریی لێهاتوو"
+          ]
         },
         {
           "name_en": "AkınRobotics",
@@ -2587,7 +3771,17 @@
             "Konya",
             "İnsansı ve servis/karşılama robotları (Mini Ada, Arat) üreten yerli tesis"
           ],
-          "url": "https://www.akinrobotics.com/en/"
+          "url": "https://www.akinrobotics.com/en/",
+          "cols_fr": [
+            "Fabricant de robots domestiques",
+            "Le Konya",
+            "Constructeur turc de robotique produisant des robots humanoïdes et hôteliers/services (Mini Ada, Arat)"
+          ],
+          "cols_ckb": [
+            "بەرهەمهێنەری ڕۆبۆتی ناوخۆیی",
+            "کۆنیا",
+            "دروستکەری ڕۆبۆتیک تورکی بەرهەمهێنانی ڕۆبۆتی مرۆڤایەنە و میوانپەروەر/ خزمەتگوزاری (Mini Ada، Arat)"
+          ]
         },
         {
           "name_en": "Togg (Türkiye's Automobile Joint Venture Group)",
@@ -2608,7 +3802,17 @@
             "Gemlik, Bursa",
             "Yerli elektrikli araç ve sürücü destek yazılım ekosistemi"
           ],
-          "url": "https://www.togg.com.tr/"
+          "url": "https://www.togg.com.tr/",
+          "cols_fr": [
+            "Mobilité électrique et ADAS connectée",
+            "Gemlik, Bursa",
+            "Fabricant de véhicules électriques domestiques développant des logiciels de mobilité connectée et d'assistance au conducteur"
+          ],
+          "cols_ckb": [
+            "هاتوچۆی EV و ADAS بەستراو",
+            "جێملیک، بورسا",
+            "بەرهەمهێنەری ئۆتۆمبێلی کارەبایی ناوخۆیی کە بەرنامەی تایبەت بە هاتوچۆی بەستراو و هاوکاری شۆفێر بەرهەم دەهێنێت"
+          ]
         }
       ],
       "facts_en": [
@@ -2635,14 +3839,46 @@
           "title_ar": "مركز KUIS للذكاء الاصطناعي",
           "title_tr": "KUIS AI – Koç Üniversitesi",
           "url": "https://ai.ku.edu.tr/",
-          "org": "Koç University"
+          "org": "Koç University",
+          "title_fr": "Centre d'IA KUIS - Université de Koç",
+          "title_ckb": "سەنتەری KI KUIS - زانکۆی کۆچ"
         },
         {
           "title_en": "AkınRobotics",
           "title_ar": "أكين روبوتيكس",
           "title_tr": "AkınRobotics",
           "url": "https://www.akinrobotics.com/en/",
-          "org": "AkınRobotics"
+          "org": "AkınRobotics",
+          "title_fr": "AkınRobotics",
+          "title_ckb": "AkınRobotics"
+        }
+      ],
+      "short_blurb_fr": "Secteur émergent actif · METU ROMER, Koç KUIS AI Center, Togg mobilité & AkınRobotics service/prototypes humanoïdes",
+      "meta_desc_fr": "Guide vérifié de l'IA incarnée en Turquie: METU ROMER, Koç University İş Bank AI Center (KUIS AI), Togg connecté mobilité, et domestique humanoïde / constructeur de robot de service AkınRobotics.",
+      "columns_fr": [
+        "Institution / constructeur",
+        "Rôle",
+        "Ville",
+        "Concentration intégrée"
+      ],
+      "facts_fr": [
+        {
+          "title": "Base industrielle",
+          "text": "Le statut de tierce plus grande producteur de véhicules à moteur d'Europe de Türkiye fournit une chaîne d'approvisionnement active pour les actionneurs, les capteurs et les calculs intégrés."
+        }
+      ],
+      "short_blurb_ckb": "کەرتی تازە گەشەکردوو چالاک · METU ROMER, Koç KUIS AI Center, خزمەتگوزاری Togg & AkınRobotics/پروتۆتایپەکانی مرۆڤ",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ هوشیاری ئەژمارکراو لە تورکیا: METU ROMER، کۆچی زانکۆ İş Bank AI Center (KUIS AI) ، تۆگ پەیوەندی بە هاتوچۆ و دروستکەری ڕۆبۆتی خزمەتگوزاری و مرۆڤایەتی ناوخۆی AkınRobotics.",
+      "columns_ckb": [
+        "دامەزراوەی / دروستکەر",
+        "ڕۆڵ",
+        "شار",
+        "جەستەدان بە ئەلیکترۆنیی ئەلیکترۆنی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "بنکەی پیشەسازی",
+          "text": "پێگەی تورکیا وەک چوارەم گەورەترین بەرهەمهێنەری ئۆتۆمبێلی ئۆتۆپاتی لە ئەوروپا زنجیرەیەکی کاراکاوی دابینکردنی بۆ کارەبا، هەستەوەری و کۆمپیوتەری جێگیر دەکات."
         }
       ]
     },
@@ -2704,7 +3940,17 @@
             "İstanbul",
             "Doğal ve laboratuvar üretimi pırlantalar için İstanbul'da hizmet veren Avrupa otoritesi"
           ],
-          "url": "https://hrdantwerp.com/"
+          "url": "https://hrdantwerp.com/",
+          "cols_fr": [
+            "Laboratoire de tri diamant",
+            "Istanbul",
+            "Autorités géologiques européennes qui exploitent un laboratoire de classement et de dépistage à Istanbul pour les diamants naturels et cultivés en laboratoire"
+          ],
+          "cols_ckb": [
+            "تاقیگەی پێناسەی ئەڵماس",
+            "ئیستەنبوڵ",
+            "دەسەڵاتی جیماوەری ئەوروپی کە تاقیگەیەکی پۆلێنکردن و پشکنینی لە ئەستەنبوڵ بۆ ئەڵماسە سروشتییەکان و ئەو ئەڵماسانەی لە تاقیگەکاندا بەرهەم دەهێنرێن"
+          ]
         },
         {
           "name_en": "Gemological Institute of America (GIA)",
@@ -2725,7 +3971,17 @@
             "Küresel",
             "İstanbul lüks mücevher mağazalarında yaygın kabul gören sertifika"
           ],
-          "url": "https://www.gia.edu/laboratory-grown-diamond"
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "cols_fr": [
+            "Norme internationale de notation",
+            "Les pays de l'UE",
+            "Certification très demandée dans les détaillants de bijoux de finesse d'Istanbul"
+          ],
+          "cols_ckb": [
+            "ستانداردی نێودەوڵەتی پێناسە",
+            "جیهانی",
+            "بڕوانامەی زۆر داواکراوە لە نێو فرۆشیارانی پارچە زیورەکانی ئەستەنبوڵ"
+          ]
         },
         {
           "name_en": "Borsa İstanbul – Precious Metals and Diamond Market",
@@ -2746,7 +4002,17 @@
             "İstanbul",
             "Türkiye'de kıymetli maden ve elmas ticaretinin resmi piyasası"
           ],
-          "url": "https://www.borsaistanbul.com/en/"
+          "url": "https://www.borsaistanbul.com/en/",
+          "cols_fr": [
+            "Échange réglementé",
+            "Istanbul",
+            "Échange officiel de supervision des échanges de métaux précieux et de diamants bruts/polés en Turquie"
+          ],
+          "cols_ckb": [
+            "ئاڵوگۆڕی رێکخراو",
+            "ئیستەنبوڵ",
+            "ئاڵوگۆڕی فەرمی چاودێریکردنی بازرگانیکردن بە فلزیە گرانبەها و ئەڵماسە خامەکان/شۆستەکان لە تورکیا"
+          ]
         }
       ],
       "facts_en": [
@@ -2773,14 +4039,48 @@
           "title_ar": "مختبر HRD أنتويرب",
           "title_tr": "HRD Antwerp",
           "url": "https://hrdantwerp.com/",
-          "org": "HRD Antwerp"
+          "org": "HRD Antwerp",
+          "title_fr": "DRC Anvers",
+          "title_ckb": "HRD ئەنتێرڤێ"
         },
         {
           "title_en": "Borsa İstanbul",
           "title_ar": "بورصة إسطنبول",
           "title_tr": "Borsa İstanbul",
           "url": "https://www.borsaistanbul.com/en/",
-          "org": "Borsa İstanbul"
+          "org": "Borsa İstanbul",
+          "title_fr": "Borsa Istanbul",
+          "title_ckb": "بورسا ئیستانبوڵ"
+        }
+      ],
+      "short_blurb_fr": "Niche émergente · Le premier exportateur mondial de bijoux en or; les diamants naturels dominent le Grand Bazaar et Kuyumcukent d'Istanbul",
+      "meta_desc_fr": "Un aperçu honnête des diamants cultivés en laboratoire en Turquie: centre mondial de fabrication de bijoux en or (Istanbul Grand Bazaar, Kuyumcukent, Association des exportateurs de bijoux), domination des diamants naturels et certification GIA/HRD.",
+      "context_note_fr": "Note de l'éditeur: Türkiye (dirigé par le Grand Bazaar d'Istanbul et Kuyumcukent) est l'un des cinq principaux centres mondiaux de fabrication et d'exportation de bijoux en or. Le commerce de détail intérieur reste fortement ancré dans l'or et les diamants naturels certifiés GIA / HRD, les diamants cultivés en laboratoire représentant une petite niche urbaine en croissance.",
+      "columns_fr": [
+        "Institution / laboratoire",
+        "Rôle",
+        "Localisation",
+        "Scope"
+      ],
+      "facts_fr": [
+        {
+          "title": "Tests locaux",
+          "text": "Le fait d'avoir un laboratoire officiel de la DHR d'Anvers directement à Istanbul facilite la vérification indépendante de la nature par rapport au laboratoire."
+        }
+      ],
+      "short_blurb_ckb": "نشتی تازە گەشەکردوو · گەورەترین هەناردەکەری زێڕ و زیوەری جیهان؛ ئەڵماسە سروشتییەکان باڵادەست لە بازاڕی گەورەی ئیستانبوڵ و کویمکووکانت دەکەن",
+      "meta_desc_ckb": "تێڕوانینی ڕاستگۆ لە ئەڵماسەکانی تاقیگەی لە تورکیا: ناوەندی جیهانیی بەرهەمهێنانی زیوەری زێڕ (بازاری گەورەی ئیستانبول، کویمکووکانت، کۆمەڵەی هەناردەکەرانی زیوەری) ، زاڵبوونی ئەڵماسە سروشتییەکان و بڕوانامەی GIA/HRD.",
+      "context_note_ckb": "تێبینی: تورکیە (بە سەرکردایەتی بازاڕی گەورەی ئیستەنبوڵ و کویمکووکنت) یەکێکە لە پێنج ناوەندی سەرەکی بەرهەمهێنانی زیوەری زێڕ و هەناردەکردنی جیهان. خرده فروشی ناوخۆیی بە شێوەیەکی بەهێز لە زێڕ و ئەڵماسە سروشتییەکانی بڕوانامەی GIA / HRD دا بەستراوە، لەگەڵ ئەڵماسە بەرهەمهێنراوەکانی تاقیگدا نوێنەرایەتی کەمێکی بچووکی گەشەکردنی شار دەکات.",
+      "columns_ckb": [
+        "دامەزراوەی / تاقیگە",
+        "ڕۆڵ",
+        "شوێنی",
+        "بەرانبەر"
+      ],
+      "facts_ckb": [
+        {
+          "title": "تاقیکردنەوەى ناوخۆیى",
+          "text": "بوونی تاقیگەی رەسمی HRD Antwerp ڕاستەوخۆ لە ئەستەنبوڵ، چۆڵکردنەوەی سەربەخۆی سروشتی بەرامبەر تاقیگەی ئاسان دەکات."
         }
       ]
     },
@@ -2838,7 +4138,17 @@
             "Gebze / Ankara",
             "Türkçe dil modelleri ve ulusal yapay zekâ Ar-Ge projelerini koordine eder"
           ],
-          "url": "https://tubitak.gov.tr/en"
+          "url": "https://tubitak.gov.tr/en",
+          "cols_fr": [
+            "Institut national de recherche sur l'IA",
+            "Gebze / Ankara",
+            "Elle est leader des modèles nationaux d'IA en langue turque, de R&D et de coordination des écosystèmes de l'IA dans le secteur public."
+          ],
+          "cols_ckb": [
+            "پەیمانگای نیشتمانی بۆ توێژینەوەی ئیتلاعاتی چێن",
+            "گێبزێ / ئەنقەرە",
+            "پێشەنگ لە مۆدێلی نەتەوەیی بە زمانی تورکی، توێژینەوە و گەشەپێدانی بواری بواری بواری زانستی و ژینگەیی."
+          ]
         },
         {
           "name_en": "TÜBİTAK ULAKBİM – TRUBA (National HPC Centre)",
@@ -2859,7 +4169,17 @@
             "Ankara",
             "ARF süper bilgisayarı ve ulusal yüksek başarımlı hesaplama altyapısı"
           ],
-          "url": "https://tubitak.gov.tr/en"
+          "url": "https://tubitak.gov.tr/en",
+          "cols_fr": [
+            "Partenariat souverain de la CPC et de l'EuroHPC",
+            "La ville d'Ankara",
+            "Opère sur le supercalculateur ARF et sur l'infrastructure nationale de recherche GPU/HPC"
+          ],
+          "cols_ckb": [
+            "هاوبەشی سووراینی HPC و EuroHPC",
+            "ئەنقەرە",
+            "کاردەکات بە سوپەر کۆمپیوتەری ARF و ژێرخانی توێژینەوەی GPU / HPC ی نیشتمانی"
+          ]
         },
         {
           "name_en": "Personal Data Protection Authority (KVKK)",
@@ -2880,7 +4200,17 @@
             "Ankara",
             "6698 sayılı KVKK'yı uygular ve üretken yapay zekâ rehberleri yayımlar"
           ],
-          "url": "https://marluc.co.uk/ai-governance/tr-kvkk-generative-ai-personal-data-guide"
+          "url": "https://marluc.co.uk/ai-governance/tr-kvkk-generative-ai-personal-data-guide",
+          "cols_fr": [
+            "Régulateur de la protection des données",
+            "La ville d'Ankara",
+            "Il met en œuvre la loi no 6698 (modifiée en 2024) et publie des lignes directrices sur la protection des données génératives d'IA"
+          ],
+          "cols_ckb": [
+            "ڕێكخەری پاراستنی زانیاری",
+            "ئەنقەرە",
+            "جێبەجێکردنی یاسای ژمارە 6698 (گۆڕانکاری 2024) و بڵاوکردنەوەی ڕێنماییەکانی پاراستنی زانیاریی دەستکردی بەرهەمهێنەر"
+          ]
         },
         {
           "name_en": "Turkcell Data Centers",
@@ -2901,7 +4231,17 @@
             "Gebze, Ankara, İzmir ve Çorlu",
             "Türkiye'nin en büyük yerli veri merkezi ve bulut altyapı ağı"
           ],
-          "url": "https://www.turkcell.com.tr/"
+          "url": "https://www.turkcell.com.tr/",
+          "cols_fr": [
+            "Nuage souverain de niveau III et colocation",
+            "Gebze, Ankara, Izmir et Çorlu",
+            "Le plus grand opérateur de centres de données nationaux et de cloud souverain de la Turquie"
+          ],
+          "cols_ckb": [
+            "هەورە باڵادەستەکانی قۆناغی سێیەم و شوێنی دانانی",
+            "گێبزێ، ئەنقەرە، ئیزمیر و چۆرلو",
+            "گەورەترین ناوخۆی تورکیای ناوەندی داتای جۆری هەڵگر و ئۆپەراتۆری هەوری سەربەخۆی"
+          ]
         }
       ],
       "facts_en": [
@@ -2928,14 +4268,46 @@
           "title_ar": "معهد توبيتاك للذكاء الاصطناعي",
           "title_tr": "TÜBİTAK Yapay Zekâ Enstitüsü",
           "url": "https://tubitak.gov.tr/en",
-          "org": "TÜBİTAK"
+          "org": "TÜBİTAK",
+          "title_fr": "Institut de l'intelligence artificielle TÜBİTAK",
+          "title_ckb": "پەیمانگای تۆبیتاکی زیرەکی دەستکرد"
         },
         {
           "title_en": "KVKK – Personal Data Protection Authority",
           "title_ar": "هيئة حماية البيانات الشخصية KVKK",
           "title_tr": "KVKK Resmi Sitesi",
           "url": "https://marluc.co.uk/ai-governance/tr-kvkk-generative-ai-personal-data-guide",
-          "org": "KVKK"
+          "org": "KVKK",
+          "title_fr": "KVKK - Autorité de protection des données à caractère personnel",
+          "title_ckb": "KVKK - دەستەی پاراستنی زانیارییە کەسییەکان"
+        }
+      ],
+      "short_blurb_fr": "5 piliers nationaux de l'IA et des données · TÜBİTAK BİLGEM & AI Institute, Superordinateur TRUBA, KVKK et centres de données Turkcell",
+      "meta_desc_fr": "Guide vérifié sur l'IA souveraine et l'infrastructure numérique en Turquie: Institut d'intelligence artificielle TÜBİTAK, TRUBA National HPC, Autorité de protection des données personnelles (KVKK) et centres de données de niveau III de Turkcell.",
+      "columns_fr": [
+        "Institution / pilier",
+        "Rôle",
+        "Localisation",
+        "Mandat"
+      ],
+      "facts_fr": [
+        {
+          "title": "Réforme transfrontalière du KVKK 2024",
+          "text": "La Turquie a modifié la loi no 6698 en 2024 pour aligner les transferts transfrontaliers de données sur les clauses contractuelles standard de la RGPD de l'UE (CSC)."
+        }
+      ],
+      "short_blurb_ckb": "5 کۆڵەکەی نەتەوەیی AI و داتاکان · TÜBİTAK BİLGEM & AI Institute, TRUBA Supercomputer, KVKK & Turkcell Data Centers",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ زیرەکارەی دیجیتاڵی و هوشیارییە دەستکردەکانی تورکیا: پەیمانگای TÜBİTAK بۆ زانیارییە دەستکردەکان، TRUBA National HPC، دەستەی پاراستنی زانیارییە کەسییەکان (KVKK) و سەنتەری داتای جۆری سێیەمی Turkcell.",
+      "columns_ckb": [
+        "دامەزراوەی / کۆڵەک",
+        "ڕۆڵ",
+        "شوێنی",
+        "فەرماندەیی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "2024 چاکسازی سنووری KVKK",
+          "text": "تورکیا لە ساڵی 2024 یاسای ژمارە 6698 هەموارکرد بۆ هاوئاهەنگیکردنی گواستنەوەی زانیاری لە سنورەکان لەگەڵ بڕگەکانی گرێبەستەی ستاندارد لە شێوازی GDPR لە یەکێتی ئەوروپا."
         }
       ]
     },
@@ -2997,7 +4369,17 @@
             "Selçuk, İzmir",
             "Antik Efes yakınında düzenlenen Türkiye'nin en büyük geleneksel deve güreşi festivali"
           ],
-          "url": "https://en.wikipedia.org/wiki/Camel_wrestling"
+          "url": "https://en.wikipedia.org/wiki/Camel_wrestling",
+          "cols_fr": [
+            "Festival annuel d'hiver (janvier)",
+            "Selçuk, à Izmir",
+            "Le plus grand festival traditionnel du chameau de Yörük de Turquie a eu lieu près de l'ancienne Éphèse"
+          ],
+          "cols_ckb": [
+            "فێستیڤاڵی زستانەی ساڵانە (یانوەری)",
+            "سێڵچوک، ئیزمیر",
+            "گەورەترین فێستیڤاڵی تركیای ترەمیدیی یۆروک لە نزیك ئەفیسۆی باكوور بەڕێوەچوو"
+          ]
         }
       ],
       "facts_en": [
@@ -3024,9 +4406,49 @@
           "title_ar": "مهرجانات الجمال التراثية في إيجة",
           "title_tr": "Deve Güreşleri – Kültürel Özet",
           "url": "https://en.wikipedia.org/wiki/Camel_wrestling",
-          "org": "Reference"
+          "org": "Reference",
+          "title_fr": "La lutte des chameaux - Un aperçu culturel",
+          "title_ckb": "ڕەنگبازی تۆپ - تێڕوانینی فەرهەنگی"
+        }
+      ],
+      "short_blurb_fr": "Tradition distincte de la mer Égée · Yörük Camel Wrestling (Deve Güreşleri) à Selçuk/Aydın plutôt que des courses dans le désert arabe",
+      "meta_desc_fr": "Context honnête sur les traditions des chameaux en Turquie: la course des chameaux du désert arabe n'est pas pratiquée; l'héritage des chameaux de Turquie, centré sur Selçuk (Éphèse) et Aydın, est le chameau de la Résistance des chameaux de Yörük (Deve Güreşleri).",
+      "context_note_fr": "Note de l'éditorial: Türkiye n'a pas de pistes de course de chameaux du désert de style arabe. Au lieu de cela, les provinces de l'Aegean et de la Méditerranée occidentales de l'Anatolie conservent une tradition folklorique distinctive de 200 ans de Yörük: les festivals d'hiver de lutte des chameaux (Deve Güreşleri), les plus célèbres organisés chaque janvier à Selçuk (près d'Éphèse) et Aydın.",
+      "columns_fr": [
+        "Tradition culturelle / Festival",
+        "Saison",
+        "Région",
+        "Détails"
+      ],
+      "facts_fr": [
+        {
+          "title": "Différent de Gulf Racing",
+          "text": "En Turquie, les courses de chevaux sont régies par le Jockey Club de Turquie (TJK, fondé en 1950) sur des pistes importantes comme Veliefendi à Istanbul, tandis que les événements de chameaux sont des festivals culturels régionaux de Yörük."
+        }
+      ],
+      "short_blurb_ckb": "نەریتێکی جیاواز لە ئێکیا · یۆروک جامی جامی (Deve Güreşleri) لە سێلچوک/ایدین لەبری ڕکابەری بیابانەکانی عەرەبی",
+      "meta_desc_ckb": "چوارچێوەی ڕاستگۆ لەسەر نەریتەکانی تۆڕ لە تورکیا: ڕکابەری تۆری بیابان عەرەبی پەیڕەو ناکرێت؛ میراتی سەدەیانی تۆری تورکیا ڕکابەری تۆری یۆروکیە (Deve Güreşleri) ، کە لە Selçuk (ئافیسۆس) و Aydın سەرکەوتوایە.",
+      "context_note_ckb": "تێبینی: تورکیا هیچ شوێنێکی ڕەساتی تۆڕی تۆڕەکانی چۆل نییە بە شێوازی عەرەبی. لەبری ئەوە، پارێزگاکانی ڕۆژئاوای ئەناتۆلیا لە دەریای ئێکێ و ناوەراستی ناوەڕاستدا نەریتێکی جیای 200 ساڵەی یۆروکیان پاراستووە: فێستیڤاڵی ڕەساتی تۆڕەکان (Deve Güreşleri) ، کە بەناوبانگترینیان هەموو کانوونی دووەم لە سێلچوک (بە نزیک ئەفەسس) و ئایدین بەڕێوەدەچن.",
+      "columns_ckb": [
+        "نەریت و فێستیڤاڵی کولتووری",
+        "وەرز",
+        "هەرێم",
+        "وردەکارییەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "جیاواز لە یارییەکانی گلف",
+          "text": "لە تورکیادا، ڕکابەری ئەسپ لەلایەن یانەی جوکی تورکیا (TJK، دامەزراوە لە ساڵی ١٩٥٠) لە پراکتی سەرەکی وەک ڤیلیفێندی لە ئەستەنبوڵ بەڕێوەدەچێت، لە کاتێکدا ڕکابەری جامیش فێستیڤاڵە کولتوورییەکانی ناوچەی یۆروکن."
         }
       ]
     }
+  },
+  "country_meta_fr": {
+    "name": "Turquie",
+    "capital": "Ankara"
+  },
+  "country_meta_ckb": {
+    "name": "تورکیا",
+    "capital": "ئەنقەرە"
   }
 }

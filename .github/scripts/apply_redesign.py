@@ -6,7 +6,7 @@ interactive directory scripts, and real content.
 """
 import html, os, re, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mea_i18n import EXTRA_COUNTRY_LANGS, LANG_META, UI_EXTRA, NL_EXTRA, TOPICS_I18N, STRINGS
+from mea_i18n import EXTRA_COUNTRY_LANGS, LANG_META, UI_EXTRA, NL_EXTRA, TOPICS_I18N, STRINGS, COUNTRY_NAMES_EXTRA, HUB_COPY
 
 E = html.escape
 ROOT = os.getcwd()
@@ -92,6 +92,12 @@ EXTRA_CSS = """
 .f-stats[hidden]{display:none}
 .f-stats strong{color:var(--ink,#111827);font-weight:600;font-variant-numeric:tabular-nums}
 .f-stats .f-stats-dot{width:7px;height:7px;border-radius:50%;background:var(--accent,#0D9488);flex:none;display:inline-block}
+
+.langs{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;flex:none}
+.langs a{display:inline-flex;align-items:center;height:30px;padding:0 9px;border:1px solid var(--line-strong,#D5D9DF);border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap;color:#2B3138;background:#fff;text-decoration:none}
+.langs a:hover{border-color:var(--accent);color:var(--accent)}
+.langs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
+@media(max-width:720px){.hd{flex-wrap:wrap;padding-block:8px;row-gap:6px}.langs{order:3;width:100%;justify-content:flex-start}}
 """
 
 NET_STATS_JS = r"""<script>
@@ -854,7 +860,7 @@ def build_head(domain, cfg, lang, depth_root, title, seo_extra):
         f'<meta name="theme-color" content="#FFFFFF">\n'
         f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">\n'
         f'<link rel="apple-touch-icon" href="https://infinitle.com/assets/img/apple-touch-icon.png">\n'
-        f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css">\n'
+        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css">\n'
         f'{seo_extra}\n'
         f'<style>{CSS}\n{tokens}</style>\n'
         f'</head>\n<body>\n'
@@ -875,7 +881,7 @@ def build_header(domain, cfg, lang, depth_lang, nav_items, alt_href):
         f'<a class="brand" href="{home}" aria-label="{E(domain)}">'
         f'{LOGO_PICTURE}<span class="brand-name">{cfg["brand"]}</span></a>\n'
         f'<nav class="nav" aria-label="Main">{nav_html}</nav>\n'
-        f'<a class="lang" href="{alt_href}" hreflang="{t["other_hreflang"]}" lang="{t["other"]}">{t["other_label"]}</a>\n'
+        f'<nav class="langs" aria-label="Languages">{alt_href}</nav>\n'
         f'<details class="menu"><summary aria-label="{t["menu"]}"><span></span></summary>'
         f'<nav class="menu-panel" aria-label="{t["menu"]}">{nav_html}</nav></details>\n'
         f'</div>\n</header>\n'
@@ -1530,14 +1536,15 @@ def mea_main():
         r_lang="../"*depth_lang
         r_root="../"*depth_root
         if page_langs is None:
-            page_langs=["en","ar"]
+            page_langs=["en","ar","fr","tr","ckb"]
         def canon(l,n):
             pref="" if l=="en" else (l+"/")
             return "https://"+D+"/"+pref+("" if n=="index.html" else n)
         def rel_to(target_l):
             pref="" if target_l=="en" else (target_l+"/")
             return r_root + pref + name
-        alt=rel_to("en" if lang!="en" else "ar")
+        _LBL={"en":"EN","ar":"عربي","fr":"FR","tr":"TR","ckb":"کوردی"}
+        alt="".join(f'<a href="{rel_to(lc)}" hreflang="{lc}" lang="{lc}"'+(' aria-current="page"' if lc==lang else '')+f'>{_LBL[lc]}</a>' for lc in ["en","ar","fr","tr","ckb"])
         og_loc=LANG_META.get(lang,("English","ltr","en_US"))[2]
         alt_links=[f'<link rel="alternate" hreflang="{l}" href="{canon(l,name)}">' for l in page_langs]
         alt_links.append(f'<link rel="alternate" hreflang="x-default" href="{canon("en",name)}">')
@@ -1740,7 +1747,7 @@ def mea_main():
             body+=sec("other-countries",T("Explore","استكشف"),T("Other countries","دول أخرى"),"",f'<div class="chips">{others}</div>',True)
             desc=T(f"{name} on middleeastagent.com: "+("17 live, source-verified guides covering schools, property, fine dining, free zones, healthcare, culture and technology." if live else "guides to schools, property, business, culture and technology are coming soon. Sign up to be notified."),
                    f"{name} على middleeastagent.com: "+("17 دليلاً متاحاً وموثّقاً بالمصادر حول المدارس والعقارات والمطاعم والمناطق الحرة والصحة والثقافة والتكنولوجيا." if live else "أدلة المدارس والعقارات والأعمال والثقافة والتكنولوجيا قريباً. سجّل لتصلك إشعارات عند إطلاقها."))
-            c_langs=["en","ar"]+(EXTRA_COUNTRY_LANGS.get(c_slug,[]) if has_json else [])
+            c_langs=["en","ar","fr","tr","ckb"]
             render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides coming soon")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة قريباً")+f" | {D}"),desc,body,c_slug,c,page_langs=c_langs)
 
             # Render all 17 topic pages for countries with JSON data
@@ -2053,12 +2060,37 @@ def mea_main():
                             "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"}}
                 render(el,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl,page_langs=c_langs)
 
+
+    # Generate fr, tr, ckb versions of hub pages (index.html, uae.html, data.html, photo-credits.html)
+    for el in ["fr", "tr", "ckb"]:
+        hc = HUB_COPY[el]
+        def _cname(c): return COUNTRY_NAMES_EXTRA.get(c[0], {}).get(el, (c[1], c[3]))[0]
+        def _ccap(c): return COUNTRY_NAMES_EXTRA.get(c[0], {}).get(el, (c[1], c[3]))[1]
+        def _ctiles(clist):
+            out = []
+            for idx, c in enumerate(clist):
+                nm, cap = _cname(c), _ccap(c)
+                out.append(f'<li><a class="tile cat has-img c{idx%4+1}" href="{c[0]}.html" data-search="{E((nm+" "+cap+" "+c[1]).lower())}"><span class="tile-media"><img src="../assets/countries/{c[0]}.webp" alt="{E(nm)}" width="600" height="400" loading="lazy" decoding="async"><span class="tile-badge">{E(hc["live_tag"])}</span></span><span class="tile-body"><span class="tag">{E(cap)}</span><h3>{E(nm)}</h3></span></a></li>')
+            return '<ul class="tiles mea-tiles">' + "".join(out) + '</ul>'
+        chips = "".join(f'<a class="chip c{i%4+1}" href="{c[0]}.html"><i></i>{E(_cname(c))}</a>' for i, c in enumerate(COUNTRIES[:6]))
+        hbody = (f'<section class="hero"><div class="wrap mea-hero"><div><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["h1"])}</h1><p class="lead">{E(hc["lead"])}</p><div class="chips">{chips}</div></div><div class="mea-hero-img"><img src="../assets/countries/uae.webp" alt="middleeastagent.com" width="600" height="400"></div></div></section>\n' + sec("countries", hc["gcc_ey"], hc["gcc_h"], hc["gcc_p"], _ctiles(COUNTRIES[:6])) + sec("more", hc["reg_ey"], hc["reg_h"], hc["reg_p"], _ctiles(COUNTRIES[6:]), True) + newsletter(el) + build_network_section(D, el))
+        render(el, "index.html", f'{hc["h1"]} | {D}', hc["lead"], hbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        uae_links = "".join(f'<li><a class="tile has-img c{i%4+1}" href="https://{dom}/{el}/"><span class="tile-body"><h3>{E(dom)}</h3><p>{E(en_l)}</p></span></a></li>' for i, (dom, en_l, ar_l) in enumerate(NETWORK) if dom not in ("infinitle.com", "middleeastagent.com"))
+        ubody = (f'<section class="hero"><div class="wrap"><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["uae_h"])}</h1><p class="lead">{E(hc["uae_lead"])}</p></div></section>\n' + sec("uae-sites", hc["uae_btn"], hc["uae_h"], "", f'<ul class="tiles">{uae_links}</ul>') + newsletter(el))
+        render(el, "uae.html", f'{hc["uae_h"]} | {D}', hc["uae_lead"], ubody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        rows = "".join(f'<tr><td><a href="{c[0]}.html">{E(_cname(c))}</a></td><td>{E(_ccap(c))}</td><td>17</td></tr>' for c in COUNTRIES)
+        dbody = (f'<section class="hero"><div class="wrap"><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["data_title"])}</h1><p class="lead">{E(hc["data_desc"])}</p></div></section>\n' + sec("coverage", hc["data_title"], hc["h1"], "", f'<div class="dt-wrap"><table class="dt-table"><thead><tr><th>Country</th><th>Capital</th><th>Guides</th></tr></thead><tbody>{rows}</tbody></table></div>') + newsletter(el))
+        render(el, "data.html", hc["data_title"], hc["data_desc"], dbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        cl = "".join(credit_item(_cname(c), credits["countries"][c[0]]) for c in COUNTRIES)
+        pbody = f'<section class="hero"><div class="wrap"><h1>{E(hc["pc_title"])}</h1><p class="lead">{E(hc["pc_desc"])}</p></div></section><section class="section"><div class="wrap"><ul class="credits">{cl}</ul></div></section>'
+        render(el, "photo-credits.html", hc["pc_title"], hc["pc_desc"], pbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+
     names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+["data.html","photo-credits.html"]
     def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     total_pages=0
     for n in names:
-        plangs=page_lang_map.get(n,["en","ar"])
+        plangs=page_lang_map.get(n,["en","ar","fr","tr","ckb"])
         alts="".join(f'<xhtml:link rel="alternate" hreflang="{al}" href="{url(al,n)}"/>' for al in plangs)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",n)}"/>'
         for l in plangs:
             sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-26</lastmod>{alts}</url>')

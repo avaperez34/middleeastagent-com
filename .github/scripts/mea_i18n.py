@@ -2,10 +2,17 @@
 """Multilingual strings & metadata for middleeastagent.com extra local languages (FR, TR, CKB)."""
 
 EXTRA_COUNTRY_LANGS = {
-    "lebanon": ["fr"],
-    "morocco": ["fr"],
-    "turkey": ["tr"],
-    "iraq": ["ckb"],
+    "saudi-arabia": ["fr", "tr", "ckb"],
+    "qatar": ["fr", "tr", "ckb"],
+    "kuwait": ["fr", "tr", "ckb"],
+    "bahrain": ["fr", "tr", "ckb"],
+    "oman": ["fr", "tr", "ckb"],
+    "jordan": ["fr", "tr", "ckb"],
+    "egypt": ["fr", "tr", "ckb"],
+    "lebanon": ["fr", "tr", "ckb"],
+    "morocco": ["fr", "tr", "ckb"],
+    "turkey": ["fr", "tr", "ckb"],
+    "iraq": ["fr", "tr", "ckb"],
 }
 
 LANG_META = {
@@ -24,7 +31,7 @@ UI_EXTRA = {
         foot_links=[],
         about_desc="L'extension Moyen-Orient du réseau indépendant Infinitle : guides vérifiés par pays et par thème, avec sources officielles.",
         pc_label="Crédits photos",
-        adv_label="Annoncer",
+        adv_label="Annoncer", net_eyebrow="Réseau Infinitle", net_h="Explorer le réseau Infinitle", net_p="Guides indépendants aux Émirats et dans le Golfe, consultables via Infinitle Agent.",
     ),
     "tr": dict(
         lang="tr", dir="ltr", other="en", other_label="English", other_hreflang="en",
@@ -33,7 +40,7 @@ UI_EXTRA = {
         foot_links=[],
         about_desc="Bağımsız Infinitle ağının Orta Doğu ve bölge rehberi: resmi kaynaklara dayalı, ülke bazlı doğrulanmış rehberler.",
         pc_label="Fotoğraf kaynakları",
-        adv_label="Reklam verin",
+        adv_label="Reklam verin", net_eyebrow="Infinitle Ağı", net_h="Infinitle ağını keşfedin", net_p="BAE ve Körfez genelinde bağımsız rehberler; tümü Infinitle Agent ile aranabilir.",
     ),
     "ckb": dict(
         lang="ckb", dir="rtl", other="en", other_label="English", other_hreflang="en",
@@ -42,7 +49,7 @@ UI_EXTRA = {
         foot_links=[],
         about_desc="فراوانبوونی تۆڕی سەربەخۆی Infinitle لە ڕۆژهەڵاتی ناوەڕاست: ڕێنمایی پشتڕاستکراو بە سەرچاوەی فەرمی بۆ هەر وڵاتێک.",
         pc_label="سەرچاوەی وێنەکان",
-        adv_label="ڕیکلام بکە",
+        adv_label="ڕیکلام بکە", net_eyebrow="تۆڕی Infinitle", net_h="تۆڕی Infinitle بدۆزەرەوە", net_p="ڕێنمایی سەربەخۆ لە ئیمارات و کەنداو، هەموویان لە ڕێگەی Infinitle Agent دەگەڕێن.",
     ),
 }
 
@@ -223,5 +230,75 @@ STRINGS = {
         context_badge="تێبینی دۆخی ناوخۆیی",
         default_ctx="تێبینی سەرنووسەر: ئەم کەرتە لە ئێستادا لە {country} سنووردار یان سەرەتاییە. ئەم پەڕەیە دۆخی ڕاستەقینەی پشتڕاستکراو دەخاتە ڕوو.",
         meta_country="ڕێنماییە پشتڕاستکراوەکانی {country} لەسەر middleeastagent.com: {n} بابەتی پشتڕاستکراو بە سەرچاوەی فەرمی.",
+    ),
+}
+
+
+COUNTRY_NAMES_EXTRA = {
+    "uae": {"fr": ("Émirats arabes unis", "Abou Dabi"), "tr": ("Birleşik Arap Emirlikleri", "Abu Dabi"), "ckb": ("ئیماراتی یەکگرتووی عەرەبی", "ئەبو زەبی")},
+    "saudi-arabia": {"fr": ("Arabie saoudite", "Riyad"), "tr": ("Suudi Arabistan", "Riyad"), "ckb": ("عەرەبستانی سعوودی", "ڕیاز")},
+    "qatar": {"fr": ("Qatar", "Doha"), "tr": ("Katar", "Doha"), "ckb": ("قەتەر", "دۆحە")},
+    "kuwait": {"fr": ("Koweït", "Koweït"), "tr": ("Kuveyt", "Kuveyt"), "ckb": ("کوێت", "شاری کوێت")},
+    "bahrain": {"fr": ("Bahreïn", "Manama"), "tr": ("Bahreyn", "Manama"), "ckb": ("بەحرەین", "مەنامە")},
+    "oman": {"fr": ("Oman", "Mascate"), "tr": ("Umman", "Maskat"), "ckb": ("عومان", "مەسقەت")},
+    "jordan": {"fr": ("Jordanie", "Amman"), "tr": ("Ürdün", "Amman"), "ckb": ("ئوردن", "عەممان")},
+    "egypt": {"fr": ("Égypte", "Le Caire"), "tr": ("Mısır", "Kahire"), "ckb": ("میسر", "قاهیرە")},
+    "lebanon": {"fr": ("Liban", "Beyrouth"), "tr": ("Lübnan", "Beyrut"), "ckb": ("لوبنان", "بەیرووت")},
+    "morocco": {"fr": ("Maroc", "Rabat"), "tr": ("Fas", "Rabat"), "ckb": ("مەغریب", "ڕیبات")},
+    "turkey": {"fr": ("Turquie", "Ankara"), "tr": ("Türkiye", "Ankara"), "ckb": ("تورکیا", "ئەنقەرە")},
+    "iraq": {"fr": ("Irak", "Bagdad"), "tr": ("Irak", "Bağdat"), "ckb": ("عێراق", "بەغدا")},
+}
+
+HUB_COPY = {
+    "fr": dict(
+        ey="Réseau Infinitle · 12 pays en ligne",
+        h1="Guides du Moyen-Orient, pays par pays",
+        lead="L'extension Moyen-Orient du réseau indépendant Infinitle : 12 pays et 17 thématiques sourcées chacun.",
+        gcc_ey="Conseil de coopération du Golfe", gcc_h="Les 6 pays du Golfe",
+        gcc_p="Les 6 pays du CCG sont en ligne avec 17 guides vérifiés chacun.",
+        reg_ey="Moyen-Orient & Afrique du Nord", reg_h="Autres pays de la région",
+        reg_p="Guides vérifiés par pays : Jordanie, Égypte, Liban, Maroc, Turquie et Irak.",
+        uae_h="Émirats arabes unis — 17 sites spécialisés en ligne",
+        uae_lead="Les Émirats arabes unis sont le point de départ du réseau Infinitle. Tous nos guides EAU sont en ligne.",
+        data_title="Données et méthodologie — middleeastagent.com",
+        data_desc="Chiffres vérifiés et couverture des 12 pays du réseau middleeastagent.com.",
+        pc_title="Crédits photos — middleeastagent.com",
+        pc_desc="Sources, photographes et licences des images utilisées sur middleeastagent.com.",
+        live_tag="En ligne · 17 guides",
+        uae_btn="Explorer les guides des Émirats",
+    ),
+    "tr": dict(
+        ey="Infinitle ağı · 12 ülke yayında",
+        h1="Ülke ülke Orta Doğu rehberleri",
+        lead="Bağımsız Infinitle ağının Orta Doğu genişlemesi: her biri 17 kaynaklı konuya sahip 12 ülke.",
+        gcc_ey="Körfez İşbirliği Konseyi", gcc_h="6 Körfez ülkesi",
+        gcc_p="6 KİK ülkesinin tamamı her biri 17 doğrulanmış rehberle yayında.",
+        reg_ey="Orta Doğu ve Kuzey Afrika", reg_h="Bölgedeki diğer ülkeler",
+        reg_p="Ülke bazlı doğrulanmış rehberler: Ürdün, Mısır, Lübnan, Fas, Türkiye ve Irak.",
+        uae_h="Birleşik Arap Emirlikleri — 17 uzman site yayında",
+        uae_lead="Birleşik Arap Emirlikleri, Infinitle ağının başlangıç noktasıdır. Tüm BAE rehberlerimiz yayında.",
+        data_title="Veriler ve Metodoloji — middleeastagent.com",
+        data_desc="middleeastagent.com ağındaki 12 ülkenin doğrulanmış verileri ve kapsamı.",
+        pc_title="Fotoğraf kaynakları — middleeastagent.com",
+        pc_desc="middleeastagent.com üzerinde kullanılan görsellerin kaynakları ve lisansları.",
+        live_tag="Yayında · 17 rehber",
+        uae_btn="BAE rehberlerini keşfet",
+    ),
+    "ckb": dict(
+        ey="تۆڕی Infinitle · ١٢ وڵات ئێستا کاران",
+        h1="ڕێنماییەکانی ڕۆژهەڵاتی ناوەڕاست، وڵات بە وڵات",
+        lead="فراوانبوونی تۆڕی سەربەخۆی Infinitle لە ڕۆژهەڵاتی ناوەڕاست: ١٢ وڵات و ١٧ بابەتی پشتڕاستکراو بۆ هەر وڵاتێک.",
+        gcc_ey="ئەنجومەنی هاریکاری کەنداو", gcc_h="٦ وڵاتی کەنداو",
+        gcc_p="هەموو ٦ وڵاتی ئەنجومەنی هاریکاری کەنداو ئێستا کاران بە ١٧ ڕێنمایی پشتڕاستکراوەوە.",
+        reg_ey="ڕۆژهەڵاتی ناوەڕاست و باکووری ئەفریقا", reg_h="وڵاتانی تری هەرێمەکە",
+        reg_p="ڕێنمایی پشتڕاستکراو بۆ ئوردن، میسر، لوبنان، مەغریب، تورکیا و عێراق.",
+        uae_h="ئیماراتی یەکگرتووی عەرەبی — ١٧ ماڵپەڕی پسپۆڕ کاران",
+        uae_lead="ئیماراتی یەکگرتووی عەرەبی خاڵی دەستپێکی تۆڕی Infinitle یە. هەموو ڕێنماییەکانمان کاران.",
+        data_title="داتا و میتۆدۆلۆژی — middleeastagent.com",
+        data_desc="ژمارە پشتڕاستکراوەکان و ڕووماڵکردنی ١٢ وڵات لە middleeastagent.com.",
+        pc_title="سەرچاوەی وێنەکان — middleeastagent.com",
+        pc_desc="سەرچاوە و مۆڵەتی وێنە بەکارهاتووەکان لە middleeastagent.com.",
+        live_tag="کارایە · ١٧ ڕێنمایی",
+        uae_btn="ڕێنماییەکانی ئیمارات ببینە",
     ),
 }
