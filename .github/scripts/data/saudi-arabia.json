@@ -1,0 +1,3309 @@
+{
+  "country": "saudi-arabia",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "8 UNESCO World Heritage Sites · Diriyah, Hegra & Al-Balad",
+      "short_blurb_ar": "8 مواقع تراث عالمي لليونسكو · الدرعية والحجر وجدة التاريخية",
+      "meta_desc_en": "Verified guide to Saudi Arabia's 8 UNESCO World Heritage Sites and cultural heritage institutions, from At-Turaif in Diriyah and Hegra in AlUla to Historic Jeddah and Al-Faw.",
+      "meta_desc_ar": "دليل موثّق لمواقع التراث العالمي الثمانية لليونسكو في المملكة العربية السعودية، من حي الطريف بالدرعية والحجر بالعلا إلى جدة التاريخية والفاو.",
+      "intro_en": [
+        "Saudi Arabia is home to eight UNESCO World Heritage Sites spanning millennia of Arabian Peninsula civilisation—from prehistoric rock art in Hail and the Nabataean monumental tombs of Hegra (AlUla) to the mud-brick citadel of At-Turaif in Diriyah and the coral-stone merchant houses of Historic Jeddah (Al-Balad).",
+        "Heritage conservation is led nationally by the Heritage Commission under the Ministry of Culture, alongside dedicated royal commissions including the Royal Commission for AlUla (RCU) and the Diriyah Gate Development Authority (DGDA). In 2024, the Cultural Landscape of Al-Faw Archaeological Area became Saudi Arabia's eighth UNESCO inscription.",
+        "Together with the two Holy Mosques in Makkah and Madinah and regional museums such as the National Museum in Riyadh and Ithra in Dhahran, these sites anchor the Kingdom's cultural and architectural identity."
+      ],
+      "intro_ar": [
+        "تضم المملكة العربية السعودية ثمانية مواقع مسجلة على قائمة التراث العالمي لليونسكو، تمتد عبر آلاف السنين من حضارة شبه الجزيرة العربية؛ من الفنون الصخرية في حائل ومدافن الأنباط في الحجر (العلا) إلى حي الطريف بالدرعية وبيوت المرجان في جدة التاريخية (البلد).",
+        "تتولى هيئة التراث التابعة لوزارة الثقافة الإشراف الوطني على صون المواقع الأثرية، إلى جانب الهيئات الملكية المتخصصة مثل الهيئة الملكية لمحافظة العلا وهيئة تطوير بوابة الدرعية. وفي عام 2024 أُدرج المشهد الثقافي لمنطقة الفاو الأثرية كالموقع السعودي الثامن في اليونسكو.",
+        "وإلى جانب الحرمين الشريفين في مكة المكرمة والمدينة المنورة والمتحف الوطني بالرياض ومركز إثراء في الظهران، تشكّل هذه المواقع ركائز الهوية التاريخية والثقافية للمملكة."
+      ],
+      "columns_en": [
+        "Heritage Site",
+        "Designation / Year",
+        "Region",
+        "Significance"
+      ],
+      "columns_ar": [
+        "الموقع التراثي",
+        "التصنيف / السنة",
+        "المنطقة",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Hegra Archaeological Site (Al-Hijr / Madain Salih)",
+          "name_ar": "موقع الحجر الأثري (مدائن صالح)",
+          "cols_en": [
+            "UNESCO World Heritage (2008)",
+            "AlUla, Madinah Region",
+            "First Saudi UNESCO site; largest conserved Nabataean city south of Petra"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2008)",
+            "العلا، منطقة المدينة المنورة",
+            "أول موقع سعودي في اليونسكو؛ أكبر مدينة نبطية محفوظة جنوب البتراء"
+          ],
+          "url": "https://whc.unesco.org/en/list/1293/"
+        },
+        {
+          "name_en": "At-Turaif District in ad-Dir'iyah",
+          "name_ar": "حي الطريف في الدرعية",
+          "cols_en": [
+            "UNESCO World Heritage (2010)",
+            "Diriyah, Riyadh Region",
+            "First capital of the Saudi dynasty; iconic Najdi mud-brick architecture"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2010)",
+            "الدرعية، منطقة الرياض",
+            "العاصمة الأولى للدولة السعودية؛ أبرز نموذج للعمارة النجدية الطينية"
+          ],
+          "url": "https://whc.unesco.org/en/list/1329/"
+        },
+        {
+          "name_en": "Historic Jeddah, the Gate to Makkah (Al-Balad)",
+          "name_ar": "جدة التاريخية (البلد) — بوابة مكة",
+          "cols_en": [
+            "UNESCO World Heritage (2014)",
+            "Jeddah, Makkah Region",
+            "7th-century Red Sea port known for coral-stone tower houses and Roshan wooden balconies"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2014)",
+            "جدة، منطقة مكة المكرمة",
+            "ميناء تاريخي على البحر الأحمر يتميز ببيوت الحجر المرجاني والرواشين الخشبية"
+          ],
+          "url": "https://whc.unesco.org/en/list/1361/"
+        },
+        {
+          "name_en": "Rock Art in the Hail Region",
+          "name_ar": "الفنون الصخرية في منطقة حائل",
+          "cols_en": [
+            "UNESCO World Heritage (2015)",
+            "Jubbah & Shuwaymis, Hail",
+            "10,000 years of human and animal petroglyphs carved into desert rock faces"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2015)",
+            "جبة والشويمس، حائل",
+            "نقوش ورسوم صخرية تمتد عبر 10,000 عام توثّق حياة الإنسان والحيوان"
+          ],
+          "url": "https://whc.unesco.org/en/list/1472/"
+        },
+        {
+          "name_en": "Al-Ahsa Oasis",
+          "name_ar": "واحة الأحساء",
+          "cols_en": [
+            "UNESCO World Heritage (2018)",
+            "Eastern Province",
+            "World's largest palm oasis (~2.5 million date palms), historic springs & gardens"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2018)",
+            "المنطقة الشرقية",
+            "أكبر واحة نخيل في العالم (~2.5 مليون نخلة) وعيون مائية وحدائق تاريخية"
+          ],
+          "url": "https://whc.unesco.org/en/list/1563/"
+        },
+        {
+          "name_en": "Ḥimā Cultural Area",
+          "name_ar": "منطقة حمى الثقافية",
+          "cols_en": [
+            "UNESCO World Heritage (2021)",
+            "Najran Region",
+            "Ancient caravan-route rock inscriptions in Musnad, Aramaic, Thamudic & Arabic scripts"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2021)",
+            "منطقة نجران",
+            "نقوش صخرية على طرق القوافل القديمة بالمسند والآرامية والثمودية والعربية"
+          ],
+          "url": "https://whc.unesco.org/en/list/1619/"
+        },
+        {
+          "name_en": "‘Uruq Bani Ma’arid",
+          "name_ar": "محمية عروق بني معارض",
+          "cols_en": [
+            "UNESCO Natural Heritage (2023)",
+            "Western edge of Empty Quarter",
+            "Saudi Arabia's first natural UNESCO site; desert dunes & reintroduced Arabian oryx"
+          ],
+          "cols_ar": [
+            "تراث طبيعي عالمي لليونسكو (2023)",
+            "الطرف الغربي للربع الخالي",
+            "أول موقع تراث طبيعي سعودي في اليونسكو؛ كثبان صحراوية وموطن المها العربي"
+          ],
+          "url": "https://whc.unesco.org/en/list/1699/"
+        },
+        {
+          "name_en": "Cultural Landscape of Al-Faw Archaeological Area",
+          "name_ar": "المشهد الثقافي لمنطقة الفاو الأثرية",
+          "cols_en": [
+            "UNESCO World Heritage (2024)",
+            "Riyadh Region (Wadi Al-Dawasir)",
+            "Ancient capital of the Kingdom of Kindah along Arabian trade routes"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2024)",
+            "منطقة الرياض (وادي الدواسر)",
+            "العاصمة القديمة لمملكة كندة على طرق التجارة العربية القديمة"
+          ],
+          "url": "https://whc.unesco.org/en/list/1712/"
+        },
+        {
+          "name_en": "Ithra (King Abdulaziz Center for World Culture)",
+          "name_ar": "مركز الملك عبدالعزيز الثقافي العالمي (إثراء)",
+          "cols_en": [
+            "Cultural Landmark & Museum",
+            "Dhahran, Eastern Province",
+            "Flagship museum, library, energy exhibit & cultural hub by Saudi Aramco"
+          ],
+          "cols_ar": [
+            "معلم ثقافي ومتحف",
+            "الظهران، المنطقة الشرقية",
+            "متحف ومكتبة ومركز ثقافي رائد تابع لأرامكو السعودية"
+          ],
+          "url": "https://www.ithra.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Eight UNESCO Inscriptions",
+          "text": "Saudi Arabia holds 8 properties on the UNESCO World Heritage List (7 cultural and 1 natural), verified via whc.unesco.org."
+        },
+        {
+          "title": "Heritage Commission",
+          "text": "Established under the Ministry of Culture, the Heritage Commission (heritage.moc.gov.sa) maintains the National Antiquities Register and oversees site conservation."
+        },
+        {
+          "title": "Visitor Booking",
+          "text": "Timed-entry permits are required for At-Turaif (Diriyah) and Hegra guided heritage tours (experiencealula.com)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ثمانية مواقع في اليونسكو",
+          "text": "تمتلك السعودية 8 مواقع مسجلة في قائمة التراث العالمي لليونسكو (7 ثقافية وموقع طبيعي واحد)."
+        },
+        {
+          "title": "هيئة التراث",
+          "text": "تشرف هيئة التراث التابعة لوزارة الثقافة (heritage.moc.gov.sa) على السجل الوطني للآثار وبرامج الترميم والصون."
+        },
+        {
+          "title": "حجوزات الزيارة",
+          "text": "تتطلب زيارة حي الطريف بالدرعية وجولات الحجر بالعلا حجز تذاكر مسبق عبر المنصات الرسمية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention — Saudi Arabia (8 Sites)",
+          "title_ar": "اليونسكو — مواقع التراث العالمي في المملكة العربية السعودية",
+          "url": "https://whc.unesco.org/en/statesparties/sa/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Heritage Commission — Ministry of Culture",
+          "title_ar": "هيئة التراث — وزارة الثقافة",
+          "url": "https://heritage.moc.gov.sa/en",
+          "org": "Ministry of Culture KSA"
+        },
+        {
+          "title_en": "Experience AlUla — Royal Commission for AlUla",
+          "title_ar": "استكشف العلا — الهيئة الملكية لمحافظة العلا",
+          "url": "https://www.experiencealula.com/",
+          "org": "RCU"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "9 accredited schools · Riyadh, Jeddah, Dhahran & KAUST",
+      "short_blurb_ar": "9 مدارس دولية معتمدة · الرياض وجدة والظهران وكاوست",
+      "meta_desc_en": "Verified directory of accredited international schools in Saudi Arabia across Riyadh, Jeddah, Dhahran and Thuwal (KAUST), covering British, American, IB and French curricula.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في السعودية بالرياض وجدة والظهران وثول (كاوست)، للمناهج البريطانية والأمريكية والبكالوريا الدولية والفرنسية.",
+      "intro_en": [
+        "Saudi Arabia's international school sector has expanded rapidly alongside Vision 2030 and the Regional Headquarters (RHQ) programme, with top accredited schools concentrated in Riyadh, Jeddah, the Eastern Province (Dhahran/Al-Khobar), and the academic community of KAUST in Thuwal.",
+        "Private and international schools operate under the licensing of the Ministry of Education (MOE), while leading campuses hold international accreditations from bodies such as the Council of International Schools (CIS), British Schools Overseas (BSO), Middle States Association (MSA), Cognia, NEASC, the International Baccalaureate Organization (IBO), and France's AEFE.",
+        "Because demand in Riyadh and Jeddah is high, families relocating to Saudi Arabia should confirm MOE licensing, current accreditation status, and waiting-list timelines directly with each school's admissions office."
+      ],
+      "intro_ar": [
+        "شهد قطاع المدارس الدولية في المملكة العربية السعودية توسعاً ملحوظاً بالتوازي مع رؤية 2030 وبرنامج المقرات الإقليمية، وتتركز أبرز المدارس المعتمدة في الرياض وجدة والمنطقة الشرقية (الظهران والخبر) ومجتمع جامعة كاوست في ثول.",
+        "تعمل المدارس الخاصة والدولية بترخيص من وزارة التعليم السعودية، فيما تحمل أبرز المدارس اعتمادات دولية من جهات مثل CIS وBSO وMSA وCognia وNEASC ومنظمة البكالوريا الدولية (IBO) ووكالة AEFE الفرنسية.",
+        "ونظراً لارتفاع الطلب في الرياض وجدة، يُنصح أولياء الأمور بالتحقق من الاعتمادات ومواعيد قوائم الانتظار مباشرة عبر مكاتب القبول في كل مدرسة."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Accreditation",
+        "City"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الاعتماد",
+        "المدينة"
+      ],
+      "entries": [
+        {
+          "name_en": "British International School Riyadh (BISR)",
+          "name_ar": "المدرسة البريطانية الدولية بالرياض (BISR)",
+          "cols_en": [
+            "British (EYFS to A-Level / IB options)",
+            "BSO, COBIS, CIS",
+            "Riyadh (multiple campuses)"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level وخيارات IB)",
+            "BSO، COBIS، CIS",
+            "الرياض (عدة فروع)"
+          ],
+          "url": "https://www.bisr.com.sa/"
+        },
+        {
+          "name_en": "American International School – Riyadh (AIS-R)",
+          "name_ar": "المدرسة الأمريكية الدولية بالرياض (AIS-R)",
+          "cols_en": [
+            "American & IB Diploma",
+            "NEASC, CIS, IBO",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "أمريكي وبكالوريا دولية (IB)",
+            "NEASC، CIS، IBO",
+            "الرياض"
+          ],
+          "url": "https://www.aisr.org/"
+        },
+        {
+          "name_en": "British International School of Jeddah (BISJ)",
+          "name_ar": "المدرسة البريطانية الدولية بجدة (BISJ)",
+          "cols_en": [
+            "British (IGCSE) & IB Diploma",
+            "CIS, NEASC, IBO, COBIS",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE) وبكالوريا دولية",
+            "CIS، NEASC، IBO، COBIS",
+            "جدة"
+          ],
+          "url": "https://www.bis-jeddah.com/"
+        },
+        {
+          "name_en": "American International School of Jeddah (AISJ)",
+          "name_ar": "المدرسة الأمريكية الدولية بجدة (AISJ)",
+          "cols_en": [
+            "American (AP) & IB Diploma",
+            "MSA, IBO",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "أمريكي (AP) وبكالوريا دولية",
+            "MSA، IBO",
+            "جدة"
+          ],
+          "url": "https://www.aisj.edu.sa/"
+        },
+        {
+          "name_en": "The KAUST School (TKS)",
+          "name_ar": "مدرسة كاوست (The KAUST School)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "IBO, CIS, NEASC",
+            "Thuwal (KAUST Campus)"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة (PYP, MYP, DP)",
+            "IBO، CIS، NEASC",
+            "ثول (حرم جامعة كاوست)"
+          ],
+          "url": "https://school.kaust.edu.sa/"
+        },
+        {
+          "name_en": "International Schools Group (ISG) — Dhahran",
+          "name_ar": "مجموعة المدارس الدولية (ISG) — الظهران",
+          "cols_en": [
+            "American, British (DBGS) & IB Diploma",
+            "MSA (American), CIS (British), IBO",
+            "Dhahran / Al-Khobar"
+          ],
+          "cols_ar": [
+            "أمريكي وبريطاني (DBGS) وبكالوريا دولية",
+            "MSA، CIS، IBO",
+            "الظهران / الخبر"
+          ],
+          "url": "https://www.isg.edu.sa/"
+        },
+        {
+          "name_en": "King's College Riyadh",
+          "name_ar": "كينغز كوليدج الرياض (King's College Riyadh)",
+          "cols_en": [
+            "British (UK independent school branch)",
+            "MOE Licensed · King's College Taunton",
+            "Diriyah / Riyadh"
+          ],
+          "cols_ar": [
+            "بريطاني (فرع كينغز كوليدج تاونتون)",
+            "مرخصة من وزارة التعليم",
+            "الدرعية / الرياض"
+          ],
+          "url": "https://www.kingscollegeriyadh.com/"
+        },
+        {
+          "name_en": "Downe House Riyadh",
+          "name_ar": "داون هاوس الرياض (Downe House Riyadh)",
+          "cols_en": [
+            "British (Girls' & Pre-Prep)",
+            "MOE Licensed · Downe House UK",
+            "Al Aqeeq, Riyadh"
+          ],
+          "cols_ar": [
+            "بريطاني (فرع داون هاوس البريطانية)",
+            "مرخصة من وزارة التعليم",
+            "العقيق، الرياض"
+          ],
+          "url": "https://www.downehouseriyadh.com/"
+        },
+        {
+          "name_en": "Lycée Français International de Riyad (LFIR)",
+          "name_ar": "الثانوية الفرنسية الدولية بالرياض (LFIR)",
+          "cols_en": [
+            "French National Curriculum (Baccalauréat)",
+            "AEFE Accredited",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "معتمدة من AEFE",
+            "الرياض"
+          ],
+          "url": "https://www.lfir.edu.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Ministry of Education Licensing",
+          "text": "All international schools in Saudi Arabia are licensed by the Ministry of Education (moe.gov.sa) and supervised on facilities, safety, and local curriculum requirements."
+        },
+        {
+          "title": "UK Independent School Entrants",
+          "text": "Riyadh has attracted direct branches of British independent schools—including King's College Riyadh and Downe House Riyadh—under Vision 2030 education partnerships."
+        },
+        {
+          "title": "Eastern Province ISG Network",
+          "text": "International Schools Group (ISG) operates accredited American and British schools (including Dhahran British Grammar School) serving the Eastern Province energy and business community."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ترخيص وزارة التعليم",
+          "text": "تخضع جميع المدارس الدولية في السعودية لترخيص وإشراف وزارة التعليم (moe.gov.sa)."
+        },
+        {
+          "title": "فروع المدارس البريطانية المستقلة",
+          "text": "استقطبت الرياض فروعاً مباشرة لمدارس بريطانية عريقة مثل كينغز كوليدج الرياض وداون هاوس الرياض ضمن مبادرات رؤية 2030."
+        },
+        {
+          "title": "شبكة ISG في المنطقة الشرقية",
+          "text": "تدير مجموعة المدارس الدولية (ISG) مدارس أمريكية وبريطانية معتمدة تخدم مجتمع الأعمال والطاقة في الظهران والخبر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Education Saudi Arabia",
+          "title_ar": "وزارة التعليم — المملكة العربية السعودية",
+          "url": "https://www.moe.gov.sa/",
+          "org": "MOE KSA"
+        },
+        {
+          "title_en": "International Schools Group (ISG) — Accreditation",
+          "title_ar": "مجموعة المدارس الدولية (ISG) — الاعتمادات",
+          "url": "https://www.isg.edu.sa/about/accreditation",
+          "org": "ISG"
+        },
+        {
+          "title_en": "British International School Riyadh",
+          "title_ar": "المدرسة البريطانية الدولية بالرياض",
+          "url": "https://www.bisr.com.sa/",
+          "org": "BISR"
+        },
+        {
+          "title_en": "The KAUST School",
+          "title_ar": "مدرسة كاوست",
+          "url": "https://school.kaust.edu.sa/",
+          "org": "KAUST"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "8 flagship communities & giga-projects · REGA 2026 law",
+      "short_blurb_ar": "8 مجمعات ومشاريع كبرى · نظام تملك غير السعوديين 2026",
+      "meta_desc_en": "Verified guide to Saudi Arabia's real estate market, REGA's Non-Saudi Property Ownership Law (in force 2026), ROSHN communities, Diriyah, Red Sea Global, and Ejar.",
+      "meta_desc_ar": "دليل موثّق لسوق العقارات والمجمعات السكنية في السعودية، ونظام تملك غير السعوديين للعقار (الهيئة العامة للعقار 2026)، ومجتمعات روشن والدرعية والبحر الأحمر.",
+      "intro_en": [
+        "Saudi Arabia's real estate sector is undergoing historic regulatory and urban transformation under Vision 2030, overseen by the Real Estate General Authority (REGA). In 2026, Saudi Arabia's updated Non-Saudi Property Ownership System entered into force under REGA oversight, expanding structured foreign ownership in designated zones while preserving strict protections for Makkah and Madinah.",
+        "Master-planned residential supply is led by PIF-backed developers—most prominently ROSHN Group (developing pedestrian-friendly integrated communities such as SEDRA in Riyadh and ALAROUS in Jeddah), Diriyah Company, New Murabba, and Red Sea Global.",
+        "Long-term residential leasing is standardised nationally through REGA's mandatory digital platform Ejar, while off-plan sales are regulated through the Wafi escrow programme."
+      ],
+      "intro_ar": [
+        "يشهد القطاع العقاري في السعودية تحولاً تنظيمياً وعمرانياً كبيراً ضمن رؤية 2030 تحت إشراف الهيئة العامة للعقار (REGA). وفي عام 2026 دخل نظام تملك غير السعوديين للعقار المحدَّث حيز التنفيذ، موسّعاً التملك المنظّم في نطاقات محددة مع الحفاظ على الضوابط الخاصة بمكة المكرمة والمدينة المنورة.",
+        "وتقود شركات التطوير التابعة لصندوق الاستثمارات العامة المعروض السكني المتكامل، وفي مقدمتها مجموعة روشن (مثل مجتمع سدرة في الرياض والعروس في جدة)، وشركة الدرعية، والمربع الجديد، والبحر الأحمر الدولية.",
+        "كما تُوثَّق عقود الإيجار السكنية والتجارية إلكترونياً عبر منصة «إيجار» الرسمية، بينما يخضع البيع على الخارطة لضوابط برنامج «وافي» وحسابات الضمان."
+      ],
+      "columns_en": [
+        "Community / Developer",
+        "City / Region",
+        "Master Developer",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المجمع / المشروع",
+        "المدينة / المنطقة",
+        "المطور الرئيسي",
+        "الطابع العام"
+      ],
+      "entries": [
+        {
+          "name_en": "SEDRA (ROSHN)",
+          "name_ar": "مجتمع سدرة (روشن)",
+          "cols_en": [
+            "North Riyadh",
+            "ROSHN Group (PIF)",
+            "Flagship integrated Salmani-architecture residential community near Princess Nourah University"
+          ],
+          "cols_ar": [
+            "شمال الرياض",
+            "مجموعة روشن (PIF)",
+            "مجتمع سكني متكامل بالعمارة السلمانية قرب جامعة الأميرة نورة"
+          ],
+          "url": "https://www.roshn.sa/en/sedra"
+        },
+        {
+          "name_en": "ALAROUS (ROSHN)",
+          "name_ar": "مجتمع العروس (روشن)",
+          "cols_en": [
+            "North Jeddah",
+            "ROSHN Group (PIF)",
+            "Large-scale walkable residential community with parks, schools & neighbourhood retail"
+          ],
+          "cols_ar": [
+            "شمال جدة",
+            "مجموعة روشن (PIF)",
+            "مجتمع سكني متكامل بحدائق ومدارس ومرافق خدمية قريبة"
+          ],
+          "url": "https://www.roshn.sa/en/alarous"
+        },
+        {
+          "name_en": "Diriyah (Wadi Safar & Diriyah Gate)",
+          "name_ar": "الدرعية (وادي صفار وبوابة الدرعية)",
+          "cols_en": [
+            "Diriyah, Riyadh",
+            "Diriyah Company (PIF)",
+            "Ultra-prime Najdi-style branded residences, estates, hotels & heritage districts"
+          ],
+          "cols_ar": [
+            "الدرعية، الرياض",
+            "شركة الدرعية (PIF)",
+            "مساكن فائقة الفخامة بطراز نجدي وفنادق ومناطق تراثية"
+          ],
+          "url": "https://www.diriyah.sa/"
+        },
+        {
+          "name_en": "King Abdullah Financial District (KAFD)",
+          "name_ar": "مركز الملك عبدالله المالي (كافد)",
+          "cols_en": [
+            "Riyadh",
+            "KAFD DMC (PIF)",
+            "LEED-certified vertical business and luxury residential district with Riyadh Metro access"
+          ],
+          "cols_ar": [
+            "الرياض",
+            "شركة كافد (PIF)",
+            "حي مالي وسكني فاخر حاصل على LEED ومتصل بمترو الرياض"
+          ],
+          "url": "https://www.kafd.sa/"
+        },
+        {
+          "name_en": "Diplomatic Quarter (Al Safarat)",
+          "name_ar": "حي السفارات (الحي الدبلوماسي)",
+          "cols_en": [
+            "West Riyadh",
+            "RCRC / Riyadh",
+            "Landscaped diplomatic enclave favoured by embassies, executives & families"
+          ],
+          "cols_ar": [
+            "غرب الرياض",
+            "الهيئة الملكية لمدينة الرياض",
+            "حي دبلوماسي مخضر يضم السفارات ومساكن التنفيذيين والعائلات"
+          ],
+          "url": "https://www.rcrc.gov.sa/"
+        },
+        {
+          "name_en": "The Red Sea & AMAALA Residences",
+          "name_ar": "مساكن البحر الأحمر وأمالا",
+          "cols_en": [
+            "Red Sea Coast (Tabuk)",
+            "Red Sea Global (PIF)",
+            "Regenerative coastal luxury resorts and private island branded residences"
+          ],
+          "cols_ar": [
+            "ساحل البحر الأحمر (تبوك)",
+            "البحر الأحمر الدولية (PIF)",
+            "منتجعات ساحلية متجددة ومساكن فاخرة على جزر البحر الأحمر"
+          ],
+          "url": "https://www.redseaglobal.com/"
+        },
+        {
+          "name_en": "King Abdullah Economic City (KAEC)",
+          "name_ar": "مدينة الملك عبدالله الاقتصادية (كايك)",
+          "cols_en": [
+            "Red Sea Coast (north of Jeddah)",
+            "Emaar The Economic City",
+            "Coastal residential communities (Al Murooj, Bay La Sun) linked by Haramain High-Speed Rail"
+          ],
+          "cols_ar": [
+            "ساحل البحر الأحمر (شمال جدة)",
+            "إعمار المدينة الاقتصادية",
+            "أحياء سكنية ساحلية متصلة بقطار الحرمين السريع"
+          ],
+          "url": "https://www.kaec.net/"
+        },
+        {
+          "name_en": "Al-Khobar & Dhahran Residential Compounds",
+          "name_ar": "مجمعات الخبر والظهران السكنية",
+          "cols_en": [
+            "Eastern Province",
+            "Private & ROSHN ALFULWA",
+            "Established coastal villa communities and international residential compounds"
+          ],
+          "cols_ar": [
+            "المنطقة الشرقية",
+            "قطاع خاص ومجتمع الفلوة (روشن)",
+            "أحياء فلل ساحلية ومجمعات سكنية دولية راسخة"
+          ],
+          "url": "https://www.roshn.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Non-Saudi Property Ownership Law (2026)",
+          "text": "REGA announced the entry into force of Saudi Arabia's updated Non-Saudi Property Ownership System in 2026, setting clear geographic rules and special restrictions for Makkah and Madinah."
+        },
+        {
+          "title": "REGA & Ejar Platform",
+          "text": "The Real Estate General Authority (rega.gov.qa / rega.gov.sa) regulates brokerage licensing (FAL licence), mandatory electronic rental contracts via Ejar, and off-plan escrow compliance."
+        },
+        {
+          "title": "Real Estate Transaction Tax (RETT)",
+          "text": "Real estate disposals in Saudi Arabia are subject to a 5% Real Estate Transaction Tax (RETT) administered by ZATCA (with specific exemptions such as first-home citizen relief)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "نظام تملك غير السعوديين للعقار (2026)",
+          "text": "أعلنت الهيئة العامة للعقار دخول نظام تملك غير السعوديين للعقار حيز النفاذ في 2026 وفق نطاقات جغرافية محددة وضوابط خاصة لمكة والمدينة."
+        },
+        {
+          "title": "الهيئة العامة للعقار ومنصة إيجار",
+          "text": "تشرف الهيئة العامة للعقار (rega.gov.sa) على رخصة الوساطة العقارية (فال) وتوثيق عقود الإيجار الإلزامي عبر منصة إيجار."
+        },
+        {
+          "title": "ضريبة التصرفات العقارية",
+          "text": "تخضع التصرفات العقارية في السعودية لضريبة تصرفات عقارية بنسبة 5% تديرها هيئة الزكاة والضريبة والجمارك (مع استثناءات محددة)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "REGA — Non-Saudi Property Ownership System Enters into Force",
+          "title_ar": "الهيئة العامة للعقار — دخول نظام تملك غير السعوديين للعقار حيز النفاذ",
+          "url": "https://rega.gov.sa/en/media-center/news/rega-non-saudi-property-ownership-system-enters-into-force-as-of-today/",
+          "org": "REGA Saudi Arabia"
+        },
+        {
+          "title_en": "ROSHN Group Official Website",
+          "title_ar": "مجموعة روشن العقارية",
+          "url": "https://www.roshn.sa/",
+          "org": "ROSHN"
+        },
+        {
+          "title_en": "Diriyah Company",
+          "title_ar": "شركة الدرعية",
+          "url": "https://www.diriyah.sa/",
+          "org": "Diriyah Company"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "14 MICHELIN Guide Saudi Arabia 2026 restaurants",
+      "short_blurb_ar": "14 مطعماً في دليل ميشلان السعودية 2026",
+      "meta_desc_en": "Verified guide to fine dining in Saudi Arabia featuring the inaugural MICHELIN Guide Saudi Arabia 2026 selection (11 Bib Gourmands and notable Selected restaurants in Riyadh, Jeddah & AlUla).",
+      "meta_desc_ar": "دليل موثّق للمطاعم الفاخرة في السعودية يضم مختارات النسخة الأولى من دليل ميشلان السعودية 2026 (11 مطعم بيب غورماند ومطاعم مختارة في الرياض وجدة والعلا).",
+      "intro_en": [
+        "Saudi Arabia celebrated its first-ever MICHELIN Guide selection in December 2025, unveiled in partnership with the Saudi Culinary Arts Commission. The inaugural MICHELIN Guide Saudi Arabia 2026 lists 51 restaurants across Riyadh, Jeddah, and AlUla—comprising 11 Bib Gourmand establishments and 40 MICHELIN Selected restaurants.",
+        "Rather than copying Western fine dining formulas, the selection highlights both contemporary Saudi regional cooking (Najdi, Hijazi, and multi-regional menus at venues such as Maiz, Najd Village, Fi Glbak, Samia's Dish, and Tofareya) and acclaimed international kitchens in Riyadh's Via Riyadh, Bujairi Terrace (Diriyah), and KAFD.",
+        "Alcohol is not served in Saudi Arabia, which has propelled Riyadh and Jeddah into global leaders in zero-proof culinary pairing—recognised directly by MICHELIN's inaugural Exceptional Mocktail Award for Il Baretto Riyadh."
+      ],
+      "intro_ar": [
+        "احتفت المملكة العربية السعودية بإطلاق أول نسخة من دليل ميشلان السعودية في ديسمبر 2025 بالشراكة مع هيئة فنون الطهي. وتضم النسخة الافتتاحية (دليل ميشلان السعودية 2026) 51 مطعماً موزعة بين الرياض وجدة والعلا، منها 11 مطعماً بتصنيف بيب غورماند و40 مطعماً في القائمة المختارة.",
+        "وتبرز القائمة تنوع المطبخ السعودي المعاصر والتقليدي (النجدي والحجازي والإقليمي في مطاعم مثل ميز، والقرية النجدية، وفي قلبك، وسامية، وطفرية) إلى جانب مطابخ عالمية رفيعة في فيا الرياض ومطل البجيري بالدرعية وكافد.",
+        "وبحكم عدم تقديم الكحول في المملكة، أصبحت الرياض وجدة من أبرز المدن العالمية في ابتكار مشروبات الموكتيل الفاخرة، وهو ما توّجه دليل ميشلان بمنح جائزة الموكتيل الاستثنائي لمطعم إل باريتو الرياض."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "MICHELIN 2026 Distinction",
+        "Cuisine",
+        "City"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "تصنيف ميشلان 2026",
+        "المطبخ",
+        "المدينة"
+      ],
+      "entries": [
+        {
+          "name_en": "Maiz",
+          "name_ar": "ميز (Maiz)",
+          "cols_en": [
+            "MICHELIN Selected · Young Chef Award 2026",
+            "Elevated Saudi Regional",
+            "Bujairi Terrace, Diriyah (Riyadh)"
+          ],
+          "cols_ar": [
+            "مختار ميشلان · جائزة الشيف الشاب 2026",
+            "مطبخ سعودي إقليمي راقٍ",
+            "مطل البجيري، الدرعية (الرياض)"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Il Baretto",
+          "name_ar": "إل باريتو (Il Baretto)",
+          "cols_en": [
+            "MICHELIN Selected · Exceptional Mocktail Award 2026",
+            "Italian",
+            "KAFD, Riyadh"
+          ],
+          "cols_ar": [
+            "مختار ميشلان · جائزة الموكتيل الاستثنائي 2026",
+            "إيطالي",
+            "كافد، الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "The Globe",
+          "name_ar": "ذا غلوب (The Globe)",
+          "cols_en": [
+            "MICHELIN Selected",
+            "Modern European",
+            "Al Faisaliah Tower, Riyadh"
+          ],
+          "cols_ar": [
+            "مختار ميشلان",
+            "أوروبي معاصر",
+            "برج الفيصلية، الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Fi Glbak",
+          "name_ar": "في قلبك (Fi Glbak)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Contemporary Saudi (5 Regions)",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "سعودي معاصر (5 مناطق)",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Najd Village",
+          "name_ar": "القرية النجدية (Najd Village)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Traditional Najdi Saudi",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "نجدي سعودي تقليدي",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Mirzam",
+          "name_ar": "مرزام (Mirzam)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Saudi Regional",
+            "Near KAFD, Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "سعودي إقليمي",
+            "قرب كافد، الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "KAYZŌ",
+          "name_ar": "كايزو (KAYZŌ)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Contemporary Japanese",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "ياباني معاصر",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Em Sherif Café",
+          "name_ar": "إم شريف كافيه",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Lebanese",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "لبناني",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Sasani",
+          "name_ar": "ساساني (Sasani)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Persian",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "فارسي",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Tameesa",
+          "name_ar": "تميسة (Tameesa)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Hijazi Saudi",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "حجازي سعودي",
+            "الرياض"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Samia's Dish",
+          "name_ar": "طبق سامية (Samia's Dish)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Hijazi & Saudi Classics",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "حجازي وسعودي أصيل",
+            "جدة"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "The Lucky Llama",
+          "name_ar": "ذا لكي لاما (The Lucky Llama)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Nikkei (Peruvian-Japanese)",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "نيكاي (بيروفي-ياباني)",
+            "جدة"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Joontos",
+          "name_ar": "جونتوس (Joontos)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Levantine-Iberian",
+            "AlUla Old Town"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "شامي-إيبيري",
+            "البلدة القديمة بالعلا"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        },
+        {
+          "name_en": "Tofareya",
+          "name_ar": "طفرية (Tofareya)",
+          "cols_en": [
+            "Bib Gourmand (2026)",
+            "Traditional Saudi",
+            "AlUla"
+          ],
+          "cols_ar": [
+            "بيب غورماند (2026)",
+            "سعودي تقليدي",
+            "العلا"
+          ],
+          "url": "https://guide.michelin.com/sa/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Inaugural MICHELIN Guide Saudi Arabia 2026",
+          "text": "Announced in December 2025 with 51 restaurants across Riyadh (33), Jeddah (14), and AlUla (5 total entries: 2 Bib Gourmand + 3 Selected)."
+        },
+        {
+          "title": "Culinary Arts Commission",
+          "text": "The Culinary Arts Commission (culinary.moc.gov.sa) under the Ministry of Culture partners on national gastronomy initiatives and Saudi heritage food documentation."
+        },
+        {
+          "title": "Zero-Proof Dining Culture",
+          "text": "All restaurants across Saudi Arabia are strictly alcohol-free, featuring bespoke botanical mocktails, Saudi specialty coffee, and fine teas."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "النسخة الأولى من دليل ميشلان السعودية 2026",
+          "text": "أُعلنت في ديسمبر 2025 متضمنة 51 مطعماً في الرياض وجدة والعلا (11 بيب غورماند و40 مطعماً مختاراً)."
+        },
+        {
+          "title": "هيئة فنون الطهي",
+          "text": "تشرف هيئة فنون الطهي التابعة لوزارة الثقافة على تطوير قطاع المطاعم وتوثيق التراث الغذائي السعودي."
+        },
+        {
+          "title": "ثقافة المشروبات الخالية من الكحول",
+          "text": "جميع مطاعم المملكة خالية تماماً من الكحول وتتميز بقوائم موكتيل مبتكرة والقهوة السعودية المختصة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MICHELIN Guide — Saudi Arabia's First-Ever MICHELIN Guide Selection (Dec 2025)",
+          "title_ar": "دليل ميشلان — أول قائمة رسمية لمطاعم المملكة العربية السعودية (ديسمبر 2025)",
+          "url": "https://guide.michelin.com/sa/en/article/michelin-guide-ceremony/saudi-arabia-inaugural-michelin-guide-restaurant-selection",
+          "org": "MICHELIN Guide"
+        },
+        {
+          "title_en": "Culinary Arts Commission — Ministry of Culture",
+          "title_ar": "هيئة فنون الطهي — وزارة الثقافة",
+          "url": "https://culinary.moc.gov.sa/en",
+          "org": "Ministry of Culture KSA"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "7 SEZs & setup frameworks · ECZA, MISA & RHQ",
+      "short_blurb_ar": "7 مناطق اقتصادية خاصة وبرامج تأسيس · ECZA وMISA وRHQ",
+      "meta_desc_en": "Verified guide to Saudi Arabia's Special Economic Zones (ECZA 2026 frameworks: KAEC, Ras Al-Khair, Jazan, Cloud Computing SEZ, SILZ), MISA Invest Saudi, and RHQ programme.",
+      "meta_desc_ar": "دليل موثّق للمناطق الاقتصادية الخاصة وتأسيس الأعمال في السعودية (هيئة المدن والمناطق الاقتصادية الخاصة 2026، استثمر في السعودية MISA، وبرنامج المقرات الإقليمية RHQ).",
+      "intro_en": [
+        "Saudi Arabia has moved decisively into special-zone competitiveness through the Economic Cities and Special Zones Authority (ECZA) and the Ministry of Investment (MISA / Invest Saudi). Regulatory frameworks for the Kingdom's four newest Special Economic Zones (SEZs) entered into force in 2026 alongside the Special Integrated Logistics Zone (SILZ) at Riyadh's King Khalid International Airport.",
+        "Qualifying SEZ investors benefit from a reduced 5% corporate income tax rate for up to 20 years, 0% withholding tax on dividend repatriation, customs duty deferrals, and streamlined single-window licensing.",
+        "For multinationals contracting with Saudi government agencies, the Regional Headquarters (RHQ) programme offers a 30-year 0% corporate income tax and 0% withholding tax incentive package for licensed regional headquarters established in the Kingdom."
+      ],
+      "intro_ar": [
+        "توسّعت المملكة العربية السعودية في نموذج المناطق الاقتصادية الخاصة عبر هيئة المدن والمناطق الاقتصادية الخاصة (ECZA) ووزارة الاستثمار (استثمر في السعودية MISA). ودخلت الأطر التنظيمية للمناطق الاقتصادية الخاصة الأربع الجديدة حيز النفاذ في 2026 إلى جانب المنطقة اللوجستية المتكاملة بالرياض (SILZ).",
+        "يحصل المستثمرون المؤهلون في المناطق الاقتصادية الخاصة على ضريبة دخل شركات مخفضة بنسبة 5% لمدة تصل إلى 20 عاماً، و0% ضريبة استقطاع على تحويل الأرباح للخارج، وإعفاءات جمركية وتراخيص موحدة.",
+        "كما يوفر برنامج المقرات الإقليمية (RHQ) للشركات العالمية المتعاقدة مع الجهات الحكومية حزمة حوافز تشمل إعفاءً لمدة 30 عاماً من ضريبة دخل الشركات وضريبة الاستقطاع."
+      ],
+      "columns_en": [
+        "Zone / Programme",
+        "Target Sectors",
+        "Key Incentives",
+        "Location"
+      ],
+      "columns_ar": [
+        "المنطقة / البرنامج",
+        "القطاعات المستهدفة",
+        "أبرز الحوافز",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "King Abdullah Economic City (KAEC) SEZ",
+          "name_ar": "المنطقة الاقتصادية الخاصة بمدينة الملك عبدالله الاقتصادية",
+          "cols_en": [
+            "Automobile supply chain, consumer goods, ICT, pharma & logistics",
+            "5% corporate tax for up to 20 years; 0% withholding tax; customs deferral",
+            "Red Sea Coast (north of Jeddah)"
+          ],
+          "cols_ar": [
+            "سلاسل إمداد السيارات والسلع الاستهلاكية والأدوية واللوجستيات",
+            "ضريبة شركات 5% حتى 20 عاماً؛ 0% ضريبة استقطاع؛ تعليق جمركي",
+            "ساحل البحر الأحمر (شمال جدة)"
+          ],
+          "url": "https://ecza.gov.sa/en/special-economic-zones"
+        },
+        {
+          "name_en": "Ras Al-Khair Special Economic Zone",
+          "name_ar": "المنطقة الاقتصادية الخاصة برأس الخير",
+          "cols_en": [
+            "Shipbuilding, maritime maintenance, offshore rigs & marine logistics",
+            "5% corporate tax up to 20 years; port-adjacent industrial infrastructure",
+            "Eastern Province (Arabian Gulf)"
+          ],
+          "cols_ar": [
+            "بناء وصيانة السفن والمنصات البحرية واللوجستيات البحرية",
+            "ضريبة شركات 5% حتى 20 عاماً؛ بنية صناعية ملاصقة للميناء",
+            "المنطقة الشرقية (الخليج العربي)"
+          ],
+          "url": "https://ecza.gov.sa/en/special-economic-zones"
+        },
+        {
+          "name_en": "Jazan Special Economic Zone",
+          "name_ar": "المنطقة الاقتصادية الخاصة بجازان",
+          "cols_en": [
+            "Food processing, metals conversion & Red Sea industrial logistics",
+            "5% corporate tax up to 20 years; direct access to Jazan Port",
+            "Jazan (Southwest Saudi Arabia)"
+          ],
+          "cols_ar": [
+            "الصناعات الغذائية وتحويل المعادن ولوجستيات البحر الأحمر",
+            "ضريبة شركات 5% حتى 20 عاماً؛ ربط مباشر بميناء جازان",
+            "جازان (جنوب غرب المملكة)"
+          ],
+          "url": "https://ecza.gov.sa/en/special-economic-zones"
+        },
+        {
+          "name_en": "Cloud Computing Special Economic Zone (KACST)",
+          "name_ar": "المنطقة الاقتصادية الخاصة للحوسبة السحابية",
+          "cols_en": [
+            "Hyperscale cloud providers, data centres & digital infrastructure",
+            "Regulatory flexibility to build & operate data centres across KSA with SEZ tax incentives",
+            "King Abdulaziz City for Science & Technology (Riyadh)"
+          ],
+          "cols_ar": [
+            "مزودو السحابة الكبرى ومراكز البيانات والبنية الرقمية",
+            "مرونة تنظيمية لبناء وتشغيل مراكز البيانات مع حوافز ضريبية",
+            "مدينة الملك عبدالعزيز للعلوم والتقنية (الرياض)"
+          ],
+          "url": "https://ecza.gov.sa/en/special-economic-zones"
+        },
+        {
+          "name_en": "Special Integrated Logistics Zone (SILZ — Riyadh Integrated)",
+          "name_ar": "المنطقة اللوجستية المتكاملة بالرياض (SILZ)",
+          "cols_en": [
+            "Global logistics, e-commerce fulfilment, electronics & maintenance",
+            "50-year tax holiday; 100% foreign ownership; customs suspension",
+            "King Khalid International Airport, Riyadh"
+          ],
+          "cols_ar": [
+            "اللوجستيات العالمية والتجارة الإلكترونية والإلكترونيات",
+            "إعفاء ضريبي 50 عاماً؛ تملك أجنبي 100%؛ تعليق جمركي",
+            "مطار الملك خالد الدولي، الرياض"
+          ],
+          "url": "https://riyadhintegrated.sa/"
+        },
+        {
+          "name_en": "Regional Headquarters (RHQ) Programme (MISA)",
+          "name_ar": "برنامج المقرات الإقليمية (RHQ — وزارة الاستثمار)",
+          "cols_en": [
+            "MENA regional management hubs of multinational corporations",
+            "30-year 0% corporate income tax & 0% withholding tax on RHQ activities",
+            "Riyadh & nationwide"
+          ],
+          "cols_ar": [
+            "المقرات الإقليمية للشركات متعددة الجنسيات في المنطقة",
+            "إعفاء 30 عاماً (0% ضريبة دخل و0% استقطاع) لأنشطة المقر الإقليمي",
+            "الرياض وكافة أنحاء المملكة"
+          ],
+          "url": "https://investsaudi.sa/"
+        },
+        {
+          "name_en": "Mainland Foreign Investment (MISA / Ministry of Commerce)",
+          "name_ar": "الاستثمار الأجنبي في البر الرئيسي (MISA / وزارة التجارة)",
+          "cols_en": [
+            "100% foreign-owned LLCs across most commercial & service sectors",
+            "20% standard corporate income tax on non-Saudi share; 15% VAT; unified MISA registration",
+            "Nationwide"
+          ],
+          "cols_ar": [
+            "شركات ذات مسؤولية محدودة بتملك أجنبي 100% في معظم القطاعات",
+            "ضريبة دخل شركات 20% على حصة الشريك الأجنبي؛ ضريبة قيمة مضافة 15%",
+            "كافة أنحاء المملكة"
+          ],
+          "url": "https://investsaudi.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "ECZA 2026 Regulatory Frameworks",
+          "text": "The Economic Cities and Special Zones Authority (ecza.gov.sa) brought the full licensing and regulatory frameworks for Saudi Arabia's four new SEZs into force in 2026."
+        },
+        {
+          "title": "VAT & Corporate Tax Baseline",
+          "text": "Mainland Saudi Arabia levies 15% VAT and 20% corporate income tax on foreign-owned shares (Zakat at 2.5% applies to Saudi/GCC shares), making SEZ and RHQ tax incentives substantial."
+        },
+        {
+          "title": "No Personal Income Tax",
+          "text": "Saudi Arabia does not levy personal income tax on individual employment salaries."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الأطر التنظيمية لـ ECZA لعام 2026",
+          "text": "دخلت الأطر التنظيمية الكاملة للمناطق الاقتصادية الخاصة الأربع الجديدة حيز التنفيذ في 2026 عبر هيئة المدن والمناطق الاقتصادية الخاصة."
+        },
+        {
+          "title": "ضريبة القيمة المضافة والشركات",
+          "text": "تطبق المملكة ضريبة قيمة مضافة 15% وضريبة دخل شركات 20% على حصة المستثمر الأجنبي في البر الرئيسي (والزكاة 2.5% للحصة السعودية/الخليجية)."
+        },
+        {
+          "title": "لا ضريبة على الدخل الشخصي",
+          "text": "لا تفرض المملكة العربية السعودية ضريبة دخل شخصي على رواتب الأفراد."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "ECZA — Special Economic Zones Official Portal",
+          "title_ar": "هيئة المدن والمناطق الاقتصادية الخاصة (ECZA)",
+          "url": "https://ecza.gov.sa/en/special-economic-zones",
+          "org": "ECZA Saudi Arabia"
+        },
+        {
+          "title_en": "Invest Saudi — Ministry of Investment (MISA)",
+          "title_ar": "استثمر في السعودية — وزارة الاستثمار",
+          "url": "https://investsaudi.sa/",
+          "org": "MISA"
+        },
+        {
+          "title_en": "Riyadh Integrated — Special Integrated Logistics Zone (SILZ)",
+          "title_ar": "المنطقة اللوجستية المتكاملة بالرياض (SILZ)",
+          "url": "https://riyadhintegrated.sa/",
+          "org": "SILZ"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "6 MOH & SFDA-regulated hospitals & longevity centres",
+      "short_blurb_ar": "6 مستشفيات ومراكز تجميل وطول عمر مرخصة من الصحة وSFDA",
+      "meta_desc_en": "Verified guide to medical aesthetics, dermatology and longevity medicine in Saudi Arabia: MOH, SCFHS and SFDA regulation, Clinique La Prairie AMAALA, and accredited hospital clinics.",
+      "meta_desc_ar": "دليل موثّق لطب التجميل والأمراض الجلدية وطول العمر في السعودية: رقابة وزارة الصحة وهيئة الغذاء والدواء، كلينيك لا بريري أمالا، ومراكز المستشفيات المعتمدة.",
+      "intro_en": [
+        "Saudi Arabia is the largest medical aesthetics and dermatology market in the Gulf, regulated jointly by the Ministry of Health (MOH), the Saudi Commission for Health Specialties (SCFHS — which licenses every practitioner), and the Saudi Food and Drug Authority (SFDA — which approves injectables, lasers, and medical devices).",
+        "Clinical dermatology and plastic/reconstructive surgery are heavily anchored in major CBAHI- and JCI-accredited private hospital networks across Riyadh, Jeddah, and Al-Khobar, including Dr. Sulaiman Al Habib Medical Group, International Medical Center (IMC) Jeddah, and Dr. Soliman Fakeeh Hospital.",
+        "On the preventive longevity frontier, Red Sea Global's AMAALA development on the northwestern coast is anchored by the Clinique La Prairie Health Resort—bringing Swiss longevity diagnostics and preventive medicine to the Kingdom."
+      ],
+      "intro_ar": [
+        "تُعد المملكة العربية السعودية أكبر سوق لطب التجميل والأمراض الجلدية في الخليج، وتخضع لرقابة مشتركة من وزارة الصحة، والهيئة السعودية للتخصصات الصحية (المسؤولة عن تصنيف وترخيص الممارسين)، والهيئة العامة للغذاء والدواء (SFDA) لاعتماد الأجهزة والمستحضرات.",
+        "وتتركز خدمات الجلدية وجراحة التجميل والترميم السريرية داخل شبكات المستشفيات الكبرى المعتمدة من سباهي (CBAHI) وJCI في الرياض وجدة والخبر، مثل مجموعة الدكتور سليمان الحبيب والمركز الطبي الدولي ومستشفى الدكتور سليمان فقيه.",
+        "وعلى صعيد طب طول العمر الوقائي، يشكّل منتجع كلينيك لا بريري الصحي في مشروع أمالا على ساحل البحر الأحمر محطة بارزة لجلب تشخيصات طول العمر السويسرية إلى المملكة."
+      ],
+      "columns_en": [
+        "Institution / Destination",
+        "Specialty",
+        "Location",
+        "Regulatory / Clinical Note"
+      ],
+      "columns_ar": [
+        "المؤسسة / الوجهة",
+        "التخصص",
+        "الموقع",
+        "ملاحظة تنظيمية / طبية"
+      ],
+      "entries": [
+        {
+          "name_en": "Clinique La Prairie Health Resort (AMAALA)",
+          "name_ar": "منتجع كلينيك لا بريري الصحي (أمالا)",
+          "cols_en": [
+            "Longevity medicine, diagnostics & preventive wellness",
+            "Triple Bay, AMAALA (Red Sea Coast)",
+            "Flagship Swiss longevity resort developed with Red Sea Global"
+          ],
+          "cols_ar": [
+            "طب طول العمر والتشخيص الوقائي والعافية",
+            "تريبل باي، أمالا (ساحل البحر الأحمر)",
+            "منتجع طول عمر سويسري رائد بالشراكة مع البحر الأحمر الدولية"
+          ],
+          "url": "https://cliniquelaprairie.com/about-clp/blog/announcing-clinique-la-prairie-health-resort-amaala/"
+        },
+        {
+          "name_en": "Dr. Sulaiman Al Habib — Dermatology & Plastic Surgery",
+          "name_ar": "مجموعة د. سليمان الحبيب — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Dermatology, laser & reconstructive/aesthetic surgery",
+            "Riyadh, Jeddah & Al-Khobar",
+            "CBAHI & JCI accredited private hospital group"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر وجراحة التجميل والترميم",
+            "الرياض وجدة والخبر",
+            "مجموعة مستشفيات خاصة معتمدة من سباهي وJCI"
+          ],
+          "url": "https://hmg.com/en/"
+        },
+        {
+          "name_en": "International Medical Center (IMC) — Dermatology",
+          "name_ar": "المركز الطبي الدولي (IMC) — الجلدية والتجميل",
+          "cols_en": [
+            "Medical dermatology & aesthetic surgery",
+            "Jeddah",
+            "CBAHI & JCI accredited; Mayo Clinic Care Network member"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية الطبية وجراحة التجميل",
+            "جدة",
+            "معتمد من سباهي وJCI؛ عضو شبكة مايو كلينك للرعاية الصحية"
+          ],
+          "url": "https://www.imc.med.sa/"
+        },
+        {
+          "name_en": "Dr. Soliman Fakeeh Hospital — Dermatology & Aesthetics",
+          "name_ar": "مستشفى د. سليمان فقيه — الجلدية والتجميل",
+          "cols_en": [
+            "Clinical dermatology, laser & plastic surgery",
+            "Jeddah & Riyadh",
+            "CBAHI & JCI accredited private academic hospital group"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر وجراحة التجميل",
+            "جدة والرياض",
+            "مجموعة مستشفيات أكاديمية خاصة معتمدة من سباهي وJCI"
+          ],
+          "url": "https://www.fakeeh.care/"
+        },
+        {
+          "name_en": "King's College Hospital London — Jeddah (Dermatology)",
+          "name_ar": "مستشفى كينغز كوليدج لندن — جدة (الجلدية)",
+          "cols_en": [
+            "Consultant-led clinical dermatology & aesthetics",
+            "Jeddah",
+            "MOH & CBAHI regulated British hospital partner"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والتجميل بإشراف استشاريين",
+            "جدة",
+            "مستشفى مرخص من وزارة الصحة بشراكة بريطانية"
+          ],
+          "url": "https://kch.sa/"
+        },
+        {
+          "name_en": "Saudi Commission for Health Specialties (SCFHS) — Mumaris+",
+          "name_ar": "الهيئة السعودية للتخصصات الصحية (ممارس بلس)",
+          "cols_en": [
+            "Official Practitioner Verification Registry",
+            "Nationwide (Online)",
+            "Allows patients to verify any dermatologist or plastic surgeon's active Saudi classification"
+          ],
+          "cols_ar": [
+            "السجل الرسمي للتحقق من الممارسين الصحيين",
+            "كافة أنحاء المملكة (إلكتروني)",
+            "يتيح للمراجعين التحقق من تصنيف وترخيص أي طبيب جلدية أو جراحة تجميل"
+          ],
+          "url": "https://scfhs.org.sa/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "SCFHS Practitioner Verification",
+          "text": "Patients can verify any doctor's active Saudi licence and specialist classification online via the Saudi Commission for Health Specialties (scfhs.org.sa)."
+        },
+        {
+          "title": "SFDA Device & Injectable Approval",
+          "text": "All dermal fillers, botulinum toxins, and aesthetic laser systems used in Saudi clinics must be registered and cleared by the Saudi Food and Drug Authority (sfda.gov.sa)."
+        },
+        {
+          "title": "Medical Advertising Rules",
+          "text": "MOH enforces strict rules against unlicensed practitioners and misleading before-and-after cosmetic advertising on social media."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من ترخيص الممارس",
+          "text": "يمكن التحقق من سريان ترخيص وتصنيف أي طبيب في السعودية عبر موقع الهيئة السعودية للتخصصات الصحية (scfhs.org.sa)."
+        },
+        {
+          "title": "اعتماد هيئة الغذاء والدواء (SFDA)",
+          "text": "تخضع جميع أجهزة الليزر ومواد الحقن التجميلية لموافقة وترخيص الهيئة العامة للغذاء والدواء."
+        },
+        {
+          "title": "ضوابط الإعلانات الطبية",
+          "text": "تطبّق وزارة الصحة ضوابط صارمة ضد الممارسين غير المرخصين والإعلانات التجميلية المضللة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Saudi Commission for Health Specialties (SCFHS)",
+          "title_ar": "الهيئة السعودية للتخصصات الصحية",
+          "url": "https://scfhs.org.sa/en",
+          "org": "SCFHS"
+        },
+        {
+          "title_en": "Saudi Food and Drug Authority (SFDA)",
+          "title_ar": "الهيئة العامة للغذاء والدواء",
+          "url": "https://www.sfda.gov.sa/en",
+          "org": "SFDA"
+        },
+        {
+          "title_en": "Clinique La Prairie — AMAALA Health Resort",
+          "title_ar": "كلينيك لا بريري — منتجع أمالا الصحي",
+          "url": "https://cliniquelaprairie.com/about-clp/blog/announcing-clinique-la-prairie-health-resort-amaala/",
+          "org": "Clinique La Prairie"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "8 CBAHI & JCI hospitals · KFSHRC, IMC & Al Habib",
+      "short_blurb_ar": "8 مستشفيات معتمدة · التخصصي والمركز الطبي الدولي والحبيب",
+      "meta_desc_en": "Verified directory of leading hospitals in Saudi Arabia: King Faisal Specialist Hospital (KFSHRC), National Guard Health Affairs, Dr. Sulaiman Al Habib, IMC Jeddah, Fakeeh and JHAH.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في السعودية: مستشفى الملك فيصل التخصصي، الشؤون الصحية بالحرس الوطني، د. سليمان الحبيب، المركز الطبي الدولي، فقيه، وجونز هوبكنز أرامكو.",
+      "intro_en": [
+        "Saudi Arabia possesses the largest tertiary hospital network in the Gulf, regulated by the Ministry of Health (MOH) and nationally accredited by the Saudi Central Board for Accreditation of Healthcare Institutions (CBAHI). Many flagship public and private hospitals also hold Joint Commission International (JCI) accreditation.",
+        "At the apex of quaternary care stands King Faisal Specialist Hospital & Research Centre (KFSHRC) in Riyadh, Jeddah, and Madinah—internationally recognised for organ transplantation, oncology, cardiovascular care, and genomic medicine—alongside King Abdulaziz Medical City (National Guard Health Affairs) and King Fahad Medical City.",
+        "In the private sector, major JCI- and CBAHI-accredited systems include Dr. Sulaiman Al Habib Medical Group, Dr. Soliman Fakeeh Hospital (Jeddah & Riyadh), International Medical Center (IMC) Jeddah, Johns Hopkins Aramco Healthcare (Dhahran), and Saudi German Health."
+      ],
+      "intro_ar": [
+        "تمتلك المملكة العربية السعودية أكبر شبكة مستشفيات رعاية ثلاثية وتخصصية في الخليج، تحت إشراف وزارة الصحة واعتماد المركز السعودي لاعتماد المنشآت الصحية (سباهي — CBAHI)، كما تحمل أبرز المستشفيات الحكومية والخاصة اعتماد اللجنة الدولية المشتركة (JCI).",
+        "ويتصدر الرعاية التخصصية المتقدمة مستشفى الملك فيصل التخصصي ومركز الأبحاث (في الرياض وجدة والمدينة المنورة) المعروف عالمياً بزراعة الأعضاء والأورام والقلب والطب الجيني، إلى جانب مدينة الملك عبدالعزيز الطبية بالحرس الوطني ومدينة الملك فهد الطبية.",
+        "وفي القطاع الخاص، تبرز شبكات معتمدة دولياً منها مجموعة الدكتور سليمان الحبيب، ومستشفى الدكتور سليمان فقيه، والمركز الطبي الدولي بجدة، ومركز جونز هوبكنز أرامكو الطبي بالظهران، والسعودي الألماني الصحية."
+      ],
+      "columns_en": [
+        "Hospital / System",
+        "Sector & Specialty",
+        "Accreditation",
+        "Cities"
+      ],
+      "columns_ar": [
+        "المستشفى / المجموعة",
+        "القطاع والتخصص",
+        "الاعتماد",
+        "المدن"
+      ],
+      "entries": [
+        {
+          "name_en": "King Faisal Specialist Hospital & Research Centre (KFSHRC)",
+          "name_ar": "مستشفى الملك فيصل التخصصي ومركز الأبحاث",
+          "cols_en": [
+            "Public Quaternary · Oncology, Transplant, Genomics & Cardiac",
+            "CBAHI, JCI, Magnet",
+            "Riyadh, Jeddah & Madinah"
+          ],
+          "cols_ar": [
+            "حكومي تخصصي · الأورام والزراعة والجينوم والقلب",
+            "سباهي، JCI، Magnet",
+            "الرياض وجدة والمدينة المنورة"
+          ],
+          "url": "https://www.kfshrc.edu.sa/"
+        },
+        {
+          "name_en": "King Abdulaziz Medical City (MNGHA)",
+          "name_ar": "مدينة الملك عبدالعزيز الطبية (الحرس الوطني)",
+          "cols_en": [
+            "Public Academic · Trauma, Surgery & Multi-Specialty",
+            "CBAHI, JCI",
+            "Riyadh, Jeddah & Al-Ahsa"
+          ],
+          "cols_ar": [
+            "حكومي أكاديمي · الطوارئ والجراحة والتخصصات الدقيقة",
+            "سباهي، JCI",
+            "الرياض وجدة والأحساء"
+          ],
+          "url": "https://ngha.med.sa/"
+        },
+        {
+          "name_en": "Dr. Sulaiman Al Habib Medical Group (HMG)",
+          "name_ar": "مجموعة الدكتور سليمان الحبيب الطبية",
+          "cols_en": [
+            "Private · Multi-Specialty Tertiary Hospitals",
+            "CBAHI, JCI (multiple hospitals)",
+            "Riyadh, Jeddah, Al-Khobar & Qassim"
+          ],
+          "cols_ar": [
+            "خاص · مستشفيات رعاية ثلاثية متعددة التخصصات",
+            "سباهي، JCI (عدة مستشفيات)",
+            "الرياض وجدة والخبر والقصيم"
+          ],
+          "url": "https://hmg.com/en/"
+        },
+        {
+          "name_en": "Dr. Soliman Fakeeh Hospital (Fakeeh Care)",
+          "name_ar": "مستشفى الدكتور سليمان فقيه (فقيه للرعاية)",
+          "cols_en": [
+            "Private Academic · Cardiac, Surgery & General",
+            "CBAHI, JCI, ACC HeartCARE",
+            "Jeddah & Riyadh"
+          ],
+          "cols_ar": [
+            "خاص أكاديمي · القلب والجراحة والتخصصات العامة",
+            "سباهي، JCI، اعتماد الكلية الأمريكية للقلب",
+            "جدة والرياض"
+          ],
+          "url": "https://www.fakeeh.care/"
+        },
+        {
+          "name_en": "International Medical Center (IMC)",
+          "name_ar": "المركز الطبي الدولي (IMC)",
+          "cols_en": [
+            "Private · Multi-Specialty (Mayo Clinic Care Network)",
+            "CBAHI, JCI",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات (عضو شبكة مايو كلينك)",
+            "سباهي، JCI",
+            "جدة"
+          ],
+          "url": "https://www.imc.med.sa/"
+        },
+        {
+          "name_en": "Johns Hopkins Aramco Healthcare (JHAH)",
+          "name_ar": "مركز جونز هوبكنز أرامكو الطبي (JHAH)",
+          "cols_en": [
+            "Joint Venture · Tertiary & Oncology (Aramco / Johns Hopkins)",
+            "CBAHI, JCI",
+            "Dhahran, Al-Ahsa & Ras Tanura"
+          ],
+          "cols_ar": [
+            "مشروع مشترك · رعاية ثلاثية وأورام (أرامكو / جونز هوبكنز)",
+            "سباهي، JCI",
+            "الظهران والأحساء ورأس تنورة"
+          ],
+          "url": "https://www.jhah.com/"
+        },
+        {
+          "name_en": "King Fahad Medical City (KFMC)",
+          "name_ar": "مدينة الملك فهد الطبية",
+          "cols_en": [
+            "Public · Neurosciences, Cardiac, Oncology & Rehab",
+            "CBAHI, JCI",
+            "Riyadh"
+          ],
+          "cols_ar": [
+            "حكومي · العلوم العصبية والقلب والأورام والتأهيل",
+            "سباهي، JCI",
+            "الرياض"
+          ],
+          "url": "https://www.kfmc.med.sa/"
+        },
+        {
+          "name_en": "King's College Hospital London — Jeddah",
+          "name_ar": "مستشفى كينغز كوليدج لندن — جدة",
+          "cols_en": [
+            "Private · UK-Partnered Multi-Specialty Hospital",
+            "CBAHI / MOH Licensed",
+            "Jeddah"
+          ],
+          "cols_ar": [
+            "خاص · مستشفى متعدد التخصصات بشراكة بريطانية",
+            "مرخص من وزارة الصحة وسباهي",
+            "جدة"
+          ],
+          "url": "https://kch.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "CBAHI Mandatory Accreditation",
+          "text": "The Saudi Central Board for Accreditation of Healthcare Institutions (cbahi.gov.sa) sets mandatory national hospital safety and clinical quality standards."
+        },
+        {
+          "title": "Emergency & Health Helplines",
+          "text": "Dial 911 in Riyadh, Makkah, and Eastern Province (or 997 nationwide for Saudi Red Crescent Ambulance); dial 937 for the 24/7 Ministry of Health medical consultation line."
+        },
+        {
+          "title": "Mandatory Health Insurance",
+          "text": "Private-sector employers must provide Council of Health Insurance (CHI — chi.gov.sa) compliant health insurance for expatriate employees and their registered dependants."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اعتماد سباهي (CBAHI) الإلزامي",
+          "text": "يضع المركز السعودي لاعتماد المنشآت الصحية (cbahi.gov.sa) معايير الجودة وسلامة المرضى الإلزامية لجميع المستشفيات."
+        },
+        {
+          "title": "أرقام الطوارئ والاستشارات",
+          "text": "الرقم الموحد للطوارئ 911 (في الرياض ومكة والشرقية) و997 للهلال الأحمر السعودي، و937 لمركز استشارات وزارة الصحة على مدار الساعة."
+        },
+        {
+          "title": "التأمين الصحي الإلزامي",
+          "text": "يُلزم مجلس الضمان الصحي (chi.gov.sa) أصحاب العمل في القطاع الخاص بتوفير تأمين صحي شامل للموظفين وأسرهم."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "King Faisal Specialist Hospital & Research Centre (KFSHRC)",
+          "title_ar": "مستشفى الملك فيصل التخصصي ومركز الأبحاث",
+          "url": "https://www.kfshrc.edu.sa/",
+          "org": "KFSHRC"
+        },
+        {
+          "title_en": "CBAHI — Saudi Central Board for Accreditation of Healthcare Institutions",
+          "title_ar": "المركز السعودي لاعتماد المنشآت الصحية (سباهي)",
+          "url": "https://portal.cbahi.gov.sa/",
+          "org": "CBAHI"
+        },
+        {
+          "title_en": "Council of Health Insurance (CHI)",
+          "title_ar": "مجلس الضمان الصحي",
+          "url": "https://www.chi.gov.sa/",
+          "org": "CHI Saudi Arabia"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "7 pillars · Najdi craft, Al-Ahsa bisht & The Saudi Cup",
+      "short_blurb_ar": "7 ركائز · العمارة النجدية وبشت الأحساء وكأس السعودية",
+      "meta_desc_en": "Independent guide to Saudi Arabia's heritage elegance: Al-Ahsa bisht tailoring, Diriyah Najdi craftsmanship, Saudi 100 Brands, The Saudi Cup, and Arabian horse heritage.",
+      "meta_desc_ar": "دليل مستقل للعراقة وأناقة التراث في السعودية: خياطة البشت الحساوي، العمارة النجدية في الدرعية، مبادرة 100 براند سعودي، وكأس السعودية للفروسية.",
+      "intro_en": [
+        "Heritage elegance in Saudi Arabia is deeply regional and artisanal: from the hand-stitched Al-Ahsa bisht prized across the entire Gulf to Salmani and Najdi mud-brick architecture in Diriyah, Hijazi silver and woodwork in Jeddah, and generations of Arabian horse breeding culminating in The Saudi Cup—the world's richest horse race.",
+        "Under the Ministry of Culture's Fashion Commission, the Saudi 100 Brands initiative has brought contemporary Saudi couture and heritage-inspired tailoring to international stages, including landmark presentations at The Saudi Cup 2026 in Riyadh.",
+        "Quiet luxury hospitality in the Kingdom increasingly centres on heritage-anchored enclaves—such as Wadi Safar in Diriyah, Habitas and Banyan Tree in AlUla's Ashar Valley, and private Majlis perfumery houses specialising in aged oud and Taif rose."
+      ],
+      "intro_ar": [
+        "تتنوع جذور العراقة والأناقة التراثية في السعودية بتنوع مناطقها: من البشت الحساوي المطرز يدوياً والمشهور في كل الخليج، إلى العمارة السلمانية والنجدية في الدرعية، وحرف الفضة والرواشين في الحجاز، وإرث الفروسية والخيل العربية الذي يتوّجه كأس السعودية — أغلى سباق خيل في العالم.",
+        "وقد أبرزت مبادرة «100 براند سعودي» التابعة لهيئة الأزياء بوزارة الثقافة المصممين السعوديين الذين يجمعون بين الحرف التراثية والأزياء الراقية، بما في ذلك العروض المميزة في كأس السعودية 2026 بالرياض.",
+        "وتتركز الفخامة الهادئة في وجهات متجذرة بالتراث والطبيعة، مثل وادي صفار بالدرعية، ومنتجعات وادي عشار بالعلا، ودور العود المعتّق وورد الطائف."
+      ],
+      "columns_en": [
+        "Institution / Tradition",
+        "Heritage Domain",
+        "Region",
+        "Significance"
+      ],
+      "columns_ar": [
+        "المؤسسة / التقليد",
+        "مجال التراث",
+        "المنطقة",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Al-Ahsa Traditional Bisht Tailoring",
+          "name_ar": "حياكة البشت الحساوي التقليدي",
+          "cols_en": [
+            "Bespoke Gulf Ceremonial Tailoring",
+            "Al-Ahsa (Eastern Province)",
+            "Historic Saudi centre of hand-embroidered gold-zari bisht craftsmanship prized across the GCC"
+          ],
+          "cols_ar": [
+            "الخياطة الخليجية التراثية الفاخرة",
+            "الأحساء (المنطقة الشرقية)",
+            "المركز التاريخي الأبرز لحياكة البشت المطرز بالزري يدوياً على مستوى الخليج"
+          ],
+          "url": "https://heritage.moc.gov.sa/en"
+        },
+        {
+          "name_en": "The Saudi Cup (Jockey Club of Saudi Arabia)",
+          "name_ar": "كأس السعودية (نادي سباقات الخيل)",
+          "cols_en": [
+            "Equestrian & Heritage Couture",
+            "King Abdulaziz Racecourse, Riyadh",
+            "World's richest horse race (USD 20m feature) and showcase for Saudi heritage attire"
+          ],
+          "cols_ar": [
+            "الفروسية والأزياء التراثية الراقية",
+            "ميدان الملك عبدالعزيز، الرياض",
+            "أغلى سباق خيل في العالم (20 مليون دولار للشوط الرئيسي) ومنصة للأزياء السعودية"
+          ],
+          "url": "https://thesaudicup.com.sa/"
+        },
+        {
+          "name_en": "Saudi 100 Brands (Fashion Commission)",
+          "name_ar": "100 براند سعودي (هيئة الأزياء)",
+          "cols_en": [
+            "Contemporary Saudi Luxury & Craft",
+            "Riyadh / Nationwide",
+            "Ministry of Culture programme elevating Saudi couture, jewellery & leather-goods houses"
+          ],
+          "cols_ar": [
+            "الأزياء الفاخرة والحرف السعودية المعاصرة",
+            "الرياض / كافة المناطق",
+            "برنامج تابع لهيئة الأزياء يدعم دور الأزياء والمجوهرات السعودية عالمياً"
+          ],
+          "url": "https://fashion.moc.gov.sa/en"
+        },
+        {
+          "name_en": "Taif Rose Perfumery Heritage",
+          "name_ar": "تراث تقطير ورد الطائف والعطور",
+          "cols_en": [
+            "Artisanal Perfumery",
+            "Al Hada & Al Shafa, Taif",
+            "Centuries-old mountain rose-oil distillation harvested every spring for fine perfumery"
+          ],
+          "cols_ar": [
+            "صناعة العطور الحرفية",
+            "الهدا والشفا، الطائف",
+            "تقطير دهن الورد الطائفي الجبلي في موسم الربيع لاستخدامه في أرقى العطور"
+          ],
+          "url": "https://www.visitsaudi.com/en/taif"
+        },
+        {
+          "name_en": "King Abdulaziz Arabian Horses Center (Dirab)",
+          "name_ar": "مركز الملك عبدالعزيز للخيل العربية الأصيلة (ديراب)",
+          "cols_en": [
+            "Purebred Arabian Horse Registry",
+            "Dirab, Riyadh Region",
+            "Official custodian of Saudi Arabian horse lineage and bloodlines"
+          ],
+          "cols_ar": [
+            "سجل أنساب الخيل العربية الأصيلة",
+            "ديراب، منطقة الرياض",
+            "الجهة الرسمية المسؤولة عن توثيق أنساب وسلالات الخيل العربية في المملكة"
+          ],
+          "url": "https://kaahc.gov.sa/"
+        },
+        {
+          "name_en": "Bujairi Terrace & At-Turaif Enclave",
+          "name_ar": "مطل البجيري وحي الطريف",
+          "cols_en": [
+            "Najdi Architectural Heritage & Dining",
+            "Diriyah, Riyadh",
+            "Restored heritage promenade overlooking UNESCO-listed At-Turaif"
+          ],
+          "cols_ar": [
+            "التراث المعماري النجدي والضيافة",
+            "الدرعية، الرياض",
+            "واجهة تراثية راقية تطل على حي الطريف المسجل في اليونسكو"
+          ],
+          "url": "https://www.diriyah.sa/"
+        },
+        {
+          "name_en": "Royal Institute of Traditional Arts (Wrth)",
+          "name_ar": "المعهد الملكي للفنون التقليدية (وِرث)",
+          "cols_en": [
+            "Traditional Craft Preservation",
+            "Riyadh",
+            "Dedicated to preserving Al Sadu weaving, Najdi doors, calligraphy & traditional jewellery"
+          ],
+          "cols_ar": [
+            "صون الحرف والفنون التقليدية",
+            "الرياض",
+            "معهد وطني للحفاظ على السدو والأبواب النجدية والخط العربي والصياغة التقليدية"
+          ],
+          "url": "https://trita.edu.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Saudi 100 Brands at The Saudi Cup 2026",
+          "text": "In February 2026, the Fashion Commission's Saudi 100 Brands presented a landmark heritage fashion showcase during The Saudi Cup weekend in Riyadh."
+        },
+        {
+          "title": "Year of Handicrafts Legacy",
+          "text": "Ministry of Culture initiatives through the Royal Institute of Traditional Arts (Wrth) document and train master artisans in regional Saudi crafts."
+        },
+        {
+          "title": "Taif Rose Season",
+          "text": "Taif's mountain rose harvest occurs annually in March–April, producing natural rose attar sought by Gulf and Parisian fragrance houses."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "100 براند سعودي في كأس السعودية 2026",
+          "text": "قدّمت مبادرة 100 براند سعودي التابعة لهيئة الأزياء عرضاً تراثياً بارزاً خلال منافسات كأس السعودية 2026 بالرياض."
+        },
+        {
+          "title": "المعهد الملكي للفنون التقليدية (وِرث)",
+          "text": "يعمل المعهد على توثيق وتدريب الحرفيين السعوديين في السدو والنقش النجدي والصياغة التقليدية."
+        },
+        {
+          "title": "موسم ورد الطائف",
+          "text": "يُحصد ورد الطائف سنوياً في مارس وأبريل لإنتاج دهن الورد الطبيعي المطلوب لدى دور العطور الخليجية والعالمية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Saudi Press Agency — Saudi 100 Brands at Saudi Cup 2026",
+          "title_ar": "وكالة الأنباء السعودية — عرض 100 براند سعودي في كأس السعودية 2026",
+          "url": "https://www.spa.gov.sa/en/N2512230",
+          "org": "SPA"
+        },
+        {
+          "title_en": "The Saudi Cup — Jockey Club of Saudi Arabia",
+          "title_ar": "كأس السعودية — نادي سباقات الخيل",
+          "url": "https://thesaudicup.com.sa/",
+          "org": "JCSA"
+        },
+        {
+          "title_en": "Royal Institute of Traditional Arts (Wrth)",
+          "title_ar": "المعهد الملكي للفنون التقليدية (وِرث)",
+          "url": "https://trita.edu.sa/",
+          "org": "Wrth"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "8 verified aviation, Red Sea resorts & private banks",
+      "short_blurb_ar": "8 مؤسسات موثّقة في الطيران الخاص ومنتجعات البحر الأحمر والمصارف الخاصة",
+      "meta_desc_en": "Verified guide to luxury and private services in Saudi Arabia: Saudia Private Aviation, The St. Regis Red Sea, Nujuma Ritz-Carlton Reserve, The St. Regis Riyadh, and SNB & Al Rajhi Private.",
+      "meta_desc_ar": "دليل موثّق للخدمات الفاخرة والخاصة في السعودية: السعودية للطيران الخاص، سانت ريجيس البحر الأحمر، نجوما ريتز كارلتون ريزيرف، سانت ريجيس الرياض، والمصرفية الخاصة.",
+      "intro_en": [
+        "Saudi Arabia has rapidly emerged as one of the world's most active ultra-luxury hospitality and private-services markets, anchored by the opening of private-island resorts along the Red Sea, desert sanctuaries in AlUla, and flagship hotels in Riyadh.",
+        "Executive aviation is led by Saudia Private (SPA) with dedicated private FBO terminals in Riyadh, Jeddah, Dammam, and AlUla, alongside Red Sea International Airport (RSI) serving private seaplane transfers to island resorts such as The St. Regis Red Sea Resort and Nujuma, a Ritz-Carlton Reserve.",
+        "Private banking and family-office wealth management are anchored by Saudi National Bank (SNB Private), Al Rajhi Private Banking, Riyad Bank Private Banking, and international wealth managers licensed by the Capital Market Authority (CMA)."
+      ],
+      "intro_ar": [
+        "برزت المملكة العربية السعودية سريعاً كواحدة من أنشط أسواق الضيافة فائقة الفخامة والخدمات الخاصة عالمياً، مع افتتاح منتجعات الجزر الخاصة على البحر الأحمر ومنتجعات العلا الصحراوية وفنادق الرياض الرائدة.",
+        "وتتصدر السعودية للطيران الخاص (Saudia Private) خدمات الطيران التنفيذي عبر صالات خاصة في الرياض وجدة والدمام والعلا، بالتكامل مع مطار البحر الأحمر الدولي وخدمات الطائرات المائية لمنتجعات الجزر مثل سانت ريجيس البحر الأحمر ونجوما ريتز كارلتون ريزيرف.",
+        "وتتركز المصرفية الخاصة وإدارة الثروات لدى البنك الأهلي السعودي (SNB الخاصة)، ومصرف الراجحي الخاصة، وبنك الرياض الخاصة، وشركات إدارة الأصول المرخصة من هيئة السوق المالية (CMA)."
+      ],
+      "columns_en": [
+        "Provider / Resort",
+        "Category",
+        "Location",
+        "Key Highlights"
+      ],
+      "columns_ar": [
+        "المزود / المنتجع",
+        "الفئة",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Saudia Private (SPA)",
+          "name_ar": "السعودية للطيران الخاص (Saudia Private)",
+          "cols_en": [
+            "Private Aviation & FBO Terminals",
+            "Riyadh, Jeddah, Dammam & AlUla",
+            "Dedicated private jet terminals, charter, aircraft management & VIP ground handling"
+          ],
+          "cols_ar": [
+            "الطيران الخاص وصالات التنفيذيين",
+            "الرياض وجدة والدمام والعلا",
+            "صالات طيران خاص ومناولة أرضية وإدارة وتأجير الطائرات الخاصة"
+          ],
+          "url": "https://www.saudiaprivate.com.sa/"
+        },
+        {
+          "name_en": "Nujuma, a Ritz-Carlton Reserve",
+          "name_ar": "نجوما، محمية ريتز-كارلتون",
+          "cols_en": [
+            "Ultra-Luxury Private Island Resort",
+            "Ummahat Islands, The Red Sea",
+            "First Ritz-Carlton Reserve in the Middle East; reached by boat or seaplane from RSI"
+          ],
+          "cols_ar": [
+            "منتجع جزيرة خاصة فائق الفخامة",
+            "جزر أمهات، البحر الأحمر",
+            "أول محمية ريتز-كارلتون في الشرق الأوسط؛ الوصول باليخت أو الطائرة المائية"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/ejhrz-nujuma-a-ritz-carlton-reserve/overview/"
+        },
+        {
+          "name_en": "The St. Regis Red Sea Resort",
+          "name_ar": "منتجع سانت ريجيس البحر الأحمر",
+          "cols_en": [
+            "Ultra-Luxury Private Island Resort",
+            "Ummahat Islands, The Red Sea",
+            "Overwater and beachfront villas with private pools and St. Regis Butler Service"
+          ],
+          "cols_ar": [
+            "منتجع جزيرة خاصة فائق الفخامة",
+            "جزر أمهات، البحر الأحمر",
+            "فلل فوق الماء وشاطئية بمسابح خاصة وخدمة الخادم الشخصي"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/ejhxr-the-st-regis-red-sea-resort/overview/"
+        },
+        {
+          "name_en": "Six Senses Southern Dunes, The Red Sea",
+          "name_ar": "سيكس سينسز الكثبان الجنوبية — البحر الأحمر",
+          "cols_en": [
+            "Desert Wellness & Luxury Resort",
+            "Al-Umluj / Red Sea",
+            "Solar-powered desert resort designed by Foster + Partners with holistic spa"
+          ],
+          "cols_ar": [
+            "منتجع صحراوي فاخر للعافية",
+            "أملج / البحر الأحمر",
+            "منتجع صحراوي يعمل بالطاقة الشمسية بتصميم فوستر وشركاه مع سبا متكامل"
+          ],
+          "url": "https://www.sixsenses.com/en/resorts/southern-dunes-the-red-sea"
+        },
+        {
+          "name_en": "The St. Regis Riyadh",
+          "name_ar": "فندق سانت ريجيس الرياض",
+          "cols_en": [
+            "Urban Ultra-Luxury Hotel",
+            "VIA Riyadh",
+            "83 rooms & suites in Tuwaiq stone with private butler service and luxury cinema/retail"
+          ],
+          "cols_ar": [
+            "فندق حضري فائق الفخامة",
+            "فيا الرياض",
+            "83 غرفة وجناحاً بحجر طويق مع خدمة الخادم الشخصي"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/ruhxr-the-st-regis-riyadh/overview/"
+        },
+        {
+          "name_en": "Banyan Tree AlUla",
+          "name_ar": "بانيان تري العلا",
+          "cols_en": [
+            "Desert Villa Sanctuary",
+            "Ashar Valley, AlUla",
+            "Tented pool villas set among Ashar Valley sandstone canyons near Maraya"
+          ],
+          "cols_ar": [
+            "منتجع فلل صحراوية",
+            "وادي عشار، العلا",
+            "فلل خيامية بمسابح خاصة وسط صخور وادي عشار قرب قاعة مرايا"
+          ],
+          "url": "https://www.banyantree.com/saudi-arabia/alula"
+        },
+        {
+          "name_en": "Saudi National Bank (SNB) Private Banking",
+          "name_ar": "البنك الأهلي السعودي (SNB) — المصرفية الخاصة",
+          "cols_en": [
+            "Private Banking & Wealth Management",
+            "Riyadh & Jeddah",
+            "Kingdom's largest commercial bank; bespoke wealth, real estate & SNB Capital advisory"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة وإدارة الثروات",
+            "الرياض وجدة",
+            "أكبر بنك في المملكة؛ استشارات ثروات وإدارة أصول عبر الأهلي المالية"
+          ],
+          "url": "https://www.alahli.com/"
+        },
+        {
+          "name_en": "Jeddah Yacht Club & Marina",
+          "name_ar": "نادي اليخوت والمارينا في جدة",
+          "cols_en": [
+            "Superyacht Marina & Private Club",
+            "Jeddah Corniche (Red Sea)",
+            "Official customs port of entry for superyachts up to 120m along the Red Sea"
+          ],
+          "cols_ar": [
+            "مارينا لليخوت الفاخرة ونادٍ خاص",
+            "كورنيش جدة (البحر الأحمر)",
+            "منفذ دخول جمركي رسمي لليخوت الفاخرة حتى 120 متراً على البحر الأحمر"
+          ],
+          "url": "https://jeddahyachtclubandmarina.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Red Sea Superyacht Entry",
+          "text": "Jeddah Yacht Club & Marina operates as an official port of entry for foreign-flagged superyachts cruising Saudi Arabia's Red Sea coast."
+        },
+        {
+          "title": "Financial Oversight",
+          "text": "Private banks are regulated by the Saudi Central Bank (SAMA), while wealth managers, family offices, and investment funds are licensed by the Capital Market Authority (CMA)."
+        },
+        {
+          "title": "Tanfeethi VIP Airport Terminals",
+          "text": "The Executive Office (Al Tanfeethi — tanfeethi.com.sa) operates dedicated VIP terminals across Saudi international and domestic airports."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "دخول اليخوت الفاخرة بالبحر الأحمر",
+          "text": "يعمل نادي اليخوت والمارينا في جدة كمنفذ دخول رسمي لليخوت الفاخرة الأجنبية في البحر الأحمر."
+        },
+        {
+          "title": "الرقابة المالية",
+          "text": "يخضع القطاع المصرفي لإشراف البنك المركزي السعودي (ساما)، وتُرخّص شركات إدارة الثروات والأصول من هيئة السوق المالية (CMA)."
+        },
+        {
+          "title": "صالات التنفيذي بالمطارات",
+          "text": "تدير شركة «التنفيذي» (tanfeethi.com.sa) صالات كبار الشخصيات المستقلة في المطارات السعودية الدولية والداخلية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Saudia Private Official Portal",
+          "title_ar": "السعودية للطيران الخاص",
+          "url": "https://www.saudiaprivate.com.sa/",
+          "org": "Saudia Private"
+        },
+        {
+          "title_en": "Red Sea Global — Luxury Destinations",
+          "title_ar": "البحر الأحمر الدولية — الوجهات الفاخرة",
+          "url": "https://www.redseaglobal.com/",
+          "org": "Red Sea Global"
+        },
+        {
+          "title_en": "Jeddah Yacht Club & Marina",
+          "title_ar": "نادي اليخوت والمارينا في جدة",
+          "url": "https://jeddahyachtclubandmarina.com/",
+          "org": "JYCM"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "9 major cities & districts · Riyadh, Jeddah, Al-Khobar & AlUla",
+      "short_blurb_ar": "9 مدن وأحياء رئيسية · الرياض وجدة والخبر والعلا",
+      "meta_desc_en": "Guide to Saudi Arabia's major cities and districts: Riyadh (KAFD, Diplomatic Quarter, Diriyah), Jeddah, Dammam & Al-Khobar, Makkah, Madinah, AlUla, Abha and NEOM.",
+      "meta_desc_ar": "دليل المدن والأحياء الرئيسية في المملكة العربية السعودية: الرياض (كافد، حي السفارات، الدرعية)، جدة، الدمام والخبر، مكة، المدينة، العلا، وأبها.",
+      "intro_en": [
+        "Saudi Arabia spans 13 administrative regions across the Arabian Peninsula, from the Red Sea coast of Hijaz to the central Najd plateau, the Arabian Gulf energy hub in the Eastern Province, and the cool mountain highlands of Asir.",
+        "Riyadh is the political and financial capital—anchored by King Abdullah Financial District (KAFD), the Diplomatic Quarter, historic Diriyah, and northern residential districts such as Al Malqa and Al Nakheel—now linked by the six-line Riyadh Metro. Jeddah serves as the historic Red Sea commercial gateway and portal to Makkah, while Dammam, Al-Khobar, and Dhahran form the tri-city industrial and energy heartland.",
+        "For cultural and leisure travel, AlUla in the northwest and the mountain capital of Abha in the southwest offer sharply contrasting climates and landscapes."
+      ],
+      "intro_ar": [
+        "تمتد المملكة العربية السعودية عبر 13 منطقة إدارية من ساحل البحر الأحمر في الحجاز إلى هضبة نجد الوسطى ومركز الطاقة في المنطقة الشرقية على الخليج العربي ومرتفعات عسير الجبلية الباردة.",
+        "وتُعد الرياض العاصمة السياسية والمالية للمملكة — بمراكز مثل كافد وحي السفارات والدرعية وأحياء الشمال كالملقا والنخيل — وتربطها اليوم شبكة مترو الرياض ذات المسارات الستة. وتشكّل جدة البوابة التجارية التاريخية على البحر الأحمر، بينما تمثّل الدمام والخبر والظهران القلب الصناعي ومركز الطاقة في الشرقية.",
+        "وللسياحة الثقافية والطبيعية، تقدم العلا في الشمال الغربي وأبها الجبلية في الجنوب الغربي تنوعاً مناخياً وتضاريسياً فريداً."
+      ],
+      "columns_en": [
+        "City / District",
+        "Region",
+        "Role & Character",
+        "Key Landmarks"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "المنطقة",
+        "الدور والطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Riyadh (KAFD, Olaya, Diplomatic Quarter & North Riyadh)",
+          "name_ar": "الرياض (كافد، العليا، حي السفارات، وشمال الرياض)",
+          "cols_en": [
+            "Riyadh Region",
+            "National capital, RHQ & financial hub",
+            "KAFD, Kingdom Centre, Riyadh Metro, Diriyah & Al Malqa"
+          ],
+          "cols_ar": [
+            "منطقة الرياض",
+            "العاصمة الوطنية ومركز المال والمقرات الإقليمية",
+            "كافد، برج المملكة، مترو الرياض، الدرعية وحي الملقا"
+          ],
+          "url": "https://www.visitsaudi.com/en/riyadh"
+        },
+        {
+          "name_en": "Diriyah",
+          "name_ar": "الدرعية",
+          "cols_en": [
+            "Riyadh Region",
+            "Historic birthplace of the Saudi state & heritage luxury district",
+            "At-Turaif (UNESCO), Bujairi Terrace & Wadi Hanifah"
+          ],
+          "cols_ar": [
+            "منطقة الرياض",
+            "مهد الدولة السعودية وحي التراث الفاخر",
+            "حي الطريف (اليونسكو)، مطل البجيري ووادي حنيفة"
+          ],
+          "url": "https://www.diriyah.sa/"
+        },
+        {
+          "name_en": "Jeddah",
+          "name_ar": "جدة",
+          "cols_en": [
+            "Makkah Region",
+            "Red Sea commercial port, diplomatic & cultural gateway",
+            "Al-Balad (UNESCO), Jeddah Corniche, Red Sea Yacht Club & KAIA"
+          ],
+          "cols_ar": [
+            "منطقة مكة المكرمة",
+            "الميناء التجاري الرئيسي على البحر الأحمر وبوابة الحرمين",
+            "جدة التاريخية (البلد)، كورنيش جدة ونادي اليخوت"
+          ],
+          "url": "https://www.visitsaudi.com/en/jeddah"
+        },
+        {
+          "name_en": "Dammam, Al-Khobar & Dhahran",
+          "name_ar": "الدمام والخبر والظهران",
+          "cols_en": [
+            "Eastern Province",
+            "Arabian Gulf energy, industrial & coastal residential metropolitan area",
+            "Ithra, Half Moon Bay, Al-Khobar Corniche & King Fahd Causeway to Bahrain"
+          ],
+          "cols_ar": [
+            "المنطقة الشرقية",
+            "حاضرة الطاقة والصناعة والسكن الساحلي على الخليج العربي",
+            "مركز إثراء، شاطئ نصف القمر، كورنيش الخبر وجسر الملك فهد"
+          ],
+          "url": "https://www.visitsaudi.com/en/eastern-province"
+        },
+        {
+          "name_en": "Makkah & Madinah",
+          "name_ar": "مكة المكرمة والمدينة المنورة",
+          "cols_en": [
+            "Makkah & Madinah Regions",
+            "Islam's two holiest cities, linked by Haramain High-Speed Rail",
+            "Al-Masjid al-Haram & Al-Masjid an-Nabawi (access rules apply)"
+          ],
+          "cols_ar": [
+            "منطقتا مكة والمدينة",
+            "أقدس مدينتين في الإسلام، متصلتان بقطار الحرمين السريع",
+            "المسجد الحرام والمسجد النبوي الشريف"
+          ],
+          "url": "https://www.visitsaudi.com/en/madinah"
+        },
+        {
+          "name_en": "AlUla",
+          "name_ar": "العلا",
+          "cols_en": [
+            "Madinah Region (Northwest)",
+            "Open-air archaeological oasis & desert luxury destination",
+            "Hegra (UNESCO), Elephant Rock, Maraya & AlUla Old Town"
+          ],
+          "cols_ar": [
+            "منطقة المدينة المنورة (الشمال الغربي)",
+            "واحة أثرية مفتوحة ووجهة فاخرة في الصحراء",
+            "الحجر (اليونسكو)، جبل الفيل، قاعة مرايا والبلدة القديمة"
+          ],
+          "url": "https://www.experiencealula.com/"
+        },
+        {
+          "name_en": "Abha & Al-Soudah (Asir)",
+          "name_ar": "أبها والسودة (عسير)",
+          "cols_en": [
+            "Asir Region (Southwest)",
+            "Cool high-altitude mountain summer retreat (~2,200m elevation)",
+            "Al-Soudah peaks, Rijal Almaa heritage village & juniper forests"
+          ],
+          "cols_ar": [
+            "منطقة عسير (الجنوب الغربي)",
+            "مصيف جبلي مرتفع (~2,200 متر) بأجواء باردة",
+            "قمم السودة، قرية رجال ألمع التراثية وغابات العرعر"
+          ],
+          "url": "https://www.visitsaudi.com/en/aseer"
+        },
+        {
+          "name_en": "Al-Ahsa (Hofuf)",
+          "name_ar": "الأحساء (الهفوف)",
+          "cols_en": [
+            "Eastern Province",
+            "Historic palm oasis & UNESCO heritage agricultural region",
+            "Al-Ahsa Oasis (UNESCO), Al-Qarah Mountain & Ibrahim Palace"
+          ],
+          "cols_ar": [
+            "المنطقة الشرقية",
+            "واحة نخيل تاريخية مسجلة في اليونسكو",
+            "واحة الأحساء، جبل القارة وقصر إبراهيم التاريخي"
+          ],
+          "url": "https://www.visitsaudi.com/en/al-ahsa"
+        },
+        {
+          "name_en": "Taif",
+          "name_ar": "الطائف",
+          "cols_en": [
+            "Makkah Region",
+            "Mountain city famed for Taif roses, summer resorts & camel racing",
+            "Al Hada, Al Shafa, Shubra Palace & Taif Camel Racing Field"
+          ],
+          "cols_ar": [
+            "منطقة مكة المكرمة",
+            "مدينة جبلية تشتهر بورد الطائف والمصايف وسباقات الهجن",
+            "الهدا، الشفا، قصر شبرا وميدان الطائف لسباقات الهجن"
+          ],
+          "url": "https://www.visitsaudi.com/en/taif"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Riyadh Metro",
+          "text": "Riyadh's automated six-line metro network connects King Khalid International Airport, KAFD, Olaya, and central districts."
+        },
+        {
+          "title": "Haramain High-Speed Railway",
+          "text": "Operates at up to 300 km/h linking Makkah, Jeddah, King Abdulaziz International Airport, KAEC, and Madinah."
+        },
+        {
+          "title": "Religious Access Note",
+          "text": "Entry into the city of Makkah is restricted to Muslims; non-Muslim visitors may visit Madinah's general districts while the inner mosque sanctuary of Al-Masjid an-Nabawi remains reserved for Muslims."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مترو الرياض",
+          "text": "تربط شبكة قطار الرياض ذات المسارات الستة مطار الملك خالد الدولي بمركز كافد والعليا والأحياء الرئيسية."
+        },
+        {
+          "title": "قطار الحرمين السريع",
+          "text": "يعمل بسرعة تصل إلى 300 كم/ساعة لربط مكة المكرمة وجدة ومطار الملك عبدالعزيز وكايك والمدينة المنورة."
+        },
+        {
+          "title": "ضوابط زيارة المدينتين المقدستين",
+          "text": "يقتصر دخول مدينة مكة المكرمة على المسلمين؛ بينما يُسمح للزوار بزيارة أحياء المدينة المنورة مع تخصيص الحرم النبوي الشريف للمسلمين."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Saudi — Official Tourism Portal",
+          "title_ar": "روح السعودية — البوابة الرسمية للسياحة",
+          "url": "https://www.visitsaudi.com/",
+          "org": "Saudi Tourism Authority"
+        },
+        {
+          "title_en": "Royal Commission for Riyadh City (RCRC)",
+          "title_ar": "الهيئة الملكية لمدينة الرياض",
+          "url": "https://www.rcrc.gov.sa/",
+          "org": "RCRC"
+        },
+        {
+          "title_en": "Haramain High-Speed Railway",
+          "title_ar": "قطار الحرمين السريع",
+          "url": "https://sar.hhr.sa/",
+          "org": "SAR"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "8 luxury destinations · Solitaire, VIA Riyadh & Centria",
+      "short_blurb_ar": "8 وجهات تسوق فاخرة · سوليتير وفيا الرياض وسنتريا",
+      "meta_desc_en": "Verified guide to luxury shopping malls, boutiques and historic souqs in Saudi Arabia: VIA Riyadh, Solitaire Riyadh, Centria Mall, Kingdom Centre, Red Sea Mall and Souq Al-Zal.",
+      "meta_desc_ar": "دليل موثّق للبوتيكات والتسوق الفاخر والأسواق التاريخية في السعودية: فيا الرياض، سوليتير الرياض، سنتريا مول، برج المملكة، رد سي مول وسوق الزل.",
+      "intro_en": [
+        "Riyadh and Jeddah host one of the fastest-growing luxury retail markets in the Middle East. In the capital, ultra-luxury maisons cluster around VIA Riyadh (adjacent to The St. Regis Riyadh), the newly opened Solitaire Riyadh lifestyle destination in Al Sahafah, Centria Mall on Olaya Street, and Kingdom Centre Mall.",
+        "In Jeddah, luxury boutiques anchor Al Khayyat Center on Tahlia Street, Stars Avenue, and Red Sea Mall, while the Eastern Province's Al-Rashid Mall and Mall of Dhahran serve Al-Khobar and Dhahran.",
+        "For heritage goods—handmade carpets, brass coffee pots (dallah), antiques, oud, and traditional garments—Riyadh's historic Souq Al-Zal and Jeddah's Al-Balad souqs remain irreplaceable."
+      ],
+      "intro_ar": [
+        "تشكّل الرياض وجدة واحدة من أسرع أسواق التجزئة الفاخرة نمواً في الشرق الأوسط. وتتركز دور الأزياء والساعات العالمية في الرياض ضمن فيا الرياض (المجاور لسانت ريجيس الرياض)، ووجهة سوليتير الرياض الحديثة في حي الصحافة، وسنتريا مول في شارع العليا، ومركز المملكة.",
+        "وفي جدة، تتركز البوتيكات الفاخرة في مركز الخياط بشارع التحلية وستارز أفينيو ورد سي مول، بينما يتصدر مجمع الراشد ومول الظهران المشهد في المنطقة الشرقية.",
+        "وللهدايا التراثية والسجاد اليدوي والدلال والتحف والعود، يظل سوق الزل التاريخي بالرياض وأسواق البلد في جدة الوجهة الأصيلة."
+      ],
+      "columns_en": [
+        "Destination",
+        "Category",
+        "City",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "الفئة",
+        "المدينة",
+        "أبرز العلامات والمزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "VIA Riyadh",
+          "name_ar": "فيا الرياض (VIA Riyadh)",
+          "cols_en": [
+            "Ultra-Luxury Retail & Dining",
+            "Riyadh (Al Hada)",
+            "Salmani-style complex featuring haute couture boutiques, luxury cinema & The St. Regis Riyadh"
+          ],
+          "cols_ar": [
+            "تسوق وضيافة فائقة الفخامة",
+            "الرياض (الهدا)",
+            "مجمع بطراز سلماني يضم دور الأزياء الراقية وسينما فاخرة وسانت ريجيس الرياض"
+          ],
+          "url": "https://viariyadh.com/"
+        },
+        {
+          "name_en": "Solitaire Riyadh",
+          "name_ar": "سوليتير الرياض (Solitaire)",
+          "cols_en": [
+            "Contemporary Luxury Lifestyle Mall",
+            "Al Sahafah, North Riyadh",
+            "Multi-level open-air & indoor architectural complex for flagship luxury fashion, watches & dining"
+          ],
+          "cols_ar": [
+            "وجهة تسوق وأسلوب حياة فاخر",
+            "حي الصحافة، شمال الرياض",
+            "مجمع معماري حديث يضم أبرز دور الأزياء والساعات والمطاعم الراقية"
+          ],
+          "url": "https://solitaireksa.com/"
+        },
+        {
+          "name_en": "Centria Mall",
+          "name_ar": "سنتريا مول (Centria)",
+          "cols_en": [
+            "Luxury Flagship Mall",
+            "Olaya / Tahlia St, Riyadh",
+            "Longstanding Riyadh address for Louis Vuitton, Prada, Rolex, Cartier & haute horlogerie"
+          ],
+          "cols_ar": [
+            "مجمع علامات فاخرة",
+            "شارع العليا / التحلية، الرياض",
+            "وجهة راسخة لدور الأزياء والساعات السويسرية الفاخرة في الرياض"
+          ],
+          "url": "https://centria.com.sa/"
+        },
+        {
+          "name_en": "Kingdom Centre Mall",
+          "name_ar": "مركز المملكة التجاري",
+          "cols_en": [
+            "Iconic Luxury Mall",
+            "Olaya, Riyadh",
+            "Base of the 302m Kingdom Tower; 150+ stores, dedicated Ladies' Kingdom floor & Sky Bridge"
+          ],
+          "cols_ar": [
+            "مجمع تسوق فاخر بارز",
+            "العليا، الرياض",
+            "في قاعدة برج المملكة بارتفاع 302 متر؛ أكثر من 150 متجراً ومملكة المرأة وجسر المشاهدة"
+          ],
+          "url": "https://kingdomcentre.com.sa/"
+        },
+        {
+          "name_en": "Riyadh Park & Nakheel Mall",
+          "name_ar": "الرياض بارك والنخيل مول",
+          "cols_en": [
+            "Major Lifestyle & Fashion Malls",
+            "North Riyadh",
+            "High-footfall contemporary fashion, beauty, dining & family entertainment destinations"
+          ],
+          "cols_ar": [
+            "مجمعات تسوق وأزياء كبرى",
+            "شمال الرياض",
+            "وجهات حديثة للأزياء العالمية والتجميل والمطاعم والترفيه العائلي"
+          ],
+          "url": "https://www.visitsaudi.com/en/riyadh/stories/shopping-in-riyadh"
+        },
+        {
+          "name_en": "Al Khayyat Center & Tahlia Street",
+          "name_ar": "مركز الخياط وشارع التحلية",
+          "cols_en": [
+            "Luxury Boutiques Corridor",
+            "Jeddah",
+            "Jeddah's premier boulevard for international designer boutiques and flagship jewellery"
+          ],
+          "cols_ar": [
+            "محور البوتيكات الفاخرة",
+            "جدة",
+            "أبرز جادة في جدة لبوتيكات المصممين العالميين والمجوهرات الفاخرة"
+          ],
+          "url": "https://www.visitsaudi.com/en/jeddah"
+        },
+        {
+          "name_en": "Red Sea Mall",
+          "name_ar": "رد سي مول (Red Sea Mall)",
+          "cols_en": [
+            "Major Regional Mall",
+            "North Jeddah",
+            "One of Jeddah's largest malls with international fashion, fine watches & family dining"
+          ],
+          "cols_ar": [
+            "مجمع إقليمي رئيسي",
+            "شمال جدة",
+            "أحد أكبر مجمعات جدة للأزياء العالمية والساعات والمطاعم"
+          ],
+          "url": "https://redseamall.com/"
+        },
+        {
+          "name_en": "Souq Al-Zal",
+          "name_ar": "سوق الزل التاريخي",
+          "cols_en": [
+            "Historic Traditional Souq",
+            "Al Dirah, Old Riyadh",
+            "Century-old market for handwoven carpets, antiques, oud, bishts & traditional auctions"
+          ],
+          "cols_ar": [
+            "سوق تقليدي تاريخي",
+            "الديرة، الرياض القديمة",
+            "سوق عريق للسجاد اليدوي والتحف والعود والبشوت والمزادات التراثية"
+          ],
+          "url": "https://www.visitsaudi.com/en/riyadh/stories/shopping-in-riyadh"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT & Tourist Tax Refund",
+          "text": "Saudi Arabia levies 15% VAT on retail purchases. Check ZATCA (zatca.gov.sa) for current tourist VAT refund eligibility at international departure airports."
+        },
+        {
+          "title": "Evening Retail Culture",
+          "text": "Many luxury malls and boulevards stay vibrant until 11:00 PM or midnight, especially Thursday through Saturday."
+        },
+        {
+          "title": "Consumer Protection",
+          "text": "Commercial fraud and counterfeit enforcement is overseen by the Ministry of Commerce (mc.gov.sa, hotline 1900)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضريبة القيمة المضافة",
+          "text": "تطبق المملكة ضريبة قيمة مضافة بنسبة 15% على المشتريات؛ وتُنشر ضوابط استرداد الضريبة للسياح عبر هيئة الزكاة والضريبة والجمارك (zatca.gov.sa)."
+        },
+        {
+          "title": "ثقافة التسوق المسائي",
+          "text": "تواصل المجمعات الكبرى والوجهات المفتوحة نشاطها حتى 11 مساءً أو منتصف الليل خصوصاً في عطلة نهاية الأسبوع."
+        },
+        {
+          "title": "حماية المستهلك",
+          "text": "تشرف وزارة التجارة (الرقم الموحد 1900) على الرقابة التجارية ومكافحة الغش والتقليد."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Saudi — Shopping in Riyadh",
+          "title_ar": "روح السعودية — التسوق في الرياض",
+          "url": "https://www.visitsaudi.com/en/riyadh/stories/shopping-in-riyadh",
+          "org": "Saudi Tourism Authority"
+        },
+        {
+          "title_en": "Solitaire Riyadh",
+          "title_ar": "سوليتير الرياض",
+          "url": "https://solitaireksa.com/",
+          "org": "Solitaire KSA"
+        },
+        {
+          "title_en": "VIA Riyadh",
+          "title_ar": "فيا الرياض",
+          "url": "https://viariyadh.com/",
+          "org": "VIA Riyadh"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "8 essential rules · Public Decorum, 911 & Riyadh Metro",
+      "short_blurb_ar": "8 قواعد أساسية · الذوق العام و911 ومترو الرياض",
+      "meta_desc_en": "Practical visitor and resident guidelines for Saudi Arabia: Public Decorum Charter, dress code, alcohol ban, photography rules, Ramadan etiquette, 911 emergency and Riyadh Metro.",
+      "meta_desc_ar": "دليل عملي لقواعد المدن وآدابها في السعودية: لائحة الذوق العام، قواعد اللباس، حظر الكحول، قوانين التصوير، آداب رمضان، رقم الطوارئ 911 ومترو الرياض.",
+      "intro_en": [
+        "Saudi Arabia welcomes millions of international business travellers and tourists each year under its eVisa programme, alongside clear public-order standards codified in the Kingdom's Public Decorum Charter. Visitors find hospitality warm and generous when local customs and laws are respected.",
+        "Modest dress covering shoulders and knees is expected for both men and women in public; foreign women are not legally required to wear an abaya or headscarf in general public spaces (though a headscarf is required inside mosques). Alcohol and pork products remain strictly prohibited across the Kingdom.",
+        "Below are the eight core practical rules verified against Visit Saudi and official Saudi guidance."
+      ],
+      "intro_ar": [
+        "تستقبل المملكة العربية السعودية ملايين الزوار ورجال الأعمال سنوياً عبر التأشيرة السياحية الإلكترونية، ضمن ضوابط واضحة يحددها نظام ولائحة الذوق العام، إلى جانب تقاليد الضيافة السعودية الأصيلة.",
+        "يُراعى اللباس المحتشم الذي يغطي الكتفين والركبتين للرجال والنساء في الأماكن العامة، ولا يُلزم القانون الزائرات الأجنبيات بارتداء العباءة أو غطاء الرأس في الأماكن العامة (باستثناء المساجد). ويُحظر الكحول ومنتجات الخنزير تماماً في المملكة.",
+        "يُلخّص الجدول أدناه ثمانية محاور عملية أساسية للمقيمين والزوار."
+      ],
+      "columns_en": [
+        "Topic",
+        "Rule / Custom in Saudi Arabia",
+        "Key Details",
+        "Reference"
+      ],
+      "columns_ar": [
+        "المحور",
+        "القاعدة / العرف في السعودية",
+        "تفاصيل مهمة",
+        "المرجع"
+      ],
+      "entries": [
+        {
+          "name_en": "Dress Code & Public Decorum",
+          "name_ar": "قواعد اللباس ولائحة الذوق العام",
+          "cols_en": [
+            "Modest, loose-fitting clothing covering shoulders and knees for men & women",
+            "Abaya/headscarf not mandatory for non-Saudi women in public; scarf needed for mosques; avoid profanity or offensive graphics",
+            "Visit Saudi"
+          ],
+          "cols_ar": [
+            "لباس محتشم فضفاض يغطي الكتفين والركبتين للرجال والنساء",
+            "العباءة وغطاء الرأس غير إلزاميين للزائرات في الأماكن العامة (مع الالتزام بهما في المساجد)",
+            "روح السعودية"
+          ],
+          "url": "https://www.visitsaudi.com/en/understand"
+        },
+        {
+          "name_en": "Alcohol & Narcotics Ban",
+          "name_ar": "حظر الكحول والمخدرات",
+          "cols_en": [
+            "Strictly prohibited to import, possess, or consume alcohol or illegal drugs",
+            "Strict customs screening at all airports & borders; carry prescriptions for controlled medicines",
+            "ZATCA / Visit Saudi"
+          ],
+          "cols_ar": [
+            "يُحظر تماماً استيراد أو حيازة أو استهلاك الكحول أو المخدرات",
+            "تفتيش جمركي دقيق في جميع المنافذ؛ احمل الوصفة الطبية الأصلية للأدوية الخاضعة للرقابة",
+            "هيئة الزكاة والضريبة والجمارك"
+          ],
+          "url": "https://zatca.gov.sa/"
+        },
+        {
+          "name_en": "Photography & Privacy",
+          "name_ar": "التصوير واحترام الخصوصية",
+          "cols_en": [
+            "Never photograph people without consent, or military/security/government buildings",
+            "Publishing images of individuals without permission violates Saudi privacy and anti-cybercrime laws",
+            "Public Decorum Charter"
+          ],
+          "cols_ar": [
+            "يُمنع تصوير الأشخاص دون موافقتهم أو تصوير المواقع الأمنية والعسكرية والحكومية",
+            "نشر صور الآخرين دون إذنهم يخالف لائحة الذوق العام ونظام مكافحة جرائم المعلوماتية",
+            "لائحة الذوق العام"
+          ],
+          "url": "https://www.visitsaudi.com/en/understand"
+        },
+        {
+          "name_en": "Emergency & Official Helplines",
+          "name_ar": "أرقام الطوارئ والخدمات الموحدة",
+          "cols_en": [
+            "911 (unified emergency in Riyadh, Makkah & Eastern Province); 999 Police / 997 Ambulance elsewhere; 937 Health; 930 Tourism",
+            "Operators assist in Arabic and English 24/7",
+            "MOI / STA"
+          ],
+          "cols_ar": [
+            "911 للطوارئ الموحدة (الرياض ومكة والشرقية)؛ 999 الشرطة و997 الإسعاف؛ 937 الصحة؛ 930 السياحة",
+            "خدمة متوفرة بالعربية والإنجليزية على مدار الساعة",
+            "الداخلية / السياحة"
+          ],
+          "url": "https://www.visitsaudi.com/en/plan-your-trip/travel-essentials"
+        },
+        {
+          "name_en": "Ramadan Etiquette",
+          "name_ar": "آداب شهر رمضان",
+          "cols_en": [
+            "Avoid eating, drinking or smoking in public during daylight fasting hours",
+            "Many hotels offer private daytime dining; commercial & dining hours shift late into the night",
+            "Visit Saudi"
+          ],
+          "cols_ar": [
+            "الامتناع عن الأكل والشرب والتدخين علناً خلال ساعات الصيام النهارية",
+            "توفر الفنادق قاعات خاصة نهاراً، وتمتد الأنشطة التجارية والمطاعم حتى ساعات متأخرة من الليل",
+            "روح السعودية"
+          ],
+          "url": "https://www.visitsaudi.com/en/understand"
+        },
+        {
+          "name_en": "Riyadh Metro & Rail Etiquette",
+          "name_ar": "آداب مترو الرياض والقطارات",
+          "cols_en": [
+            "Separate First Class, Family, and Single carriages on Riyadh Metro",
+            "No eating or drinking onboard; contactless cards & Darb app accepted",
+            "Riyadh Public Transport"
+          ],
+          "cols_ar": [
+            "مقصورات منفصلة: الدرجة الأولى، العائلات، والأفراد في مترو الرياض",
+            "يُمنع الأكل والشرب داخل القطارات؛ يُقبل الدفع اللاتلامسي وتطبيق درب",
+            "النقل العام بالرياض"
+          ],
+          "url": "https://www.rpt.sa/"
+        },
+        {
+          "name_en": "Prayer Times & Friday Rhythm",
+          "name_ar": "أوقات الصلاة ويوم الجمعة",
+          "cols_en": [
+            "Shops remain open during most daily prayers, though many pause briefly for Friday midday congregational prayer",
+            "Friday and Saturday form the official weekend; Sunday–Thursday is the workweek",
+            "Visit Saudi"
+          ],
+          "cols_ar": [
+            "تبقى معظم المتاجر مفتوحة خلال الصلوات اليومية مع توقف مؤقت وقت صلاة الجمعة",
+            "الجمعة والسبت هما العطلة الرسمية وأسبوع العمل من الأحد إلى الخميس",
+            "روح السعودية"
+          ],
+          "url": "https://www.visitsaudi.com/en/understand"
+        },
+        {
+          "name_en": "Currency, Payments & Connectivity",
+          "name_ar": "العملة والمدفوعات والاتصالات",
+          "cols_en": [
+            "Saudi riyal (SAR) pegged at SAR 3.75 = USD 1; Mada, Visa, Mastercard & Apple Pay accepted almost everywhere",
+            "Type G (UK-style) plugs, 230V / 60Hz; STC, Mobily & Zain offer nationwide 5G",
+            "SAMA / Visit Saudi"
+          ],
+          "cols_ar": [
+            "الريال السعودي (SAR) مربوط بالدولار بسعر 3.75 ريال؛ بطاقات مدى والدفع اللاتلامسي مقبولة على نطاق واسع",
+            "مقابس نوع G بجهد 230 فولت / 60 هرتز؛ تغطية 5G عبر STC وموبايلي وزين",
+            "ساما / روح السعودية"
+          ],
+          "url": "https://www.visitsaudi.com/en/plan-your-trip/travel-essentials"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Unified 911 Emergency Center",
+          "text": "Saudi Arabia's 911 Unified Security Operations Center covers Riyadh, Makkah, and Eastern Province with multilingual dispatch."
+        },
+        {
+          "title": "Tourism Care Center 930",
+          "text": "Visitors can call 930 from inside Saudi Arabia 24/7 for official tourism assistance and complaints."
+        },
+        {
+          "title": "eVisa Platform",
+          "text": "Eligible nationalities apply online through the official Visit Saudi portal (visa.visitsaudi.com) for multi-entry tourist eVisas."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مركز العمليات الأمنية الموحد 911",
+          "text": "يغطي الرقم 911 مناطق الرياض ومكة والشرقية بخدمة طوارئ متعددة اللغات."
+        },
+        {
+          "title": "مركز العناية بالسياح 930",
+          "text": "يمكن للزوار الاتصال بالرقم 930 داخل المملكة على مدار الساعة للمساعدة السياحية الرسمية."
+        },
+        {
+          "title": "منصة التأشيرة الإلكترونية",
+          "text": "تُصدر التأشيرات السياحية الإلكترونية للجنسيات المؤهلة عبر البوابة الرسمية (visa.visitsaudi.com)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Saudi — Laws, Etiquette & Travel Essentials",
+          "title_ar": "روح السعودية — القوانين والآداب وأساسيات السفر",
+          "url": "https://www.visitsaudi.com/en/understand",
+          "org": "Saudi Tourism Authority"
+        },
+        {
+          "title_en": "Riyadh Public Transport (Riyadh Metro)",
+          "title_ar": "النقل العام لمدينة الرياض (مترو الرياض)",
+          "url": "https://www.rpt.sa/",
+          "org": "RCRC / RPT"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "7 research labs, industrial & surgical robotics hubs",
+      "short_blurb_ar": "7 مختبرات أبحاث ومراكز روبوتات صناعية وجراحية",
+      "meta_desc_en": "Verified guide to robotics in Saudi Arabia: KAUST RISC Lab, Saudi Aramco industrial inspection robotics, QSS AI & Robotics, KFSHRC robotic surgery, and KACST.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في السعودية: مختبرات جامعة كاوست، روبوتات الفحص الصناعي في أرامكو، شركة QSS للروبوتات، الجراحة الروبوتية في مستشفى الملك فيصل التخصصي، ومدينة الملك عبدالعزيز للعلوم والتقنية.",
+      "intro_en": [
+        "Saudi Arabia has the most capital-intensive robotics ecosystem in the Arab world, spanning frontier academic research at King Abdullah University of Science and Technology (KAUST), industrial inspection robotics at Saudi Aramco, clinical robotic surgery at King Faisal Specialist Hospital & Research Centre (KFSHRC), and domestic robotics engineering by Riyadh-based QSS AI & Robotics.",
+        "Under the National Industrial Development and Logistics Program (NIDLP) and KACST's deep-tech labs, robotics is deployed at scale across oil-and-gas pipeline inspection, solar-farm cleaning, port automation, and hospital pharmacies.",
+        "KFSHRC in Riyadh has also earned global clinical headlines for pioneering fully robotic organ-transplant and cardiac surgical procedures."
+      ],
+      "intro_ar": [
+        "تمتلك المملكة العربية السعودية أكبر منظومة روبوتات في العالم العربي من حيث الاستثمار والتطبيق، تشمل الأبحاث المتقدمة في جامعة الملك عبدالله للعلوم والتقنية (كاوست)، وروبوتات الفحص الصناعي في أرامكو السعودية، والجراحة الروبوتية في مستشفى الملك فيصل التخصصي، وتطوير الروبوتات محلياً عبر شركة QSS في الرياض.",
+        "وضمن برنامج تطوير الصناعة الوطنية والخدمات اللوجستية ومختبرات مدينة الملك عبدالعزيز للعلوم والتقنية (كاكست)، تُستخدم الروبوتات على نطاق واسع في فحص خطوط الطاقة وتنظيف محطات الطاقة الشمسية وأتمتة الموانئ والصيدليات.",
+        "كما حقق مستشفى الملك فيصل التخصصي بالرياض سبقاً طبياً عالمياً في عمليات زراعة الأعضاء وجراحة القلب بالكامل باستخدام الروبوت."
+      ],
+      "columns_en": [
+        "Institution / Company",
+        "Domain",
+        "Location",
+        "Verified Activity"
+      ],
+      "columns_ar": [
+        "المؤسسة / الشركة",
+        "المجال",
+        "الموقع",
+        "النشاط الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "KAUST — Robotics, Intelligent Systems & Control (RISC) Lab",
+          "name_ar": "جامعة كاوست — مختبر الروبوتات والأنظمة الذكية (RISC)",
+          "cols_en": [
+            "Frontier Academic Robotics & Marine/Aerial Drones",
+            "Thuwal (Red Sea)",
+            "Autonomous underwater vehicles, aerial drones, swarm robotics & AI control systems"
+          ],
+          "cols_ar": [
+            "أبحاث الروبوتات المتقدمة والمركبات البحرية والجوية",
+            "ثول (البحر الأحمر)",
+            "المركبات الذاتية تحت الماء والطائرات المسيرة وأنظمة التحكم الذكي"
+          ],
+          "url": "https://risc.kaust.edu.sa/"
+        },
+        {
+          "name_en": "QSS AI & Robotics",
+          "name_ar": "شركة QSS للذكاء الاصطناعي والروبوتات",
+          "cols_en": [
+            "Domestic Saudi Robotics & Humanoids",
+            "Riyadh",
+            "Developer of Saudi humanoid robots (Sara, Mohammad, Saud) & commercial service robotics"
+          ],
+          "cols_ar": [
+            "تطوير الروبوتات والروبوتات البشرية محلياً",
+            "الرياض",
+            "مطوّرة الروبوتات البشرية السعودية (سارة ومحمد وسعود) والروبوتات التجارية"
+          ],
+          "url": "https://www.therobotreport.com/qss-ai-robotics-partners-humanoid-advance-robotics-development-saudi-arabia/"
+        },
+        {
+          "name_en": "Saudi Aramco — Industrial & Inspection Robotics",
+          "name_ar": "أرامكو السعودية — روبوتات الفحص الصناعي",
+          "cols_en": [
+            "Energy, Offshore & Pipeline Inspection Robotics",
+            "Dhahran / Eastern Province",
+            "Deploys autonomous crawling, marine & aerial inspection robots across energy facilities"
+          ],
+          "cols_ar": [
+            "روبوتات فحص منشآت الطاقة والأنابيب",
+            "الظهران / المنطقة الشرقية",
+            "تشغّل روبوتات فحص ذاتية برية وبحرية وجوية في منشآت النفط والغاز"
+          ],
+          "url": "https://www.aramco.com/"
+        },
+        {
+          "name_en": "King Faisal Specialist Hospital (KFSHRC) — Robotic Surgery",
+          "name_ar": "مستشفى الملك فيصل التخصصي — الجراحة الروبوتية",
+          "cols_en": [
+            "Quaternary Clinical Robotic Surgery",
+            "Riyadh",
+            "Globally recognised pioneer in fully robotic heart transplant & robotic liver transplant surgery"
+          ],
+          "cols_ar": [
+            "الجراحة الروبوتية التخصصية المتقدمة",
+            "الرياض",
+            "رائد عالمياً في عمليات زراعة القلب والكبد بالكامل باستخدام الروبوت"
+          ],
+          "url": "https://www.kfshrc.edu.sa/"
+        },
+        {
+          "name_en": "KACST — Robotics & Autonomous Systems",
+          "name_ar": "مدينة الملك عبدالعزيز للعلوم والتقنية (كاكست)",
+          "cols_en": [
+            "National R&D & Industrial Automation",
+            "Riyadh",
+            "National research laboratories advancing autonomous systems, sensors & aerospace robotics"
+          ],
+          "cols_ar": [
+            "البحث والتطوير الوطني والأتمتة الصناعية",
+            "الرياض",
+            "مختبرات وطنية لتطوير الأنظمة الذاتية والمستشعرات والروبوتات"
+          ],
+          "url": "https://www.kacst.gov.sa/"
+        },
+        {
+          "name_en": "KFUPM — Interdisciplinary Research Center for Intelligent Manufacturing & Robotics",
+          "name_ar": "جامعة الملك فهد للبترول والمعادن — مركز التصنيع الذكي والروبوتات",
+          "cols_en": [
+            "University Industrial Robotics & Mechatronics",
+            "Dhahran",
+            "Applied industrial automation, smart manufacturing & autonomous vehicle research"
+          ],
+          "cols_ar": [
+            "الروبوتات الصناعية والتصنيع الذكي",
+            "الظهران",
+            "أبحاث الأتمتة الصناعية والتصنيع الذكي والمركبات الذاتية"
+          ],
+          "url": "https://irc-imr.kfupm.edu.sa/"
+        },
+        {
+          "name_en": "Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP)",
+          "name_ar": "الاتحاد السعودي للأمن السيبراني والبرمجة والدرونز",
+          "cols_en": [
+            "National Tech Talent & LEAP Ecosystem",
+            "Riyadh",
+            "Runs national robotics/drone competitions and co-organises LEAP Riyadh tech conference"
+          ],
+          "cols_ar": [
+            "تأهيل المواهب التقنية ومؤتمر ليب",
+            "الرياض",
+            "ينظم مسابقات الدرونز والروبوتات ويشارك في تنظيم مؤتمر ليب التقني"
+          ],
+          "url": "https://safcsp.org.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Clinical World Firsts",
+          "text": "KFSHRC in Riyadh performed the world's first fully robotic heart transplant (2024) and fully robotic living-donor liver transplant, establishing Saudi Arabia as a leader in surgical robotics."
+        },
+        {
+          "title": "LEAP & DeepFest Riyadh",
+          "text": "Riyadh hosts LEAP and DeepFest annually—among the largest technology and robotics showcases in the world."
+        },
+        {
+          "title": "Drone Regulation (GACA)",
+          "text": "All commercial and recreational drone operations in Saudi Arabia require registration and licensing with the General Authority of Civil Aviation (gaca.gov.sa)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "إنجازات عالمية في الجراحة الروبوتية",
+          "text": "أجرى مستشفى الملك فيصل التخصصي بالرياض أول عملية زراعة قلب كاملة بالروبوت في العالم وأول زراعة كبد كاملة بالروبوت."
+        },
+        {
+          "title": "مؤتمر ليب (LEAP) وديب فست",
+          "text": "تستضيف الرياض سنوياً مؤتمر ليب وديب فست كواحدة من أكبر منصات التكنولوجيا والروبوتات عالمياً."
+        },
+        {
+          "title": "تنظيم الطائرات المسيرة (GACA)",
+          "text": "يتطلب تشغيل الدرونز التجاري أو الترفيهي في المملكة التسجيل والترخيص المسبق لدى الهيئة العامة للطيران المدني."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "KAUST — RISC Lab",
+          "title_ar": "جامعة كاوست — مختبر RISC للروبوتات",
+          "url": "https://risc.kaust.edu.sa/",
+          "org": "KAUST"
+        },
+        {
+          "title_en": "KFUPM — IRC for Intelligent Manufacturing & Robotics",
+          "title_ar": "جامعة الملك فهد — مركز التصنيع الذكي والروبوتات",
+          "url": "https://irc-imr.kfupm.edu.sa/",
+          "org": "KFUPM"
+        },
+        {
+          "title_en": "KFSHRC Official Website",
+          "title_ar": "مستشفى الملك فيصل التخصصي ومركز الأبحاث",
+          "url": "https://www.kfshrc.edu.sa/",
+          "org": "KFSHRC"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "short_blurb_en": "6 verified humanoid & physical-AI anchors · QSS & KAUST",
+      "short_blurb_ar": "6 جهات موثّقة في الروبوتات البشرية والذكاء المجسّد",
+      "meta_desc_en": "Verified guide to embodied AI and humanoid robotics in Saudi Arabia: QSS AI & Robotics (Sara, Mohammad, Saud), MENA's first humanoid robotics showroom, KAUST and SDAIA.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي المجسّد والروبوتات البشرية في السعودية: شركة QSS (سارة ومحمد وسعود)، أول صالة عرض للروبوتات البشرية في المنطقة، كاوست وسدايا.",
+      "intro_en": [
+        "Saudi Arabia is currently the most ambitious market in the Arab world for humanoid robotics and embodied AI. Riyadh-based QSS AI & Robotics has developed three locally branded humanoid models—Sara, Mohammad, and Saud—and partnered with UK-based Humanoid to launch MENA's first humanoid robotics showroom in the Kingdom.",
+        "Backed by Vision 2030 industrial localisation and sovereign AI compute (HUMAIN and SDAIA), Saudi deployments focus on bilingual Arabic-English hospitality/service humanoids, industrial inspection in extreme desert climates, and autonomous logistics.",
+        "While mass commercial factory production of general-purpose humanoids remains globally nascent, Saudi Arabia combines sovereign capital, KAUST research, and major industrial end-users (Aramco, NEOM, ports, and giga-projects) as early real-world testbeds."
+      ],
+      "intro_ar": [
+        "تُعد المملكة العربية السعودية السوق الأكثر طموحاً في العالم العربي في مجال الروبوتات البشرية والذكاء الاصطناعي المجسّد. وقد طوّرت شركة QSS بالرياض ثلاثة نماذج روبوتات بشرية (سارة ومحمد وسعود)، وعقدت شراكة مع شركة Humanoid لإطلاق أول صالة عرض للروبوتات البشرية في الشرق الأوسط وشمال أفريقيا.",
+        "وبدعم من توطين الصناعة في رؤية 2030 وبنية الحوسبة السيادية (HUMAIN وسدايا)، تركز التطبيقات السعودية على الروبوتات التفاعلية ثنائية اللغة في الضيافة والخدمات، والفحص الصناعي في البيئات الصحراوية، واللوجستيات الذاتية.",
+        "ورغم أن الإنتاج التجاري واسع النطاق للروبوتات البشرية لا يزال في مراحله الأولى عالمياً، توفر المملكة رأس المال والأبحاث الجامعية ومواقع التجربة الواقعية الكبرى."
+      ],
+      "columns_en": [
+        "Organisation / Initiative",
+        "Role in Embodied AI",
+        "Location",
+        "Verified Status"
+      ],
+      "columns_ar": [
+        "المؤسسة / المبادرة",
+        "الدور في الذكاء الاصطناعي المجسّد",
+        "الموقع",
+        "الوضع الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "QSS AI & Robotics (Sara, Mohammad & Saud Humanoids)",
+          "name_ar": "شركة QSS للذكاء الاصطناعي والروبوتات (سارة ومحمد وسعود)",
+          "cols_en": [
+            "Saudi humanoid robot development & deployment",
+            "Riyadh",
+            "Developed 3 Arabic-speaking humanoid models; partnered with Humanoid for MENA showroom"
+          ],
+          "cols_ar": [
+            "تطوير وتشغيل الروبوتات البشرية السعودية",
+            "الرياض",
+            "طوّرت 3 نماذج ناطقة بالعربية وأطلقت صالة عرض مشتركة للروبوتات البشرية"
+          ],
+          "url": "https://thehumanoid.ai/humanoid-and-qss-ai-robotics-launch-menas-first-humanoid-robotics-showroom/"
+        },
+        {
+          "name_en": "KAUST — Center of Excellence for Generative AI & RISC Lab",
+          "name_ar": "جامعة كاوست — مركز التميز للذكاء التوليدي ومختبر RISC",
+          "cols_en": [
+            "Embodied AI, vision-language-action & autonomous robotics research",
+            "Thuwal",
+            "Leading academic research in multimodal perception and robotic control"
+          ],
+          "cols_ar": [
+            "أبحاث الذكاء المجسّد والرؤية الحاسوبية والتحكم الروبوتي",
+            "ثول",
+            "أبحاث أكاديمية رائدة في الإدراك متعدد الوسائط والتحكم الذاتي"
+          ],
+          "url": "https://www.kaust.edu.sa/"
+        },
+        {
+          "name_en": "SDAIA (Saudi Data & AI Authority)",
+          "name_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+          "cols_en": [
+            "National AI governance, ethics & Arabic multimodal models (ALLaM)",
+            "Riyadh",
+            "Provides national AI ethics framework and sovereign Arabic language foundations"
+          ],
+          "cols_ar": [
+            "حوكمة الذكاء الاصطناعي والنماذج العربية (علّام)",
+            "الرياض",
+            "تضع إطار أخلاقيات الذكاء الاصطناعي والنماذج اللغوية العربية السيادية"
+          ],
+          "url": "https://sdaia.gov.sa/"
+        },
+        {
+          "name_en": "HUMAIN (PIF Sovereign AI Company)",
+          "name_ar": "شركة هيومن (HUMAIN — صندوق الاستثمارات العامة)",
+          "cols_en": [
+            "Full-stack sovereign AI compute & foundation models",
+            "Riyadh",
+            "PIF-backed national AI champion building GW-scale compute for enterprise & physical AI"
+          ],
+          "cols_ar": [
+            "البنية التحتية الكاملة للحوسبة والنماذج التأسيسية",
+            "الرياض",
+            "شركة وطنية مدعومة من PIF لبناء مراكز بيانات وحوسبة فائقة للذكاء الاصطناعي"
+          ],
+          "url": "https://www.middleeastainews.com/p/humain-2027-riyadh-ai-campus"
+        },
+        {
+          "name_en": "DeepFest & LEAP Riyadh",
+          "name_ar": "ديب فست وليب الرياض (DeepFest / LEAP)",
+          "cols_en": [
+            "Annual international showcase for humanoid & embodied AI",
+            "Riyadh",
+            "Major platform where QSS and global humanoid OEMs debut regional pilots"
+          ],
+          "cols_ar": [
+            "منصة دولية سنوية لعروض الروبوتات البشرية والذكاء المجسّد",
+            "الرياض",
+            "ملتقى رئيسي لإطلاق التجارب الإقليمية للروبوتات البشرية"
+          ],
+          "url": "https://deepfest.com/"
+        },
+        {
+          "name_en": "Saudi Aramco Digital & Industrial Automation",
+          "name_ar": "أرامكو الرقمية والأتمتة الصناعية",
+          "cols_en": [
+            "Industrial physical AI & autonomous facility inspection",
+            "Dhahran",
+            "Applies AI vision and autonomous robotics across energy & industrial sites"
+          ],
+          "cols_ar": [
+            "الذكاء الفيزيائي الصناعي وفحص المنشآت الذاتي",
+            "الظهران",
+            "تطبيق الرؤية الذكية والروبوتات الذاتية في منشآت الطاقة"
+          ],
+          "url": "https://www.aramco.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's First Humanoid Showroom",
+          "text": "Humanoid and Riyadh-based QSS AI & Robotics partnered to launch MENA's first dedicated humanoid robotics showroom in Saudi Arabia."
+        },
+        {
+          "title": "Arabic-First Interaction",
+          "text": "Saudi humanoid pilots prioritise native Gulf Arabic speech and cultural etiquette for hospitality, exhibition, and public-service roles."
+        },
+        {
+          "title": "Realistic Commercial Stage",
+          "text": "While demonstrations and service pilots are active in Riyadh, industrial-scale general-purpose humanoid deployment remains in early pilot stages globally."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أول صالة عرض للروبوتات البشرية في المنطقة",
+          "text": "أطلقت QSS وشركة Humanoid شراكة لتدشين أول صالة عرض مخصصة للروبوتات البشرية في الشرق الأوسط وشمال أفريقيا."
+        },
+        {
+          "title": "التفاعل باللغة العربية",
+          "text": "تركز التجارب السعودية على إتقان اللغة العربية واللهجة المحلية والآداب الثقافية في الضيافة والخدمات."
+        },
+        {
+          "title": "المرحلة التجارية الواقعية",
+          "text": "رغم نشاط التجارب والعروض في الرياض، لا يزال التشغيل الصناعي الواسع للروبوتات البشرية متعددة الأغراض في مراحله التجريبية عالمياً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The Robot Report — QSS AI & Robotics Partners with Humanoid in Saudi Arabia",
+          "title_ar": "ذا روبوت ريبورت — شراكة QSS وHumanoid في السعودية",
+          "url": "https://www.therobotreport.com/qss-ai-robotics-partners-humanoid-advance-robotics-development-saudi-arabia/",
+          "org": "The Robot Report"
+        },
+        {
+          "title_en": "Al Majalla — Can the Arab World Compete in the Humanoid Robot Race?",
+          "title_ar": "المجلة — هل ينافس العالم العربي في سباق الروبوتات البشرية؟",
+          "url": "https://en.majalla.com/node/334982/science-technology/can-arab-world-compete-humanoid-robot-race",
+          "org": "Al Majalla"
+        },
+        {
+          "title_en": "Arab News — Saudi Arabia Accelerates in Global Race to Scale Humanoid Robotics",
+          "title_ar": "عرب نيوز — السعودية تسرّع خطواتها في الروبوتات البشرية",
+          "url": "https://www.arabnews.com/node/2640176",
+          "org": "Arab News"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Emerging niche, MTGL lab & MoC disclosure rules",
+      "short_blurb_ar": "دليل سياقي · قطاع ناشئ ومختبر MTGL ولوائح وزارة التجارة",
+      "meta_desc_en": "Honest context guide to lab-grown diamonds in Saudi Arabia: traditional natural-diamond & gold dominance, emerging retail interest, MTGL diamond testing lab, and Ministry of Commerce regulations.",
+      "meta_desc_ar": "دليل سياقي حول الألماس المزروع مخبرياً في السعودية: هيمنة الألماس الطبيعي والذهب، المختبر السعودي المعتمد MTGL، ولوائح وزارة التجارة للمعادن الثمينة والأحجار الكريمة.",
+      "context_note_en": "Editorial note: Saudi Arabia is the largest fine-jewellery and gold market in the GCC, still overwhelmingly dominated by natural diamonds and 18K/21K gold. Lab-grown diamonds represent a small, emerging retail niche governed by strict Precious Metals and Gemstones Law disclosure rules.",
+      "context_note_ar": "ملاحظة تحريرية: تُعد السعودية أكبر سوق للمجوهرات والذهب في الخليج، ولا يزال الألماس الطبيعي والذهب عيار 18 و21 يهيمنان على السوق. ويشكّل الألماس المزروع مخبرياً شريحة ناشئة محدودة تخضع لضوابط الإفصاح الصارمة في نظام المعادن الثمينة والأحجار الكريمة.",
+      "intro_en": [
+        "Saudi Arabia accounts for the largest consumer jewellery market in the Gulf, with traditional wedding and investment demand firmly rooted in 21K/18K gold and natural diamonds. However, younger urban buyers in Riyadh and Jeddah have begun showing growing interest in laboratory-grown diamonds for contemporary fashion jewellery, attracting regional specialist jewellers exploring Saudi expansion.",
+        "Crucially, Saudi Arabia enforces updated regulations under the Precious Metals and Gemstones Law, overseen by the Ministry of Commerce (for retail outlets and commercial disclosure) and the Ministry of Industry and Mineral Resources. Sellers are legally required to clearly identify synthetic or lab-grown stones on invoices and labels and never misrepresent them as natural diamonds.",
+        "For independent local verification, buyers and jewellers can use certified gemological laboratories—including MTGL Laboratories (the first Saudi-certified diamond and jewellery testing laboratory) as well as internationally recognised GIA and IGI reports."
+      ],
+      "intro_ar": [
+        "تُعد المملكة العربية السعودية أكبر سوق استهلاكي للمجوهرات في الخليج، حيث يرتكز الطلب التقليدي على الذهب عيار 21 و18 والألماس الطبيعي. ومع ذلك، بدأ اهتمام ناشئ بين شريحة من المشترين الشباب في الرياض وجدة بالألماس المزروع مخبرياً في المجوهرات العصرية.",
+        "وتطبّق المملكة تعديلات نظام المعادن الثمينة والأحجار الكريمة تحت إشراف وزارة التجارة (لمنافذ البيع والرقابة التجارية) ووزارة الصناعة والثروة المعدنية، مع إلزام البائعين بالإفصاح الواضح في الفواتير والبطاقات وعدم بيع الألماس المخبري على أنه طبيعي.",
+        "وللتحقق المستقل محلياً، تتوفر مختبرات فحص معتمدة مثل مختبرات MTGL (أول مختبر سعودي معتمد لفحص الألماس والمجوهرات) إلى جانب شهادات GIA وIGI الدولية."
+      ],
+      "columns_en": [
+        "Institution / Body",
+        "Role in Saudi Diamond Market",
+        "Location",
+        "Key Note"
+      ],
+      "columns_ar": [
+        "الجهة / المؤسسة",
+        "الدور في سوق الألماس السعودي",
+        "الموقع",
+        "ملاحظة أساسية"
+      ],
+      "entries": [
+        {
+          "name_en": "Ministry of Commerce (Precious Metals & Gemstones Oversight)",
+          "name_ar": "وزارة التجارة — الرقابة على المعادن الثمينة والأحجار الكريمة",
+          "cols_en": [
+            "Retail Oversight & Mandatory Disclosure",
+            "Nationwide (Hotline 1900)",
+            "Regulates jewellery retail outlets and enforces strict natural vs. lab-grown disclosure"
+          ],
+          "cols_ar": [
+            "الرقابة على منافذ البيع والإفصاح الإلزامي",
+            "كافة أنحاء المملكة (الرقم 1900)",
+            "تنظم منافذ بيع المجوهرات وتلزم بالإفصاح الصريح بين الطبيعي والمخبري"
+          ],
+          "url": "https://mc.gov.sa/"
+        },
+        {
+          "name_en": "MTGL Laboratories",
+          "name_ar": "مختبرات MTGL لفحص الألماس والمجوهرات",
+          "cols_en": [
+            "First Saudi Certified Diamond & Jewellery Testing Lab",
+            "Saudi Arabia",
+            "Independent gemological testing, diamond grading & synthetic screening"
+          ],
+          "cols_ar": [
+            "أول مختبر سعودي معتمد لفحص الألماس والمجوهرات",
+            "المملكة العربية السعودية",
+            "فحص الأحجار الكريمة وتصنيف الألماس والتمييز بين الطبيعي والمخبري"
+          ],
+          "url": "https://www.mtgl.com.sa/en"
+        },
+        {
+          "name_en": "Saudi Standards, Metrology and Quality Org (SASO)",
+          "name_ar": "الهيئة السعودية للمواصفات والمقاييس والجودة (سدايا/ساسو)",
+          "cols_en": [
+            "National Technical Standards",
+            "Riyadh",
+            "Publishes Saudi technical standards for precious metals hallmarking and gemstone classification"
+          ],
+          "cols_ar": [
+            "المواصفات القياسية الوطنية",
+            "الرياض",
+            "تصدر المواصفات القياسية لدمغ المعادن الثمينة وتصنيف الأحجار الكريمة"
+          ],
+          "url": "https://www.saso.gov.sa/"
+        },
+        {
+          "name_en": "Taiba Market & Al Thumairi Gold Souq (Riyadh) / Al-Yamamah (Jeddah)",
+          "name_ar": "أسواق طيبة والثميري بالرياض وسوق اليمامة بجدة",
+          "cols_en": [
+            "Traditional Gold & Natural Diamond Retail Hubs",
+            "Riyadh & Jeddah",
+            "Major consumer jewellery hubs focused predominantly on hallmarked gold & natural diamonds"
+          ],
+          "cols_ar": [
+            "مراكز تجزئة الذهب والألماس التقليدية",
+            "الرياض وجدة",
+            "أبرز الأسواق الشعبية للمجوهرات، يغلب عليها الذهب المدموغ والألماس الطبيعي"
+          ],
+          "url": "https://www.visitsaudi.com/"
+        },
+        {
+          "name_en": "GIA & IGI International Grading Reports",
+          "name_ar": "شهادات GIA وIGI الدولية",
+          "cols_en": [
+            "Global Origin & Grading Verification",
+            "International / Widely accepted",
+            "Always request an original GIA or IGI report clearly stating 'Natural' or 'Laboratory-Grown'"
+          ],
+          "cols_ar": [
+            "التحقق العالمي من المنشأ والتصنيف",
+            "عالمي / معتمد لدى المتاجر",
+            "يُنصح دائماً بطلب شهادة GIA أو IGI أصلية تحدد بوضوح ما إذا كان الألماس طبيعياً أم مخبرياً"
+          ],
+          "url": "https://www.gia.edu/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Amended Precious Metals & Gemstones Law",
+          "text": "Saudi Arabia's updated law places jewellery sales outlets and trade compliance under Ministry of Commerce supervision, mandating transparent origin disclosure."
+        },
+        {
+          "title": "Resale & Cultural Value",
+          "text": "Natural diamonds and high-karat gold retain strong cultural preference for bridal and heirloom purchases across Saudi Arabia, while lab-grown diamonds are positioned primarily as accessible fashion jewellery."
+        },
+        {
+          "title": "Verification Before Purchase",
+          "text": "Buyers can have stones screened locally at MTGL Laboratories or verify GIA/IGI laser inscription numbers online."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تعديلات نظام المعادن الثمينة والأحجار الكريمة",
+          "text": "تُخضع التعديلات الجديدة منافذ بيع المجوهرات لإشراف وزارة التجارة مع إلزام الشفافية الكاملة في الإفصاح عن نوع الحجر."
+        },
+        {
+          "title": "القيمة الثقافية وإعادة البيع",
+          "text": "يحتفظ الألماس الطبيعي والذهب بأفضلية ثقافية قوية في مجوهرات الزواج والادخار، بينما يبرز الألماس المخبري كخيار عصري أقل تكلفة."
+        },
+        {
+          "title": "الفحص قبل الشراء",
+          "text": "يمكن فحص الأحجار محلياً لدى مختبرات MTGL أو التحقق إلكترونياً من أرقام شهادات GIA وIGI."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Saudi Gazette — Ministry of Commerce Oversees Precious Metals & Gemstones Outlets",
+          "title_ar": "سعودي جازيت — إشراف وزارة التجارة على منافذ المعادن الثمينة والأحجار الكريمة",
+          "url": "https://www.saudigazette.com.sa/article/655793",
+          "org": "Saudi Gazette"
+        },
+        {
+          "title_en": "MTGL Laboratories — First Saudi Certified Diamond Lab",
+          "title_ar": "مختبرات MTGL — أول مختبر سعودي معتمد لفحص الألماس",
+          "url": "https://www.mtgl.com.sa/en",
+          "org": "MTGL"
+        },
+        {
+          "title_en": "Ministry of Commerce Saudi Arabia",
+          "title_ar": "وزارة التجارة السعودية",
+          "url": "https://mc.gov.sa/",
+          "org": "MoC KSA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "7 national pillars · HUMAIN, SDAIA, ALLaM & KSA clouds",
+      "short_blurb_ar": "7 ركائز وطنية · HUMAIN وسدايا وعلّام والسحب السعودية",
+      "meta_desc_en": "Verified guide to sovereign AI in Saudi Arabia: HUMAIN (PIF), SDAIA, ALLaM Arabic LLM, PDPL data residency, Google Cloud Dammam, Oracle & Microsoft Saudi cloud regions.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي في السعودية: شركة HUMAIN (PIF)، سدايا (SDAIA)، نموذج علّام العربي، نظام حماية البيانات الشخصية، ومناطق السحابة الكبرى في المملكة.",
+      "intro_en": [
+        "Saudi Arabia is executing the largest sovereign AI build-out in the Middle East, pairing PIF-backed compute infrastructure with national Arabic foundation models and strict data-sovereignty legislation. Governance is anchored by the Saudi Data & Artificial Intelligence Authority (SDAIA), which oversees the National Strategy for Data & AI and enforces the Personal Data Protection Law (PDPL).",
+        "On the commercial and infrastructure front, PIF-backed HUMAIN serves as Saudi Arabia's full-stack sovereign AI company—developing large-scale AI campuses in Riyadh (targeting initial operations in Q1 2027), signing major power and chip partnerships, and welcoming a minority investment from Saudi Aramco in December 2026.",
+        "On the model and cloud layer, SDAIA's ALLaM Arabic LLM powers government and enterprise Arabic AI applications, alongside in-country hyperscale cloud regions from Google Cloud (Dammam), Oracle Cloud (Jeddah & Riyadh), Alibaba Cloud, and Microsoft's Saudi Arabia cloud region."
+      ],
+      "intro_ar": [
+        "تنفّذ المملكة العربية السعودية أضخم مشروع لبناء الذكاء الاصطناعي السيادي في الشرق الأوسط، عبر الجمع بين بنية الحوسبة الفائقة المدعومة من صندوق الاستثمارات العامة والنماذج اللغوية العربية الوطنية وتشريعات سيادة البيانات. وتقود الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) الاستراتيجية الوطنية وتطبيق نظام حماية البيانات الشخصية (PDPL).",
+        "وعلى مستوى البنية التحتية والتنفيذ التجاري، تعمل شركة «هيومن» (HUMAIN) التابعة لصندوق الاستثمارات العامة كشركة وطنية متكاملة للذكاء الاصطناعي، حيث تطوّر مجمعات بيانات ضخمة في الرياض (بهدف تشغيل المرحلة الأولى في الربع الأول من 2027) مع دخول أرامكو السعودية شريكاً بحصة أقلية في ديسمبر 2026.",
+        "وعلى مستوى النماذج والسحابة، يقود نموذج «علّام» (ALLaM) العربي من سدايا التطبيقات الحكومية والمؤسسية، إلى جانب مناطق سحابية داخل المملكة لكل من غوغل كلاود (الدمام) وأوراكل (جدة والرياض) وعلي بابا كلاود ومايكروسوفت."
+      ],
+      "columns_en": [
+        "Initiative / Infrastructure",
+        "Layer",
+        "Operator / Authority",
+        "Verified Scope"
+      ],
+      "columns_ar": [
+        "المبادرة / البنية التحتية",
+        "الطبقة",
+        "المشغّل / الجهة",
+        "النطاق الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "HUMAIN (PIF Sovereign AI Champion)",
+          "name_ar": "شركة هيومن (HUMAIN — صندوق الاستثمارات العامة)",
+          "cols_en": [
+            "Sovereign AI Compute, Models & Data Centres",
+            "PIF (with Aramco minority stake, Dec 2026)",
+            "Building GW-scale sovereign AI data centres & Riyadh AI campus targeting Q1 2027"
+          ],
+          "cols_ar": [
+            "الحوسبة السيادية والنماذج ومراكز البيانات",
+            "صندوق الاستثمارات العامة (بمشاركة أرامكو ديسمبر 2026)",
+            "تطوير مراكز بيانات ضخمة ومجمع ذكاء اصطناعي بالرياض يستهدف الربع الأول 2027"
+          ],
+          "url": "https://www.middleeastainews.com/p/humain-2027-riyadh-ai-campus"
+        },
+        {
+          "name_en": "SDAIA — Saudi Data & Artificial Intelligence Authority",
+          "name_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+          "cols_en": [
+            "National Regulator, Strategy & PDPL Enforcement",
+            "Government of Saudi Arabia",
+            "Oversees National Strategy for Data & AI, AI Ethics Principles & PDPL compliance"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية الوطنية وتطبيق PDPL",
+            "حكومة المملكة العربية السعودية",
+            "تشرف على الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي ومبادئ الأخلاقيات"
+          ],
+          "url": "https://sdaia.gov.sa/"
+        },
+        {
+          "name_en": "ALLaM Arabic Large Language Model",
+          "name_ar": "نموذج علّام اللغوي العربي (ALLaM)",
+          "cols_en": [
+            "Sovereign Arabic Foundation Model",
+            "SDAIA / National Center for AI (NCAI)",
+            "Arabic-first LLM trained on curated Arabic & regional datasets; deployed across government & cloud"
+          ],
+          "cols_ar": [
+            "نموذج لغوي عربي سيادي",
+            "سدايا / المركز الوطني للذكاء الاصطناعي",
+            "نموذج عربي متقدم مدعوم ببيانات عربية وإقليمية ومستخدم في القطاعين العام والخاص"
+          ],
+          "url": "https://sdaia.gov.sa/"
+        },
+        {
+          "name_en": "Google Cloud Dammam Region (me-central2)",
+          "name_ar": "منطقة غوغل كلاود الدمام (me-central2)",
+          "cols_en": [
+            "In-Country Hyperscale Cloud",
+            "Google Cloud / Aramco",
+            "Three-zone cloud region in Eastern Province supporting Saudi data residency & Vertex AI"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل المملكة",
+            "غوغل كلاود / أرامكو",
+            "منطقة سحابية من 3 نطاقات بالشرقية تدعم توطين البيانات وخدمات الذكاء الاصطناعي"
+          ],
+          "url": "https://cloud.google.com/about/locations"
+        },
+        {
+          "name_en": "Microsoft Saudi Arabia Cloud Region",
+          "name_ar": "منطقة مايكروسوفت السحابية في السعودية",
+          "cols_en": [
+            "In-Country Hyperscale Cloud",
+            "Microsoft Azure",
+            "In-country cloud infrastructure enabling sovereign enterprise & public-sector AI workloads"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل المملكة",
+            "مايكروسوفت أزور",
+            "بنية سحابية داخل المملكة لتشغيل تطبيقات الذكاء الاصطناعي والقطاع العام"
+          ],
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "name_en": "Oracle Cloud Jeddah & Riyadh Regions",
+          "name_ar": "مناطق أوراكل كلاود في جدة والرياض",
+          "cols_en": [
+            "In-Country Hyperscale Cloud",
+            "Oracle Cloud Infrastructure (OCI)",
+            "Dual Saudi cloud regions supporting government, banking & enterprise data sovereignty"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل المملكة",
+            "أوراكل كلاود (OCI)",
+            "منطقتان سحابيتان في جدة والرياض لدعم سيادة بيانات الجهات الحكومية والمصرفية"
+          ],
+          "url": "https://www.oracle.com/cloud/cloud-regions/"
+        },
+        {
+          "name_en": "Personal Data Protection Law (PDPL) & CST Cloud Framework",
+          "name_ar": "نظام حماية البيانات الشخصية وإطار الحوسبة السحابية",
+          "cols_en": [
+            "Data Sovereignty Legal Framework",
+            "SDAIA & CST",
+            "Enforces strict cross-border data transfer controls and in-country hosting for sensitive sectors"
+          ],
+          "cols_ar": [
+            "الإطار القانوني لسيادة البيانات",
+            "سدايا وهيئة الاتصالات والفضاء والتقنية",
+            "يفرض ضوابط نقل البيانات عبر الحدود وتوطين البيانات للقطاعات الحساسة"
+          ],
+          "url": "https://sdaia.gov.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Aramco Stake in HUMAIN (Dec 2026)",
+          "text": "In December 2026, Saudi Aramco agreed to take a minority stake in PIF-backed HUMAIN to accelerate national sovereign AI compute and energy-backed data centres."
+        },
+        {
+          "title": "PDPL Full Enforcement",
+          "text": "Saudi Arabia's Personal Data Protection Law (PDPL) is fully enforceable under SDAIA, governing consent, data residency, and cross-border transfers."
+        },
+        {
+          "title": "GAIN Summit Riyadh",
+          "text": "SDAIA hosts the Global AI Summit (GAIN) in Riyadh, convening global AI labs, regulators, and sovereign compute partners."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "استثمار أرامكو في HUMAIN (ديسمبر 2026)",
+          "text": "وافقت أرامكو السعودية في ديسمبر 2026 على الاستحواذ على حصة أقلية في شركة HUMAIN لتسريع بناء مراكز بيانات الذكاء الاصطناعي السيادي."
+        },
+        {
+          "title": "التطبيق الكامل لنظام حماية البيانات (PDPL)",
+          "text": "يُطبَّق نظام حماية البيانات الشخصية بالكامل تحت إشراف سدايا لتنظيم الخصوصية وتوطين البيانات ونقلها عبر الحدود."
+        },
+        {
+          "title": "القمة العالمية للذكاء الاصطناعي (GAIN)",
+          "text": "تستضيف الرياض القمة العالمية للذكاء الاصطناعي بتنظيم سدايا بمشاركة كبرى الشركات والجهات التنظيمية الدولية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "SDAIA — Saudi Data & AI Authority",
+          "title_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+          "url": "https://sdaia.gov.sa/",
+          "org": "SDAIA"
+        },
+        {
+          "title_en": "Middle East AI News — HUMAIN Targets Q1 2027 Riyadh AI Campus",
+          "title_ar": "ميدل إيست إيه آي نيوز — مجمع HUMAIN بالرياض في 2027",
+          "url": "https://www.middleeastainews.com/p/humain-2027-riyadh-ai-campus",
+          "org": "Middle East AI News"
+        },
+        {
+          "title_en": "Law Middle East — Aramco Minority Stake in HUMAIN (Dec 2026)",
+          "title_ar": "لو ميدل إيست — حصة أرامكو في HUMAIN (ديسمبر 2026)",
+          "url": "https://www.law-middleeast.com/deals/white-case-advises-aramco-on-minority-stake-in-humain",
+          "org": "Law Middle East"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "6 flagship festivals & bodies · Taif & King Abdulaziz Festival",
+      "short_blurb_ar": "6 مهرجانات وميادين كبرى · الطائف ومهرجان الملك عبدالعزيز",
+      "meta_desc_en": "Verified guide to camel racing and camel heritage in Saudi Arabia: Saudi Camel Racing Federation, Crown Prince Camel Festival in Taif, King Abdulaziz Camel Festival, and AlUla Camel Cup.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن وتراث الإبل في السعودية: الاتحاد السعودي للهجن، مهرجان ولي العهد للهجن بالطائف، مهرجان الملك عبدالعزيز للإبل، وكأس العلا للهجن.",
+      "intro_en": [
+        "Saudi Arabia is the global epicentre of camel heritage and racing, combining multimillion-riyal championship race meets with the world's largest camel cultural festival. Racing is officially governed by the Saudi Camel Racing Federation (SCRF), while broader camel breeding and cultural heritage are overseen by the Camel Club.",
+        "The Crown Prince Camel Festival—held annually at the historic Taif Camel Racing Field—celebrated its eighth edition in August–September 2026 with a prize pool exceeding SAR 50 million and thousands of competing camels from across the GCC and beyond.",
+        "In the winter desert season northeast of Riyadh at Al-Rumahiyah (Al-Sayahid), the King Abdulaziz Camel Festival unites traditional Mazayen (camel beauty pageants), heritage souqs, and championship races, complemented by the scenic AlUla Camel Cup each spring."
+      ],
+      "intro_ar": [
+        "تُعد المملكة العربية السعودية المركز العالمي الأبرز لسباقات الهجن وتراث الإبل، حيث تجمع بين بطولات السباقات الكبرى وأكبر مهرجان ثقافي للإبل في العالم. ويشرف الاتحاد السعودي للهجن (SCRF) على تنظيم السباقات الرسمية، بينما يتولى نادي الإبل تنظيم فعاليات تراث الإبل والمزاين.",
+        "وقد اختُتمت في سبتمبر 2026 النسخة الثامنة من مهرجان ولي العهد للهجن على ميدان الطائف التاريخي بجوائز تجاوزت 50 مليون ريال سعودي ومشاركة آلاف المطايا من السعودية ودول الخليج.",
+        "وفي فصل الشتاء شمال شرق الرياض (الصياهد بالرمحية)، يجمع مهرجان الملك عبدالعزيز للإبل بين مسابقات المزاين والأسواق التراثية والسباقات، إلى جانب كأس العلا للهجن في الربيع."
+      ],
+      "columns_en": [
+        "Festival / Venue / Body",
+        "Category",
+        "Location / Timing",
+        "Verified Highlights"
+      ],
+      "columns_ar": [
+        "المهرجان / الميدان / الجهة",
+        "الفئة",
+        "الموقع / التوقيت",
+        "أبرز التفاصيل الموثّقة"
+      ],
+      "entries": [
+        {
+          "name_en": "Crown Prince Camel Festival (Taif)",
+          "name_ar": "مهرجان ولي العهد للهجن (الطائف)",
+          "cols_en": [
+            "Flagship Annual Race Festival",
+            "Taif Camel Racing Field · Aug–Sep",
+            "8th edition (Sep 2026) featured SAR 50M+ prize pool; Guinness-record scale participation"
+          ],
+          "cols_ar": [
+            "المهرجان السنوي الأبرز لسباقات الهجن",
+            "ميدان الطائف للهجن · أغسطس–سبتمبر",
+            "النسخة الثامنة (سبتمبر 2026) بجوائز تجاوزت 50 مليون ريال ومشاركة قياسية"
+          ],
+          "url": "https://www.spa.gov.sa/en/w2648220"
+        },
+        {
+          "name_en": "King Abdulaziz Camel Festival",
+          "name_ar": "مهرجان الملك عبدالعزيز للإبل",
+          "cols_en": [
+            "World's Largest Camel Heritage Festival",
+            "Al-Sayahid (Al-Rumahiyah), NE of Riyadh · Dec–Jan",
+            "Organised by Camel Club; combines Mazayen beauty competitions, heritage village & racing"
+          ],
+          "cols_ar": [
+            "أكبر مهرجان عالمي لتراث الإبل",
+            "الصياهد (الرمحية)، شمال شرق الرياض · ديسمبر–يناير",
+            "بتنظيم نادي الإبل؛ يجمع المزاين والقرية التراثية والسباقات"
+          ],
+          "url": "https://camelclub.gov.sa/"
+        },
+        {
+          "name_en": "Saudi Camel Racing Federation (SCRF)",
+          "name_ar": "الاتحاد السعودي للهجن (SCRF)",
+          "cols_en": [
+            "Official National Governing Body",
+            "Riyadh / Nationwide",
+            "Regulates official racetracks, competition calendars, anti-doping & robot-jockey rules"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية الرسمية للسباقات",
+            "الرياض / كافة المناطق",
+            "ينظم الميادين الرسمية وجداول البطولات ولوائح السلامة والراكب الآلي"
+          ],
+          "url": "https://scrf.sa/"
+        },
+        {
+          "name_en": "Al-Janadriyah Camel Racetrack",
+          "name_ar": "ميدان الجنادرية لسباقات الهجن",
+          "cols_en": [
+            "Premier Capital Racetrack",
+            "Janadriyah, Riyadh",
+            "Hosts major national winter races and King's Cup camel racing championships"
+          ],
+          "cols_ar": [
+            "الميدان الرئيسي في العاصمة",
+            "الجنادرية، الرياض",
+            "يستضيف كبرى السباقات الشتوية وبطولات كأس خادم الحرمين الشريفين للهجن"
+          ],
+          "url": "https://scrf.sa/"
+        },
+        {
+          "name_en": "AlUla Camel Cup",
+          "name_ar": "كأس العلا للهجن",
+          "cols_en": [
+            "Destination Heritage Championship",
+            "AlUla Camel Racing Track · Spring",
+            "High-profile invitational championship uniting elite GCC racing camels & heritage village"
+          ],
+          "cols_ar": [
+            "بطولة تراثية سياحية كبرى",
+            "ميدان العلا لسباقات الهجن · الربيع",
+            "بطولة نخبة تجمع أبرز المطايا الخليجية مع قرية تراثية في العلا"
+          ],
+          "url": "https://www.experiencealula.com/"
+        },
+        {
+          "name_en": "Camel Club (Nadi Al-Ibil)",
+          "name_ar": "نادي الإبل",
+          "cols_en": [
+            "National Heritage & Breeding Authority",
+            "Riyadh",
+            "Oversees national camel registries, heritage preservation & cultural festivals"
+          ],
+          "cols_ar": [
+            "الهيئة الوطنية لتراث وتربية الإبل",
+            "الرياض",
+            "يشرف على سجلات الإبل والحفاظ على التراث وتنظيم المهرجانات الثقافية"
+          ],
+          "url": "https://camelclub.gov.sa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "8th Crown Prince Camel Festival (Sep 2026)",
+          "text": "Concluded in Taif in September 2026 with over SAR 50 million in total prizes and elite finale races under the Saudi Camel Racing Federation."
+        },
+        {
+          "title": "International Year of Camelids Legacy",
+          "text": "Saudi Arabia designated 2024 as the Year of the Camel, leaving permanent heritage documentation, museums, and international camel-racing partnerships."
+        },
+        {
+          "title": "Robot Jockeys & Anti-Doping",
+          "text": "SCRF mandates lightweight robotic jockeys and strict veterinary anti-doping testing across all sanctioned race meets."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "النسخة الثامنة لمهرجان ولي العهد (سبتمبر 2026)",
+          "text": "اختُتمت في الطائف في سبتمبر 2026 بجوائز تجاوزت 50 مليون ريال وتنظيم الاتحاد السعودي للهجن."
+        },
+        {
+          "title": "إرث عام الإبل",
+          "text": "عزّزت مبادرة «عام الإبل» التوثيق الثقافي والبحثي والبطولات الدولية للهجن في المملكة."
+        },
+        {
+          "title": "الراكب الآلي وفحوصات المنشطات",
+          "text": "يُلزم الاتحاد السعودي للهجن باستخدام الراكب الآلي وتطبيق فحوصات بيطرية صارمة في جميع البطولات المعتمدة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Saudi Press Agency — 8th Crown Prince Camel Festival (SAR 50M+ Prizes)",
+          "title_ar": "وكالة الأنباء السعودية — النسخة الثامنة لمهرجان ولي العهد للهجن",
+          "url": "https://www.spa.gov.sa/en/w2648220",
+          "org": "SPA"
+        },
+        {
+          "title_en": "Saudi Camel Racing Federation (SCRF)",
+          "title_ar": "الاتحاد السعودي للهجن",
+          "url": "https://scrf.sa/",
+          "org": "SCRF"
+        },
+        {
+          "title_en": "Camel Club Official Portal",
+          "title_ar": "نادي الإبل — الموقع الرسمي",
+          "url": "https://camelclub.gov.sa/",
+          "org": "Camel Club"
+        }
+      ]
+    }
+  }
+}
