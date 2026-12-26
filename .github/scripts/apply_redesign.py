@@ -860,8 +860,8 @@ def build_head(domain, cfg, lang, depth_root, title, seo_extra):
         f'<meta name="theme-color" content="#FFFFFF">\n'
         f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">\n'
         f'<link rel="apple-touch-icon" href="https://infinitle.com/assets/img/apple-touch-icon.png">\n'
-        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css">\n'
-        f'{seo_extra}\n'
+        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css?v=20261226-ml2">\n'
+        f'{re.sub(r"<script[^>]*infinitle-agent-widget[^>]*>.*?</script>\s*", "", re.sub(r"<link[^>]*infinitle-agent-widget[^>]*>\s*", "", seo_extra, flags=re.I), flags=re.I | re.S)}\n'
         f'<style>{CSS}\n{tokens}</style>\n'
         f'</head>\n<body>\n'
     )
@@ -922,7 +922,7 @@ def build_footer(domain, cfg, lang, depth_lang, extra_scripts=""):
         f'<div class="f-stats" data-inf-stats="1" hidden></div>\n'
         f'<div class="f-bottom"><span>© 2026 {E(domain)} · Infinitle</span><span>{t["foot_net"]}</span></div>\n'
         f'</div>\n</footer>\n'
-        f'<script defer src="https://infinitle.com/assets/js/infinitle-agent-widget.js?v=20261226-ml" data-site="{cfg["id"]}" data-lang="{t["lang"]}"></script>\n'
+        f'<script defer src="https://infinitle.com/assets/js/infinitle-agent-widget.js?v=20261226-ml2" data-site="{cfg["id"]}" data-lang="{t["lang"]}"></script>\n'
         f'{NL_SUBMIT_JS}{NET_STATS_JS}{extra_scripts}</body>\n</html>\n'
     )
 
