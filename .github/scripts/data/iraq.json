@@ -65,7 +65,17 @@
             "بابل",
             "پایتەختی مێژوویی بابل و پاشماوەی دەروازەی عەشتار و شێری بابل"
           ],
-          "url": "https://whc.unesco.org/en/list/278/"
+          "url": "https://whc.unesco.org/en/list/278/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2019)",
+            "Babil",
+            "Capitale néo-babylonienne antique avec les fondations de la porte d'Ishtar, la voie du processus et le lion de Babylone"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2019)",
+            "Babil",
+            "Eski Yeni Babil'li başkent, İshtar Kapısı, İşlem Yolları ve Babil Aslanı temelleri"
+          ]
         },
         {
           "name_en": "Erbil Citadel",
@@ -86,7 +96,17 @@
             "هەولێر",
             "گردێکی قەڵابەندکراوی مێژوویی بە زیاتر لە ٦٠٠٠ ساڵ نیشتەجێبوونی بەردەوام"
           ],
-          "url": "https://whc.unesco.org/en/list/1437/"
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2014)",
+            "Le secteur de l'énergie",
+            "Une vallée ovale fortifiée s'élève au-dessus d'Erbil avec plus de 6000 ans d'habitation humaine continue"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2014)",
+            "Erbil",
+            "6000 yıldan uzun süredir insan yaşamı ile Erbil'in üzerinde yükselen sağlam bir ovalik tell"
+          ]
         },
         {
           "name_en": "The Ahwar of Southern Iraq (Ur, Uruk, Eridu & Marshlands)",
@@ -107,7 +127,17 @@
             "زیقار، میسان و بەسرە",
             "چوار ناوچەی ئەهوار و شارە سۆمەرییەکانی ئوور، ئووروک و ئێریدو"
           ],
-          "url": "https://whc.unesco.org/en/list/1481/"
+          "url": "https://whc.unesco.org/en/list/1481/",
+          "cols_fr": [
+            "Patrimoine mixte de l'UNESCO (2016)",
+            "Dhi Qar, Maysan, Basra et Muthanna",
+            "Quatre sites de protection de la biodiversité des marais, situés à côté des villes archéologiques sumériennes d'Ur, d'Uruk et d'Erydu"
+          ],
+          "cols_tr": [
+            "UNESCO Karışık Mirası (2016)",
+            "Dhi Qar, Maysan, Basra & Muthanna",
+            "Sumer arkeolojik şehirleri olan Ur, Uruk ve Eridu'nun yanında dört bataklık biyolojik çeşitlilik sığınakları bulunmaktadır"
+          ]
         },
         {
           "name_en": "Samarra Archaeological City",
@@ -128,7 +158,17 @@
             "سەلاحەدین",
             "پایتەختی عەباسی لە سەدەی نۆیەم و منارەی مەلەوییە"
           ],
-          "url": "https://whc.unesco.org/en/list/276/"
+          "url": "https://whc.unesco.org/en/list/276/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2007)",
+            "Saladin",
+            "Capitale impériale abbasse du IXe siècle célèbre pour sa minaret en spirale Malwiya"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2007)",
+            "Saladin",
+            "9. yüzyılda, spiral Malwiya Minareti ile ünlü Abbasid imparatorluk başkenti"
+          ]
         },
         {
           "name_en": "Hatra",
@@ -149,7 +189,17 @@
             "نەینەوا",
             "شارێکی قەڵابەندکراوی بازرگانی مێژوویی"
           ],
-          "url": "https://whc.unesco.org/en/list/277/"
+          "url": "https://whc.unesco.org/en/list/277/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (1985)",
+            "Ninive",
+            "Ville commerciale fortifiée de l'ère parthienne mélangeant architecture du temple gréco-romain et oriental"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (1985)",
+            "Nineve",
+            "Yunan-Roma ve Doğu tapınak mimarisini birleştiren kuvvetli Partha döneminin ticaret şehri"
+          ]
         },
         {
           "name_en": "Ashur (Qal'at Sherqat)",
@@ -170,7 +220,17 @@
             "سەلاحەدین",
             "یەکەم پایتەختی ئیمپراتۆریەتی ئاشوور لەسەر ڕووباری دیجلە"
           ],
-          "url": "https://whc.unesco.org/en/list/1130/"
+          "url": "https://whc.unesco.org/en/list/1130/",
+          "cols_fr": [
+            "Patrimoine mondial de l'UNESCO (2003)",
+            "Saladin",
+            "Première capitale de l'Empire assyrien sur le Tigre"
+          ],
+          "cols_tr": [
+            "UNESCO Dünya Mirası (2003)",
+            "Saladin",
+            "Asur İmparatorluğu'nun Tigris Nehri'nde ilk başkenti"
+          ]
         },
         {
           "name_en": "The Iraq Museum (Baghdad)",
@@ -191,7 +251,17 @@
             "بەغدا",
             "لە ساڵی ١٩٢٦ دامەزراوە و ٢٨ هۆڵی گەنجینە مێژووییەکان لەخۆدەگرێت"
           ],
-          "url": "https://en.wikipedia.org/wiki/Iraq_Museum"
+          "url": "https://en.wikipedia.org/wiki/Iraq_Museum",
+          "cols_fr": [
+            "Musée archéologique national",
+            "Salhiya, Bagdad",
+            "Fondée en 1926; elle abrite 28 galeries de trésors sumériens, akkadiens, babyloniens, assyriens et islamiques."
+          ],
+          "cols_tr": [
+            "Ulusal Arkeolojik Müzesi",
+            "Salhiya, Bağdat",
+            "1926'da kurulan; Sumer, Akkad, Babil, Asur ve İslam hazinelerinin 28 galerisi bulunmaktadır"
+          ]
         },
         {
           "name_en": "Mustansiriya Madrasah",
@@ -212,7 +282,17 @@
             "بەغدا",
             "یەکێک لە کۆنترین زانکۆ مێژووییەکان لەسەر ڕووباری دیجلە"
           ],
-          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa"
+          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa",
+          "cols_fr": [
+            "Université abbasse historique (1227)",
+            "Rusafa, Bagdad",
+            "Une des plus anciennes universités islamiques médiévales sur la rivière Tigre."
+          ],
+          "cols_tr": [
+            "Tarihi Abbasid Üniversitesi (1227)",
+            "Rusafa, Bağdat",
+            "Tigris Nehri'nde kalan en eski ortaçağ İslam üniversitelerinden biri"
+          ]
         }
       ],
       "facts_en": [
@@ -237,10 +317,39 @@
         {
           "title_en": "UNESCO World Heritage Convention – Iraq",
           "title_ar": "اتفاقية التراث العالمي لليونسكو – العراق",
-          "title_fr": "",
+          "title_fr": "Convention du patrimoine mondial de l'UNESCO - Irak",
           "title_ckb": "پەیماننامەی کەلەپووری جیهانی یونسکۆ – عێراق",
           "url": "https://whc.unesco.org/en/statesparties/iq/",
-          "org": "UNESCO"
+          "org": "UNESCO",
+          "title_tr": "UNESCO Dünya Mirası Sözleşmesi - Irak"
+        }
+      ],
+      "short_blurb_fr": "8 sites du patrimoine et musées · Tous les 6 sites de l'UNESCO (Babylone, la citadelle d'Erbil, Ahwar, Samarra, Hatra, Ashur) et le Musée de l'Irak",
+      "meta_desc_fr": "Guide vérifié du patrimoine et des musées de l'Irak: les 6 sites du patrimoine mondial de l'UNESCO (Babylone, la citadelle d'Erbil, l'Ahwar & Ur, Samarra, Ashur, Hatra), le musée de l'Irak et la madrasse de Mustansiriya.",
+      "columns_fr": [
+        "Site / musée",
+        "Nom de la société",
+        "Gouvernement",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Six sites du patrimoine mondial de l'UNESCO",
+          "text": "L'Irak possède cinq propriétés culturelles et une propriété culturelle et naturelle mixte (L'Ahwar du sud de l'Irak) inscrite sur la liste du patrimoine mondial de l'UNESCO."
+        }
+      ],
+      "short_blurb_tr": "8 miras alanı ve müze · UNESCO'nun 6 alanı (Babylon, Erbil Kalesesi, Ahwar, Samarra, Hatra, Ashur) ve Irak Müzesi",
+      "meta_desc_tr": "Irak'ın mirası ve müzelerinin doğrulanmış rehberliği: tüm 6 UNESCO Dünya Mirası Sitesi (Babylon, Erbil Kalesi, Ahwar & Ur, Samarra, Ashur, Hatra), Irak Müzesi ve Mustansiriya Medresesi.",
+      "columns_tr": [
+        "Sitesi / Müzesi",
+        "İsimlendirme",
+        "Bölge",
+        "Önemli Noktalar"
+      ],
+      "facts_tr": [
+        {
+          "title": "UNESCO'nun 6 Dünya Mirası Sitesi",
+          "text": "Irak, beş kültürel mülk ve UNESCO Dünya Mirası Listesinde bir karışık kültürel-doğal mülk (Güney Irak'ın Ahwar) vardır."
         }
       ]
     },
@@ -300,7 +409,17 @@
             "هەولێر",
             "لە ساڵی ٢٠٠٦ دامەزراوە و سەر بە تۆڕی نێودەوڵەتی سابیسە"
           ],
-          "url": "https://iscerbil.sabis.net/"
+          "url": "https://iscerbil.sabis.net/",
+          "cols_fr": [
+            "SABIS / IGCSE / AP",
+            "Le secteur de l'énergie",
+            "Créé en 2006; campus de réseau K-12 SABIS en Irak"
+          ],
+          "cols_tr": [
+            "SABIS / IGCSE / AP",
+            "Erbil",
+            "2006 yılında kurulmuştur; Irak'taki K-12 SABIS ağ kampüsü"
+          ]
         },
         {
           "name_en": "British International School in Kurdistan (BISK)",
@@ -321,7 +440,17 @@
             "هەولێر",
             "قوتابخانەی ئەندام لە COBIS بە پڕۆگرامی نیشتمانی بەریتانی"
           ],
-          "url": "https://biskurdistan.org/"
+          "url": "https://biskurdistan.org/",
+          "cols_fr": [
+            "britannique (Cambridge IGCSE et niveau A)",
+            "Le secteur de l'énergie",
+            "École membre du COBIS suivant le programme national d'anglais"
+          ],
+          "cols_tr": [
+            "İngiliz (Cambridge IGCSE & A-Level)",
+            "Erbil",
+            "COBIS üyesi okullar İngilizce Ulusal Ders Programını takip eder"
+          ]
         },
         {
           "name_en": "École Internationale Danielle Mitterrand (AEFE)",
@@ -342,7 +471,17 @@
             "هەولێر",
             "قوتابخانەی هاوبەشی تۆڕی AEFEی فەڕەنسی لە هەولێر"
           ],
-          "url": "https://aefe.gouv.fr/fr/etablissements/ecole-francaise-danielle-mitterrand"
+          "url": "https://aefe.gouv.fr/fr/etablissements/ecole-francaise-danielle-mitterrand",
+          "cols_fr": [
+            "Programme national français",
+            "Le secteur de l'énergie",
+            "École internationale de programme français à Erbil, partenaire de l'AEFE"
+          ],
+          "cols_tr": [
+            "Fransız Milli Ders Programı",
+            "Erbil",
+            "Erbil'deki AEFE ortak Fransız eğitim programı uluslararası okul"
+          ]
         },
         {
           "name_en": "American University of Iraq, Sulaimani (AUIS)",
@@ -363,7 +502,17 @@
             "سلێمانی",
             "لە ساڵی ٢٠٠٧ وەک زانکۆیەکی قازانجنەویست دامەزراوە"
           ],
-          "url": "https://auis.edu.krd/"
+          "url": "https://auis.edu.krd/",
+          "cols_fr": [
+            "Arts libéraux et ingénierie américains",
+            "Souleymaniyah",
+            "Fondée en 2007; université à but non lucratif en anglais"
+          ],
+          "cols_tr": [
+            "Amerikan Liberal Sanat & Mühendislik",
+            "Süleymanlıya",
+            "2007 yılında kurulmuş; kâr amacı gütmeyen İngilizce üniversitesi"
+          ]
         },
         {
           "name_en": "American University of Iraq – Baghdad (AUIB)",
@@ -384,7 +533,17 @@
             "بەغدا",
             "زانکۆیەکی تایبەتی قازانجنەویست بە سیستەمی ئەمریکی لە بەغدا"
           ],
-          "url": "https://auib.edu.iq/"
+          "url": "https://auib.edu.iq/",
+          "cols_fr": [
+            "Éducation supérieure américaine",
+            "Bagdad",
+            "Campus universitaire privé à but non lucratif de style américain à Bagdad"
+          ],
+          "cols_tr": [
+            "Amerikan Yüksek Öğretimi",
+            "Bağdat",
+            "Bağdat'taki Amerikan tarzı üniversite kampüsü, kâr amacı gütmeyen özel bir kurum"
+          ]
         }
       ],
       "facts_en": [
@@ -411,14 +570,46 @@
           "title_ar": "مدرسة الشويفات الدولية – أربيل",
           "title_ckb": "قوتابخانەی شویفات – هەولێر",
           "url": "https://iscerbil.sabis.net/",
-          "org": "SABIS"
+          "org": "SABIS",
+          "title_fr": "Le CSI-Erbil (SABIS)",
+          "title_tr": "ISC-Erbil (SABIS)"
         },
         {
           "title_en": "British International School in Kurdistan",
           "title_ar": "المدرسة البريطانية الدولية في كردستان",
           "title_ckb": "قوتابخانەی نێودەوڵەتی بەریتانی لە کوردستان",
           "url": "https://biskurdistan.org/",
-          "org": "BISK"
+          "org": "BISK",
+          "title_fr": "École internationale britannique au Kurdistan",
+          "title_tr": "Kürdistan'daki İngiliz Uluslararası Okul"
+        }
+      ],
+      "short_blurb_fr": "5 écoles internationales et établissements de style américain · SABIS Erbil, BISK, École française d'Erbil, AUIS et AUIB",
+      "meta_desc_fr": "Guide vérifié des écoles internationales et des établissements de programmes internationaux en Irak (Erbil, Bagdad et Sulaymaniyah): ISC-Erbil (SABIS), British International School in Kurdistan (BISK), École Danielle Mitterrand, AUIS et AUIB.",
+      "columns_fr": [
+        "Institution",
+        "Programme de formation",
+        "Localisation",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Vérifie de l'accréditation",
+          "text": "Les parents doivent vérifier à la fois la licence du ministère local de l'Éducation et l'accréditation internationale du conseil d'examen (Cambridge, IB, College Board ou AEFE)."
+        }
+      ],
+      "short_blurb_tr": "5 uluslararası okul ve Amerikan tarzı kurum · SABIS Erbil, BISK, Fransız Okul Erbil, AUIS & AUIB",
+      "meta_desc_tr": "Irak'taki uluslararası okullar ve uluslararası kurikulum kurumlarına ilişkin doğrulanmış rehber (Erbil, Bağdat ve Sulaymaniyah): ISC-Erbil (SABIS), British International School in Kurdistan (BISK), École Danielle Mitterrand, AUIS ve AUIB.",
+      "columns_tr": [
+        "Kurum",
+        "Eğitim programı",
+        "Yerleşim",
+        "Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "Akreditasyon kontrolü",
+          "text": "Ebeveynler hem yerel Eğitim Bakanlığı lisansını hem de uluslararası sınav kurulu akreditasyonunu (Cambridge, IB, Koleji Kurulu veya AEFE) kontrol etmeliler."
         }
       ]
     },
@@ -478,7 +669,17 @@
             "بەغدا",
             "سەرپەرشتی مۆڵەتی پرۆژە گەورەکانی نیشتەجێبوون و ژێرخان دەکات"
           ],
-          "url": "https://investpromo.gov.iq/"
+          "url": "https://investpromo.gov.iq/",
+          "cols_fr": [
+            "Autorités fédérales d'investissement",
+            "Bagdad (à l'échelle nationale)",
+            "Réglementer les projets d'investissement résidentiel, commercial et d'infrastructure à grande échelle en vertu de la loi no 13/2006"
+          ],
+          "cols_tr": [
+            "Federal Yatırım Yetkililiği",
+            "Bağdat (Ülke çapında)",
+            "13/2006 Kanunu uyarınca büyük ölçekli konut, ticari ve altyapı yatırım projelerini düzenler"
+          ]
         },
         {
           "name_en": "Bismayah New City",
@@ -499,7 +700,17 @@
             "باشووری ڕۆژهەڵاتی بەغدا",
             "گەورەترین شاری نیشتەجێبوونی پلانداڕێژراو لە عێراق"
           ],
-          "url": "https://investpromo.gov.iq/"
+          "url": "https://investpromo.gov.iq/",
+          "cols_fr": [
+            "Une ville bien planifiée",
+            "Bagdad du sud-est",
+            "La plus grande ville résidentielle prévue en Irak, qui vise 100 000 logements avec des écoles et des services publics"
+          ],
+          "cols_tr": [
+            "Üstün Planlanmış Şehir",
+            "Güneydoğu Bağdat",
+            "Irak'ın en büyük planlı konut şehri okul ve kurumlarla 100.000 konut birimini hedef alıyor"
+          ]
         },
         {
           "name_en": "Empire World Erbil",
@@ -520,7 +731,17 @@
             "هەولێر",
             "تاوەری نیشتەجێبوون، ڤێلا و ناوەندی بازرگانی نزیک فڕۆکەخانەی هەولێر"
           ],
-          "url": "https://empireworld.com/"
+          "url": "https://empireworld.com/",
+          "cols_fr": [
+            "Région résidentielle et commerciale à usage mixte",
+            "Le secteur de l'énergie",
+            "Des tours résidentielles à grande échelle, des villas et un complexe de parcs commerciaux près de l'aéroport international d'Erbil"
+          ],
+          "cols_tr": [
+            "Karışık Kullanımlı Yaşama ve İş Bölgesi",
+            "Erbil",
+            "Erbil Uluslararası Havaalanı yakınlarında büyük ölçekli konut kuleleri, villalar ve iş parkı kompleksi"
+          ]
         },
         {
           "name_en": "Basra Investment Commission",
@@ -541,7 +762,17 @@
             "بەسرە",
             "سەرپەرشتی پرۆژە نیشتەجێبوون و بازرگانییەکانی بەسرە دەکات"
           ],
-          "url": "https://investbasrah.com/"
+          "url": "https://investbasrah.com/",
+          "cols_fr": [
+            "Autorités provinciales",
+            "Basra",
+            "Supervise les projets d'immobilier résidentiel, adjacent et commercial dans le sud de l'Irak"
+          ],
+          "cols_tr": [
+            "İl makamı",
+            "Basra",
+            "Güney Irak'ta konut, liman ve ticari emlak gelişmelerine gözetim yapıyor"
+          ]
         }
       ],
       "facts_en": [
@@ -568,14 +799,46 @@
           "title_ar": "الهيئة الوطنية للاستثمار العراقية",
           "title_ckb": "دەستەی نیشتمانی وەبەرهێنانی عێراق",
           "url": "https://investpromo.gov.iq/",
-          "org": "NIC Iraq"
+          "org": "NIC Iraq",
+          "title_fr": "Commission nationale des investissements (CNI Irak)",
+          "title_tr": "Ulusal Yatırım Komisyonu (NIC Irak)"
         },
         {
           "title_en": "Basra Investment Commission",
           "title_ar": "هيئة استثمار البصرة",
           "title_ckb": "دەستەی وەبەرهێنانی بەسرە",
           "url": "https://investbasrah.com/",
-          "org": "BIC"
+          "org": "BIC",
+          "title_fr": "Commission d'investissement de Basra",
+          "title_tr": "Basra Yatırım Komisyonu"
+        }
+      ],
+      "short_blurb_fr": "4 grands organismes de développement résidentiel et d'investissement · Bismayah New City, Empire World Erbil, NIC et Basra IC",
+      "meta_desc_fr": "Guide vérifié des principaux développements résidentiels et des autorités immobilières de l'Irak: Commission nationale d'investissement (CIN), Bismayah New City, Empire World Erbil et Commission d'investissement de Bassora.",
+      "columns_fr": [
+        "Autorités / Développement",
+        "Type de l'appareil",
+        "Localisation",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Règles de propriété",
+          "text": "La propriété étrangère d'un bien immobilier en Irak fédéral est soumise à des conditions de réciprocité et de résidence légales, tandis que la région du Kurdistan applique sa propre loi sur les investissements n° 4 de 2006."
+        }
+      ],
+      "short_blurb_tr": "4 büyük konut geliştirme ve yatırım kurumu · Bismayah New City, Empire World Erbil, NIC & Basra IC",
+      "meta_desc_tr": "Irak'ın büyük konut gelişmeleri ve mülk makamları için doğrulanmış rehber: Ulusal Yatırım Komisyonu (NIC), Bismayah Yeni Şehir, Empire World Erbil ve Basra Yatırım Komisyonu.",
+      "columns_tr": [
+        "Yönetim / Gelişim",
+        "Tip",
+        "Yerleşim",
+        "Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "Sahiplik Kuralları",
+          "text": "Federal Irak'ta emlakların yabancı mülkiyeti yasal karşılıklılık ve ikamet koşullarına tabi, Kürdistan Bölgesi ise 2006'daki 4 numaralı kendi Yatırım Yasası'nı uyguluyor."
         }
       ]
     },
@@ -637,7 +900,17 @@
             "هەولێر",
             "چێشتخانەی ئیتاڵی باڵا لە ناو هۆتێل ڕۆتانا هەولێر"
           ],
-          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
+          "cols_fr": [
+            "La cuisine italienne",
+            "Le secteur de l'énergie",
+            "La salle à manger italienne de luxe à l'intérieur d'Erbil Rotana"
+          ],
+          "cols_tr": [
+            "İtalyan Güzel Yemekleri",
+            "Erbil",
+            "Erbil Rotana'nın içindeki en yüksek kaliteli İtalyan yemek odası"
+          ]
         },
         {
           "name_en": "Divan Erbil – Qi21 & Seasons",
@@ -658,7 +931,17 @@
             "هەولێر",
             "چێشتخانە باڵاکانی هۆتێل دیڤان هەولێر"
           ],
-          "url": "https://www.divan.com.tr/en"
+          "url": "https://www.divan.com.tr/en",
+          "cols_fr": [
+            "Asie et internationaux",
+            "Le secteur de l'énergie",
+            "Salles de cuisine haut de gamme à Divan Erbil avec vue sur le parc Sami Abdulrahman"
+          ],
+          "cols_tr": [
+            "Asya & Uluslararası",
+            "Erbil",
+            "Divan Erbil'de Sami Abdulrahman Parkı'na bakan yüksek kaliteli yemek odaları"
+          ]
         },
         {
           "name_en": "Babylon Rotana – Al-Sadaf & Terraces",
@@ -679,7 +962,17 @@
             "بەغدا",
             "چێشتخانەکانی هۆتێلی پێنج ئەستێرە لەسەر دیجلە"
           ],
-          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana"
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana",
+          "cols_fr": [
+            "Le programme de recherche",
+            "Jadriya, Bagdad",
+            "Salles de cinéma d'hôtel cinq étoiles situées en face du Tigre, dans le centre de Bagdad"
+          ],
+          "cols_tr": [
+            "Irak & Uluslararası",
+            "Jadriya, Bağdat",
+            "Bağdat merkezinde beş yıldızlı Tigris önündeki otel yemek odaları"
+          ]
         }
       ],
       "facts_en": [
@@ -706,7 +999,39 @@
           "title_ar": "مطاعم روتانا أربيل",
           "title_ckb": "چێشتخانەکانی ڕۆتانا هەولێر",
           "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
-          "org": "Rotana"
+          "org": "Rotana",
+          "title_fr": "Réservation de nourriture à Erbil Rotana",
+          "title_tr": "Erbil Rotana yemekleri"
+        }
+      ],
+      "short_blurb_fr": "Hôtels en pleine croissance et restauration du patrimoine · Aucun MICHELIN/50 Le meilleur guide à ce jour; tables hôtelières phares & Baghdadi Masgouf",
+      "meta_desc_fr": "Un aperçu honnête de la cuisine de luxe en Irak: des salles de cinéma d'hôtel cinq étoiles à Erbil, à Bagdad et à Sulaymaniyah, aux côtés des traditions culinaires irakiennes traditionnelles de Masgouf et kurdes.",
+      "context_note_fr": "Note de l'éditeur: ni le Guide MICHELIN ni les 50 meilleurs restaurants de la région MENA ne listent actuellement les lieux en Irak.",
+      "columns_fr": [
+        "Le lieu de l'événement",
+        "Cuisine",
+        "Ville",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Patrimoine culinaire de la signature",
+          "text": "La rue Abu Nuwas de Bagdad le long du Tigre reste le centre historique du Masgouf à feu ouvert."
+        }
+      ],
+      "short_blurb_tr": "Büyüyen otel & miras yemek · Hiç MICHELIN/50 En iyi rehber henüz; en büyük otel masaları & Baghdadi Masgouf",
+      "meta_desc_tr": "Irak'taki lüks yemeklerin dürüst bir genel bakış: Erbil, Bağdat ve Sulaymaniyah'daki beş yıldızlı otel yemek odaları, geleneksel Irak Masgouf ve Kürt mutfak gelenekleriyle birlikte.",
+      "context_note_tr": "Editör Not: Ne MICHELIN Rehberi ne de MENA'nın 50 En İyi Restoranları şu anda Irak'taki mekanları listeler.",
+      "columns_tr": [
+        "Yer",
+        "Mutfak",
+        "Şehir",
+        "Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "İmza: Kulinari Mirası",
+          "text": "Bağdat'taki Tigrüs Nehri boyunca Abu Nuwas Caddesi açık ateş Masgouf'un tarihi merkezi olarak kalıyor."
         }
       ]
     },
@@ -764,7 +1089,17 @@
             "بەغدا",
             "بەخشینی باج و گومرگ بۆ ماوەی ١٠ ساڵ بۆ پرۆژە مۆڵەتپێدراوەکان"
           ],
-          "url": "https://investpromo.gov.iq/"
+          "url": "https://investpromo.gov.iq/",
+          "cols_fr": [
+            "Irak fédéral",
+            "Bagdad",
+            "Gérer les exemptions fiscales et les allégements douaniers de 10 ans pour les projets agréés en vertu de la loi n° 13/2006 sur les investissements"
+          ],
+          "cols_tr": [
+            "Federal Irak",
+            "Bağdat",
+            "10 yıllık vergi bozukluğu ve yatırım yasası 13/2006 uyarınca lisanslı projeler için gümrükten çıkarılma yönetimi"
+          ]
         },
         {
           "name_en": "Basra Investment Commission & Khor Al-Zubair Logistics",
@@ -785,7 +1120,17 @@
             "بەسرە / خۆر زوبەیر",
             "ناوەندی خزمەتگوزاری وزە و لۆجستیکی دەریایی"
           ],
-          "url": "https://investbasrah.com/"
+          "url": "https://investbasrah.com/",
+          "cols_fr": [
+            "Gouvernement de Basra",
+            "Basra / Khor Al-Zubair",
+            "Services énergétiques, logistique maritime et centre industriel lié au port desservant Umm Qasr et Al-Faw"
+          ],
+          "cols_tr": [
+            "Basra Valisi",
+            "Basra / Khor Al-Zubair",
+            "Enerji hizmetleri, deniz lojistikleri ve Umm Qasr ve Al-Faw'u hizmet veren liman bağlantılı endüstriyel merkezler"
+          ]
         },
         {
           "name_en": "Kurdistan Region Board of Investment",
@@ -806,7 +1151,17 @@
             "هەولێر، سلێمانی و دهۆک",
             "بەخشینی باج بۆ ١٠ ساڵ و خاوەندارێتی ١٠٠٪ی بیانی بەپێی یاسای ژمارە ٤ی ٢٠٠٦"
           ],
-          "url": "https://gov.krd/english/"
+          "url": "https://gov.krd/english/",
+          "cols_fr": [
+            "Région du Kurdistan",
+            "Erbil, Sulaymaniyah et Duhok",
+            "Gérer des congés fiscaux de 10 ans et 100% de propriété étrangère en vertu de la loi n ° 4/2006 sur les investissements du KRG"
+          ],
+          "cols_tr": [
+            "Kürdistan Bölgesi",
+            "Erbil, Sulaymaniyah ve Duhok",
+            "10 yıllık vergi izinleri ve KRG 4/2006 sayılı yatırım yasası uyarınca %100 yabancı mülkiyet yönetimi"
+          ]
         },
         {
           "name_en": "Iraq Stock Exchange (ISX)",
@@ -827,7 +1182,17 @@
             "بەغدا",
             "بازاڕی فەرمی پشک و کاغەزە داراییەکانی عێراق"
           ],
-          "url": "https://en.wikipedia.org/wiki/Iraq_Stock_Exchange"
+          "url": "https://en.wikipedia.org/wiki/Iraq_Stock_Exchange",
+          "cols_fr": [
+            "Marché des valeurs mobilières réglementé",
+            "Bagdad",
+            "Échange officiel de valeurs mobilières irakiennes supervisé par la Commission irakienne des valeurs mobilières"
+          ],
+          "cols_tr": [
+            "Düzenlenmiş Kıymetli Piyasa",
+            "Bağdat",
+            "Irak'ın Resmi Değerler Değişimi, Irak Değerler Komisyonu tarafından denetlenir"
+          ]
         }
       ],
       "facts_en": [
@@ -854,14 +1219,46 @@
           "title_ar": "الهيئة الوطنية للاستثمار",
           "title_ckb": "دەستەی نیشتمانی وەبەرهێنان",
           "url": "https://investpromo.gov.iq/",
-          "org": "NIC Iraq"
+          "org": "NIC Iraq",
+          "title_fr": "Commission nationale des investissements (CIN)",
+          "title_tr": "Ulusal Yatırım Komisyonu (NIC)"
         },
         {
           "title_en": "Iraq Stock Exchange",
           "title_ar": "سوق العراق للأوراق المالية",
           "title_ckb": "بۆرسەی عێراق",
           "url": "https://en.wikipedia.org/wiki/Iraq_Stock_Exchange",
-          "org": "ISX"
+          "org": "ISX",
+          "title_fr": "Bourse de l'Irak",
+          "title_tr": "Irak Borsa"
+        }
+      ],
+      "short_blurb_fr": "4 organismes d'investissement et de zone franche · ICN Irak, zone franche Khor Al-Zubair (Basra), Conseil du Kurdistan pour les investissements et les ports",
+      "meta_desc_fr": "Guide vérifié des zones franches et des autorités d'investissement de l'Irak: Commission nationale des investissements (CIN), Zone franche de Khor Al-Zubair à Bassora, Commission des investissements de Bassora et Conseil des investissements de la région du Kurdistan.",
+      "columns_fr": [
+        "Zone / autorité",
+        "Jurisdiction",
+        "Localisation",
+        "Concentrez-vous"
+      ],
+      "facts_fr": [
+        {
+          "title": "Incitations au droit des investissements",
+          "text": "La loi fédérale n° 13/2006 et la loi du KRG n° 4/2006 sur les investissements prévoient des exemptions d'impôt sur les sociétés et des droits de rapatriement de capitaux pour les projets agréés."
+        }
+      ],
+      "short_blurb_tr": "4 yatırım ve serbest bölge kurumu · NIC Irak, Khor Al-Zubair serbest bölgesi (Basra), Kürdistan Yatırım ve Limanlar Kurulu",
+      "meta_desc_tr": "Irak'ın serbest bölgeleri ve yatırım makamları için doğrulanmış rehber: Ulusal Yatırım Komisyonu (NIC), Basra'daki Khor Al-Zubair serbest bölgesi, Basra Yatırım Komisyonu ve Kürdistan Bölgesi Yatırım Kurulu.",
+      "columns_tr": [
+        "Bölge / Yetki",
+        "Yönetim Kurulu",
+        "Yerleşim",
+        "Dikkat et"
+      ],
+      "facts_tr": [
+        {
+          "title": "Yatırım Yasası Teşvikleri",
+          "text": "Hem 13/2006 sayılı federal yatırım yasası hem de 4/2006 sayılı KRG yatırım yasası lisanslı projeler için çok yıllık kurumsal vergi istisnaları ve sermaye geri gönderme haklarını sağlar."
         }
       ]
     },
@@ -919,7 +1316,17 @@
             "سلێمانی",
             "نەخۆشخانەیەکی پسپۆڕی باوەڕپێکراوی JCI"
           ],
-          "url": "https://farukmedicalcity.com/"
+          "url": "https://farukmedicalcity.com/",
+          "cols_fr": [
+            "Hôpital Dermatologie et chirurgie reconstructive",
+            "Souleymaniyah",
+            "Hôpital tertiaire multiespecialité accrédité par la JCI"
+          ],
+          "cols_tr": [
+            "Hastane Dermatoloji ve Rekonstrüksiyonel Cerrahi",
+            "Süleymanlıya",
+            "JCI akredite edilmiş çok uzmanlıklı yükseköğretim hastanesi"
+          ]
         },
         {
           "name_en": "Par Hospital – Dermatology & Plastic Surgery",
@@ -940,7 +1347,17 @@
             "هەولێر",
             "نەخۆشخانەیەکی تایبەتی مۆڵەتپێدراو لە هەولێر"
           ],
-          "url": "https://parhospital.org/"
+          "url": "https://parhospital.org/",
+          "cols_fr": [
+            "Dermatologie hospitalière",
+            "Le secteur de l'énergie",
+            "Hôpital privé tertiaire agréé à Erbil"
+          ],
+          "cols_tr": [
+            "Hastane Dermatolojisi",
+            "Erbil",
+            "Erbil'deki lisanslı özel yükseköğretim hastanesi"
+          ]
         },
         {
           "name_en": "Al-Kafeel Specialist Hospital – Reconstructive & Dermatology",
@@ -961,7 +1378,17 @@
             "کەربەلا",
             "نەخۆشخانەیەکی پسپۆڕی گەورە لە ناوەڕاست و باشووری عێراق"
           ],
-          "url": "https://kh.iq/"
+          "url": "https://kh.iq/",
+          "cols_fr": [
+            "Hôpital Dermatologie et reconstruction",
+            "Karbala",
+            "Hôpital privé spécialisé en services dans le centre et le sud de l'Irak"
+          ],
+          "cols_tr": [
+            "Hastane Dermatoloji & Rekonstrüksiyon",
+            "Karbala",
+            "Orta ve Güney Irak'ı hizmet veren büyük özel çok özel hastane"
+          ]
         }
       ],
       "facts_en": [
@@ -988,7 +1415,37 @@
           "title_ar": "مدينة فاروق الطبية",
           "title_ckb": "شاری پزیشکی فارووق",
           "url": "https://farukmedicalcity.com/",
-          "org": "FMC"
+          "org": "FMC",
+          "title_fr": "La ville médicale de Faruk (accréditée par la JCI)",
+          "title_tr": "Faruk Tıp Şehri (JCI akredite edilmiş)"
+        }
+      ],
+      "short_blurb_fr": "3 départements de dermatologie et de reconstruction hospitaliers · Faruk Medical City (JCI) et centres agréés",
+      "meta_desc_fr": "Guide vérifié de la dermatologie et de la chirurgie reconstructive en Irak: ville médicale de Faruk (accrédité par la JCI, Sulaymaniyah), hôpital Par Erbil et vérification réglementaire.",
+      "columns_fr": [
+        "Hôpital / département",
+        "Spécialité",
+        "Ville",
+        "Accréditation / profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Vérification des licences",
+          "text": "Les procédures esthétiques médicales ne devraient être effectuées que par des médecins spécialisés inscrits à l'Association médicale irakienne ou au Syndicat médical du Kurdistan."
+        }
+      ],
+      "short_blurb_tr": "3 hastane merkezli dermatoloji ve rekonstrüksiyon departmanı · Faruk Medical City (JCI) & lisanslı merkezler",
+      "meta_desc_tr": "Irak'ta hastane temelli dermatoloji ve rekonstrüksiyon cerrahisi için doğrulanmış rehber: Faruk Medical City (JCI akredite, Sulaymaniyah), Par Hospital Erbil ve düzenleyici doğrulama.",
+      "columns_tr": [
+        "Hastane / Bölüm",
+        "Özellik",
+        "Şehir",
+        "Akreditasyon / Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "Lisans Verifikasyonu",
+          "text": "Tıp estetik prosedürleri sadece Irak Tıp Derneği veya Kürdistan Tıp Sendikası'nda kayıtlı uzman doktorlar tarafından yapılmalıdır."
         }
       ]
     },
@@ -1046,7 +1503,17 @@
             "سلێمانی",
             "٢١٠ قەرەوێڵە بۆ نەشتەرگەری دڵ، شێرپەنجە، ئێسک و دەمار"
           ],
-          "url": "https://farukmedicalcity.com/"
+          "url": "https://farukmedicalcity.com/",
+          "cols_fr": [
+            "Tertiaire privé · JCI accrédité",
+            "Souleymaniyah",
+            "Hôpital spécialisé de 210 lits couvrant la chirurgie cardiaque, l'oncologie, l'orthopédie et la neurochirurgie"
+          ],
+          "cols_tr": [
+            "Özel Tertiary · JCI Akredite",
+            "Süleymanlıya",
+            "210 yataklı çok özel hastane, kalp ameliyatı, onkoloji, ortopedi ve nörokirurgiyi kapsar"
+          ]
         },
         {
           "name_en": "Par Hospital",
@@ -1067,7 +1534,17 @@
             "هەولێر",
             "نەشتەرگەری، چاودێری چڕ و فریاکەوتن لە هەولێر"
           ],
-          "url": "https://parhospital.org/"
+          "url": "https://parhospital.org/",
+          "cols_fr": [
+            "Hôpital privé tertiaire",
+            "Le secteur de l'énergie",
+            "Hôpital privé spécialisé dans plusieurs domaines avec services chirurgicaux, de soins intensifs et d'urgence à Erbil"
+          ],
+          "cols_tr": [
+            "Özel Terciyel Hastane",
+            "Erbil",
+            "Erbil'de cerrahi, yoğun bakım ve acil servisleri olan çok özel özel hastane"
+          ]
         },
         {
           "name_en": "Al-Kafeel Specialist Hospital",
@@ -1088,7 +1565,17 @@
             "کەربەلا",
             "ناوەندی نەشتەرگەری فرەپسپۆڕ بۆ ناوەڕاست و باشووری عێراق"
           ],
-          "url": "https://kh.iq/"
+          "url": "https://kh.iq/",
+          "cols_fr": [
+            "Hôpital privé tertiaire",
+            "Karbala",
+            "Centre de chirurgie moderne de plusieurs spécialités desservant le centre et le sud de l'Irak"
+          ],
+          "cols_tr": [
+            "Özel Terciyel Hastane",
+            "Karbala",
+            "Orta ve Güney Irak'ı hizmet veren modern çok uzmanlıklı cerrahi merkez"
+          ]
         },
         {
           "name_en": "Baghdad Medical City",
@@ -1109,7 +1596,17 @@
             "بەغدا",
             "گەورەترین کۆمەڵگەی نەخۆشخانەی فێرکاری گشتی لە عێراق"
           ],
-          "url": "https://en.wikipedia.org/wiki/Baghdad_Medical_City"
+          "url": "https://en.wikipedia.org/wiki/Baghdad_Medical_City",
+          "cols_fr": [
+            "Le complexe d'enseignement public",
+            "Bab Al-Moatham, Bagdad",
+            "Le plus grand complexe hospitalier public tertiaire médical et pédagogique de l'Irak"
+          ],
+          "cols_tr": [
+            "Halkın Öğretimi Kompleksi",
+            "Bab Al-Moatham, Bağdat",
+            "Irak'ın en büyük kamu yükseköğretim tıbbi ve öğretim hastanesi kompleksi"
+          ]
         }
       ],
       "facts_en": [
@@ -1136,14 +1633,46 @@
           "title_ar": "مدينة فاروق الطبية",
           "title_ckb": "شاری پزیشکی فارووق",
           "url": "https://farukmedicalcity.com/",
-          "org": "FMC"
+          "org": "FMC",
+          "title_fr": "La ville médicale de Faruk",
+          "title_tr": "Faruk Tıp Şehri"
         },
         {
           "title_en": "Par Hospital Erbil",
           "title_ar": "مستشفى بار أربيل",
           "title_ckb": "نەخۆشخانەی پار هەولێر",
           "url": "https://parhospital.org/",
-          "org": "Par Hospital"
+          "org": "Par Hospital",
+          "title_fr": "Hôpital de la Par Erbil",
+          "title_tr": "Par Hastanesi Erbil"
+        }
+      ],
+      "short_blurb_fr": "4 hôpitaux privés et de référence majeurs · Faruk Medical City (JCI), Bagdad Medical City, Par Hospital & Al-Kafeel",
+      "meta_desc_fr": "Guide vérifié des principaux hôpitaux en Irak: ville médicale de Faruk (accréditée par la JCI, Sulaymaniyah), ville médicale de Bagdad, hôpital Par Erbil et hôpital spécialiste Al-Kafeel Karbala.",
+      "columns_fr": [
+        "Hôpital",
+        "Type / Accréditation",
+        "Ville",
+        "Spécialités"
+      ],
+      "facts_fr": [
+        {
+          "title": "Numéros d'urgence",
+          "text": "Les ambulances sont en Irak, 122 et la police 104."
+        }
+      ],
+      "short_blurb_tr": "4 büyük referans ve özel hastane · Faruk Medical City (JCI), Baghdad Medical City, Par Hospital & Al-Kafeel",
+      "meta_desc_tr": "Irak'taki önde gelen hastanelere doğrulanmış rehber: Faruk Medical City (JCI akredite edilmiş, Sulaymaniyah), Bağdat Medical City, Par Hospital Erbil ve Al-Kafeel Specialist Hospital Karbala.",
+      "columns_tr": [
+        "Hastane",
+        "Tip / Akreditasyon",
+        "Şehir",
+        "Özellikler"
+      ],
+      "facts_tr": [
+        {
+          "title": "Acil Durum Numaraları",
+          "text": "İraqda 122, polis 104'te ambulans var."
         }
       ]
     },
@@ -1201,7 +1730,17 @@
             "بەغدا",
             "ناوەندی مێژوویی کتێبفرۆشان و کۆڕە ئەدەبییەکانی بەغدا"
           ],
-          "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street"
+          "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street",
+          "cols_fr": [
+            "Marché du livre abbaside / Café 1917",
+            "Vieille Rusafa, à Bagdad",
+            "Centre historique des libraires, des calligraphes, des imprimeurs irakiens et des rassemblements littéraires du vendredi"
+          ],
+          "cols_tr": [
+            "Abbasid kitap pazarı / Café 1917",
+            "Eski Rusafa, Bağdat",
+            "Iraklı kitap satıcılarının, kaligrafların, baskıcıların ve Cuma edebi toplantılarının tarihi merkezi"
+          ]
         },
         {
           "name_en": "Mustansiriya Madrasah",
@@ -1222,7 +1761,17 @@
             "بەغدا",
             "زانکۆیەکی مێژوویی عەباسی لەسەر دیجلە"
           ],
-          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa"
+          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa",
+          "cols_fr": [
+            "1227 CE",
+            "Bagdad",
+            "Monumental en briques de l'université abbasse avec vue sur le Tigre"
+          ],
+          "cols_tr": [
+            "1227 CE",
+            "Bağdat",
+            "Tigrüs Nehri'ne bakan Abbaslı üniversitesi'nde yapısal bir tuğla"
+          ]
         },
         {
           "name_en": "Erbil Citadel & Kurdish Textile Museum",
@@ -1243,7 +1792,17 @@
             "هەولێر",
             "پاراستنی خانووە مێژووییەکانی قەڵا و مۆزەخانەی فەرش و چنراوی کوردی"
           ],
-          "url": "https://whc.unesco.org/en/list/1437/"
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "cols_fr": [
+            "Le musée de l'Antiquité 2004",
+            "Le secteur de l'énergie",
+            "Préserve les châteaux historiques de la citadelle et les kilim et textiles kurdes traditionnels tissés à la main"
+          ],
+          "cols_tr": [
+            "Eski tell / Müze 2004",
+            "Erbil",
+            "Tarihi kale saraylarını ve geleneksel Kürt el örgü kilimlerini ve tekstillerini koruyor"
+          ]
         },
         {
           "name_en": "Iraqi National Symphony Orchestra",
@@ -1264,7 +1823,17 @@
             "بەغدا",
             "یەکێک لە کۆنترین ئۆرکێسترا سەمفۆنییە کلاسیکییەکانی ڕۆژهەڵاتی ناوەڕاست"
           ],
-          "url": "https://en.wikipedia.org/wiki/Iraqi_National_Symphony_Orchestra"
+          "url": "https://en.wikipedia.org/wiki/Iraqi_National_Symphony_Orchestra",
+          "cols_fr": [
+            "1959",
+            "Bagdad",
+            "L'un des plus anciens orchestres symphoniques classiques du Moyen-Orient"
+          ],
+          "cols_tr": [
+            "1959",
+            "Bağdat",
+            "Ortadoğu'nun en eski klasik senfonik orkestrlerinden biri"
+          ]
         }
       ],
       "facts_en": [
@@ -1291,7 +1860,37 @@
           "title_ar": "اليونسكو – قلعة أربيل",
           "title_ckb": "یونسکۆ – قەڵای هەولێر",
           "url": "https://whc.unesco.org/en/list/1437/",
-          "org": "UNESCO"
+          "org": "UNESCO",
+          "title_fr": "UNESCO - Citadelle d'Erbil",
+          "title_tr": "UNESCO - Erbil Kalesesi"
+        }
+      ],
+      "short_blurb_fr": "4 monuments culturels et universitaires durables · Mustansiriya (1227), rue Al-Mutanabbi, cité de Erbil et symphonie nationale irakienne",
+      "meta_desc_fr": "Guide vérifié du patrimoine littéraire, architectural et scientifique durable de l'Irak: la Madrasse de Mustansiriya (1227), la rue Al-Mutanabbi et le café Shabandar, la citadelle d'Erbil et l'orchestre symphonique national irakien.",
+      "columns_fr": [
+        "Institution / Monument historique",
+        "Origine",
+        "Ville",
+        "Profil du patrimoine"
+      ],
+      "facts_fr": [
+        {
+          "title": "Maqam et artisanat irakien",
+          "text": "La tradition de musique classique du Maqam irakien est inscrite sur la liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO."
+        }
+      ],
+      "short_blurb_tr": "4 kalıcı kültürel ve bilimsel simge · Mustansiriya (1227), Al-Mutanabbi Caddesi, Erbil Kalesesi ve Irak Ulusal Sinfoni",
+      "meta_desc_tr": "Irak'ın kalıcı edebi, mimarlık ve bilimsel mirasına doğrulanmış rehber: Mustansiriya Madrasah (1227), Al-Mutanabbi Street & Shabandar Café, Erbil Kalesi ve Irak Ulusal Sinfonik Orkestrası.",
+      "columns_tr": [
+        "Kurum / Yerleşim yeri",
+        "Kaynak",
+        "Şehir",
+        "Miras Profili"
+      ],
+      "facts_tr": [
+        {
+          "title": "Iraklı Maqam & Sanat",
+          "text": "Iraklı Maqam klasik müzik geleneği UNESCO'nun Maddi olmayan Kültürel Mirasları Temsilci Listesi'ne kaydedilmiştir."
         }
       ]
     },
@@ -1349,7 +1948,17 @@
             "هەولێر",
             "٢٠١ ژوور لە تەنیشت پارکی سامی عەبدولڕەحمان"
           ],
-          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
+          "cols_fr": [
+            "Hôtel d'affaires cinq étoiles",
+            "Le secteur de l'énergie",
+            "Hôtel phare de 201 chambres à côté du parc Sami Abdulrahman avec Club Rotana et Zen Spa"
+          ],
+          "cols_tr": [
+            "Beş Yıldızlı İşletme Oteli",
+            "Erbil",
+            "Sami Abdulrahman Park'a yakın, Club Rotana ve Zen Spa ile 201 odalı flagoteli otel"
+          ]
         },
         {
           "name_en": "Divan Erbil Hotel",
@@ -1370,7 +1979,17 @@
             "هەولێر",
             "هۆتێلی باڵا بە سویتی بازرگانی و یانەی تەندروستی"
           ],
-          "url": "https://www.divan.com.tr/en"
+          "url": "https://www.divan.com.tr/en",
+          "cols_fr": [
+            "Hôtel de luxe cinq étoiles",
+            "Le secteur de l'énergie",
+            "Propriété de luxe du groupe Koç avec suites pour les cadres, salle de bal et club de bien-être"
+          ],
+          "cols_tr": [
+            "Beş Yıldız Lüks Otel",
+            "Erbil",
+            "Koç Grubu'nun executive suite, ballroom ve wellness kulübü ile lüks mülkiyeti"
+          ]
         },
         {
           "name_en": "Babylon Rotana Baghdad",
@@ -1391,7 +2010,17 @@
             "بەغدا",
             "هۆتێلی مێژوویی بەغدا لەسەر ڕووباری دیجلە"
           ],
-          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana"
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana",
+          "cols_fr": [
+            "Hôtel cinq étoiles",
+            "Jadriya, Bagdad",
+            "L'hôtel de Bagdad, avec des marches et un cimetière, surplombe le Tigre."
+          ],
+          "cols_tr": [
+            "Beş Yıldızlı Landan Hotel",
+            "Jadriya, Bağdat",
+            "İkoniği, Tigris Nehri'ne bakan merdivenli Bağdat Oteli"
+          ]
         },
         {
           "name_en": "Grand Millennium Sulaimani",
@@ -1412,7 +2041,17 @@
             "سلێمانی",
             "تاوەرێکی ٣٩ نهۆمی بە دیمەنی شاخ و ناوەندی کۆنفرانس"
           ],
-          "url": "https://www.millenniumhotels.com/"
+          "url": "https://www.millenniumhotels.com/",
+          "cols_fr": [
+            "Hôtel cinq étoiles",
+            "Souleymaniyah",
+            "Hôtel historique de 39 étages avec vue panoramique sur la montagne et centre de conférence"
+          ],
+          "cols_tr": [
+            "Beş Yıldızlı Kulesi Oteli",
+            "Süleymanlıya",
+            "Panoramik dağ manzarası ve konferans merkezi olan 39 katlı tanıtımlı otel"
+          ]
         }
       ],
       "facts_en": [
@@ -1439,7 +2078,37 @@
           "title_ar": "فنادق روتانا – العراق",
           "title_ckb": "هۆتێلەکانی ڕۆتانا – عێراق",
           "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
-          "org": "Rotana"
+          "org": "Rotana",
+          "title_fr": "Hôtels Rotana - Irak",
+          "title_tr": "Rotana Otelleri - Irak"
+        }
+      ],
+      "short_blurb_fr": "4 hôtels phare à cinq étoiles · Erbil Rotana, Divan Erbil, Babylon Rotana Bagdad & Grand Millenium Sulaimani",
+      "meta_desc_fr": "Guide vérifié de l'hôtellerie et des services exécutifs cinq étoiles en Irak: Erbil Rotana, Divan Erbil, Babylon Rotana Bagdad et Grand Millénaire Sulaimani.",
+      "columns_fr": [
+        "Propriété",
+        "Catégorie",
+        "Ville",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Aéroports internationaux",
+          "text": "Les principales passerelles internationales sont Bagdad (BGW), Erbil (EBL), Bâra (BSR), Najaf (NJF) et Sulaymaniyah (ISU)."
+        }
+      ],
+      "short_blurb_tr": "4 yıldızlı otel · Erbil Rotana, Divan Erbil, Babylon Rotana Bağdat & Grand Millennium Sulaimani",
+      "meta_desc_tr": "Irak'ta beş yıldızlı konukseverlik ve yönetim hizmetlerine dair doğrulanmış rehber: Erbil Rotana, Divan Erbil, Babylon Rotana Bağdat ve Grand Millennium Sulaimani.",
+      "columns_tr": [
+        "Mülk",
+        "Kategori",
+        "Şehir",
+        "Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "Uluslararası Havaalanları",
+          "text": "Başlıca uluslararası geçitler Bağdat (BGW), Erbil (EBL), Basra (BSR), Najaf (NJF) ve Sulaymaniyah (ISU)."
         }
       ]
     },
@@ -1497,7 +2166,17 @@
             "پایتەختی فیدراڵی و گەورەترین شار",
             "مۆزەخانەی عێراق، موستەنسرییە و شەقامی موتەنەبی"
           ],
-          "url": "https://en.wikipedia.org/wiki/Baghdad"
+          "url": "https://en.wikipedia.org/wiki/Baghdad",
+          "cols_fr": [
+            "Irak central (Ricée du Tigre)",
+            "Capitale fédérale & plus grande ville",
+            "Le musée de l'Irak, la madrasse de Mustansiriya, la rue Al-Mutanabbi, Jadriya et Mansour"
+          ],
+          "cols_tr": [
+            "Orta Irak (Tigris Nehri)",
+            "Federal başkent ve en büyük şehir",
+            "Irak Müzesi, Mustansiriya Medresesi, Al-Mutanabbi Caddesi, Jadriya ve Mansour"
+          ]
         },
         {
           "name_en": "Erbil (Hawler)",
@@ -1518,7 +2197,17 @@
             "پایتەختی هەرێم و ناوەندی بازرگانی",
             "قەڵای هەولێر (یونسکۆ)، پارکی سامی عەبدولڕەحمان و فڕۆکەخانەی هەولێر"
           ],
-          "url": "https://whc.unesco.org/en/list/1437/"
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "cols_fr": [
+            "Région du Kurdistan",
+            "Capitale régionale et centre commercial",
+            "Citadelle d'Erbil, parc Sami Abdulrahman, Empire World et aéroport international d'Erbil"
+          ],
+          "cols_tr": [
+            "Kürdistan Bölgesi",
+            "Bölgesel sermaye ve ticari merkez",
+            "UNESCO Erbil Kalesesi, Sami Abdulrahman Parkı, Empire World ve Erbil Uluslararası Havaalanı"
+          ]
         },
         {
           "name_en": "Basra",
@@ -1539,7 +2228,17 @@
             "پایتەختی بەندەر و وزە",
             "بەندەرەکانی ئوم قەسر و فاو، کۆرنیشی شەتولعەرەب و مۆزەخانەی بەسرە"
           ],
-          "url": "https://investbasrah.com/"
+          "url": "https://investbasrah.com/",
+          "cols_fr": [
+            "Le sud de l'Irak (Shatt al-Arab)",
+            "Port maritime et capital énergétique",
+            "Les ports d'Umm Qasr et d'Al-Faw, la corniche Shatt al-Arab et le musée de Bassora"
+          ],
+          "cols_tr": [
+            "Güney Irak (Shatt al-Arab)",
+            "Deniz limanı ve enerji sermayesi",
+            "Umm Qasr ve Al-Faw limanları, Shatt al-Arab Corniche ve Basra Müzesi"
+          ]
         },
         {
           "name_en": "Sulaymaniyah",
@@ -1560,7 +2259,17 @@
             "پایتەختی ڕۆشنبیری، زانکۆ و تەندروستی",
             "زانکۆی ئەمریکی AUIS، شاری پزیشکی فارووق و مۆزەخانەی سلێمانی"
           ],
-          "url": "https://auis.edu.krd/"
+          "url": "https://auis.edu.krd/",
+          "cols_fr": [
+            "Région du Kurdistan",
+            "Centre culturel, universitaire et de santé",
+            "AUIS, ville médicale de Faruk, musée de Sulaymaniyah et montagne Azmar"
+          ],
+          "cols_tr": [
+            "Kürdistan Bölgesi",
+            "Kültür, üniversite ve sağlık merkezi",
+            "AUIS, Faruk Tıp Şehri, Sulaymaniyah Müzesi ve Azmar Dağı"
+          ]
         },
         {
           "name_en": "Mosul",
@@ -1581,7 +2290,17 @@
             "شاری مێژوویی باکوور لەسەر دیجلە",
             "شوێنەواری نەینەوای کۆن و پڕۆژەی نۆژەنکردنەوەی یونسکۆ"
           ],
-          "url": "https://www.unesco.org/en/revive-mosul"
+          "url": "https://www.unesco.org/en/revive-mosul",
+          "cols_fr": [
+            "Gouvernement de Ninive",
+            "Métropole historique du nord du Tigre",
+            "Ruines de l'ancienne Ninive et restauration du patrimoine soutenu par l'UNESCO à Mossoul ancien"
+          ],
+          "cols_tr": [
+            "Nineve Hükümeti",
+            "Tarihi kuzey Tigris metropolisi",
+            "Eski Nineve'nin harabeleri ve UNESCO tarafından desteklenen eski Mosul'daki mirasın restore edilmesi"
+          ]
         },
         {
           "name_en": "Najaf & Karbala",
@@ -1602,7 +2321,17 @@
             "ناوەندە گەورەکانی گەشتیاری ئایینی",
             "مەزارگە مێژووییەکان و فڕۆکەخانەی نێودەوڵەتی نەجەف"
           ],
-          "url": "https://en.wikipedia.org/wiki/Najaf"
+          "url": "https://en.wikipedia.org/wiki/Najaf",
+          "cols_fr": [
+            "Le milieu de l'Euphrate",
+            "Principaux centres de pèlerinage religieux et de centres académiques",
+            "Séminaires théologiques historiques, aéroport international de Najaf et infrastructures d'accueil majeures"
+          ],
+          "cols_tr": [
+            "Orta Fırat",
+            "Büyük dini hacılık ve bilim merkezleri",
+            "Tarihi teolojik seminerler, Najaf Uluslararası Havaalanı ve büyük misafirperverlik altyapısı"
+          ]
         }
       ],
       "facts_en": [
@@ -1629,7 +2358,37 @@
           "title_ar": "اليونسكو – إحياء روح الموصل",
           "title_ckb": "یونسکۆ – زیندووکردنەوەی ڕۆحی مووسڵ",
           "url": "https://www.unesco.org/en/revive-mosul",
-          "org": "UNESCO"
+          "org": "UNESCO",
+          "title_fr": "L'UNESCO - Récupère l'esprit de Mossoul",
+          "title_tr": "UNESCO - Mosul'un Ruhunu Canlandırmak"
+        }
+      ],
+      "short_blurb_fr": "6 grandes villes · Bagdad, Erbil, Basra, Sulaymaniyah, Mossoul et Najaf/Karbala",
+      "meta_desc_fr": "Guide vérifié des principales villes de l'Irak: Bagdad, Erbil, Basra, Sulaymaniyah, Mossoul et Najaf et Karbala.",
+      "columns_fr": [
+        "Ville",
+        "Région",
+        "Rôle",
+        "Des points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Gouvernements",
+          "text": "L'Irak comprend 18 gouvernorats (plus Halabja dans la région du Kurdistan), avec l'arabe et le kurde reconnus comme langues nationales officielles en vertu de la Constitution irakienne."
+        }
+      ],
+      "short_blurb_tr": "6 büyük şehir · Bağdat, Erbil, Basra, Sulaymaniyah, Mosul & Najaf/Karbala",
+      "meta_desc_tr": "Irak'ın ana şehirlerine doğrulamalı rehber: Bağdat, Erbil, Basra, Sulaymaniyah, Mosul ve Najaf & Karbala.",
+      "columns_tr": [
+        "Şehir",
+        "Bölge",
+        "Rol",
+        "Ana Meraklar"
+      ],
+      "facts_tr": [
+        {
+          "title": "Bölge yönetimleri",
+          "text": "Irak 18 ilçeyi (Kürdistan Bölgesi'ndeki Halabja'yı ekleyerek) içerir ve Arapça ve Kürtçe Irak Anayasası uyarınca hem resmi ulusal dil olarak tanınmaktadır."
         }
       ]
     },
@@ -1687,7 +2446,17 @@
             "هەولێر",
             "مۆڵێکی گەورەی براندە جیهانییەکان و کات بەسەربردنی خێزانی"
           ],
-          "url": "https://en.wikipedia.org/wiki/Erbil"
+          "url": "https://en.wikipedia.org/wiki/Erbil",
+          "cols_fr": [
+            "Centre commercial régional",
+            "Le secteur de l'énergie",
+            "Un centre commercial de style de vie connecté au parc d'attractions Family Fun avec des marques de détail internationales"
+          ],
+          "cols_tr": [
+            "Bölgesel Mağaza",
+            "Erbil",
+            "Family Fun eğlence parkı ile uluslararası perakende markaları ile bağlantılı büyük yaşam tarzı alışveriş merkezi"
+          ]
         },
         {
           "name_en": "Baghdad Mall",
@@ -1708,7 +2477,17 @@
             "حارسییە، بەغدا",
             "کۆمەڵگەی بازاڕکردن و چێشتخانە لە ناوەڕاستی بەغدا"
           ],
-          "url": "https://en.wikipedia.org/wiki/Baghdad_Mall"
+          "url": "https://en.wikipedia.org/wiki/Baghdad_Mall",
+          "cols_fr": [
+            "Centre commercial à usage mixte",
+            "Al-Harthiya, Bagdad",
+            "Commerce, restaurants et hôtel à plusieurs étages dans le centre de Bagdad"
+          ],
+          "cols_tr": [
+            "Karışık Kullanımlı Alışveriş Merkezi",
+            "Al-Harthiya, Bağdat",
+            "Bağdat merkezinde çok katlı alışveriş, yemek ve otel kompleksi"
+          ]
         },
         {
           "name_en": "Qaysari Bazaar (Erbil)",
@@ -1729,7 +2508,17 @@
             "بەردەم قەڵای هەولێر",
             "بازاڕی مێژوویی بۆ زێڕ، بەهارات، فەرش و جلوبەرگی کوردی"
           ],
-          "url": "https://whc.unesco.org/en/list/1437/"
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "cols_fr": [
+            "Bazaar historique couvert",
+            "Citadel Foot, ville de l'île d'Erbil",
+            "Le bazar en briques voûtée de l'époque ottomane vendant de l'or, des épices, des tapis et des vêtements traditionnels kurdes"
+          ],
+          "cols_tr": [
+            "Tarihi Bir Bazar",
+            "Şehir Başı, Erbil",
+            "Osmanlı döneminde altın, baharatlar, halılar ve Kürtlerin geleneksel elbiseleri satan kapalı tuğla bazarı"
+          ]
         },
         {
           "name_en": "Souq al-Safafeer (Baghdad Copper Market)",
@@ -1750,7 +2539,17 @@
             "بەغدا",
             "بازاڕی دێرینی مسگەران لە نزیک شەقامی موتەنەبی"
           ],
-          "url": "https://en.wikipedia.org/wiki/Baghdad"
+          "url": "https://en.wikipedia.org/wiki/Baghdad",
+          "cols_fr": [
+            "Marché des artisans du patrimoine",
+            "Vieille Rusafa, à Bagdad",
+            "La voie des sculpteurs de cuivre vieille de plusieurs siècles près de Mustansiriya et de la rue Al-Mutanabbi"
+          ],
+          "cols_tr": [
+            "Miras Sanatçı Pazarı",
+            "Eski Rusafa, Bağdat",
+            "Mustansiriya ve Al-Mutanabbi Caddesi yakınlarında yüzyıllar süren bakırcıların pistleri"
+          ]
         }
       ],
       "facts_en": [
@@ -1777,7 +2576,37 @@
           "title_ar": "فاميلي مول أربيل",
           "title_ckb": "فامیلی مۆڵ هەولێر",
           "url": "https://en.wikipedia.org/wiki/Erbil",
-          "org": "Family Mall"
+          "org": "Family Mall",
+          "title_fr": "Le centre commercial familial à Erbil",
+          "title_tr": "Aile Mall Erbil"
+        }
+      ],
+      "short_blurb_fr": "4 grands centres commerciaux et bazaars historiques · Family Mall Erbil, Bagdad Mall, Mansour Mall et Qaysari Bazaar",
+      "meta_desc_fr": "Guide vérifié des centres commerciaux et des bazaars historiques en Irak: Family Mall Erbil, Baghdad Mall, Mansour Mall et le bazaar historique de Qaysari sous la citadelle d'Erbil.",
+      "columns_fr": [
+        "Destination",
+        "Type de l'appareil",
+        "Ville",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Monnaies et paiements",
+          "text": "Le cash en dinars irakiens (IQD) reste dominant pour le commerce de détail et les bazaars quotidiens, bien que les cartes soient acceptées dans les hôtels internationaux et les grandes chaînes de centres commerciaux."
+        }
+      ],
+      "short_blurb_tr": "4 büyük alışveriş merkezi ve tarihi bazara · Aile Mall Erbil, Bağdat Mall, Mansour Mall & Qaysari Bazaar",
+      "meta_desc_tr": "Irak'taki alışveriş merkezleri ve tarihi bazarlar için doğrulanmış rehber: Family Mall Erbil, Baghdad Mall, Mansour Mall ve Erbil Kalesinin altındaki tarihi Qaysari Bazaar.",
+      "columns_tr": [
+        "Destinasyon",
+        "Tip",
+        "Şehir",
+        "Önemli Noktalar"
+      ],
+      "facts_tr": [
+        {
+          "title": "Para ve Ödemeler",
+          "text": "Irak Dinarları (IQD) nakit günlük perakende ve bazarlar için baskın kalır, ancak kartlar uluslararası otellerde ve daha büyük alışveriş zincirlerinde kabul edilir."
         }
       ]
     },
@@ -1838,7 +2667,17 @@
             "عێراقی فیدراڵ",
             "پۆرتاڵی فەرمی وەزارەتی ناوخۆی عێراق بۆ داواکردنی ڤیزا"
           ],
-          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq"
+          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq",
+          "cols_fr": [
+            "Les visas fédéraux",
+            "L'Irak fédéral (BGW, BSR, NJF)",
+            "Portal officiel du ministère de l'Intérieur pour la demande de visa en ligne"
+          ],
+          "cols_tr": [
+            "Federal Vizeler",
+            "Federal Irak (BGW, BSR, NJF)",
+            "İçişleri Bakanlığı resmi vize başvuru portalı"
+          ]
         },
         {
           "name_en": "Kurdistan Region e-Visa Portal (visit.gov.krd)",
@@ -1859,7 +2698,17 @@
             "هەولێر و سلێمانی",
             "پۆرتاڵی فەرمی وەزارەتی ناوخۆی هەرێمی کوردستان بۆ ڤیزای ئەلیکترۆنی"
           ],
-          "url": "https://visit.gov.krd/"
+          "url": "https://visit.gov.krd/",
+          "cols_fr": [
+            "Visas régionaux",
+            "Erbil et Sulaymaniyah (EBL, UISS)",
+            "Portal officiel du ministère de l'Intérieur du KRG pour l'entrée dans la région du Kurdistan"
+          ],
+          "cols_tr": [
+            "Bölgesel Vizeler",
+            "Erbil & Sulaymaniyah (EBL, ISU)",
+            "KRG İç İşler Bakanlığı'nın Kürdistan Bölgesi'ne giriş için resmi e-Visa portalı"
+          ]
         },
         {
           "name_en": "Central Bank of Iraq (CBI)",
@@ -1880,7 +2729,17 @@
             "سەرتاسەری عێراق",
             "نرخی فەرمی دیناری عێراقی و چاودێری بانکی"
           ],
-          "url": "https://cbi.iq/"
+          "url": "https://cbi.iq/",
+          "cols_fr": [
+            "Monnaies et services bancaires",
+            "Dans tout le pays",
+            "Taux de change officiels de l'IQD et surveillance bancaire"
+          ],
+          "cols_tr": [
+            "Para ve Bankacılık",
+            "Ülke çapında",
+            "Resmi IQD döviz oranları ve bankacılık denetimi"
+          ]
         },
         {
           "name_en": "Iraqi Airways",
@@ -1901,7 +2760,17 @@
             "بەغدا، هەولێر و بەسرە",
             "هێڵی ئاسمانی نیشتمانی عێراق بۆ گەشتی ناوخۆیی و هەرێمی"
           ],
-          "url": "https://www.ia.gov.iq/"
+          "url": "https://www.ia.gov.iq/",
+          "cols_fr": [
+            "Transporteur national",
+            "BGW, EBL, BSR et lignes régionales",
+            "La compagnie aérienne nationale irakienne reliant Bagdad, Erbil, Bâle et les centres régionaux"
+          ],
+          "cols_tr": [
+            "Ulusal taşıyıcı",
+            "BGW, EBL, BSR ve Bölgesel Yollar",
+            "Irak'ın Bağdat, Erbil, Basra ve bölgesel merkezleri ile bağlantılı ulusal havayolu şirketi"
+          ]
         },
         {
           "name_en": "Communications and Media Commission (CMC)",
@@ -1922,7 +2791,17 @@
             "سەرتاسەری عێراق",
             "دەستەی ڕێکخەری تۆڕەکانی مۆبایل (زەین، ئاسیاسێڵ، کۆڕەک)"
           ],
-          "url": "https://www.cmc.iq/"
+          "url": "https://www.cmc.iq/",
+          "cols_fr": [
+            "Régulateur des télécommunications",
+            "Dans tout le pays",
+            "Régulateur des réseaux mobiles irakiens (Zain Iraq, Asiacell, Korek)"
+          ],
+          "cols_tr": [
+            "Telekomsal Denetleyicisi",
+            "Ülke çapında",
+            "Irak'ın mobil ağları için düzenleyici (Zain Iraq, Asiacell, Korek)"
+          ]
         }
       ],
       "facts_en": [
@@ -1949,14 +2828,46 @@
           "title_ar": "بوابة التأشيرة الإلكترونية العراقية",
           "title_ckb": "پۆرتاڵی ڤیزای ئەلیکترۆنی عێراق",
           "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq",
-          "org": "MoI Iraq"
+          "org": "MoI Iraq",
+          "title_fr": "Portal officiel du visa électronique pour l'Irak",
+          "title_tr": "Irak Resmi E-Visa Portalı"
         },
         {
           "title_en": "KRG e-Visa Portal",
           "title_ar": "بوابة تأشيرة إقليم كردستان",
           "title_ckb": "پۆرتاڵی ڤیزای هەرێمی کوردستان",
           "url": "https://visit.gov.krd/",
-          "org": "KRG"
+          "org": "KRG",
+          "title_fr": "Portal du gouvernement du KRG pour les visas électroniques",
+          "title_tr": "KRG E-Visa Portalı"
+        }
+      ],
+      "short_blurb_fr": "5 portails officiels pour les visiteurs et les devises · Iraq e-Visa (evisa.iq), e-Visa du gouvernement du KRG, Banque centrale de l'Irak et Iraqi Airways",
+      "meta_desc_fr": "Guide pratique vérifié pour visiter l'Irak: portail officiel du visa électronique pour l'Irak (evisa.iq), portail du visa électronique pour la région du Kurdistan (visit.gov.krd), Banque centrale d'Irak (IQD) et Iraqi Airways.",
+      "columns_fr": [
+        "Autorités / Service",
+        "Catégorie",
+        "Couverture",
+        "Direction officielle"
+      ],
+      "facts_fr": [
+        {
+          "title": "Note de visa séparée",
+          "text": "Un visa électronique de la région du Kurdistan (visit.gov.krd) couvre les voyages dans la région du Kurdistan seulement; les voyages en Irak fédéral (Baghdad, Babylone, Basra, Najaf) nécessitent un visa fédéral de l'Irak via evisa.iq."
+        }
+      ],
+      "short_blurb_tr": "5 resmi ziyaretçi ve para portalı · Irak e-Visa (evisa.iq), KRG e-Visa, Irak Merkez Bankası & Irak Hava Yolları",
+      "meta_desc_tr": "Irak'ı ziyaret etmek için doğrulanmış pratik rehber: resmi Irak e-Visa portalı (evisa.iq), Kürdistan Bölgesi e-Visa portalı (visit.gov.krd), Irak Merkez Bankası (IQD) ve Irak Hava Yolları.",
+      "columns_tr": [
+        "Yetki / Hizmet",
+        "Kategori",
+        "Kapsam",
+        "Resmi Yönlendirmeler"
+      ],
+      "facts_tr": [
+        {
+          "title": "Ayrı vize notu",
+          "text": "Kürdistan Bölgesi e-Vize (visit.gov.krd) yalnızca Kürdistan Bölgesi'nde seyahatleri kapsar; federal Irak'a (Baghdad, Babil, Basra, Najaf) seyahat etmek için evisa.iq üzerinden federal Irak vizesi gerekir."
         }
       ]
     },
@@ -2014,7 +2925,17 @@
             "بەغدا",
             "بەشی تایبەتی ئەندازیاری میکاترۆنیکس و تاقیگەی ئۆتۆمەیشن"
           ],
-          "url": "https://en.uobaghdad.edu.iq/"
+          "url": "https://en.uobaghdad.edu.iq/",
+          "cols_fr": [
+            "Université de recherche publique",
+            "Bagdad",
+            "Département dédié d'ingénierie méchatronique et de laboratoires d'automatisation"
+          ],
+          "cols_tr": [
+            "Kamu Araştırma Üniversitesi",
+            "Bağdat",
+            "Mechatronik Mühendisliği ve Otomasyon Laboratuvarları Dedektif Bölümü"
+          ]
         },
         {
           "name_en": "University of Technology – Iraq",
@@ -2035,7 +2956,17 @@
             "بەغدا",
             "بەشی ئەندازیاری کۆنترۆڵ و سیستەمەکان بۆ ڕۆبۆتیک"
           ],
-          "url": "https://uotechnology.edu.iq/"
+          "url": "https://uotechnology.edu.iq/",
+          "cols_fr": [
+            "Université d'ingénierie publique",
+            "Bagdad",
+            "Département de contrôle et d'ingénierie des systèmes couvrant la robotique, le contrôle CNC et le contrôle industriel"
+          ],
+          "cols_tr": [
+            "Kamu Mühendislik Üniversitesi",
+            "Bağdat",
+            "Robot, CNC ve endüstriyel kontrol alanındaki Kontrol ve Sistem Mühendisliği departmanı"
+          ]
         },
         {
           "name_en": "University of Kurdistan Hewlêr (UKH)",
@@ -2056,7 +2987,17 @@
             "هەولێر",
             "کۆلێژی زانست و ئەندازیاری بۆ ئەندازیاری کۆمپیوتەر و زیرەکی دەستکرد"
           ],
-          "url": "https://en.wikipedia.org/wiki/University_of_Kurdistan_Hewl%C3%AAr"
+          "url": "https://en.wikipedia.org/wiki/University_of_Kurdistan_Hewl%C3%AAr",
+          "cols_fr": [
+            "Université publique de langue anglaise moyenne",
+            "Le secteur de l'énergie",
+            "École des sciences et de l'ingénierie offrant des cours d'ingénierie informatique et d'IA/robotique"
+          ],
+          "cols_tr": [
+            "Kamu İngilizce Orta Üniversitesi",
+            "Erbil",
+            "Bilgisayar mühendisliği ve AI/robotik dersleri sunan Bilim ve Mühendislik Fakültesi"
+          ]
         },
         {
           "name_en": "American University of Iraq, Sulaimani (AUIS)",
@@ -2077,7 +3018,17 @@
             "سلێمانی",
             "بەرنامەکانی ئەندازیاری و تەکنەلۆژیای زانیاری"
           ],
-          "url": "https://auis.edu.krd/"
+          "url": "https://auis.edu.krd/",
+          "cols_fr": [
+            "Université à but non lucratif",
+            "Souleymaniyah",
+            "Programmes d'ingénierie et d'informatique accrédités pour soutenir les projets de robotique étudiants"
+          ],
+          "cols_tr": [
+            "Kâr amacı gütmeyen üniversite",
+            "Süleymanlıya",
+            "Öğrenci robot projelerini destekleyen akredite mühendislik ve BT programları"
+          ]
         }
       ],
       "facts_en": [
@@ -2104,14 +3055,46 @@
           "title_ar": "جامعة بغداد",
           "title_ckb": "زانکۆی بەغدا",
           "url": "https://en.uobaghdad.edu.iq/",
-          "org": "UoB"
+          "org": "UoB",
+          "title_fr": "Université de Bagdad",
+          "title_tr": "Bağdat Üniversitesi"
         },
         {
           "title_en": "University of Kurdistan Hewlêr",
           "title_ar": "جامعة كردستان أربيل",
           "title_ckb": "زانکۆی کوردستان هەولێر",
           "url": "https://en.wikipedia.org/wiki/University_of_Kurdistan_Hewl%C3%AAr",
-          "org": "UKH"
+          "org": "UKH",
+          "title_fr": "Université du Kurdistan Hewlêr",
+          "title_tr": "Kürdistan Hewlêr Üniversitesi"
+        }
+      ],
+      "short_blurb_fr": "4 universités d'ingénierie · Université de Bagdad, Université de technologie en Irak, AUIS et UKH Erbil",
+      "meta_desc_fr": "Guide vérifié des universités d'ingénierie en robotique et mécatronique en Irak: Université de Bagdad, Université de technologie-Irak, AUIS et Université du Kurdistan Hewlêr (UKH).",
+      "columns_fr": [
+        "Université",
+        "Type de l'appareil",
+        "Ville",
+        "Concentration sur l'ingénierie"
+      ],
+      "facts_fr": [
+        {
+          "title": "Base académique",
+          "text": "L'activité en robotique en Irak est centrée dans les départements de mécatronique universitaire et les clubs de jeunes STEM à Bagdad, Erbil et Bâle."
+        }
+      ],
+      "short_blurb_tr": "4 mühendislik üniversitesi · Bağdat Üniversitesi, Irak Teknoloji Üniversitesi, AUIS & UKH Erbil",
+      "meta_desc_tr": "Irak'taki robotik ve mekatronik mühendislik üniversitelerinin doğrulanmış rehberliği: Bağdat Üniversitesi, Teknoloji Üniversitesi-İraq, AUIS ve Kürdistan Hewlêr Üniversitesi (UKH).",
+      "columns_tr": [
+        "Üniversite",
+        "Tip",
+        "Şehir",
+        "Mühendislik odaklı"
+      ],
+      "facts_tr": [
+        {
+          "title": "Akademik Temel",
+          "text": "Irak'ın robotik faaliyetleri Bağdat, Erbil ve Basra'daki üniversite mekatronik bölümlerinde ve genç STEM kulüplerinde merkezlenmektedir."
         }
       ]
     },
@@ -2173,7 +3156,17 @@
             "بەغدا",
             "لێکۆڵینەوەی کۆنترۆڵ و میکاترۆنیکس"
           ],
-          "url": "https://uotechnology.edu.iq/"
+          "url": "https://uotechnology.edu.iq/",
+          "cols_fr": [
+            "Ingénierie académique",
+            "Bagdad",
+            "Recherche en génie des systèmes de contrôle et de la mécatronique"
+          ],
+          "cols_tr": [
+            "Akademik Mühendislik",
+            "Bağdat",
+            "Kontrol sistemleri ve mekatronik mühendisliği araştırması"
+          ]
         }
       ],
       "facts_en": [
@@ -2200,7 +3193,39 @@
           "title_ar": "الجامعة التكنولوجية – العراق",
           "title_ckb": "زانکۆی تەکنۆلۆجی – عێراق",
           "url": "https://uotechnology.edu.iq/",
-          "org": "UoT Iraq"
+          "org": "UoT Iraq",
+          "title_fr": "Université de technologie - Irak",
+          "title_tr": "Teknoloji Üniversitesi - Irak"
+        }
+      ],
+      "short_blurb_fr": "Uniquement pour les études académiques · Aucune fabrication commerciale d'homonides ou d'IA incarnées en Irak",
+      "meta_desc_fr": "Context honnête sur l'IA incarnée en Irak: seulement des cours de vision informatique et de mécatronique académiques, sans fabrication commerciale de robots humanoïdes.",
+      "context_note_fr": "Note de l'éditeur: l'Irak n'a actuellement pas de fabricants commerciaux d'IA incarnée ou de robots humanoïdes.",
+      "columns_fr": [
+        "Institution",
+        "Rôle",
+        "Ville",
+        "La pertinence"
+      ],
+      "facts_fr": [
+        {
+          "title": "Étapes actuelles",
+          "text": "Le déploiement commercial des systèmes physiques d'IA en Irak reste limité principalement à la télémétrie industrielle dans les opérations énergétiques et portuaires."
+        }
+      ],
+      "short_blurb_tr": "Sadece akademik aşama · Irak'ta ticari insanüstü veya yapay zeka üretimi yapılmıyor",
+      "meta_desc_tr": "Irak'ta bedenleşmiş AI'ye ilişkin dürüst bir bağlam: yalnızca akademik bilgisayar vizyonu ve mekatronik dersleri, ticari insanüstü robot üretimi olmadan.",
+      "context_note_tr": "Editör Not: Irak'ta şu anda ticari yapay zeka veya insanüstü robot üreticileri yoktur.",
+      "columns_tr": [
+        "Kurum",
+        "Rol",
+        "Şehir",
+        "Önemlilik"
+      ],
+      "facts_tr": [
+        {
+          "title": "Mevcut aşama",
+          "text": "Irak'ta fiziksel AI sistemlerinin ticari dağıtımı, öncelikle enerji ve liman operasyonlarında endüstriyel telemetri ile sınırlı kalmaktadır."
         }
       ]
     },
@@ -2262,7 +3287,17 @@
             "جیهانی",
             "سەرچاوەی سەربەخۆ بۆ جیاکردنەوەی ئەڵماسی سروشتی و تاقیگەیی"
           ],
-          "url": "https://www.gia.edu/laboratory-grown-diamond"
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "cols_fr": [
+            "Laboratoire international de notation",
+            "Les pays de l'UE",
+            "Rapport indépendant primaire vérifiant les diamants naturels par rapport aux diamants cultivés en laboratoire"
+          ],
+          "cols_tr": [
+            "Uluslararası Sınıflama Laboratuvarı",
+            "Küresel",
+            "Doğal ve laboratuvarda yetiştirilen elmasların doğrulanmasını sağlayan bağımsız bir ilk raporu"
+          ]
         }
       ],
       "facts_en": [
@@ -2289,7 +3324,39 @@
           "title_ar": "معهد GIA – الألماس المصنّع مخبرياً",
           "title_ckb": "GIA – ئەڵماسی تاقیگەیی",
           "url": "https://www.gia.edu/laboratory-grown-diamond",
-          "org": "GIA"
+          "org": "GIA",
+          "title_fr": "GIA - Diamants cultivés en laboratoire",
+          "title_tr": "GIA - Laboratuvarda yetiştirilen elmaslar"
+        }
+      ],
+      "short_blurb_fr": "Présence minimale au détail · 21 000 or dominent le marché de bijoux en Irak sous le marquage COSQC",
+      "meta_desc_fr": "Context honnête sur les diamants cultivés en laboratoire en Irak: 21 000 lingots d'or et des bijoux traditionnels en diamants naturels dominent, avec un minimum de détail cultivé en laboratoire.",
+      "context_note_fr": "Note de l'éditorial: Le commerce des bijoux en Irak - centré sur les soucs d'or historiques de Bagdad, Erbil, Basra et Najaf - est largement axé sur les 21 000 lingots d'or et les diamants naturels.",
+      "columns_fr": [
+        "Standard",
+        "Rôle",
+        "Scope",
+        "Les conseils"
+      ],
+      "facts_fr": [
+        {
+          "title": "Préférence en or",
+          "text": "Les ménages irakiens considèrent généralement 21 000 bijoux en or comme un stock liquide de valeur plutôt que de choisir des pierres précieuses synthétiques."
+        }
+      ],
+      "short_blurb_tr": "En az perakende varlığı · 21k altın, COSQC hallmarking altında Irak'ın mücevher pazarında hakimdir",
+      "meta_desc_tr": "Irak'ta laboratuvarda yetiştirilen elmaslar hakkında dürüst bir bağlam: 21.000 altın altın bullion ve geleneksel doğal elmas mücevherleri, laboratuvarda yetiştirilen perakende satışın çok az olduğu için baskın.",
+      "context_note_tr": "Editör Not: Irak'ın mücevher ticareti - Bağdat, Erbil, Basra ve Najaf'taki tarihi altın soklarına odaklanmıştır - büyük ölçüde 21.000 altın bullion ve doğal elmaslara odaklanmıştır. Laboratuvar yetiştirilen elmasların ihmal edilemez perakende varlığı ve yerel üretim yoktur.",
+      "columns_tr": [
+        "Standart",
+        "Rol",
+        "Etkinlik kapsamı",
+        "Yönlendirmeler"
+      ],
+      "facts_tr": [
+        {
+          "title": "Altın tercihi",
+          "text": "Iraklı ev sahipleri 21 bin altın mücevherleri sentetik değer taşlarına tercih etmek yerine sıvı bir değer deposu olarak görüyor."
         }
       ]
     },
@@ -2351,7 +3418,17 @@
             "سەرتاسەری عێراق",
             "مۆڵەتی تۆڕەکان و ڕێکخستنی ژێرخانی پەیوەندییەکان"
           ],
-          "url": "https://www.cmc.iq/"
+          "url": "https://www.cmc.iq/",
+          "cols_fr": [
+            "Régulateur des télécommunications",
+            "Dans tout le pays",
+            "Licence de spectre, réglementation des infrastructures de télécommunications et politique numérique"
+          ],
+          "cols_tr": [
+            "Telekom Düzenleyicisi",
+            "Ülke çapında",
+            "Spektrum lisansları, telekom altyapısının düzenlenmesi ve dijital politika"
+          ]
         },
         {
           "name_en": "Central Bank of Iraq – Digital Payments Modernisation",
@@ -2372,7 +3449,17 @@
             "سەرتاسەری عێراق",
             "فراوانکردنی پارەدانی ئەلیکترۆنی و بانکی"
           ],
-          "url": "https://cbi.iq/"
+          "url": "https://cbi.iq/",
+          "cols_fr": [
+            "Infrastructure financière",
+            "Dans tout le pays",
+            "Déploiement national du point de vente, du paiement électronique et de l'inclusion financière"
+          ],
+          "cols_tr": [
+            "Finansal Altyapı",
+            "Ülke çapında",
+            "Ulusal POS, elektronik ödeme ve finansal dahil etme başlatımı"
+          ]
         }
       ],
       "facts_en": [
@@ -2399,14 +3486,48 @@
           "title_ar": "هيئة الإعلام والاتصالات العراقية",
           "title_ckb": "کۆمیسیۆنی ڕاگەیاندن و گەیاندن",
           "url": "https://www.cmc.iq/",
-          "org": "CMC Iraq"
+          "org": "CMC Iraq",
+          "title_fr": "Commission des communications et des médias (CMC)",
+          "title_tr": "İletişim ve Medya Komisyonu (CMC)"
         },
         {
           "title_en": "Central Bank of Iraq",
           "title_ar": "البنك المركزي العراقي",
           "title_ckb": "بانکی ناوەندی عێراق",
           "url": "https://cbi.iq/",
-          "org": "CBI"
+          "org": "CBI",
+          "title_fr": "Banque centrale de l'Irak",
+          "title_tr": "Irak Merkez Bankası"
+        }
+      ],
+      "short_blurb_fr": "Première étape de la fondation · Gouvernance électronique et modernisation des télécommunications (CMC / KRG Digital); aucun cluster GPU souverain n'est encore disponible",
+      "meta_desc_fr": "Un aperçu honnête de l'IA souveraine et de l'infrastructure numérique en Irak: initiatives fédérales de gouvernance numérique, surveillance des télécommunications du CMC et efforts de numérisation du KRG.",
+      "context_note_fr": "Note de l'éditeur: l'Irak n'exploite actuellement pas de cluster de calcul d'IA souverain ou d'un cadre national d'IA statutaire indépendant.",
+      "columns_fr": [
+        "Institution",
+        "Rôle",
+        "Scope",
+        "Mandat numérique"
+      ],
+      "facts_fr": [
+        {
+          "title": "Les priorités fondamentales",
+          "text": "L'expansion des fibres à large bande, de l'identité numérique et des paiements électroniques sont les éléments de base actuels de l'Irak avant le futur calcul national de l'IA."
+        }
+      ],
+      "short_blurb_tr": "İlk kuruluş aşaması · E-Hükümet ve telekom modernleşmesi (CMC / KRG Dijital); henüz bağımsız bir GPU kümesi yok",
+      "meta_desc_tr": "Irak'taki egemen Yapay zeka ve dijital altyapı hakkında dürüst bir bakış: federal dijital yönetim girişimleri, CMC telekom denetimleri ve KRG'nin dijitalleştirme çabaları.",
+      "context_note_tr": "Editör Not: Irak şu anda egemen bir AI hesaplama kümesi veya bağımsız bir yasal ulusal AI çerçevesini kullanmıyor. Kamu dijital öncelikleri temel e-hükümet portallarına (Ur platformu), Irak Merkez Bankası tarafından yönetilen ödeme modernleşmesine ve lif / telekom genişletmesine odaklanmaktadır.",
+      "columns_tr": [
+        "Kurum",
+        "Rol",
+        "Etkinlik kapsamı",
+        "Dijital Ferman"
+      ],
+      "facts_tr": [
+        {
+          "title": "Temel Öncelikler",
+          "text": "Genişletilmiş geniş bant lif, dijital kimlik ve elektronik ödeme Irak'ın mevcut yapı taşlarıdır."
         }
       ]
     },
@@ -2468,7 +3589,17 @@
             "کەلەپووری ناوخۆیی",
             "فیستیڤاڵی ناوخۆیی سنووردار بەبێ یاریگای نێودەوڵەتی"
           ],
-          "url": "https://en.wikipedia.org/wiki/Al-Muthanna_Governorate"
+          "url": "https://en.wikipedia.org/wiki/Al-Muthanna_Governorate",
+          "cols_fr": [
+            "Muthanna (Samawah), Anbar et Basra",
+            "Patrimoine local informel",
+            "Festivals occasionnels de chameaux communautaires; aucune piste internationale automatisée permanente"
+          ],
+          "cols_tr": [
+            "Muthanna (Samawah), Anbar & Basra",
+            "Rastgele yerel miras",
+            "Bazen topluluk dev festivalleri; kalıcı otomatik uluslararası yarış pistleri yok"
+          ]
         }
       ],
       "facts_en": [
@@ -2495,9 +3626,49 @@
           "title_ar": "اليونسكو – نظرة على التراث العراقي",
           "title_ckb": "یونسکۆ – کەلەپووری عێراق",
           "url": "https://whc.unesco.org/en/statesparties/iq/",
-          "org": "UNESCO"
+          "org": "UNESCO",
+          "title_fr": "Unité de l'UNESCO et du patrimoine de l'Irak",
+          "title_tr": "UNESCO - Irak Mirası Özetleri"
+        }
+      ],
+      "short_blurb_fr": "Traditionnel du désert seulement · Festivals bêdouins informels à Muthanna & Anbar; aucun circuit international de stade",
+      "meta_desc_fr": "Context honnête sur les courses de chameaux en Irak: le troupeau traditionnel de chameaux et les festivals locaux occasionnels dans les gouvernorats du désert du sud et de l'ouest (Muthanna, Anbar, Basra), sans circuit international permanent de stade.",
+      "context_note_fr": "Note de l'éditeur: L'Irak a une tradition de pâturage de chameaux du désert profondément enracinée à travers Muthanna (Samawah), Anbar, Najaf et Basra, avec des festivals bédouins locaux occasionnels, mais il n'exploite pas un circuit international permanent de course de chameaux comparable au CCG, à l'Égypte ou à la Jordanie.",
+      "columns_fr": [
+        "Contextes",
+        "Région",
+        "Statut",
+        "Notes"
+      ],
+      "facts_fr": [
+        {
+          "title": "Les centres régionaux de course",
+          "text": "Les courses internationales de chameaux arabes organisées sont centrées aux Émirats arabes unis, au Qatar, en Arabie saoudite, au Koweït, à Oman, en Jordanie (Wadi Rum) et en Égypte (Sharm El Sheikh)."
+        }
+      ],
+      "short_blurb_tr": "Muthanna & Anbar'da resmi olmayan Bedüin festivalleri; uluslararası stadyum devreyi yok",
+      "meta_desc_tr": "Irak'ta deve yarışları hakkında dürüst bir bağlam: geleneksel deve sürüsü ve bazen Güney ve Batı Çöl yönetimlerinde (Muthanna, Anbar, Basra) yerel miras festivalleri, kalıcı uluslararası stadyum devresinin olmaması.",
+      "context_note_tr": "Editör Not: Irak, Muthanna (Samawah), Anbar, Najaf ve Basra'da derin kökleşmiş bir çöl deve çobanlığı geleneğine sahiptir, bazen yerel Bedüin festivalleri ile birlikte, ancak GCC, Mısır veya Ürdün'e kıyasla kalıcı bir uluslararası deve yarış stadyumu circuiti işletmez.",
+      "columns_tr": [
+        "İçerik",
+        "Bölge",
+        "Durum",
+        "Notlar"
+      ],
+      "facts_tr": [
+        {
+          "title": "Bölgesel Yarış Merkezleri",
+          "text": "Örgütlenmiş uluslararası Arap deve yarışları BAE, Katar, Suudi Arabistan, Kuveyt, Omân, Ürdün (Wadi Rum) ve Mısır (Sharm El Sheikh) merkezindedir."
         }
       ]
     }
+  },
+  "country_meta_fr": {
+    "name": "Irak",
+    "capital": "Bagdad"
+  },
+  "country_meta_tr": {
+    "name": "Irak",
+    "capital": "Bağdat"
   }
 }
