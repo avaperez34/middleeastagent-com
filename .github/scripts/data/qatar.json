@@ -1,0 +1,3380 @@
+{
+  "country": "qatar",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "10 heritage sites & museums · UNESCO & Qatar Museums",
+      "short_blurb_ar": "10 مواقع تراثية ومتاحف · اليونسكو ومتاحف قطر",
+      "meta_desc_en": "Independent guide to Qatari heritage, UNESCO sites, museums and traditional architecture in Qatar, from Al Zubarah and Souq Waqif to the National Museum of Qatar.",
+      "meta_desc_ar": "دليل مستقل للتراث والهوية القطرية، من موقع الزبارة المسجل في اليونسكو وسوق واقف إلى متحف قطر الوطني ومتاحف مشيرب.",
+      "intro_en": [
+        "Qatar's cultural identity is anchored in its maritime pearl-diving history, desert Bedouin traditions, and Islamic scholarship. Today, that heritage is preserved through a network of state-funded museums, restored historic districts, and archaeological sites led by Qatar Museums.",
+        "The country's sole UNESCO World Heritage Site, the Al Zubarah Archaeological Site on the northwestern coast, preserves an 18th- and 19th-century walled coastal town that flourished as a Gulf pearling and trading centre. In Doha, traditional Qatari architecture and living commerce meet at Souq Waqif, while Msheireb Museums occupy four restored heritage houses in the historic heart of the capital.",
+        "Major architectural landmarks—including I. M. Pei's Museum of Islamic Art and Jean Nouvel's desert-rose National Museum of Qatar—present Qatar's story to international visitors alongside community-focused institutions such as Katara Cultural Village and the private Sheikh Faisal Bin Qassim Al Thani Museum."
+      ],
+      "intro_ar": [
+        "تتجذر الهوية الثقافية القطرية في تاريخ الغوص على اللؤلؤ والملاحة البحرية، وتقاليد البادية، والإرث الإسلامي. وتُصان هذه الذاكرة اليوم عبر شبكة من المتاحف والأحياء التاريخية المرممة والمواقع الأثرية التي تشرف عليها متاحف قطر.",
+        "يُعد موقع الزبارة الأثري على الساحل الشمالي الغربي الموقع القطري الوحيد المسجل على قائمة التراث العالمي لليونسكو، وهو مدينة ساحلية مسوّرة تعود للقرنين الثامن عشر والتاسع عشر ازدهرت كمركز خليجي لتجارة اللؤلؤ. وفي الدوحة، يجمع سوق واقف بين العمارة التقليدية والتجارة الحية، بينما توثّق متاحف مشيرب تاريخ العاصمة عبر أربعة بيوت تراثية مرممة.",
+        "وتستعرض معالم معمارية بارزة مثل متحف الفن الإسلامي (تصميم آي إم باي) ومتحف قطر الوطني (تصميم جان نوفيل) تاريخ قطر أمام الزوار، إلى جانب الحي الثقافي كتارا ومتحف الشيخ فيصل بن قاسم آل ثاني."
+      ],
+      "columns_en": [
+        "Site / Institution",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المؤسسة",
+        "الفئة",
+        "الموقع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Al Zubarah Archaeological Site",
+          "name_ar": "موقع الزبارة الأثري",
+          "cols_en": [
+            "UNESCO World Heritage Site",
+            "Al Shamal (NW Qatar)",
+            "Inscribed 2013; historic 18th–19th century pearling town & 1938 fort"
+          ],
+          "cols_ar": [
+            "موقع تراث عالمي لليونسكو",
+            "الشمال (شمال غرب قطر)",
+            "أُدرج عام 2013؛ مدينة تاريخية للؤلؤ من القرنين 18–19 وقلعة 1938"
+          ],
+          "url": "https://whc.unesco.org/en/list/1402/"
+        },
+        {
+          "name_en": "National Museum of Qatar (NMoQ)",
+          "name_ar": "متحف قطر الوطني",
+          "cols_en": [
+            "National Museum",
+            "Doha Corniche",
+            "Designed by Jean Nouvel around Sheikh Abdullah bin Jassim Al Thani's restored palace"
+          ],
+          "cols_ar": [
+            "متحف وطني",
+            "كورنيش الدوحة",
+            "تصميم جان نوفيل حول القصر التاريخي المرمم للشيخ عبدالله بن جاسم آل ثاني"
+          ],
+          "url": "https://nmoq.org.qa/"
+        },
+        {
+          "name_en": "Museum of Islamic Art (MIA)",
+          "name_ar": "متحف الفن الإسلامي",
+          "cols_en": [
+            "Art & Heritage Museum",
+            "Doha Corniche",
+            "Designed by I. M. Pei; 1,400 years of Islamic art across three continents"
+          ],
+          "cols_ar": [
+            "متحف فن وتراث",
+            "كورنيش الدوحة",
+            "تصميم آي إم باي؛ يضم 1,400 عام من الفن الإسلامي من ثلاث قارات"
+          ],
+          "url": "https://mia.org.qa/"
+        },
+        {
+          "name_en": "Msheireb Museums",
+          "name_ar": "متاحف مشيرب",
+          "cols_en": [
+            "Historic Houses (4)",
+            "Msheireb Downtown Doha",
+            "Bin Jelmood, Company, Mohammed Bin Jassim & Radwani heritage houses"
+          ],
+          "cols_ar": [
+            "بيوت تراثية (4 متاحف)",
+            "مشيرب قلب الدوحة",
+            "بيت بن جلمود، بيت الشركة، بيت محمد بن جاسم، وبيت الرضواني"
+          ],
+          "url": "https://msheirebmuseums.com/"
+        },
+        {
+          "name_en": "Souq Waqif",
+          "name_ar": "سوق واقف",
+          "cols_en": [
+            "Historic Market",
+            "Central Doha",
+            "Restored traditional Qatari market for spices, textiles, falconry & handicrafts"
+          ],
+          "cols_ar": [
+            "سوق تاريخي",
+            "وسط الدوحة",
+            "سوق تقليدي مرمم للتوابل والأقمشة والصقور والحرف اليدوية"
+          ],
+          "url": "https://visitqatar.com/intl-en/things-to-do/city-breaks/souq-waqif"
+        },
+        {
+          "name_en": "Katara Cultural Village",
+          "name_ar": "الحي الثقافي كتارا",
+          "cols_en": [
+            "Cultural District",
+            "West Bay / Doha",
+            "Amphitheatre, traditional mosques, galleries & annual Dhow Festival"
+          ],
+          "cols_ar": [
+            "حي ثقافي",
+            "الخليج الغربي / الدوحة",
+            "مسرح مكشوف، مساجد تراثية، معارض فنية ومهرجان المحامل التقليدية"
+          ],
+          "url": "https://www.katara.net/"
+        },
+        {
+          "name_en": "Barzan Towers",
+          "name_ar": "أبراج برزان",
+          "cols_en": [
+            "Historic Watchtowers",
+            "Umm Salal Mohammed",
+            "Early 20th-century defensive and astronomical observation towers"
+          ],
+          "cols_ar": [
+            "أبراج مراقبة تاريخية",
+            "أم صلال محمد",
+            "أبراج دفاعية ورصد فلكي تعود لأوائل القرن العشرين"
+          ],
+          "url": "https://qm.org.qa/en/visit/heritage-sites/barzan-towers/"
+        },
+        {
+          "name_en": "Al Koot Fort (Doha Fort)",
+          "name_ar": "قلعة الكوت (قلعة الدوحة)",
+          "cols_en": [
+            "Historic Fort",
+            "Souq Waqif, Doha",
+            "Built in 1927; restored military fort overlooking Souq Waqif"
+          ],
+          "cols_ar": [
+            "قلعة تاريخية",
+            "سوق واقف، الدوحة",
+            "بُنيت عام 1927؛ قلعة عسكرية مرممة تطل على سوق واقف"
+          ],
+          "url": "https://qm.org.qa/en/visit/heritage-sites/al-koot-fort/"
+        },
+        {
+          "name_en": "Sheikh Faisal Bin Qassim Al Thani Museum",
+          "name_ar": "متحف الشيخ فيصل بن قاسم آل ثاني",
+          "cols_en": [
+            "Private Heritage Museum",
+            "Al Shahaniya",
+            "Over 15,000 artefacts spanning Qatari heritage, Islamic art & classic vehicles"
+          ],
+          "cols_ar": [
+            "متحف تراثي خاص",
+            "الشحانية",
+            "أكثر من 15,000 قطعة تشمل التراث القطري والفن الإسلامي والسيارات الكلاسيكية"
+          ],
+          "url": "https://fbqmuseum.org/"
+        },
+        {
+          "name_en": "Mathaf: Arab Museum of Modern Art",
+          "name_ar": "متحف: المتحف العربي للفن الحديث",
+          "cols_en": [
+            "Modern Art Museum",
+            "Education City, Al Rayyan",
+            "Dedicated to modern and contemporary art from the Arab world"
+          ],
+          "cols_ar": [
+            "متحف فن حديث",
+            "المدينة التعليمية، الريان",
+            "مخصص للفن الحديث والمعاصر من العالم العربي"
+          ],
+          "url": "https://mathaf.org.qa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO World Heritage",
+          "text": "Al Zubarah Archaeological Site was inscribed on the UNESCO World Heritage List in 2013 as an exceptional testimony to the Gulf pearl-trading era."
+        },
+        {
+          "title": "Qatar Museums Governance",
+          "text": "Qatar Museums (qm.org.qa) oversees national museums, heritage sites, and public art programmes across the country, including Culture Pass access."
+        },
+        {
+          "title": "Traditional Arts & Crafts",
+          "text": "Al Sadu weaving, traditional dhow boatbuilding, falconry, and Majlis hospitality are recognised pillars of Qatari and Gulf intangible cultural heritage."
+        },
+        {
+          "title": "Visitor Access",
+          "text": "Most Qatar Museums venues offer free admission for Qatari residents and timed-entry ticketing online for international visitors."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التراث العالمي لليونسكو",
+          "text": "أُدرج موقع الزبارة الأثري على قائمة التراث العالمي لليونسكو عام 2013 كشاهد بارز على عصر تجارة اللؤلؤ في الخليج."
+        },
+        {
+          "title": "إشراف متاحف قطر",
+          "text": "تشرف متاحف قطر (qm.org.qa) على المتاحف الوطنية والمواقع الأثرية وبرامج الفن العام في مختلف أنحاء الدولة."
+        },
+        {
+          "title": "الحرف والفنون التقليدية",
+          "text": "تُعد حياكة السدو وصناعة المحامل التقليدية والصقارة وضيافة المجالس ركائز معترفاً بها في التراث الثقافي غير المادي في قطر والخليج."
+        },
+        {
+          "title": "الدخول للزوار",
+          "text": "تتيح معظم متاحف قطر الدخول المجاني للمقيمين في قطر وحجز التذاكر إلكترونياً للزوار الدوليين."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Qatar Museums — Heritage Sites & Museums",
+          "title_ar": "متاحف قطر — المواقع التراثية والمتاحف",
+          "url": "https://qm.org.qa/",
+          "org": "Qatar Museums"
+        },
+        {
+          "title_en": "UNESCO World Heritage — Al Zubarah Archaeological Site",
+          "title_ar": "اليونسكو — موقع الزبارة الأثري",
+          "url": "https://whc.unesco.org/en/list/1402/",
+          "org": "UNESCO World Heritage Centre"
+        },
+        {
+          "title_en": "Msheireb Museums Official Portal",
+          "title_ar": "البوابة الرسمية لمتاحف مشيرب",
+          "url": "https://msheirebmuseums.com/",
+          "org": "Msheireb Properties"
+        },
+        {
+          "title_en": "Katara Cultural Village",
+          "title_ar": "الحي الثقافي كتارا",
+          "url": "https://www.katara.net/",
+          "org": "Katara"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "10 accredited schools · MEHE, BSO, IB & US",
+      "short_blurb_ar": "10 مدارس معتمدة · وزارة التعليم وBSO وIB والأمريكي",
+      "meta_desc_en": "Verified directory of international schools in Qatar: British, American, IB, French and Swiss curricula regulated by the Ministry of Education and Higher Education (MEHE).",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية في قطر: المناهج البريطانية والأمريكية والبكالوريا الدولية والفرنسية والسويسرية تحت إشراف وزارة التربية والتعليم والتعليم العالي.",
+      "intro_en": [
+        "Qatar has a mature international school sector concentrated in Doha, Al Rayyan (including Education City), and Lusail. Private and international schools are licensed and supervised by the Ministry of Education and Higher Education (MEHE), which also oversees the Qatar National Schools Accreditation (QNSA) framework.",
+        "British curriculum schools form the largest segment, with several institutions holding UK Department for Education-recognised British Schools Overseas (BSO) inspection status alongside Council of British International Schools (COBIS) membership. American, International Baccalaureate (IB), French (AEFE), and bilingual Qatar Foundation schools offer established pathways to universities worldwide.",
+        "Parents evaluating schools in Qatar should verify current MEHE licensing, international accreditation (such as BSO, CIS, NEASC, or IBO authorisation), and approved tuition schedules directly with each school's admissions office."
+      ],
+      "intro_ar": [
+        "تمتلك قطر قطاعاً ناضجاً للمدارس الدولية يتركز في الدوحة والريان (بما في ذلك المدينة التعليمية) ولوسيل. وتخضع جميع المدارس الخاصة والدولية لترخيص وإشراف وزارة التربية والتعليم والتعليم العالي (MEHE) وإطار الاعتماد الوطني للمدارس في قطر (QNSA).",
+        "يشكّل المنهج البريطاني الحصة الأكبر، حيث تحمل عدة مدارس اعتماد المدارس البريطانية في الخارج (BSO) وعضوية مجلس المدارس البريطانية الدولية (COBIS). كما توفر المدارس الأمريكية، ومدارس البكالوريا الدولية (IB)، والمدارس الفرنسية (AEFE)، ومدارس مؤسسة قطر مسارات معتمدة للجامعات العالمية.",
+        "يُنصح أولياء الأمور بالتحقق من ترخيص وزارة التربية والتعليم الحالي، والاعتمادات الدولية (مثل BSO أو CIS أو NEASC أو IBO)، وجداول الرسوم المعتمدة مباشرة عبر مكاتب القبول في كل مدرسة."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Accreditation / Body",
+        "Location"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الاعتماد / الجهة",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "Doha College",
+          "name_ar": "كلية الدوحة (Doha College)",
+          "cols_en": [
+            "British (EYFS to A-Level)",
+            "BSO, COBIS, HPL",
+            "Al Wajba, Doha"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level)",
+            "BSO، COBIS، HPL",
+            "الوجبة، الدوحة"
+          ],
+          "url": "https://www.dohacollege.com/"
+        },
+        {
+          "name_en": "American School of Doha (ASD)",
+          "name_ar": "المدرسة الأمريكية في الدوحة (ASD)",
+          "cols_en": [
+            "American & IB Diploma / AP",
+            "NEASC, IBO",
+            "Al Soudan, Doha"
+          ],
+          "cols_ar": [
+            "أمريكي وبكالوريا دولية / AP",
+            "NEASC، IBO",
+            "السودان، الدوحة"
+          ],
+          "url": "https://www.asd.edu.qa/"
+        },
+        {
+          "name_en": "Sherborne Qatar",
+          "name_ar": "شيربورن قطر (Sherborne Qatar)",
+          "cols_en": [
+            "British (Pre-School to Sixth Form)",
+            "BSO, COBIS, QNSA",
+            "Bani Hajer & Mall of Qatar campuses"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى الصف السادس الثانوي)",
+            "BSO، COBIS، QNSA",
+            "بني هاجر ومحيط قطر مول"
+          ],
+          "url": "https://www.sherborneqatar.org/"
+        },
+        {
+          "name_en": "ACS International School Doha",
+          "name_ar": "مدرسة ACS الدولية الدوحة",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP) & US High School",
+            "IBO, NEASC, CIS",
+            "Al Kheesa, Doha"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة ودبلوم أمريكي",
+            "IBO، NEASC، CIS",
+            "الخيسة، الدوحة"
+          ],
+          "url": "https://www.acs-schools.com/doha"
+        },
+        {
+          "name_en": "Park House English School",
+          "name_ar": "مدرسة بارك هاوس الإنجليزية",
+          "cols_en": [
+            "British (EYFS to A-Level)",
+            "BSO (Good with Outstanding features), COBIS",
+            "Abu Hamour, Doha"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level)",
+            "BSO (جيد مع ميزات متميزة)، COBIS",
+            "أبو هامور، الدوحة"
+          ],
+          "url": "https://www.parkhouseschool.com/"
+        },
+        {
+          "name_en": "Swiss International School in Qatar (SISQ)",
+          "name_ar": "المدرسة السويسرية الدولية في قطر",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "IBO, CIS, Swiss Education",
+            "Al Luqta, Doha"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة (PYP, MYP, DP)",
+            "IBO، CIS، التعليم السويسري",
+            "اللقطة، الدوحة"
+          ],
+          "url": "https://www.sisq.qa/"
+        },
+        {
+          "name_en": "Qatar Academy Doha (QAD)",
+          "name_ar": "أكاديمية قطر — الدوحة",
+          "cols_en": [
+            "IB Continuum (Qatar Foundation)",
+            "IBO, CIS, NEASC",
+            "Education City, Al Rayyan"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة (مؤسسة قطر)",
+            "IBO، CIS، NEASC",
+            "المدينة التعليمية، الريان"
+          ],
+          "url": "https://qad.edu.qa/"
+        },
+        {
+          "name_en": "Lycée Bonaparte",
+          "name_ar": "ثانوية بونابرت الفرنسية",
+          "cols_en": [
+            "French National Curriculum (Baccalauréat)",
+            "AEFE (Agence pour l'enseignement français à l'étranger)",
+            "West Bay / Onaiza, Doha"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "وكالة التعليم الفرنسي في الخارج AEFE",
+            "الخليج الغربي / عنيزة، الدوحة"
+          ],
+          "url": "https://www.lycee-bonaparte.fr/"
+        },
+        {
+          "name_en": "Compass International School Doha",
+          "name_ar": "مدرسة كومباس الدولية الدوحة",
+          "cols_en": [
+            "British (IPC/IGCSE) & IB Diploma (Nord Anglia)",
+            "IBO, CIS, COBIS",
+            "Madinat Khalifa, Gharaffa & Themaid"
+          ],
+          "cols_ar": [
+            "بريطاني وبكالوريا دولية (نورد أنغليا)",
+            "IBO، CIS، COBIS",
+            "مدينة خليفة والغرافة والثميد"
+          ],
+          "url": "https://www.nordangliaeducation.com/cis-doha"
+        },
+        {
+          "name_en": "Newton International Academy",
+          "name_ar": "أكاديمية نيوتن الدولية",
+          "cols_en": [
+            "British (EYFS to A-Level)",
+            "MEHE licensed, Cambridge / Edexcel",
+            "Barwa City & Smash, Doha"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level)",
+            "مرخصة من وزارة التعليم، كامبريدج / إيدكسل",
+            "مدينة بروة والدوحة"
+          ],
+          "url": "https://www.newtonschools.sch.qa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Regulator",
+          "text": "All private and international schools in Qatar are licensed and inspected by the Ministry of Education and Higher Education (MEHE — edu.gov.qa)."
+        },
+        {
+          "title": "Compulsory Subjects",
+          "text": "Under MEHE regulations, private schools must offer Arabic language, Islamic Studies (for Muslim students), and Qatar History."
+        },
+        {
+          "title": "Fee Regulation",
+          "text": "Tuition fee increases require prior approval from the Ministry of Education and Higher Education."
+        },
+        {
+          "title": "Admissions Timing",
+          "text": "Leading Doha schools frequently maintain waiting lists; applications for September entry commonly open between October and January of the preceding academic year."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الجهة التنظيمية",
+          "text": "تخضع جميع المدارس الخاصة والدولية في قطر لترخيص وإشراف وزارة التربية والتعليم والتعليم العالي (edu.gov.qa)."
+        },
+        {
+          "title": "المواد الإلزامية",
+          "text": "بموجب لوائح الوزارة، تلتزم المدارس الخاصة بتدريس اللغة العربية والتربية الإسلامية (للمسلمين) وتاريخ قطر."
+        },
+        {
+          "title": "تنظيم الرسوم الدراسية",
+          "text": "تتطلب أي زيادة في الرسوم الدراسية موافقة مسبقة من وزارة التربية والتعليم والتعليم العالي."
+        },
+        {
+          "title": "مواعيد القبول",
+          "text": "تحتفظ أبرز المدارس الدولية في الدوحة بقوائم انتظار؛ وغالباً ما يُفتح التقديم للعام الدراسي الجديد بين أكتوبر ويناير من العام السابق."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Education and Higher Education (Qatar)",
+          "title_ar": "وزارة التربية والتعليم والتعليم العالي — قطر",
+          "url": "https://www.edu.gov.qa/",
+          "org": "MEHE Qatar"
+        },
+        {
+          "title_en": "Doha College Official Website",
+          "title_ar": "الموقع الرسمي لكلية الدوحة",
+          "url": "https://www.dohacollege.com/",
+          "org": "Doha College"
+        },
+        {
+          "title_en": "Sherborne Qatar Accreditations & Inspections",
+          "title_ar": "اعتمادات وتقارير تفتيش شيربورن قطر",
+          "url": "https://www.sherborneqatar.org/our-story/accreditations-affiliations-and-inspection-reports",
+          "org": "Sherborne Qatar"
+        },
+        {
+          "title_en": "Park House English School — BSO Accreditations",
+          "title_ar": "مدرسة بارك هاوس الإنجليزية — اعتمادات BSO",
+          "url": "https://www.parkhouseschool.com/accreditations-awards",
+          "org": "Park House English School"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "9 freehold & flagship zones · Law No. 16 of 2018",
+      "short_blurb_ar": "9 مناطق تملك حر ومشاريع رئيسية · قانون 16 لسنة 2018",
+      "meta_desc_en": "Independent guide to Qatar freehold property zones, master developers (Qatari Diar, UDC, Msheireb), Law No. 16 of 2018, and Aqarat Real Estate Regulatory Authority.",
+      "meta_desc_ar": "دليل مستقل لمناطق التملك الحر للعقارات في قطر، وكبار المطورين (الديار القطرية، المتحدة للتنمية، مشيرب)، والقانون رقم 16 لسنة 2018 وهيئة تنظيم القطاع العقاري (عقارات).",
+      "intro_en": [
+        "Foreign ownership of real estate in Qatar is governed by Law No. 16 of 2018 on the Regulation of Non-Qatari Ownership and Use of Real Estate, together with Cabinet Decision No. 28 of 2020. The framework designates nine areas where non-Qataris may acquire full freehold ownership and sixteen additional areas where 99-year usufruct (leasehold) rights are available.",
+        "Market oversight was strengthened with the establishment of the Real Estate Regulatory Authority (Aqarat), which oversees developer licensing, escrow accounts, off-plan sales, and dispute resolution. Flagship master-planned communities are led by major Qatari developers including United Development Company (UDC) at The Pearl Island and Gewan Island, Qatari Diar at Lusail City, and Msheireb Properties at Msheireb Downtown Doha.",
+        "Qualifying real estate purchases by non-Qataris can also support residency permits under Cabinet Decision No. 28 of 2020, subject to current Ministry of Justice and Ministry of Interior valuation and eligibility rules."
+      ],
+      "intro_ar": [
+        "ينظّم تملك غير القطريين للعقارات في قطر القانون رقم 16 لسنة 2018 بشأن تنظيم تملك غير القطريين للعقارات والانتفاع بها، وقرار مجلس الوزراء رقم 28 لسنة 2020. ويحدد الإطار القانوني تسع مناطق للتملك الحر الكامل لغير القطريين وست عشرة منطقة إضافية للانتفاع لمدة 99 عاماً.",
+        "وتعزز الإشراف على السوق بإنشاء الهيئة العامة لتنظيم القطاع العقاري (عقارات)، التي تشرف على ترخيص المطورين وحسابات الضمان والبيع على الخارطة. وتقود التطوير العمراني شركات كبرى منها الشركة المتحدة للتنمية (جزيرة اللؤلؤة وجزيرة جيوان)، والديار القطرية (مدينة لوسيل)، ومشيرب العقارية (مشيرب قلب الدوحة).",
+        "كما يتيح شراء عقار مستوفٍ للشروط لغير القطريين التقدم للحصول على إقامة عقارية وفق قرار مجلس الوزراء رقم 28 لسنة 2020، حسب ضوابط التقييم والأهلية لدى وزارتي العدل والداخلية."
+      ],
+      "columns_en": [
+        "Community / Zone",
+        "Tenure (Non-Qatari)",
+        "Master Developer / Area",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المجمع / المنطقة",
+        "نظام التملك (لغير القطريين)",
+        "المطور الرئيسي / المنطقة",
+        "الطابع العام"
+      ],
+      "entries": [
+        {
+          "name_en": "The Pearl Island & Gewan Island",
+          "name_ar": "جزيرة اللؤلؤة وجزيرة جيوان",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "United Development Company (UDC)",
+            "Waterfront marinas, apartments, townhouses & luxury villas"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الشركة المتحدة للتنمية (UDC)",
+            "مراسٍ بحرية وشقق ومنازل تاون هاوس وفلل فاخرة"
+          ],
+          "url": "https://www.thepearlqatar.com/"
+        },
+        {
+          "name_en": "Lusail City (Fox Hills, Marina, Waterfront)",
+          "name_ar": "مدينة لوسيل (جبل ثعيلب، المارينا، الواجهة البحرية)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Qatari Diar",
+            "Planned smart city north of Doha; residential towers, villas & Katara Towers"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الديار القطرية",
+            "مدينة ذكية مخططة شمال الدوحة؛ أبراج سكنية وفلل وأبراج كتارا"
+          ],
+          "url": "https://www.lusail.com/"
+        },
+        {
+          "name_en": "West Bay Lagoon (Legtaifiya)",
+          "name_ar": "بحيرة الخليج الغربي (لقطيفية)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Doha North",
+            "Gated beachfront villa compounds near Katara and The Pearl"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "شمال الدوحة",
+            "مجمعات فلل شاطئية مسوّرة قرب كتارا واللؤلؤة"
+          ],
+          "url": "https://www.aqarat.gov.qa/"
+        },
+        {
+          "name_en": "Al Kharaij (Lusail)",
+          "name_ar": "الخرايج (لوسيل)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Qatari Diar / Lusail",
+            "Low- to mid-rise residential district adjoining Lusail Golf Course"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الديار القطرية / لوسيل",
+            "حي سكني منخفض ومتوسط الارتفاع مجاور لملعب غولف لوسيل"
+          ],
+          "url": "https://www.lusail.com/"
+        },
+        {
+          "name_en": "Al Qassar (Administrative Zone 60)",
+          "name_ar": "القصار (المنطقة الإدارية 60)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Doha",
+            "Upscale diplomatic and coastal district next to West Bay and Katara"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الدوحة",
+            "حي دبلوماسي وساحلي راقٍ مجاور للخليج الغربي وكتارا"
+          ],
+          "url": "https://www.aqarat.gov.qa/"
+        },
+        {
+          "name_en": "Al Dafna (Administrative Zones 60 & 61)",
+          "name_ar": "الدفنة (المنطقتان الإداريتان 60 و61)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Doha",
+            "Central business & diplomatic tower corridor along the Corniche"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الدوحة",
+            "محور الأبراج التجارية والدبلوماسية على كورنيش الدوحة"
+          ],
+          "url": "https://www.aqarat.gov.qa/"
+        },
+        {
+          "name_en": "Onaiza (Administrative Zone 63)",
+          "name_ar": "عنيزة (المنطقة الإدارية 63)",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Doha",
+            "Established family residential district close to West Bay"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "الدوحة",
+            "حي سكني عائلي راسخ قريب من الخليج الغربي"
+          ],
+          "url": "https://www.aqarat.gov.qa/"
+        },
+        {
+          "name_en": "Al Khor Resort Area",
+          "name_ar": "منطقة منتجع الخور",
+          "cols_en": [
+            "Freehold (Law 16/2018)",
+            "Al Khor Municipality",
+            "Northern coastal resort and residential community"
+          ],
+          "cols_ar": [
+            "تملك حر (قانون 16/2018)",
+            "بلدية الخور",
+            "مجمع سكني ومنتجع ساحلي في شمال قطر"
+          ],
+          "url": "https://www.aqarat.gov.qa/"
+        },
+        {
+          "name_en": "Msheireb Downtown Doha",
+          "name_ar": "مشيرب قلب الدوحة",
+          "cols_en": [
+            "99-year Usufruct / Leasehold",
+            "Msheireb Properties",
+            "LEED-certified sustainable urban regeneration district in historic central Doha"
+          ],
+          "cols_ar": [
+            "انتفاع 99 عاماً / إيجار",
+            "مشيرب العقارية",
+            "مشروع تجديد حضري مستدام حاصل على شهادات LEED في قلب الدوحة التاريخي"
+          ],
+          "url": "https://www.msheireb.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Law No. 16 of 2018",
+          "text": "Establishes 9 freehold ownership zones and 16 99-year usufruct zones for non-Qataris, as well as ownership of individual units in designated malls and residential compounds."
+        },
+        {
+          "title": "Residency Thresholds (Cabinet Decision 28/2020)",
+          "text": "Non-Qataris purchasing property valued at not less than QAR 730,000 (~USD 200,000) may qualify for a residency permit; purchases of QAR 3.65 million (~USD 1,000,000) or more may qualify for permanent residency privileges (healthcare, education and investment benefits)."
+        },
+        {
+          "title": "Aqarat Regulatory Authority",
+          "text": "The Real Estate Regulatory Authority (aqarat.gov.qa) regulates brokerage, off-plan development, escrow compliance, and market transparency."
+        },
+        {
+          "title": "Title Registration",
+          "text": "Property ownership and usufruct deeds are registered through the Ministry of Justice (moj.gov.qa) Office for Non-Qatari Real Estate Ownership."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "القانون رقم 16 لسنة 2018",
+          "text": "يحدد 9 مناطق للتملك الحر الكامل و16 منطقة للانتفاع لمدة 99 عاماً لغير القطريين، إضافة إلى إمكانية تملك وحدات في مجمعات سكنية وتجارية محددة."
+        },
+        {
+          "title": "شروط الإقامة العقارية (قرار مجلس الوزراء 28/2020)",
+          "text": "يتيح شراء عقار بقيمة لا تقل عن 730,000 ريال قطري (~200,000 دولار) التقدم لإقامة عقارية، فيما يؤهل شراء عقار بقيمة 3.65 مليون ريال (~مليون دولار) فأكثر لمزايا الإقامة الدائمة."
+        },
+        {
+          "title": "الهيئة العامة لتنظيم القطاع العقاري (عقارات)",
+          "text": "تتولى هيئة عقارات (aqarat.gov.qa) تنظيم الوساطة العقارية والبيع على الخارطة وحسابات الضمان وشفافية السوق."
+        },
+        {
+          "title": "تسجيل سندات الملكية",
+          "text": "تُوثَّق سندات الملكية والانتفاع عبر مكتب تنظيم تملك غير القطريين للعقارات بوزارة العدل (moj.gov.qa)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Real Estate Regulatory Authority — Aqarat",
+          "title_ar": "الهيئة العامة لتنظيم القطاع العقاري — عقارات",
+          "url": "https://www.aqarat.gov.qa/",
+          "org": "Aqarat Qatar"
+        },
+        {
+          "title_en": "Ministry of Justice Qatar — Non-Qatari Real Estate Ownership",
+          "title_ar": "وزارة العدل القطرية — تملك غير القطريين للعقارات",
+          "url": "https://www.moj.gov.qa/",
+          "org": "Ministry of Justice Qatar"
+        },
+        {
+          "title_en": "Qatari Diar — Lusail City",
+          "title_ar": "الديار القطرية — مدينة لوسيل",
+          "url": "https://www.lusail.com/",
+          "org": "Qatari Diar"
+        },
+        {
+          "title_en": "United Development Company — The Pearl Island",
+          "title_ar": "الشركة المتحدة للتنمية — جزيرة اللؤلؤة",
+          "url": "https://www.thepearlqatar.com/",
+          "org": "UDC Qatar"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "11 Michelin-recognised venues · Doha 2026 Guide",
+      "short_blurb_ar": "11 مطعماً في دليل ميشلان · الدوحة 2026",
+      "meta_desc_en": "Verified fine dining guide to Doha, Qatar featuring the Three One-Star and Eight Bib Gourmand restaurants in the MICHELIN Guide Doha 2026 second edition.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الفاخرة في الدوحة، قطر، يضم المطاعم الثلاثة الحاصلة على نجمة ميشلان والمطاعم الثمانية الحاصلة على بيب غورماند في دليل ميشلان الدوحة 2026.",
+      "intro_en": [
+        "Doha's fine dining scene gained formal international benchmarking with the launch of the MICHELIN Guide Doha, whose second edition (MICHELIN Guide Doha 2026) was announced on 11 December 2025. The 2026 selection lists 44 restaurants across the Qatari capital and Lusail.",
+        "Three restaurants hold One MICHELIN Star in the 2026 edition: Alba at Raffles Doha (promoted in December 2025 under Chef Cristhian Serraino), IDAM by Alain Ducasse at the Museum of Islamic Art, and Jamavar at the Sheraton Grand Doha. Eight restaurants hold the Bib Gourmand distinction for quality cooking at accessible pricing.",
+        "Fine dining in Qatar spans landmark cultural venues (the Museum of Islamic Art and the National Museum of Qatar), five-star hotel destinations in West Bay and Katara Towers, and waterfront dining islands such as Gewan Island and Al Maha Island."
+      ],
+      "intro_ar": [
+        "اكتسب مشهد المطاعم الفاخرة في الدوحة مرجعية دولية رسمية مع إطلاق دليل ميشلان الدوحة، حيث أُعلنت النسخة الثانية (دليل ميشلان الدوحة 2026) في 11 ديسمبر 2025، متضمنة 44 مطعماً مختاراً في الدوحة ولوسيل.",
+        "تحمل ثلاثة مطاعم نجمة ميشلان واحدة في نسخة 2026: مطعم ألبا (Alba) في فندق رافلز الدوحة (الذي نال النجمة في ديسمبر 2025)، وإيدام باي آلان دوكاس (IDAM) في متحف الفن الإسلامي، وجامافار (Jamavar) في فندق شيراتون جراند الدوحة. كما تحمل ثمانية مطاعم تصنيف بيب غورماند.",
+        "تتوزع تجارب الطهي الرفيع في قطر بين المعالم الثقافية الكبرى (متحف الفن الإسلامي ومتحف قطر الوطني)، والفنادق الفاخرة في الخليج الغربي وأبراج كتارا، والواجهات البحرية مثل جزيرة جيوان وجزيرة المها."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "MICHELIN 2026 Distinction",
+        "Cuisine",
+        "Location"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "تصنيف ميشلان 2026",
+        "المطبخ",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "Alba",
+          "name_ar": "ألبا (Alba)",
+          "cols_en": [
+            "One MICHELIN Star (2026)",
+            "Italian",
+            "Raffles Doha, Katara Towers, Lusail"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان واحدة (2026)",
+            "إيطالي",
+            "رافلز الدوحة، أبراج كتارا، لوسيل"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "IDAM by Alain Ducasse",
+          "name_ar": "إيدام باي آلان دوكاس (IDAM)",
+          "cols_en": [
+            "One MICHELIN Star (Retained)",
+            "French-Mediterranean with Arabian accents",
+            "Museum of Islamic Art, Doha"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان واحدة (محتفظ بها)",
+            "فرنسي متوسطي بلمسات عربية",
+            "متحف الفن الإسلامي، الدوحة"
+          ],
+          "url": "https://www.idam.com/"
+        },
+        {
+          "name_en": "Jamavar Doha",
+          "name_ar": "جامافار الدوحة (Jamavar)",
+          "cols_en": [
+            "One MICHELIN Star (Retained)",
+            "Indian",
+            "Sheraton Grand Doha Resort, West Bay"
+          ],
+          "cols_ar": [
+            "نجمة ميشلان واحدة (محتفظ بها)",
+            "هندي",
+            "منتجع شيراتون جراند الدوحة، الخليج الغربي"
+          ],
+          "url": "https://jamavarrestaurants.com/doha/"
+        },
+        {
+          "name_en": "Fenyal",
+          "name_ar": "فنيال (Fenyal)",
+          "cols_en": [
+            "Bib Gourmand (New 2026)",
+            "Middle Eastern",
+            "Gewan Island, Doha"
+          ],
+          "cols_ar": [
+            "بيب غورماند (جديد 2026)",
+            "شرق أوسطي",
+            "جزيرة جيوان، الدوحة"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Mila",
+          "name_ar": "ميلا (Mila)",
+          "cols_en": [
+            "Bib Gourmand (New 2026)",
+            "Mediterranean & Levantine",
+            "Rosewood Doha, Lusail"
+          ],
+          "cols_ar": [
+            "بيب غورماند (جديد 2026)",
+            "متوسطي وشامي",
+            "روزوود الدوحة، لوسيل"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Berenjak",
+          "name_ar": "برنجاك (Berenjak)",
+          "cols_en": [
+            "Bib Gourmand (New 2026)",
+            "Persian",
+            "Al Maha Island, Lusail"
+          ],
+          "cols_ar": [
+            "بيب غورماند (جديد 2026)",
+            "فارسي",
+            "جزيرة المها، لوسيل"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Baron",
+          "name_ar": "بارون (Baron)",
+          "cols_en": [
+            "Bib Gourmand (New 2026)",
+            "Mediterranean",
+            "Doha"
+          ],
+          "cols_ar": [
+            "بيب غورماند (جديد 2026)",
+            "متوسطي",
+            "الدوحة"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Jiwan",
+          "name_ar": "جيوان (Jiwan)",
+          "cols_en": [
+            "Bib Gourmand (Retained)",
+            "Contemporary Qatari & Middle Eastern",
+            "National Museum of Qatar, Doha"
+          ],
+          "cols_ar": [
+            "بيب غورماند (محتفظ به)",
+            "قطري معاصر وشرق أوسطي",
+            "متحف قطر الوطني، الدوحة"
+          ],
+          "url": "https://jiwan.qa/"
+        },
+        {
+          "name_en": "Argan",
+          "name_ar": "أركان (Argan)",
+          "cols_en": [
+            "Bib Gourmand (Retained)",
+            "Moroccan",
+            "Al Jasra Boutique Hotel, Souq Waqif"
+          ],
+          "cols_ar": [
+            "بيب غورماند (محتفظ به)",
+            "مغربي",
+            "فندق الجسرة البوتيكي، سوق واقف"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Isaan",
+          "name_ar": "إيسان (Isaan)",
+          "cols_en": [
+            "Bib Gourmand (Retained)",
+            "Thai",
+            "Grand Hyatt Doha, West Bay Lagoon"
+          ],
+          "cols_ar": [
+            "بيب غورماند (محتفظ به)",
+            "تايلاندي",
+            "جراند حياة الدوحة، بحيرة الخليج الغربي"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        },
+        {
+          "name_en": "Hoppers Doha",
+          "name_ar": "هوبرز الدوحة (Hoppers)",
+          "cols_en": [
+            "Bib Gourmand (Retained)",
+            "Sri Lankan & South Indian",
+            "Msheireb Downtown Doha"
+          ],
+          "cols_ar": [
+            "بيب غورماند (محتفظ به)",
+            "سريلانكي وجنوب هندي",
+            "مشيرب قلب الدوحة"
+          ],
+          "url": "https://guide.michelin.com/qa/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MICHELIN Guide Doha 2026",
+          "text": "Published on 11 December 2025 with 44 selected restaurants: 3 One-Star restaurants, 8 Bib Gourmand venues, and 33 Selected restaurants."
+        },
+        {
+          "title": "Alcohol Licensing",
+          "text": "In Qatar, alcoholic beverages are served exclusively in licensed hotel restaurants and bars; museum and standalone restaurants (such as IDAM, Jiwan and Souq Waqif venues) are alcohol-free."
+        },
+        {
+          "title": "Reservations & Dress Code",
+          "text": "Smart-elegant attire is standard at fine dining venues in Qatar; advance reservations are recommended, especially Thursday through Saturday evenings."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "دليل ميشلان الدوحة 2026",
+          "text": "صدر في 11 ديسمبر 2025 متضمناً 44 مطعماً: 3 مطاعم بنجمة واحدة، و8 مطاعم بتصنيف بيب غورماند، و33 مطعماً مختاراً."
+        },
+        {
+          "title": "ضوابط المشروبات",
+          "text": "يقتصر تقديم المشروبات الكحولية في قطر على المطاعم والمنشآت المرخصة داخل الفنادق؛ بينما لا تقدم مطاعم المتاحف والمطاعم المستقلة (مثل إيدام وجيوان وسوق واقف) الكحول."
+        },
+        {
+          "title": "الحجوزات واللباس",
+          "text": "يُعتمد اللباس الأنيق المحتشم في المطاعم الفاخرة في قطر، ويُنصح بالحجز المسبق خصوصاً في عطلة نهاية الأسبوع (الخميس إلى السبت)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Michelin — One New Star Shines in the MICHELIN Guide Doha's Second Edition (Dec 2025)",
+          "title_ar": "ميشلان — النسخة الثانية من دليل ميشلان الدوحة 2026",
+          "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-doha-second-edition",
+          "org": "Michelin"
+        },
+        {
+          "title_en": "MICHELIN Guide Qatar Official Selection",
+          "title_ar": "القائمة الرسمية لدليل ميشلان قطر",
+          "url": "https://guide.michelin.com/qa/en",
+          "org": "MICHELIN Guide"
+        },
+        {
+          "title_en": "Discover Qatar — MICHELIN Guide Doha 2026",
+          "title_ar": "اكتشف قطر — دليل ميشلان الدوحة 2026",
+          "url": "https://www.discoverqatar.qa/travel-journal/michelin-guide-doha-2026/",
+          "org": "Discover Qatar"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "6 zones & business authorities · QFZ, QFC & QSTP",
+      "short_blurb_ar": "6 مناطق وهيئات أعمال · QFZ وQFC وQSTP",
+      "meta_desc_en": "Verified guide to Qatar's free zones and business setup jurisdictions: Qatar Free Zones Authority (Ras Bufontas & Umm Alhoul), QFC, QSTP, Media City Qatar, and MoCI mainland.",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة وتأسيس الأعمال في قطر: هيئة المناطق الحرة (رأس بوفنطاس وأم الحول)، مركز قطر للمال، واحة قطر للعلوم والتكنولوجيا، المدينة الإعلامية، ووزارة التجارة والصناعة.",
+      "intro_en": [
+        "Qatar offers international businesses several distinct licensing jurisdictions tailored by sector rather than a single generic free-zone model. Foreign investors can choose among the Qatar Free Zones Authority (QFZ), the Qatar Financial Centre (QFC), Qatar Science & Technology Park (QSTP), Media City Qatar, or mainland registration through the Ministry of Commerce and Industry (MoCI).",
+        "Under Law No. 1 of 2019 on Regulating the Investment of Non-Qatari Capital in Economic Activity, 100% foreign ownership is permitted across most mainland sectors as well as inside the specialised zones, each of which offers its own regulatory framework, tax rules, and sector focus.",
+        "Invest Qatar (the Investment Promotion Agency Qatar) serves as the national front door for foreign direct investment, helping companies compare licensing paths across QFZ, QFC, QSTP, Media City Qatar, and MoCI's Single Window platform."
+      ],
+      "intro_ar": [
+        "توفر قطر للمستثمرين الدوليين عدة ولايات ترخيص متخصصة حسب القطاع بدلاً من نموذج واحد عام. يمكن للشركات الاختيار بين هيئة المناطق الحرة (QFZ)، ومركز قطر للمال (QFC)، وواحة قطر للعلوم والتكنولوجيا (QSTP)، والمدينة الإعلامية قطر، أو التأسيس في البر الرئيسي عبر وزارة التجارة والصناعة.",
+        "بموجب القانون رقم 1 لسنة 2019 بتنظيم استثمار رأس المال غير القطري في النشاط الاقتصادي، يُسمح بالتملك الأجنبي بنسبة 100% في معظم قطاعات البر الرئيسي وكذلك داخل المناطق الحرة والمتخصصة، ولكل جهة إطارها التنظيمي والضريبي الخاص.",
+        "وتعمل وكالة ترويج الاستثمار في قطر (Invest Qatar) كبوابة وطنية للمستثمرين الدوليين لمقارنة خيارات الترخيص بين الجهات المختلفة ومنصة النافذة الواحدة."
+      ],
+      "columns_en": [
+        "Authority / Zone",
+        "Focus Sectors",
+        "Legal & Tax Highlights",
+        "Location"
+      ],
+      "columns_ar": [
+        "الهيئة / المنطقة",
+        "القطاعات المستهدفة",
+        "أبرز المزايا القانونية والضريبية",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "Qatar Free Zones — Ras Bufontas (QFZ)",
+          "name_ar": "المناطق الحرة قطر — رأس بوفنطاس",
+          "cols_en": [
+            "Aviation, logistics, tech, pharmaceuticals & light manufacturing",
+            "100% foreign ownership; 20-year renewable tax holiday; customs exemptions",
+            "Adjacent to Hamad International Airport"
+          ],
+          "cols_ar": [
+            "الطيران واللوجستيات والتكنولوجيا والأدوية والصناعات الخفيفة",
+            "تملك أجنبي 100%؛ إعفاء ضريبي 20 عاماً قابل للتجديد؛ إعفاءات جمركية",
+            "بجوار مطار حمد الدولي"
+          ],
+          "url": "https://qfz.gov.qa/"
+        },
+        {
+          "name_en": "Qatar Free Zones — Umm Alhoul (QFZ)",
+          "name_ar": "المناطق الحرة قطر — أم الحول",
+          "cols_en": [
+            "Maritime, heavy/petrochemical logistics, food processing & industrial",
+            "100% foreign ownership; direct port access; 20-year tax holiday",
+            "Adjacent to Hamad Port, Al Wakrah"
+          ],
+          "cols_ar": [
+            "الملاحة البحرية واللوجستيات الثقيلة والأغذية والصناعة",
+            "تملك أجنبي 100%؛ ربط مباشر بالميناء؛ إعفاء ضريبي 20 عاماً",
+            "بجوار ميناء حمد، الوكرة"
+          ],
+          "url": "https://qfz.gov.qa/"
+        },
+        {
+          "name_en": "Qatar Financial Centre (QFC)",
+          "name_ar": "مركز قطر للمال (QFC)",
+          "cols_en": [
+            "Financial services, asset management, fintech, consulting, legal & digital",
+            "English common-law courts (QICDRC); 100% foreign ownership; 10% tax on locally sourced profits",
+            "Msheireb & West Bay, Doha"
+          ],
+          "cols_ar": [
+            "الخدمات المالية وإدارة الأصول والتقنية المالية والاستشارات والقانون",
+            "محاكم وفق القانون العام الإنجليزي؛ تملك أجنبي 100%؛ ضريبة 10% على الأرباح المحلية",
+            "مشيرب والخليج الغربي، الدوحة"
+          ],
+          "url": "https://www.qfc.qa/"
+        },
+        {
+          "name_en": "Qatar Science & Technology Park (QSTP)",
+          "name_ar": "واحة قطر للعلوم والتكنولوجيا (QSTP)",
+          "cols_en": [
+            "R&D, deep tech, AI, robotics, energy tech & health innovation",
+            "Qatar Foundation free zone; 100% foreign ownership; R&D grants & incubation",
+            "Education City, Al Rayyan"
+          ],
+          "cols_ar": [
+            "البحث والتطوير والتقنيات العميقة والذكاء الاصطناعي والروبوتات والطاقة",
+            "منطقة حرة تابعة لمؤسسة قطر؛ تملك أجنبي 100%؛ برامج حاضنات ومنح بحثية",
+            "المدينة التعليمية، الريان"
+          ],
+          "url": "https://qstp.qa/"
+        },
+        {
+          "name_en": "Media City Qatar",
+          "name_ar": "المدينة الإعلامية قطر",
+          "cols_en": [
+            "Media, broadcasting, digital publishing, gaming & creative tech",
+            "Established by Amiri Decree No. 13 of 2019; streamlined media licensing",
+            "Msheireb Downtown Doha"
+          ],
+          "cols_ar": [
+            "الإعلام والبث والنشر الرقمي والألعاب والتقنيات الإبداعية",
+            "أُنشئت بالمرسوم الأميري رقم 13 لسنة 2019؛ تراخيص إعلامية ميسّرة",
+            "مشيرب قلب الدوحة"
+          ],
+          "url": "https://www.mediacity.qa/"
+        },
+        {
+          "name_en": "MoCI Mainland & Single Window",
+          "name_ar": "البر الرئيسي — وزارة التجارة والصناعة (النافذة الواحدة)",
+          "cols_en": [
+            "General trading, contracting, retail, hospitality & commercial LLCs",
+            "100% foreign ownership available in most sectors under Law No. 1 of 2019; 10% corporate tax on foreign-owned share",
+            "Nationwide (Single Window online)"
+          ],
+          "cols_ar": [
+            "التجارة العامة والمقاولات والتجزئة والضيافة والشركات ذات المسؤولية المحدودة",
+            "تملك أجنبي 100% في معظم القطاعات وفق قانون 1/2019؛ ضريبة شركات 10% على حصة الشريك الأجنبي",
+            "كافة أنحاء قطر (النافذة الواحدة)"
+          ],
+          "url": "https://sw.gov.qa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Corporate Tax Baseline",
+          "text": "Qatar levies a 10% corporate income tax on foreign-owned profit shares for mainland and QFC entities, while QFZ and QSTP offer structured tax-holiday exemptions subject to qualifying activity."
+        },
+        {
+          "title": "No Personal Income Tax",
+          "text": "Qatar does not levy personal income tax on individual salaries or wages."
+        },
+        {
+          "title": "QFC Common-Law Jurisdiction",
+          "text": "QFC entities operate under an independent legal and regulatory environment (QFCRA for regulated financial firms, and the Qatar International Court and Dispute Resolution Centre)."
+        },
+        {
+          "title": "Invest Qatar Front Door",
+          "text": "Invest Qatar (invest.qa) publishes sector guides and assists foreign investors with jurisdiction selection and incentive programmes."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الضريبة على الشركات",
+          "text": "تفرض قطر ضريبة دخل شركات بنسبة 10% على حصة الأرباح الأجنبية في البر الرئيسي ومركز قطر للمال، بينما توفر QFZ وQSTP إعفاءات ضريبية منظّمة للأنشطة المؤهلة."
+        },
+        {
+          "title": "لا ضريبة على الدخل الشخصي",
+          "text": "لا تفرض قطر ضريبة دخل شخصي على رواتب وأجور الأفراد."
+        },
+        {
+          "title": "الإطار القانوني لمركز قطر للمال",
+          "text": "تعمل شركات مركز قطر للمال ضمن بيئة قانونية وتنظيمية مستقلة تشمل هيئة تنظيم مركز قطر للمال ومحكمة قطر الدولية."
+        },
+        {
+          "title": "بوابة Invest Qatar",
+          "text": "توفر وكالة ترويج الاستثمار (invest.qa) أدلة قطاعية وتساعد المستثمرين الدوليين في اختيار جهة الترخيص المناسبة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Qatar Free Zones Authority (QFZ)",
+          "title_ar": "هيئة المناطق الحرة — قطر",
+          "url": "https://qfz.gov.qa/",
+          "org": "QFZ"
+        },
+        {
+          "title_en": "Qatar Financial Centre (QFC)",
+          "title_ar": "مركز قطر للمال",
+          "url": "https://www.qfc.qa/",
+          "org": "QFC"
+        },
+        {
+          "title_en": "Qatar Science & Technology Park (QSTP)",
+          "title_ar": "واحة قطر للعلوم والتكنولوجيا",
+          "url": "https://qstp.qa/",
+          "org": "Qatar Foundation"
+        },
+        {
+          "title_en": "Media City Qatar",
+          "title_ar": "المدينة الإعلامية قطر",
+          "url": "https://www.mediacity.qa/",
+          "org": "Media City Qatar"
+        },
+        {
+          "title_en": "Invest Qatar — Investment Promotion Agency",
+          "title_ar": "وكالة ترويج الاستثمار في قطر (Invest Qatar)",
+          "url": "https://www.invest.qa/",
+          "org": "Invest Qatar"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "6 MoPH-regulated hospitals & wellness centres",
+      "short_blurb_ar": "6 مستشفيات ومراكز مرخصة من وزارة الصحة",
+      "meta_desc_en": "Verified guide to licensed aesthetics, dermatology and longevity wellness destinations in Qatar, regulated by the Ministry of Public Health (MoPH).",
+      "meta_desc_ar": "دليل موثّق لمراكز وعيادات التجميل والأمراض الجلدية وطول العمر المرخصة من وزارة الصحة العامة في قطر، بما في ذلك منتجع زلال الصحي.",
+      "intro_en": [
+        "Aesthetic medicine, dermatology, and preventive longevity services in Qatar are strictly regulated by the Ministry of Public Health (MoPH) through the Department of Healthcare Professions (DHP). All dermatologists, plastic surgeons, laser practitioners, and clinics must hold active MoPH licences.",
+        "Qatar is home to one of the Middle East's flagship longevity and holistic wellness destinations: Zulal Wellness Resort by Chiva-Som on the northern coast at Al Ruwais, which combines Traditional Arabic and Islamic Medicine (TAIM) with modern preventive health and aesthetic medicine. In Doha and Lusail, clinical dermatology and reconstructive aesthetics are concentrated within major accredited hospitals.",
+        "Before booking any injectable, laser, or surgical aesthetic procedure in Qatar, patients should verify both the facility licence and the individual practitioner's MoPH DHP registration online."
+      ],
+      "intro_ar": [
+        "تخضع خدمات الطب التجميلي والأمراض الجلدية والوقاية وطول العمر في قطر لتنظيم صارم من وزارة الصحة العامة عبر إدارة التخصصات الصحية (DHP)، حيث يُلزم جميع الأطباء والممارسين والمراكز بحمل تراخيص سارية.",
+        "وتحتضن قطر أحد أبرز منتجعات طول العمر والعافية الشاملة في الشرق الأوسط: منتجع زلال الصحي بإدارة شيفا-سوم في الرويس شمال قطر، الذي يجمع بين الطب العربي والإسلامي التقليدي والطب الوقائي والتجميلي الحديث. وفي الدوحة ولوسيل، تتركز خدمات الجلدية والتجميل الطبي داخل المستشفيات المعتمدة.",
+        "يُنصح المراجعون قبل إجراء أي تدخل تجميلي أو ليزر أو حقن بالتحقق من ترخيص المنشأة وترخيص الممارس الصحي عبر السجل الإلكتروني لوزارة الصحة العامة."
+      ],
+      "columns_en": [
+        "Institution / Resort",
+        "Focus",
+        "Location",
+        "Regulatory / Clinical Note"
+      ],
+      "columns_ar": [
+        "المؤسسة / المنتجع",
+        "التخصص",
+        "الموقع",
+        "ملاحظة تنظيمية / طبية"
+      ],
+      "entries": [
+        {
+          "name_en": "Zulal Wellness Resort by Chiva-Som",
+          "name_ar": "منتجع زلال الصحي بإدارة شيفا-سوم",
+          "cols_en": [
+            "Longevity, preventive medicine, TAIM & medical aesthetics",
+            "Al Ruwais, Northern Qatar",
+            "Middle East's first full-immersion wellness resort by Chiva-Som & Msheireb Properties"
+          ],
+          "cols_ar": [
+            "طول العمر والطب الوقائي والطب العربي الإسلامي والتجميل الطبي",
+            "الرويس، شمال قطر",
+            "أول منتجع عافية شامل في الشرق الأوسط بالشراكة بين شيفا-سوم ومشيرب العقارية"
+          ],
+          "url": "https://www.zulal.com/"
+        },
+        {
+          "name_en": "Hamad Medical Corporation — Dermatology & Venereology",
+          "name_ar": "مؤسسة حمد الطبية — قسم الأمراض الجلدية",
+          "cols_en": [
+            "Clinical dermatology, reconstructive & laser care",
+            "Rumailah Hospital, Doha",
+            "Public tertiary academic hospital network; JCI accredited"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية السريرية والترميمية والليزر الطبي",
+            "مستشفى الرميلة، الدوحة",
+            "شبكة المستشفيات الحكومية الأكاديمية؛ معتمدة من JCI"
+          ],
+          "url": "https://www.hamad.qa/"
+        },
+        {
+          "name_en": "The View Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى ذا فيو — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Dermatology, aesthetic & reconstructive surgery",
+            "Al Qutaifiya, Doha",
+            "Private hospital in affiliation with Cedars-Sinai; JCI 8th Edition accredited"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية وجراحة التجميل والترميم",
+            "القطيفية، الدوحة",
+            "مستشفى خاص بالشراكة مع سيدرز-سايناي؛ معتمد من JCI الإصدار الثامن"
+          ],
+          "url": "https://www.theviewhospital.com/"
+        },
+        {
+          "name_en": "Al-Ahli Hospital — Dermatology & Aesthetics",
+          "name_ar": "المستشفى الأهلي — الجلدية والتجميل",
+          "cols_en": [
+            "Clinical dermatology, cosmetic procedures & laser",
+            "Wadi Al Sail, Doha",
+            "Established private general hospital licensed by MoPH"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والإجراءات التجميلية والليزر",
+            "وادي السيل، الدوحة",
+            "مستشفى خاص راسخ مرخص من وزارة الصحة العامة"
+          ],
+          "url": "https://www.ahlihospital.com/"
+        },
+        {
+          "name_en": "Aman Hospital — Aesthetic & Reconstructive Services",
+          "name_ar": "مستشفى أمان — خدمات التجميل والترميم",
+          "cols_en": [
+            "Dermatology, plastic & reconstructive surgery",
+            "Fereej Al Soudan, Doha",
+            "Private luxury tertiary hospital licensed by MoPH"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية وجراحة التجميل والترميم",
+            "فريج السودان، الدوحة",
+            "مستشفى خاص حديث مرخص من وزارة الصحة العامة"
+          ],
+          "url": "https://www.amanhospital.org/"
+        },
+        {
+          "name_en": "Doha Clinic Hospital — Dermatology Department",
+          "name_ar": "مستشفى عيادة الدوحة — قسم الجلدية",
+          "cols_en": [
+            "Medical dermatology & outpatient aesthetic treatments",
+            "Fereej Al Mirqab, Doha",
+            "MoPH-licensed private hospital serving Doha residents"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية الطبية والعلاجات التجميلية الخارجية",
+            "فريج المرقاب، الدوحة",
+            "مستشفى خاص مرخص من وزارة الصحة العامة"
+          ],
+          "url": "https://www.dohaclinichospital.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MoPH Practitioner Verification",
+          "text": "The Ministry of Public Health (moph.gov.qa) provides an online Healthcare Practitioner Search via the Department of Healthcare Professions (DHP)."
+        },
+        {
+          "title": "Medical Advertising Controls",
+          "text": "MoPH regulates healthcare and aesthetic advertising in Qatar; clinics require prior approval before publishing medical promotional claims."
+        },
+        {
+          "title": "Zulal TAIM Heritage",
+          "text": "Zulal Wellness Resort integrates Traditional Arabic and Islamic Medicine (TAIM) alongside modern diagnostics and non-invasive aesthetic treatments."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من ترخيص الممارس الصحي",
+          "text": "توفر وزارة الصحة العامة (moph.gov.qa) خدمة إلكترونية للبحث والتحقق من تراخيص الممارسين الصحيين عبر إدارة التخصصات الصحية (DHP)."
+        },
+        {
+          "title": "ضوابط الإعلانات الطبية",
+          "text": "تنظم وزارة الصحة العامة الإعلانات الطبية والتجميلية في قطر، وتشترط موافقة مسبقة قبل نشر أي مزاعم علاجية."
+        },
+        {
+          "title": "الطب العربي والإسلامي التقليدي",
+          "text": "يدمج منتجع زلال الصحي مبادئ الطب العربي والإسلامي التقليدي مع التشخيص الحديث والعلاجات التجميلية غير الجراحية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Public Health Qatar — Department of Healthcare Professions",
+          "title_ar": "وزارة الصحة العامة قطر — إدارة التخصصات الصحية",
+          "url": "https://www.moph.gov.qa/",
+          "org": "MoPH Qatar"
+        },
+        {
+          "title_en": "Zulal Wellness Resort by Chiva-Som — Aesthetics & Wellness",
+          "title_ar": "منتجع زلال الصحي — التجميل والعافية",
+          "url": "https://zulal.com/en/aesthetics/",
+          "org": "Zulal Wellness Resort"
+        },
+        {
+          "title_en": "The View Hospital — Accreditations",
+          "title_ar": "مستشفى ذا فيو — الاعتمادات",
+          "url": "https://www.theviewhospital.com/about-us/our-accreditations",
+          "org": "The View Hospital"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "8 JCI & MoPH-licensed hospitals · HMC, Sidra & Aspetar",
+      "short_blurb_ar": "8 مستشفيات معتمدة · حمد الطبية وسدرة وأسبيتار",
+      "meta_desc_en": "Verified directory of major public and private hospitals in Qatar, including JCI-accredited Hamad Medical Corporation, Sidra Medicine, Aspetar, and The View Hospital.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات الحكومية والخاصة في قطر، بما في ذلك مؤسسة حمد الطبية وسدرة للطب وأسبيتار ومستشفى ذا فيو المعتمدة من JCI.",
+      "intro_en": [
+        "Qatar operates a dual public-private healthcare system regulated by the Ministry of Public Health (MoPH). The public system is anchored by Hamad Medical Corporation (HMC)—the country's primary tertiary, trauma, and academic hospital network—alongside the Primary Health Care Corporation (PHCC).",
+        "Qatar has also invested heavily in globally recognised specialist centres: Sidra Medicine is a dedicated tertiary academic hospital for women and children in Education City, while Aspetar is the Gulf's premier orthopaedic and sports medicine hospital and a FIFA Medical Centre of Excellence.",
+        "In the private sector, hospitals such as The View Hospital (the first private hospital in Qatar to earn Joint Commission International 8th Edition accreditation), Al-Ahli Hospital, Aman Hospital, and Turkish Hospital serve both residents and international patients."
+      ],
+      "intro_ar": [
+        "تدير قطر منظومة رعاية صحية متكاملة تجمع بين القطاعين الحكومي والخاص تحت إشراف وزارة الصحة العامة (MoPH). وتتصدر مؤسسة حمد الطبية (HMC) القطاع الحكومي كشبكة المستشفيات الأكاديمية والمرجعية الرئيسية للطوارئ والجراحة التخصصية، إلى جانب مؤسسة الرعاية الصحية الأولية.",
+        "كما استثمرت قطر في مراكز تخصصية ذات سمعة دولية، أبرزها سدرة للطب كمستشفى أكاديمي متخصص للنساء والأطفال في المدينة التعليمية، ومستشفى أسبيتار لجراحة العظام والطب الرياضي المعتمد كمركز تميز طبي من الفيفا.",
+        "وفي القطاع الخاص، تقدم مستشفيات معتمدة مثل مستشفى ذا فيو (أول مستشفى خاص في قطر ينال اعتماد اللجنة الدولية المشتركة JCI بالإصدار الثامن)، والمستشفى الأهلي، ومستشفى أمان، والمستشفى التركي خدمات جراحية وطبية متقدمة."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Sector & Specialty",
+        "Accreditation",
+        "Location"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "القطاع والتخصص",
+        "الاعتماد",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "Hamad Medical Corporation (Hamad General & Network)",
+          "name_ar": "مؤسسة حمد الطبية (مستشفى حمد العام والشبكة)",
+          "cols_en": [
+            "Public · Tertiary, Trauma & Surgical Network",
+            "JCI Academic Medical Center (system-wide)",
+            "Doha & nationwide"
+          ],
+          "cols_ar": [
+            "حكومي · رعاية ثلاثية وطوارئ وجراحة تخصصية",
+            "اعتماد JCI للمراكز الطبية الأكاديمية",
+            "الدوحة وكافة أنحاء قطر"
+          ],
+          "url": "https://www.hamad.qa/"
+        },
+        {
+          "name_en": "Sidra Medicine",
+          "name_ar": "سدرة للطب (Sidra Medicine)",
+          "cols_en": [
+            "Academic Specialist · Women & Children's Hospital",
+            "JCI Accredited (Qatar Foundation)",
+            "Education City, Al Rayyan"
+          ],
+          "cols_ar": [
+            "تخصصي أكاديمي · النساء والأطفال",
+            "معتمد من JCI (مؤسسة قطر)",
+            "المدينة التعليمية، الريان"
+          ],
+          "url": "https://www.sidra.org/"
+        },
+        {
+          "name_en": "Aspetar",
+          "name_ar": "أسبيتار (Aspetar)",
+          "cols_en": [
+            "Specialist · Orthopaedic & Sports Medicine",
+            "FIFA Medical Centre of Excellence; Accreditation Canada Diamond",
+            "Aspire Zone, Al Rayyan"
+          ],
+          "cols_ar": [
+            "تخصصي · جراحة العظام والطب الرياضي",
+            "مركز تميز طبي من FIFA؛ الاعتماد الكندي الماسي",
+            "منطقة أسباير، الريان"
+          ],
+          "url": "https://www.aspetar.com/"
+        },
+        {
+          "name_en": "The View Hospital",
+          "name_ar": "مستشفى ذا فيو (The View Hospital)",
+          "cols_en": [
+            "Private · Multi-specialty & Surgery (Cedars-Sinai affiliated)",
+            "JCI 8th Edition Accredited (first private in Qatar)",
+            "Al Qutaifiya, Doha"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة (بشراكة سيدرز-سايناي)",
+            "اعتماد JCI الإصدار الثامن (أول مستشفى خاص في قطر)",
+            "القطيفية، الدوحة"
+          ],
+          "url": "https://www.theviewhospital.com/"
+        },
+        {
+          "name_en": "Al-Ahli Hospital",
+          "name_ar": "المستشفى الأهلي",
+          "cols_en": [
+            "Private · General & Surgical Hospital",
+            "MoPH Licensed · Established 2004",
+            "Wadi Al Sail, Doha"
+          ],
+          "cols_ar": [
+            "خاص · مستشفى عام وجراحي",
+            "مرخص من وزارة الصحة · تأسس 2004",
+            "وادي السيل، الدوحة"
+          ],
+          "url": "https://www.ahlihospital.com/"
+        },
+        {
+          "name_en": "Aman Hospital",
+          "name_ar": "مستشفى أمان",
+          "cols_en": [
+            "Private · Multi-specialty Tertiary Hospital",
+            "MoPH Licensed",
+            "Fereej Al Soudan, Doha"
+          ],
+          "cols_ar": [
+            "خاص · مستشفى رعاية ثلاثية متعدد التخصصات",
+            "مرخص من وزارة الصحة العامة",
+            "فريج السودان، الدوحة"
+          ],
+          "url": "https://www.amanhospital.org/"
+        },
+        {
+          "name_en": "Turkish Hospital",
+          "name_ar": "المستشفى التركي",
+          "cols_en": [
+            "Private · General & Surgical Care",
+            "MoPH Licensed",
+            "New Al Mirqab, Doha"
+          ],
+          "cols_ar": [
+            "خاص · رعاية عامة وجراحية",
+            "مرخص من وزارة الصحة العامة",
+            "المرقاب الجديد، الدوحة"
+          ],
+          "url": "https://www.turkishhospital.com/"
+        },
+        {
+          "name_en": "Doha Clinic Hospital",
+          "name_ar": "مستشفى عيادة الدوحة",
+          "cols_en": [
+            "Private · General & Outpatient Surgery",
+            "MoPH Licensed",
+            "Fereej Al Mirqab, Doha"
+          ],
+          "cols_ar": [
+            "خاص · رعاية عامة وجراحة اليوم الواحد",
+            "مرخص من وزارة الصحة العامة",
+            "فريج المرقاب، الدوحة"
+          ],
+          "url": "https://www.dohaclinichospital.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Services",
+          "text": "Dial 999 for ambulance and emergency dispatch in Qatar. Dial 16000 for the Ministry of Public Health / HMC healthcare helpline."
+        },
+        {
+          "title": "Health Card & Insurance",
+          "text": "Residents can obtain a Hamad Health Card for subsidised public care at HMC and PHCC; mandatory private health insurance applies to visitors and categories specified under Qatar's Health Insurance Law (Law No. 22 of 2021)."
+        },
+        {
+          "title": "JCI Recognition",
+          "text": "Hamad Medical Corporation was the first healthcare system globally to have all its hospitals accredited under JCI's Academic Medical Center programme, and The View Hospital earned JCI 8th Edition accreditation in 2025."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "خدمات الطوارئ",
+          "text": "اتصل على 999 للإسعاف والطوارئ في قطر، وعلى 16000 لخط المساعدة الموحد لقطاع الرعاية الصحية."
+        },
+        {
+          "title": "البطاقة الصحية والتأمين",
+          "text": "يمكن للمقيمين استخراج بطاقة حمد الصحية للاستفادة من الرعاية الحكومية المدعومة، كما يُطبَّق التأمين الصحي الإلزامي للزوار والفئات المشمولة بقانون التأمين الصحي رقم 22 لسنة 2021."
+        },
+        {
+          "title": "اعتماد JCI الدولي",
+          "text": "تُعد مؤسسة حمد الطبية أول منظومة صحية عالمياً تحصل جميع مستشفياتها على اعتماد JCI الأكاديمي، كما نال مستشفى ذا فيو اعتماد JCI بالإصدار الثامن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Hamad Medical Corporation — JCI Accreditation",
+          "title_ar": "مؤسسة حمد الطبية — اعتماد اللجنة الدولية المشتركة",
+          "url": "https://www.hamad.qa/EN/About-Us/Our-Accreditations/JCI-Accreditation/Pages/default.aspx",
+          "org": "Hamad Medical Corporation"
+        },
+        {
+          "title_en": "Sidra Medicine Official Portal",
+          "title_ar": "الموقع الرسمي لسدرة للطب",
+          "url": "https://www.sidra.org/",
+          "org": "Sidra Medicine"
+        },
+        {
+          "title_en": "Aspetar Orthopaedic and Sports Medicine Hospital",
+          "title_ar": "مستشفى أسبيتار لجراحة العظام والطب الرياضي",
+          "url": "https://www.aspetar.com/",
+          "org": "Aspetar"
+        },
+        {
+          "title_en": "The View Hospital — JCI 8th Edition Accreditation",
+          "title_ar": "مستشفى ذا فيو — اعتماد JCI الإصدار الثامن",
+          "url": "https://www.theviewhospital.com/about-us/our-accreditations",
+          "org": "The View Hospital"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "7 cultural, equestrian & bespoke craft pillars",
+      "short_blurb_ar": "7 ركائز للحرف التراثية والفروسية والأناقة العريقة",
+      "meta_desc_en": "Independent guide to Qatar's heritage elegance, quiet luxury, Souq Waqif bisht tailoring, Al Shaqab Arabian equestrian heritage, M7 design hub, and Al Hazm.",
+      "meta_desc_ar": "دليل مستقل للعراقة وأناقة التراث في قطر: خياطة البشت في سوق واقف، فروسية الخيل العربية في الشقب، مركز M7 للتصميم، وجاليري الحزم.",
+      "intro_en": [
+        "In Qatar, heritage style and quiet luxury are rooted in centuries-old Gulf traditions rather than European aristocratic tropes: hand-embroidered ceremonial bishts tailored in Souq Waqif, purebred Arabian horse breeding at Al Shaqab, natural Arabian Gulf pearls, and architectural patronage backed by Qatari cultural institutions.",
+        "Doha has also become a discreet international patron of heritage craftsmanship and fashion. Through Qatar Museums' M7 design hub in Msheireb Downtown and Qatari-backed global luxury holdings such as Mayhoola for Investments, the country links regional artisanal traditions with international couture and high design.",
+        "Destinations like Al Hazm—constructed with Italian Carrara marble and century-old olive trees—reflect Doha's preference for calm, private, unhurried hospitality."
+      ],
+      "intro_ar": [
+        "تستمد أناقة التراث والفخامة الهادئة في قطر جذورها من تقاليد خليجية عريقة، تشمل خياطة البشت المطرز يدوياً بالزري في سوق واقف، وتربية الخيل العربية الأصيلة في الشقب، واللؤلؤ الطبيعي، ورعاية الفنون والعمارة.",
+        "كما أصبحت الدوحة راعياً دولياً رصيناً للحرف الراقية والأزياء، من خلال مركز M7 للتصميم والابتكار في مشيرب قلب الدوحة، واستثمارات قطرية بارزة في دور الأزياء العالمية مثل مجموعة ميهولا للاستثمار (Mayhoola).",
+        "وتعكس وجهات مثل جاليري الحزم، المصمم برخام كرارا الإيطالي وأشجار الزيتون المعمرة، ذائقة الدوحة التي تميل إلى الخصوصية والهدوء والضيافة الراقية."
+      ],
+      "columns_en": [
+        "Institution / Destination",
+        "Heritage Domain",
+        "Location",
+        "Significance"
+      ],
+      "columns_ar": [
+        "المؤسسة / الوجهة",
+        "مجال التراث",
+        "الموقع",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Souq Waqif Bisht & Thobe Tailors",
+          "name_ar": "خياطو البشت والثوب في سوق واقف",
+          "cols_en": [
+            "Traditional Qatari Tailoring",
+            "Souq Waqif, Doha",
+            "Multi-generational artisans hand-embroidering ceremonial zari bishts and bespoke thobes"
+          ],
+          "cols_ar": [
+            "الخياطة القطرية التقليدية",
+            "سوق واقف، الدوحة",
+            "حرفيون متوارثون لتطريز البشت بالزري وخياطة الثوب القطري الفاخر"
+          ],
+          "url": "https://visitqatar.com/intl-en/things-to-do/city-breaks/souq-waqif"
+        },
+        {
+          "name_en": "Al Shaqab (Qatar Foundation)",
+          "name_ar": "الشقب (مؤسسة قطر)",
+          "cols_en": [
+            "Arabian Equestrian Heritage",
+            "Education City, Al Rayyan",
+            "World-renowned Arabian horse breeding, dressage & endurance centre"
+          ],
+          "cols_ar": [
+            "تراث الفروسية والخيل العربية",
+            "المدينة التعليمية، الريان",
+            "مركز عالمي لتربية الخيل العربية الأصيلة والفروسية وقوة التحمل"
+          ],
+          "url": "https://www.alshaqab.com/"
+        },
+        {
+          "name_en": "M7 — Design, Fashion & Heritage Hub",
+          "name_ar": "M7 — مركز التصميم والأزياء والتراث",
+          "cols_en": [
+            "Fashion & Craft Innovation",
+            "Msheireb Downtown Doha",
+            "Qatar Museums' creative hub supporting Qatari and MENA designers and exhibitions"
+          ],
+          "cols_ar": [
+            "الابتكار في الأزياء والحرف",
+            "مشيرب قلب الدوحة",
+            "المركز الإبداعي التابع لمتاحف قطر لدعم المصممين والمعارض الدولية"
+          ],
+          "url": "https://m7.org.qa/"
+        },
+        {
+          "name_en": "Al Hazm",
+          "name_ar": "الحزم (Al Hazm)",
+          "cols_en": [
+            "Architectural Gallery & Quiet Luxury",
+            "Al Markhiya, Doha",
+            "Carrara-marble classical courtyard housing bespoke perfumery, art & fine cafés"
+          ],
+          "cols_ar": [
+            "جاليري معماري وفخامة هادئة",
+            "المرخية، الدوحة",
+            "ساحة كلاسيكية من رخام كرارا تضم دور العطور النادرة والفنون والمقاهي الراقية"
+          ],
+          "url": "https://www.alhazm.com/"
+        },
+        {
+          "name_en": "Qatar Racing and Equestrian Club (QREC)",
+          "name_ar": "نادي قطر للسباق والفروسية",
+          "cols_en": [
+            "Thoroughbred & Arabian Racing",
+            "Al Rayyan, Doha",
+            "Host of H.H. The Amir Sword Festival, Qatar's premier equestrian social event"
+          ],
+          "cols_ar": [
+            "سباقات الخيل الأصيلة والمهجنة",
+            "الريان، الدوحة",
+            "مستضيف مهرجان سيف سمو الأمير، أبرز حدث فروسية في قطر"
+          ],
+          "url": "https://www.qrec.gov.qa/"
+        },
+        {
+          "name_en": "Fire Station — Artist in Residence",
+          "name_ar": "مطافئ: مقر الفنانين",
+          "cols_en": [
+            "Contemporary Art & Patronage",
+            "Civil Defence Roundabout, Doha",
+            "Converted 1982 fire station hosting Qatar Museums residencies & exhibitions"
+          ],
+          "cols_ar": [
+            "الفن المعاصر ورعاية الإبداع",
+            "الدفاع المدني، الدوحة",
+            "مبنى إطفاء تاريخي (1982) حُوِّل إلى مقر إقامة فنية ومعارض لمتاحف قطر"
+          ],
+          "url": "https://firestation.org.qa/"
+        },
+        {
+          "name_en": "Qatar Natural Pearl & Oud Heritage (Souq Waqif)",
+          "name_ar": "تراث اللؤلؤ الطبيعي والعود (سوق واقف)",
+          "cols_en": [
+            "Natural Pearls & Arabian Perfumery",
+            "Central Doha",
+            "Historic Gulf pearling legacy and traditional aged oud & bukhoor houses"
+          ],
+          "cols_ar": [
+            "اللؤلؤ الطبيعي والعطور العربية",
+            "وسط الدوحة",
+            "إرث الغوص على اللؤلؤ الطبيعي ودور العود المعتّق والبخور"
+          ],
+          "url": "https://qm.org.qa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "The Bisht Tradition",
+          "text": "Hand-woven camel-hair or wool bishts trimmed with gold-plated silk zari thread remain Qatar's highest formal garment for national occasions, weddings, and Majlis gatherings."
+        },
+        {
+          "title": "H.H. The Amir Sword Festival",
+          "text": "Held each February at Al Rayyan Racecourse under QREC, the Amir Sword Festival is Qatar's signature heritage equestrian gathering."
+        },
+        {
+          "title": "Architectural Patronage",
+          "text": "Qatar has commissioned landmark cultural buildings from Pritzker Prize-winning architects including I. M. Pei, Jean Nouvel, Rem Koolhaas, and Arata Isozaki."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تقليد البشت القطري",
+          "text": "يظل البشت المنسوج من الوبر أو الصوف والمطرز بخيوط الزري أرقى زي رسمي قطري في المناسبات الوطنية والأعراس والمجالس."
+        },
+        {
+          "title": "مهرجان سيف سمو الأمير للفروسية",
+          "text": "يُقام سنوياً في فبراير بمضمار الريان تحت إشراف نادي قطر للسباق والفروسية، ويُعد أبرز محفل فروسية في البلاد."
+        },
+        {
+          "title": "رعاية العمارة الرفيعة",
+          "text": "استقطبت قطر أبرز المعماريين الحائزين على جائزة بريتزكر مثل آي إم باي وجان نوفيل وريم كولهاس وأراتا إيسوزاكي لتصميم معالمها الثقافية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The Peninsula Qatar — Age-old tradition of Bisht-making thrives at Souq Waqif",
+          "title_ar": "صحيفة ذا بينينسولا — استمرار حرفة صناعة البشت في سوق واقف",
+          "url": "https://thepeninsulaqatar.com/article/10/03/2024/age-old-tradition-of-bisht-making-thrives-at-souq-waqif",
+          "org": "The Peninsula Qatar"
+        },
+        {
+          "title_en": "Al Shaqab — Qatar Foundation",
+          "title_ar": "الشقب — مؤسسة قطر",
+          "url": "https://www.alshaqab.com/",
+          "org": "Al Shaqab"
+        },
+        {
+          "title_en": "M7 Qatar Museums",
+          "title_ar": "مركز M7 — متاحف قطر",
+          "url": "https://m7.org.qa/",
+          "org": "Qatar Museums"
+        },
+        {
+          "title_en": "Al Hazm Doha",
+          "title_ar": "الحزم الدوحة",
+          "url": "https://www.alhazm.com/",
+          "org": "Al Hazm"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "8 verified aviation, hotel, yacht & private banking firms",
+      "short_blurb_ar": "8 مؤسسات موثّقة في الطيران الخاص والضيافة والمصارف الخاصة",
+      "meta_desc_en": "Verified guide to luxury and private services in Qatar: Qatar Executive private aviation, Raffles Doha, Mandarin Oriental, QNB & QIB Private Banking, and superyacht marinas.",
+      "meta_desc_ar": "دليل موثّق للخدمات الفاخرة والخاصة في قطر: القطرية لطائرات رجال الأعمال، رافلز الدوحة، ماندارين أورينتال، المصرفية الخاصة في QNB وQIB، ومراسي اليخوت.",
+      "intro_en": [
+        "Qatar's private-services ecosystem combines sovereign-backed aviation and banking institutions with ultra-luxury hospitality in Lusail, West Bay, and Msheireb Downtown Doha. Qatar Executive—the private jet charter division of Qatar Airways Group—operates one of the world's most modern long-range business jet fleets, including Gulfstream G700 aircraft, with dedicated FBO terminals at Doha International Airport.",
+        "Private banking and wealth management are anchored by Qatar National Bank (QNB Private), Qatar Islamic Bank (QIB Private Banking), and international private banks regulated within the Qatar Financial Centre (QFCRA).",
+        "On the hospitality and maritime side, landmark properties such as Raffles Doha inside the crescent-shaped Katara Towers, Mandarin Oriental Doha, and Mourjan Marinas at Lusail and The Pearl provide discreet concierge, private spa suites, and superyacht berthing."
+      ],
+      "intro_ar": [
+        "تجمع منظومة الخدمات الفاخرة والخاصة في قطر بين مؤسسات طيران ومصارف كبرى وضيافة فائقة الفخامة في لوسيل والخليج الغربي ومشيرب قلب الدوحة. وتدير القطرية لطائرات رجال الأعمال (Qatar Executive) أحد أحدث أساطيل الطائرات الخاصة بعيدة المدى عالمياً بما في ذلك طائرات غلف ستريم G700 عبر صالات خاصة في مطار الدوحة الدولي.",
+        "وتتركز الخدمات المصرفية الخاصة وإدارة الثروات لدى بنك قطر الوطني (QNB الخاصة) ومصرف قطر الإسلامي (QIB الخاصة) والمصارف الدولية المرخصة في مركز قطر للمال.",
+        "وعلى صعيد الضيافة واليخوت، توفر معالم مثل فندق رافلز الدوحة في أبراج كتارا، وماندارين أورينتال الدوحة، ومراسي مرجان في لوسيل واللؤلؤة خدمات كونسيرج وأجنحة سبا خاصة ومراسي لليخوت الفاخرة."
+      ],
+      "columns_en": [
+        "Provider / Venue",
+        "Service Category",
+        "Location",
+        "Key Details"
+      ],
+      "columns_ar": [
+        "المزود / الوجهة",
+        "فئة الخدمة",
+        "الموقع",
+        "أبرز التفاصيل"
+      ],
+      "entries": [
+        {
+          "name_en": "Qatar Executive",
+          "name_ar": "القطرية لطائرات رجال الأعمال (Qatar Executive)",
+          "cols_en": [
+            "Private Aviation & FBO",
+            "Doha International Airport",
+            "Qatar Airways Group private charter division; Gulfstream G700 & G650ER fleet"
+          ],
+          "cols_ar": [
+            "الطيران الخاص وصالات كبار الشخصيات",
+            "مطار الدوحة الدولي",
+            "ذراع الطيران الخاص لمجموعة الخطوط القطرية؛ أسطول غلف ستريم G700 وG650ER"
+          ],
+          "url": "https://www.qatarexec.com.qa/"
+        },
+        {
+          "name_en": "Al Maha Services (Hamad International Airport)",
+          "name_ar": "خدمات المها (مطار حمد الدولي)",
+          "cols_en": [
+            "VIP Airport Meet & Assist",
+            "Hamad International Airport (DOH)",
+            "Private tarmac transfers, fast-track immigration & Al Safwa First Lounge access"
+          ],
+          "cols_ar": [
+            "استقبال ومرافقة كبار الشخصيات بالمطار",
+            "مطار حمد الدولي",
+            "نقل خاص من الطائرة وإنهاء سريع للإجراءات والوصول لصالات الدرجة الأولى"
+          ],
+          "url": "https://www.almahaservices.com/"
+        },
+        {
+          "name_en": "Raffles Doha",
+          "name_ar": "رافلز الدوحة (Raffles Doha)",
+          "cols_en": [
+            "Ultra-Luxury All-Suite Hotel",
+            "Katara Towers, Lusail",
+            "All-suite waterfront landmark with private butler service & private spa suites"
+          ],
+          "cols_ar": [
+            "فندق أجنحة فائق الفخامة",
+            "أبراج كتارا، لوسيل",
+            "معلم بحري مكون بالكامل من الأجنحة مع خدمة الخادم الشخصي وأجنحة سبا خاصة"
+          ],
+          "url": "https://www.raffles.com/doha/"
+        },
+        {
+          "name_en": "Mandarin Oriental, Doha",
+          "name_ar": "ماندارين أورينتال، الدوحة",
+          "cols_en": [
+            "Luxury Hotel & Private Serviced Apartments",
+            "Msheireb Downtown Doha",
+            "Forbes Five-Star rated property on Barahat Msheireb square"
+          ],
+          "cols_ar": [
+            "فندق فاخر وشقق فندقية خاصة",
+            "مشيرب قلب الدوحة",
+            "فندق حاصل على تصنيف خمس نجوم من فوربس في ساحة براحة مشيرب"
+          ],
+          "url": "https://www.mandarinoriental.com/en/doha/msheireb"
+        },
+        {
+          "name_en": "The St. Regis Doha & Marsa Arabia",
+          "name_ar": "سانت ريجيس الدوحة ومرسى عربية",
+          "cols_en": [
+            "Luxury Resort & Island Suites",
+            "West Bay & The Pearl Island",
+            "Signature St. Regis Butler Service, private beach & yacht-accessible island resort"
+          ],
+          "cols_ar": [
+            "منتجع فاخر وأجنحة جزيرة خاصة",
+            "الخليج الغربي وجزيرة اللؤلؤة",
+            "خدمة الخادم الشخصي وشاطئ خاص ومنتجع جزيرة مرسى عربية"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/overview/"
+        },
+        {
+          "name_en": "Four Seasons Hotel Doha",
+          "name_ar": "فندق فورسيزونز الدوحة",
+          "cols_en": [
+            "Luxury Waterfront Hotel & Private Beach",
+            "West Bay, Doha",
+            "Private marina, Nobu Doha & residential suites at The Pearl-Qatar"
+          ],
+          "cols_ar": [
+            "فندق شاطئي فاخر ومارينا خاصة",
+            "الخليج الغربي، الدوحة",
+            "مارينا خاصة ومطعم نوبو الدوحة ومساكن فورسيزونز في اللؤلؤة"
+          ],
+          "url": "https://www.fourseasons.com/doha/"
+        },
+        {
+          "name_en": "QNB Private",
+          "name_ar": "QNB المصرفية الخاصة",
+          "cols_en": [
+            "Private Banking & Wealth Management",
+            "Doha (QNB Group HQ)",
+            "Largest bank in MEA; bespoke wealth advisory, real estate finance & global concierge"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة وإدارة الثروات",
+            "الدوحة (المقر الرئيسي لمجموعة QNB)",
+            "أكبر مؤسسة مالية في الشرق الأوسط وأفريقيا؛ استشارات ثروات وكونسيرج عالمي"
+          ],
+          "url": "https://www.qnb.com/sites/qnb/qnbprivate/page/en/enprivatehome.html"
+        },
+        {
+          "name_en": "QIB Private Banking",
+          "name_ar": "مصرف قطر الإسلامي (QIB) — المصرفية الخاصة",
+          "cols_en": [
+            "Sharia-Compliant Private Banking",
+            "Doha",
+            "Dedicated Sharia-compliant wealth management, private sukuk & advisory"
+          ],
+          "cols_ar": [
+            "مصرفية خاصة متوافقة مع الشريعة",
+            "الدوحة",
+            "إدارة ثروات متوافقة مع الشريعة الإسلامية واستشارات استثمارية خاصة"
+          ],
+          "url": "https://www.qib.com.qa/en/private-banking/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Private Aviation Hub",
+          "text": "Doha International Airport (DIA) serves as a dedicated executive aviation hub with private FBO lounges operated by Qatar Executive."
+        },
+        {
+          "title": "Financial Regulation",
+          "text": "Domestic private banks are regulated by the Qatar Central Bank (QCB), while international wealth managers operating inside the QFC are regulated by the QFC Regulatory Authority (QFCRA)."
+        },
+        {
+          "title": "Superyacht Berthing",
+          "text": "Ronautica Middle East (Porto Arabia, The Pearl) and Lusail Marina offer deep-water berthing and customs clearance for visiting yachts."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مركز الطيران الخاص",
+          "text": "يعمل مطار الدوحة الدولي كمركز مخصص للطيران التنفيذي والخاص عبر صالات القطرية لطائرات رجال الأعمال."
+        },
+        {
+          "title": "الرقابة المالية",
+          "text": "يخضع القطاع المصرفي المحلي لإشراف مصرف قطر المركزي (QCB)، فيما تخضع مؤسسات إدارة الثروات الدولية في مركز قطر للمال لهيئة تنظيم مركز قطر للمال (QFCRA)."
+        },
+        {
+          "title": "مراسي اليخوت الفاخرة",
+          "text": "توفر مراسي بورتو أرابيا في جزيرة اللؤلؤة ومارينا لوسيل أرصفة للمياه العميقة وخدمات تخليص لليخوت الزائرة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Qatar Executive Official Website",
+          "title_ar": "الموقع الرسمي للقطرية لطائرات رجال الأعمال",
+          "url": "https://www.qatarexec.com.qa/",
+          "org": "Qatar Airways Group"
+        },
+        {
+          "title_en": "QNB Private Banking",
+          "title_ar": "المصرفية الخاصة — بنك قطر الوطني QNB",
+          "url": "https://www.qnb.com/sites/qnb/qnbprivate/page/en/enprivatehome.html",
+          "org": "QNB"
+        },
+        {
+          "title_en": "Raffles Doha",
+          "title_ar": "رافلز الدوحة",
+          "url": "https://www.raffles.com/doha/",
+          "org": "Raffles Hotels"
+        },
+        {
+          "title_en": "Mandarin Oriental, Doha",
+          "title_ar": "ماندارين أورينتال، الدوحة",
+          "url": "https://www.mandarinoriental.com/en/doha/msheireb",
+          "org": "Mandarin Oriental"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "9 verified cities & districts · Doha, Lusail & Al Wakrah",
+      "short_blurb_ar": "9 مدن وأحياء موثّقة · الدوحة ولوسيل والوكرة",
+      "meta_desc_en": "Guide to Qatar's municipalities, cities and neighbourhoods: Doha, West Bay, Msheireb Downtown, The Pearl, Lusail, Al Wakrah, Al Khor, Al Rayyan and Al Shahaniya.",
+      "meta_desc_ar": "دليل المدن والأحياء والبلديات في قطر: الدوحة، الخليج الغربي، مشيرب قلب الدوحة، اللؤلؤة، لوسيل، الوكرة، الخور، الريان، والشحانية.",
+      "intro_en": [
+        "Administratively, Qatar is divided into eight municipalities overseen by the Ministry of Municipality: Ad Dawhah (Doha), Al Rayyan, Al Wakrah, Al Khor, Umm Salal, Al Daayen, Al Shamal, and Al Shahaniya. The vast majority of the country's ~2.87 million residents live along the eastern metropolitan corridor linking Al Wakrah, Doha, and Lusail.",
+        "Within Greater Doha, neighbourhoods carry distinct urban identities: West Bay (Al Dafna) forms the high-rise financial and diplomatic core; Msheireb Downtown Doha blends pedestrian-first smart infrastructure with historic Qatari urban geometry; and The Pearl Island and Lusail anchor modern waterfront living.",
+        "Beyond the capital, Al Wakrah preserves coastal souq and fishing traditions south of Doha, Al Khor anchors the northern coast near Ras Laffan and Al Thakira's mangroves, and Al Rayyan houses Education City and Aspire Zone."
+      ],
+      "intro_ar": [
+        "تنقسم قطر إدارياً إلى ثماني بلديات تشرف عليها وزارة البلدية: الدوحة، الريان، الوكرة، الخور، أم صلال، الضعاين، الشمال، والشحانية. ويتركز معظم السكان (نحو 2.87 مليون نسمة) على طول المحور الحضري الشرقي الممتد بين الوكرة والدوحة ولوسيل.",
+        "داخل الدوحة الكبرى، يتميز كل حي بهوية عمرانية واضحة: يشكّل الخليج الغربي (الدفنة) مركز الأبراج المالية والدبلوماسية، فيما تجمع مشيرب قلب الدوحة بين الاستدامة والعمارة القطرية التقليدية، بينما تتصدر جزيرة اللؤلؤة ومدينة لوسيل الحياة الساحلية الحديثة.",
+        "وخارج العاصمة، تحفظ الوكرة طابعها البحري وسوقها التراثي جنوب الدوحة، وتتصدر الخور الساحل الشمالي قرب غابات القرم في الذخيرة، بينما تضم الريان المدينة التعليمية ومنطقة أسباير."
+      ],
+      "columns_en": [
+        "City / Neighbourhood",
+        "Municipality",
+        "Character",
+        "Notable Landmarks"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "البلدية",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "West Bay (Al Dafna)",
+          "name_ar": "الخليج الغربي (الدفنة)",
+          "cols_en": [
+            "Doha",
+            "Financial, diplomatic & skyscraper core",
+            "Doha Corniche, Doha Tower, City Center & embassies"
+          ],
+          "cols_ar": [
+            "الدوحة",
+            "المركز المالي والدبلوماسي والأبراج",
+            "كورنيش الدوحة، برج الدوحة، سيتي سنتر والسفارات"
+          ],
+          "url": "https://visitqatar.com/intl-en/about-qatar/explore-qatar/doha"
+        },
+        {
+          "name_en": "Msheireb Downtown Doha",
+          "name_ar": "مشيرب قلب الدوحة",
+          "cols_en": [
+            "Doha",
+            "Sustainable smart-heritage downtown",
+            "Msheireb Museums, Barahat Msheireb, M7 & Msheireb Metro Hub"
+          ],
+          "cols_ar": [
+            "الدوحة",
+            "وسط مدينة ذكي مستدام بطابع تراثي",
+            "متاحف مشيرب، براحة مشيرب، M7 ومحطة مترو مشيرب الرئيسية"
+          ],
+          "url": "https://www.msheireb.com/"
+        },
+        {
+          "name_en": "The Pearl Island",
+          "name_ar": "جزيرة اللؤلؤة",
+          "cols_en": [
+            "Doha",
+            "Waterfront residential, marina & dining island",
+            "Porto Arabia, Medina Centrale, Qanat Quartier & Gewan Island"
+          ],
+          "cols_ar": [
+            "الدوحة",
+            "جزيرة سكنية وبحرية ومراسي ومطاعم",
+            "بورتو أرابيا، مدينا سنترال، قناة كارتييه وجزيرة جيوان"
+          ],
+          "url": "https://www.thepearlqatar.com/"
+        },
+        {
+          "name_en": "Lusail City",
+          "name_ar": "مدينة لوسيل",
+          "cols_en": [
+            "Al Daayen",
+            "Planned smart city north of Doha",
+            "Lusail Stadium, Lusail Boulevard, Katara Towers & Place Vendôme"
+          ],
+          "cols_ar": [
+            "الضعاين",
+            "مدينة ذكية مخططة شمال الدوحة",
+            "استاد لوسيل، درب لوسيل، أبراج كتارا وبلاس فاندوم"
+          ],
+          "url": "https://www.lusail.com/"
+        },
+        {
+          "name_en": "Al Rayyan & Education City",
+          "name_ar": "الريان والمدينة التعليمية",
+          "cols_en": [
+            "Al Rayyan",
+            "Academic, sporting & family residential hub",
+            "Qatar Foundation, Qatar National Library, Aspire Park & Mall of Qatar"
+          ],
+          "cols_ar": [
+            "الريان",
+            "مركز أكاديمي ورياضي وسكني عائلي",
+            "مؤسسة قطر، مكتبة قطر الوطنية، حديقة أسباير وقطر مول"
+          ],
+          "url": "https://www.qf.org.qa/education-city"
+        },
+        {
+          "name_en": "Al Wakrah",
+          "name_ar": "الوكرة",
+          "cols_en": [
+            "Al Wakrah",
+            "Historic southern coastal city",
+            "Souq Al Wakrah, Al Janoub Stadium & Al Wakrah Family Beach"
+          ],
+          "cols_ar": [
+            "الوكرة",
+            "مدينة ساحلية تاريخية جنوب الدوحة",
+            "سوق الوكرة، استاد الجنوب وشاطئ الوكرة للعائلات"
+          ],
+          "url": "https://visitqatar.com/intl-en/about-qatar/explore-qatar/al-wakrah"
+        },
+        {
+          "name_en": "Al Khor",
+          "name_ar": "الخور",
+          "cols_en": [
+            "Al Khor",
+            "Northern coastal & pearling heritage town",
+            "Al Bayt Stadium, Al Thakira Mangroves & Purple Island"
+          ],
+          "cols_ar": [
+            "الخور",
+            "مدينة ساحلية شمالية بتراث اللؤلؤ",
+            "استاد البيت، غابات قرم الذخيرة وجزيرة بن غنام"
+          ],
+          "url": "https://visitqatar.com/intl-en/about-qatar/explore-qatar/al-khor"
+        },
+        {
+          "name_en": "Al Shahaniya",
+          "name_ar": "الشحانية",
+          "cols_en": [
+            "Al Shahaniya",
+            "Central-west desert heritage municipality",
+            "Al Shahaniya Camel Racetrack, Oryx Sanctuary & FBQ Museum"
+          ],
+          "cols_ar": [
+            "الشحانية",
+            "بلدية تراث صحراوي في الوسط الغربي",
+            "ميدان الشحانية لسباقات الهجن، محمية المها ومتحف الشيخ فيصل"
+          ],
+          "url": "https://visitqatar.com/"
+        },
+        {
+          "name_en": "Al Shamal (Madinat Al Shamal)",
+          "name_ar": "الشمال (مدينة الشمال)",
+          "cols_en": [
+            "Al Shamal",
+            "Northernmost coastal & archaeological region",
+            "Al Zubarah UNESCO Site, Al Ruwais Port & Zulal Wellness Resort"
+          ],
+          "cols_ar": [
+            "الشمال",
+            "أقصى شمال قطر الساحلي والأثري",
+            "موقع الزبارة (اليونسكو)، ميناء الرويس ومنتجع زلال الصحي"
+          ],
+          "url": "https://visitqatar.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Eight Municipalities",
+          "text": "Qatar is organised into 8 municipalities under the Ministry of Municipality (mme.gov.qa), using numbered Zone/Street/Building blue address plates nationwide."
+        },
+        {
+          "title": "Doha Metro & Lusail Tram",
+          "text": "The Doha Metro (Red, Green, and Gold lines) connects Hamad International Airport, Al Wakrah, Msheireb, West Bay, Education City, and Lusail Tram."
+        },
+        {
+          "title": "Population Concentration",
+          "text": "Per World Bank 2025 estimates (2.87 million total), over 80% of Qatar's population resides in the Doha–Al Rayyan–Al Wakrah–Lusail metropolitan corridor."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ثماني بلديات",
+          "text": "تتوزع قطر على 8 بلديات تحت إشراف وزارة البلدية (mme.gov.qa)، مع نظام عنونة رقمي موحّد (منطقة / شارع / مبنى) باللوحات الزرقاء."
+        },
+        {
+          "title": "مترو الدوحة وترام لوسيل",
+          "text": "يربط مترو الدوحة (الخطوط الأحمر والأخضر والذهبي) مطار حمد الدولي بالوكرة ومشيرب والخليج الغربي والمدينة التعليمية وترام لوسيل."
+        },
+        {
+          "title": "التركز السكاني",
+          "text": "بحسب تقديرات البنك الدولي (2.87 مليون نسمة)، يعيش أكثر من 80% من السكان في المحور الحضري بين الدوحة والريان والوكرة ولوسيل."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Interior Qatar — Major Cities",
+          "title_ar": "وزارة الداخلية القطرية — المدن الرئيسية",
+          "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/aboutqatar/majorcities",
+          "org": "MOI Qatar"
+        },
+        {
+          "title_en": "Visit Qatar — Explore Qatar",
+          "title_ar": "زوروا قطر — استكشف قطر",
+          "url": "https://visitqatar.com/",
+          "org": "Qatar Tourism"
+        },
+        {
+          "title_en": "Qatar Rail — Doha Metro & Lusail Tram",
+          "title_ar": "الريل — مترو الدوحة وترام لوسيل",
+          "url": "https://www.qr.com.qa/",
+          "org": "Qatar Rail"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "8 luxury malls, department stores & heritage souqs",
+      "short_blurb_ar": "8 وجهات للتسوق الفاخر والبوتيكات والأسواق التراثية",
+      "meta_desc_en": "Verified guide to luxury boutiques, flagship malls and traditional souqs in Qatar: Place Vendôme, Printemps Doha, Al Hazm, Galeries Lafayette, Villaggio and Souq Waqif.",
+      "meta_desc_ar": "دليل موثّق للبوتيكات الفاخرة والمجمعات التجارية والأسواق التقليدية في قطر: بلاس فاندوم، برانتان الدوحة، الحزم، غاليري لافاييت، فيلاجيو وسوق واقف.",
+      "intro_en": [
+        "Qatar has built one of the Gulf's most concentrated luxury retail landscapes across Lusail, West Bay, Doha Oasis, and Katara. Opened in April 2022 in Lusail, Place Vendôme Qatar hosts the country's largest concentration of international luxury fashion and watch maisons along a Parisian-inspired waterfront canal.",
+        "Department-store luxury is led by Printemps Doha at Doha Oasis—the largest luxury department store in the Middle East—and Galeries Lafayette Doha at Katara Cultural Village. For quieter, appointment-led browsing, Al Hazm and Villaggio's Via Domo wing offer curated flagship boutiques.",
+        "Alongside international luxury houses, Souq Waqif and Gold Souq in central Doha remain essential destinations for traditional 21K/22K gold jewellery, aged oud, spices, handmade textiles, and Qatari craftsmanship."
+      ],
+      "intro_ar": [
+        "طوّرت قطر أحد أكثر مشاهد التسوق الفاخر تركيزاً في الخليج عبر لوسيل والخليج الغربي وواحة الدوحة وكتارا. ويضم مجمع بلاس فاندوم قطر في لوسيل (الذي افتُتح في أبريل 2022) أكبر تجمع لدور الأزياء والساعات العالمية الفاخرة على قناة مائية بتصميم مستوحى من العمارة الباريسية.",
+        "وتتصدر المتاجر الكبرى الفاخرة كل من برانتان الدوحة في واحة الدوحة — أكبر متجر فاخر متعدد الأقسام في الشرق الأوسط — وغاليري لافاييت الدوحة في الحي الثقافي كتارا، إلى جانب الحزم وجناح فيا دومو في فيلاجيو.",
+        "وإلى جانب الدور العالمية، يبقى سوق واقف وسوق الذهب في قلب الدوحة الوجهة الأساسية للذهب التقليدي والعود المعتّق والتوابل والمنسوجات والحرف القطرية."
+      ],
+      "columns_en": [
+        "Destination",
+        "Category",
+        "Location",
+        "Retail Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "الفئة",
+        "الموقع",
+        "أبرز العلامات والمزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Place Vendôme Qatar",
+          "name_ar": "بلاس فاندوم قطر (Place Vendôme)",
+          "cols_en": [
+            "Luxury Flagship Mall",
+            "Lusail",
+            "500+ stores; largest concentration of luxury maisons (Louis Vuitton, Chanel, Dior, Hermès, Cartier)"
+          ],
+          "cols_ar": [
+            "مجمع تسوق فاخر رئيسي",
+            "لوسيل",
+            "أكثر من 500 متجر؛ أكبر تجمع للدور الفاخرة العالمية في قطر"
+          ],
+          "url": "https://www.placevendomeqatar.com/"
+        },
+        {
+          "name_en": "Printemps Doha",
+          "name_ar": "برانتان الدوحة (Printemps Doha)",
+          "cols_en": [
+            "Luxury Department Store",
+            "Doha Oasis, Msheireb",
+            "Largest luxury department store in the Middle East; personal shopping & fine dining"
+          ],
+          "cols_ar": [
+            "متجر فاخر متعدد الأقسام",
+            "واحة الدوحة، مشيرب",
+            "أكبر متجر فاخر متعدد الأقسام في الشرق الأوسط مع خدمات التسوق الشخصي"
+          ],
+          "url": "https://doha.printemps.com/"
+        },
+        {
+          "name_en": "Al Hazm Mall",
+          "name_ar": "جاليري الحزم",
+          "cols_en": [
+            "Boutique Luxury Gallery",
+            "Al Markhiya, Doha",
+            "Carrara-marble open-air arcade with niche perfumery, bespoke tailoring & fine cafés"
+          ],
+          "cols_ar": [
+            "جاليري بوتيكات فاخرة",
+            "المرخية، الدوحة",
+            "ممرات من رخام كرارا تضم دور العطور النادرة والخياطة الراقية والمقاهي"
+          ],
+          "url": "https://www.alhazm.com/"
+        },
+        {
+          "name_en": "Galeries Lafayette Doha",
+          "name_ar": "غاليري لافاييت الدوحة",
+          "cols_en": [
+            "French Luxury Department Store",
+            "Katara Cultural Village",
+            "Curated fashion, beauty, haute parfumerie & outdoor cooled plaza"
+          ],
+          "cols_ar": [
+            "متجر فرنسي فاخر متعدد الأقسام",
+            "الحي الثقافي كتارا",
+            "أزياء ومستحضرات تجميل وعطور راقية وساحة خارجية مكيّفة"
+          ],
+          "url": "https://www.galerieslafayette.qa/"
+        },
+        {
+          "name_en": "Villaggio Mall (Via Domo)",
+          "name_ar": "فيلاجيو مول (جناح فيا دومو)",
+          "cols_en": [
+            "Luxury & Family Mall",
+            "Aspire Zone, Al Rayyan",
+            "Venetian-themed mall with Via Domo luxury wing housing flagship houses"
+          ],
+          "cols_ar": [
+            "مجمع تجاري فاخر وعائلي",
+            "منطقة أسباير، الريان",
+            "مجمع بطابع فينيسي يضم جناح فيا دومو للعلامات الفاخرة"
+          ],
+          "url": "https://www.villaggioqatar.com/"
+        },
+        {
+          "name_en": "Doha Festival City",
+          "name_ar": "دوحة فستيفال سيتي",
+          "cols_en": [
+            "Major Retail & Lifestyle Mall",
+            "Umm Salal Mohammed",
+            "Over 500 international retail, fashion, beauty & home flagship stores"
+          ],
+          "cols_ar": [
+            "مجمع تسوق وترفيه رئيسي",
+            "أم صلال محمد",
+            "أكثر من 500 متجر دولي للأزياء والجمال والمنزل"
+          ],
+          "url": "https://www.dohafestivalcity.com/"
+        },
+        {
+          "name_en": "Lagoona Mall",
+          "name_ar": "لاجونا مول",
+          "cols_en": [
+            "Upscale Boutiques & Watches",
+            "West Bay Lagoon",
+            "Fifty One East flagship, haute horlogerie & quiet neighbourhood luxury"
+          ],
+          "cols_ar": [
+            "بوتيكات وساعات فاخرة",
+            "بحيرة الخليج الغربي",
+            "متجر فيفتي ون إيست الرئيسي والساعات الفاخرة والتسوق الهادئ"
+          ],
+          "url": "https://www.lagoonamall.com/"
+        },
+        {
+          "name_en": "Souq Waqif & Gold Souq",
+          "name_ar": "سوق واقف وسوق الذهب",
+          "cols_en": [
+            "Traditional Market",
+            "Central Doha",
+            "21K/22K gold jewellery, natural pearls, oud, spices, carpets & traditional garments"
+          ],
+          "cols_ar": [
+            "سوق تقليدي",
+            "وسط الدوحة",
+            "المجوهرات الذهبية واللؤلؤ والعود والتوابل والسجاد والأزياء التقليدية"
+          ],
+          "url": "https://visitqatar.com/intl-en/things-to-do/city-breaks/souq-waqif"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Tax-Free Retail Environment",
+          "text": "Qatar currently does not levy Value Added Tax (VAT) on retail goods, making luxury pricing competitive across the Gulf."
+        },
+        {
+          "title": "Opening Hours",
+          "text": "Major malls generally open 10:00 AM–10:00 PM Saturday–Wednesday and until 11:00 PM or midnight Thursday–Friday (with Friday midday prayer pause around 11:30 AM–1:00 PM)."
+        },
+        {
+          "title": "Consumer Protection",
+          "text": "Retail authenticity, pricing transparency, and warranties are regulated by the Ministry of Commerce and Industry (MoCI) Consumer Protection Department (hotline 16001)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تسوق بدون ضريبة قيمة مضافة",
+          "text": "لا تطبق قطر حالياً ضريبة القيمة المضافة (VAT) على مشتريات التجزئة، ما يمنح أسعار السلع الفاخرة تنافسية واضحة."
+        },
+        {
+          "title": "ساعات العمل",
+          "text": "تفتح المجمعات الكبرى عادةً من 10 صباحاً حتى 10 مساءً (وحتى 11 مساءً أو منتصف الليل يومي الخميس والجمعة)، مع توقف مؤقت وقت صلاة الجمعة."
+        },
+        {
+          "title": "حماية المستهلك",
+          "text": "تشرف إدارة حماية المستهلك بوزارة التجارة والصناعة (الخط الساخن 16001) على جودة السلع وشفافية الأسعار والضمانات."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Place Vendôme Qatar",
+          "title_ar": "بلاس فاندوم قطر",
+          "url": "https://www.placevendomeqatar.com/",
+          "org": "Place Vendôme Qatar"
+        },
+        {
+          "title_en": "Printemps Doha",
+          "title_ar": "برانتان الدوحة",
+          "url": "https://doha.printemps.com/",
+          "org": "Printemps Doha"
+        },
+        {
+          "title_en": "Visit Qatar — Shopping in Qatar",
+          "title_ar": "زوروا قطر — التسوق في قطر",
+          "url": "https://visitqatar.com/",
+          "org": "Qatar Tourism"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "8 essential rules · Dress, alcohol, privacy & 999",
+      "short_blurb_ar": "8 قواعد أساسية · اللباس والخصوصية والطوارئ 999",
+      "meta_desc_en": "Practical visitor and resident guidelines for Doha and Qatar: dress code, alcohol regulations, photography and privacy laws, Ramadan etiquette, transport and emergency numbers.",
+      "meta_desc_ar": "دليل عملي لقواعد المدن وآدابها في الدوحة وقطر: قواعد اللباس، ضوابط الكحول، قوانين التصوير والخصوصية، آداب رمضان، المترو، وأرقام الطوارئ.",
+      "intro_en": [
+        "Qatar is one of the safest countries in the world for residents and visitors, with clear public-order rules rooted in Qatari law and Gulf hospitality customs. Visitors who observe modest public dress, respect personal privacy, and follow local regulations around alcohol and photography navigate Doha effortlessly.",
+        "Official visitor guidance is published by Visit Qatar (Qatar Tourism) and the national e-government portal Hukoomi. Rules are consistently enforced in public spaces, malls, museums, government buildings, and on the Doha Metro.",
+        "Below is a concise, verified reference covering the eight areas residents and visitors most frequently need to check."
+      ],
+      "intro_ar": [
+        "تُعد قطر من أكثر دول العالم أماناً للمقيمين والزوار، وتستند قواعد النظام العام فيها إلى القانون القطري وتقاليد الضيافة الخليجية. ويسهل على الزائر التنقل في الدوحة بسلاسة عند مراعاة الحشمة في اللباس العام واحترام خصوصية الآخرين والالتزام بالأنظمة المحلية.",
+        "وتنشر منصة زوروا قطر (قطر للسياحة) وبوابة حكومي الإرشادات الرسمية للزوار والمقيمين، وتُطبَّق القواعد بوضوح في الأماكن العامة والمجمعات والمتاحف والمباني الحكومية ومترو الدوحة.",
+        "يُلخّص الجدول أدناه ثمانية محاور أساسية يحتاج الزوار والمقيمون للتحقق منها."
+      ],
+      "columns_en": [
+        "Topic",
+        "Rule / Custom in Qatar",
+        "Key Details",
+        "Authority / Reference"
+      ],
+      "columns_ar": [
+        "المحور",
+        "القاعدة / العرف في قطر",
+        "تفاصيل مهمة",
+        "الجهة المرجعية"
+      ],
+      "entries": [
+        {
+          "name_en": "Public Dress Code",
+          "name_ar": "قواعد اللباس العام",
+          "cols_en": [
+            "Modest attire covering shoulders and knees in public spaces",
+            "Swimwear is appropriate at hotel pools and private beaches; stricter attire applies in government offices & mosques",
+            "Visit Qatar"
+          ],
+          "cols_ar": [
+            "لباس محتشم يغطي الكتفين والركبتين في الأماكن العامة",
+            "ملابس السباحة مخصصة لمسابح الفنادق والشواطئ الخاصة؛ ويُشترط لباس أكثر تحفظاً في الدوائر الحكومية والمساجد",
+            "زوروا قطر"
+          ],
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips"
+        },
+        {
+          "name_en": "Alcohol & Zero-Tolerance Driving",
+          "name_ar": "ضوابط الكحول والقيادة",
+          "cols_en": [
+            "Served only in licensed hotel venues (age 21+); strictly illegal to import in luggage",
+            "Public intoxication is an offence; zero tolerance for drink-driving; residents require a QDC permit for home purchase",
+            "Hukoomi / MOI"
+          ],
+          "cols_ar": [
+            "يقتصر تقديمها على الفنادق المرخصة (21 عاماً فأكثر)؛ ويُمنع إدخالها عبر المطار",
+            "السكر العلني والقيادة تحت تأثير الكحول مخالفات جسيمة؛ ويحتاج المقيمون غير المسلمين لتصريح QDC",
+            "حكومي / وزارة الداخلية"
+          ],
+          "url": "https://hukoomi.gov.qa/"
+        },
+        {
+          "name_en": "Photography & Privacy Laws",
+          "name_ar": "قوانين التصوير والخصوصية",
+          "cols_en": [
+            "Never photograph people without consent, or military/government/security buildings",
+            "Posting photos or videos of individuals without permission can carry legal penalties under Qatar's privacy & cybercrime laws",
+            "Hukoomi / MOI"
+          ],
+          "cols_ar": [
+            "يُمنع تصوير الأشخاص دون إذنهم أو تصوير المباني العسكرية والحكومية والأمنية",
+            "نشر صور أو مقاطع لأشخاص دون موافقتهم يعرض للمساءلة بموجب قوانين الخصوصية والجرائم الإلكترونية",
+            "حكومي / وزارة الداخلية"
+          ],
+          "url": "https://portal.moi.gov.qa/"
+        },
+        {
+          "name_en": "Ramadan Public Etiquette",
+          "name_ar": "آداب شهر رمضان",
+          "cols_en": [
+            "No eating, drinking or smoking in public during daylight hours",
+            "Many hotels serve dining indoors behind screens for non-fasting guests; evenings become vibrant after Iftar",
+            "Visit Qatar"
+          ],
+          "cols_ar": [
+            "يُمنع الأكل والشرب والتدخين علناً خلال ساعات الصيام النهارية",
+            "توفر بعض الفنادق خدمة الطعام داخل قاعات مخصصة لغير الصائمين؛ وتنشط المدينة مساءً بعد الإفطار",
+            "زوروا قطر"
+          ],
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips"
+        },
+        {
+          "name_en": "Emergency & Essential Numbers",
+          "name_ar": "أرقام الطوارئ والخدمات الأساسية",
+          "cols_en": [
+            "999 for Police, Ambulance & Civil Defence; 16000 for Healthcare; 16001 for Consumer Protection",
+            "Emergency dispatch supports Arabic and English 24/7 nationwide",
+            "MOI / MoPH"
+          ],
+          "cols_ar": [
+            "999 للشرطة والإسعاف والدفاع المدني؛ 16000 للرعاية الصحية؛ 16001 لحماية المستهلك",
+            "خدمة الطوارئ متوفرة بالعربية والإنجليزية على مدار الساعة",
+            "الداخلية / الصحة"
+          ],
+          "url": "https://hukoomi.gov.qa/"
+        },
+        {
+          "name_en": "Doha Metro & Public Transport",
+          "name_ar": "مترو الدوحة والنقل العام",
+          "cols_en": [
+            "Separate Standard, Family (women & children), and Goldclub carriages",
+            "Eating, drinking, and chewing gum are prohibited on trains and platforms; Karwa taxis & Uber operate widely",
+            "Qatar Rail"
+          ],
+          "cols_ar": [
+            "مقصورات منفصلة: عادية، وعائلات (للنساء والأطفال)، والدرجة الذهبية",
+            "يُمنع الأكل والشرب ومضغ العلكة داخل القطارات والمحطات؛ وتتوفر سيارات كروة وأوبر",
+            "الريل"
+          ],
+          "url": "https://www.qr.com.qa/"
+        },
+        {
+          "name_en": "Customs & Prohibited Items",
+          "name_ar": "الجمارك والمواد المحظورة",
+          "cols_en": [
+            "Alcohol, pork products, narcotics, e-cigarettes/vapes, and unlicensed drones are prohibited/restricted",
+            "Carry original prescriptions for controlled medications; check General Authority of Customs before travelling",
+            "Qatar Customs"
+          ],
+          "cols_ar": [
+            "يُحظر إدخال الكحول ومنتجات الخنزير والمخدرات والسجائر الإلكترونية والدرونز غير المرخصة",
+            "احمل وصفة طبية أصلية للأدوية الخاضعة للرقابة وراجع موقع الهيئة العامة للجمارك قبل السفر",
+            "الجمارك القطرية"
+          ],
+          "url": "https://www.customs.gov.qa/"
+        },
+        {
+          "name_en": "Hospitality & Greeting Customs",
+          "name_ar": "آداب الضيافة والتحية",
+          "cols_en": [
+            "Use the right hand for greeting, eating, and accepting Arabic coffee (gahwa)",
+            "Wait for a host of the opposite gender to extend their hand first; Friday is the main day of congregational prayer",
+            "Visit Qatar"
+          ],
+          "cols_ar": [
+            "استخدام اليد اليمنى للمصافحة وتناول القهوة العربية والطعام",
+            "انتظار مبادرة المضيف من الجنس الآخر عند المصافحة؛ والجمعة يوم الصلاة الجامعة",
+            "زوروا قطر"
+          ],
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Weekend & Working Week",
+          "text": "Qatar's official weekend is Friday and Saturday; the standard working week runs Sunday through Thursday."
+        },
+        {
+          "title": "Currency & Payments",
+          "text": "The Qatari riyal (QAR) is pegged to the US dollar at QAR 3.64 per USD 1. Contactless card payments are accepted almost everywhere."
+        },
+        {
+          "title": "Electricity & Connectivity",
+          "text": "Qatar uses Type G (UK-style three-pin) plugs at 240V / 50Hz. Ooredoo and Vodafone Qatar provide nationwide 5G coverage."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "عطلة نهاية الأسبوع",
+          "text": "العطلة الرسمية في قطر يومي الجمعة والسبت، ويمتد أسبوع العمل من الأحد إلى الخميس."
+        },
+        {
+          "title": "العملة والمدفوعات",
+          "text": "الريال القطري (QAR) مربوط بالدولار الأمريكي بسعر 3.64 ريال لكل دولار، والبطاقات اللاتلامسية مقبولة على نطاق واسع."
+        },
+        {
+          "title": "الكهرباء والاتصالات",
+          "text": "تستخدم قطر مقابس من النوع G (الثلاثية البريطانية) بجهد 240 فولت / 50 هرتز، مع تغطية 5G عبر أريدُ وفودافون قطر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Qatar — Travel Tips, Dress Code & Safety",
+          "title_ar": "زوروا قطر — نصائح السفر واللباس والسلامة",
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips",
+          "org": "Qatar Tourism"
+        },
+        {
+          "title_en": "Hukoomi — Qatar e-Government Portal",
+          "title_ar": "حكومي — بوابة الحكومة الإلكترونية القطرية",
+          "url": "https://hukoomi.gov.qa/",
+          "org": "Government of Qatar"
+        },
+        {
+          "title_en": "General Authority of Customs Qatar",
+          "title_ar": "الهيئة العامة للجمارك — قطر",
+          "url": "https://www.customs.gov.qa/",
+          "org": "Qatar Customs"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "7 research labs, surgical robotics & QSTP hubs",
+      "short_blurb_ar": "7 مختبرات أبحاث وروبوتات جراحية ومراكز في QSTP",
+      "meta_desc_en": "Verified guide to robotics in Qatar: QCRI (HBKU), Carnegie Mellon University in Qatar, Qatar University KINDI Center, QSTP deep-tech hub, and clinical surgical robotics.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في قطر: معهد قطر لبحوث الحوسبة، جامعة كارنيجي ميلون قطر، مركز كندي بجامعة قطر، واحة قطر للعلوم والتكنولوجيا، والروبوتات الجراحية.",
+      "intro_en": [
+        "Robotics activity in Qatar is concentrated in academic research inside Education City and Qatar University, deep-tech incubation at Qatar Science & Technology Park (QSTP), and applied deployments in healthcare, energy inspection, and desert agriculture.",
+        "Carnegie Mellon University in Qatar (CMU-Q) conducts active AI-robotics research—including Greenhouse-5.0 autonomous agricultural monitoring—while Hamad Bin Khalifa University's Qatar Computing Research Institute (QCRI) and Qatar University's KINDI Center for Computing Research lead autonomous systems and cybersecurity-for-robotics work.",
+        "In clinical practice, Hamad Medical Corporation (HMC) and Sidra Medicine operate robot-assisted surgical programmes, while youth STEM robotics thrives through the Qatar Scientific Club and national World Robot Olympiad (WRO) qualifiers."
+      ],
+      "intro_ar": [
+        "يتركز نشاط الروبوتات في قطر في البحث الأكاديمي داخل المدينة التعليمية وجامعة قطر، وحاضنات التقنيات العميقة في واحة قطر للعلوم والتكنولوجيا (QSTP)، والتطبيقات العملية في الرعاية الصحية وفحص منشآت الطاقة والزراعة الذكية.",
+        "وتنفّذ جامعة كارنيجي ميلون في قطر أبحاثاً متقدمة في الروبوتات المدعومة بالذكاء الاصطناعي (مثل مشروع Greenhouse-5.0 للزراعة الذكية)، بينما يقود معهد قطر لبحوث الحوسبة (QCRI) ومركز كندي بجامعة قطر أبحاث الأنظمة الذاتية.",
+        "وعلى الصعيد الطبي، تشغّل مؤسسة حمد الطبية وسدرة للطب برامج للجراحة بمساعدة الروبوت، فيما ينشط تعليم الروبوتات للناشئة عبر النادي العلمي القطري وتصفيات أولمبياد الروبوت العالمي."
+      ],
+      "columns_en": [
+        "Institution / Programme",
+        "Domain",
+        "Location",
+        "Verified Activity"
+      ],
+      "columns_ar": [
+        "المؤسسة / البرنامج",
+        "المجال",
+        "الموقع",
+        "النشاط الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "Carnegie Mellon University in Qatar (CMU-Q)",
+          "name_ar": "جامعة كارنيجي ميلون في قطر (CMU-Q)",
+          "cols_en": [
+            "Academic AI & Robotics Research",
+            "Education City, Al Rayyan",
+            "AI-robotics labs including Greenhouse-5.0 autonomous greenhouse robotics & autonomous systems"
+          ],
+          "cols_ar": [
+            "أبحاث أكاديمية في الذكاء الاصطناعي والروبوتات",
+            "المدينة التعليمية، الريان",
+            "مختبرات الروبوتات والذكاء الاصطناعي بما في ذلك مشروع Greenhouse-5.0 للزراعة الذاتية"
+          ],
+          "url": "https://www.qatar.cmu.edu/project-tags/ai-robotics/"
+        },
+        {
+          "name_en": "Qatar Computing Research Institute (QCRI — HBKU)",
+          "name_ar": "معهد قطر لبحوث الحوسبة (QCRI — جامعة حمد بن خليفة)",
+          "cols_en": [
+            "National Computing & AI Research",
+            "Education City, Al Rayyan",
+            "Qatar Center for Artificial Intelligence (QCAI); autonomous systems, computer vision & robotics AI"
+          ],
+          "cols_ar": [
+            "أبحاث وطنية في الحوسبة والذكاء الاصطناعي",
+            "المدينة التعليمية، الريان",
+            "مركز قطر للذكاء الاصطناعي (QCAI)؛ أبحاث الأنظمة الذاتية والرؤية الحاسوبية"
+          ],
+          "url": "https://qcai.qcri.org/"
+        },
+        {
+          "name_en": "Qatar Science & Technology Park (QSTP)",
+          "name_ar": "واحة قطر للعلوم والتكنولوجيا (QSTP)",
+          "cols_en": [
+            "Deep-Tech Free Zone & Incubator",
+            "Education City, Al Rayyan",
+            "Hosts corporate R&D centres, robotics/automation startups, and Qatar Foundation tech transfer"
+          ],
+          "cols_ar": [
+            "منطقة حرة وحاضنة للتقنيات العميقة",
+            "المدينة التعليمية، الريان",
+            "تحتضن مراكز البحث والتطوير للشركات الناشئة في الروبوتات والأتمتة"
+          ],
+          "url": "https://qstp.qa/"
+        },
+        {
+          "name_en": "Qatar University — College of Engineering & KINDI Center",
+          "name_ar": "جامعة قطر — كلية الهندسة ومركز كندي",
+          "cols_en": [
+            "University Robotics & Mechatronics",
+            "Doha (Qatar University)",
+            "Autonomous vehicles, drones, industrial robotics and embedded systems research"
+          ],
+          "cols_ar": [
+            "الروبوتات والميكاترونكس الجامعية",
+            "الدوحة (جامعة قطر)",
+            "أبحاث المركبات الذاتية والطائرات المسيرة والروبوتات الصناعية"
+          ],
+          "url": "https://www.qu.edu.qa/engineering"
+        },
+        {
+          "name_en": "Hamad Medical Corporation — Robotic Surgery",
+          "name_ar": "مؤسسة حمد الطبية — الجراحة الروبوتية",
+          "cols_en": [
+            "Clinical Surgical Robotics",
+            "Doha",
+            "Minimally invasive robot-assisted surgical procedures across urology and general surgery"
+          ],
+          "cols_ar": [
+            "الروبوتات الجراحية السريرية",
+            "الدوحة",
+            "عمليات جراحية دقيقة بمساعدة الروبوت في جراحة المسالك البولية والجراحة العامة"
+          ],
+          "url": "https://www.hamad.qa/"
+        },
+        {
+          "name_en": "Sidra Medicine — Paediatric Robotic Surgery",
+          "name_ar": "سدرة للطب — الجراحة الروبوتية للأطفال",
+          "cols_en": [
+            "Specialist Paediatric Robotics",
+            "Education City, Al Rayyan",
+            "Robot-assisted minimally invasive surgery for women and paediatric patients"
+          ],
+          "cols_ar": [
+            "جراحة روبوتية تخصصية للنساء والأطفال",
+            "المدينة التعليمية، الريان",
+            "برامج جراحية دقيقة بمساعدة الروبوت للنساء والأطفال"
+          ],
+          "url": "https://www.sidra.org/"
+        },
+        {
+          "name_en": "Qatar Scientific Club (QSC)",
+          "name_ar": "النادي العلمي القطري",
+          "cols_en": [
+            "STEM & Youth Robotics",
+            "Mesaimeer, Doha",
+            "National robotics workshops, engineering labs & World Robot Olympiad Qatar participation"
+          ],
+          "cols_ar": [
+            "تعليم الروبوتات للناشئة والمبتكرين",
+            "مسيمير، الدوحة",
+            "ورش ومختبرات هندسية وروبوتات ومشاركات أولمبياد الروبوت العالمي"
+          ],
+          "url": "https://qsc.org.qa/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Research Funding",
+          "text": "Qatar Research, Development and Innovation Council (QRDI — qrdi.org.qa) funds applied R&D in automation, smart agriculture, and industrial robotics."
+        },
+        {
+          "title": "Education City Concentration",
+          "text": "Most advanced robotics labs in Qatar are clustered within Qatar Foundation's Education City (HBKU/QCRI, CMU-Q, and QSTP)."
+        },
+        {
+          "title": "Camel-Racing Robot Jockeys",
+          "text": "Qatar was an early adopter of lightweight remote-controlled robotic jockeys in camel racing at Al Shahaniya starting in 2005."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تمويل الأبحاث",
+          "text": "يموّل مجلس قطر للبحث والتطوير والابتكار (QRDI) مشاريع البحث التطبيقي في الأتمتة والزراعة الذكية والروبوتات الصناعية."
+        },
+        {
+          "title": "تركز المختبرات في المدينة التعليمية",
+          "text": "تتركز أبرز مختبرات الروبوتات في المدينة التعليمية التابعة لمؤسسة قطر (QCRI وCMU-Q وQSTP)."
+        },
+        {
+          "title": "الراكب الآلي في سباقات الهجن",
+          "text": "كانت قطر من أوائل الدول التي اعتمدت الراكب الآلي الخفيف الموجه عن بُعد في سباقات الهجن بميدان الشحانية منذ عام 2005."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Carnegie Mellon University in Qatar — AI & Robotics",
+          "title_ar": "جامعة كارنيجي ميلون قطر — الذكاء الاصطناعي والروبوتات",
+          "url": "https://www.qatar.cmu.edu/project-tags/ai-robotics/",
+          "org": "CMU-Q"
+        },
+        {
+          "title_en": "Qatar Center for Artificial Intelligence (QCAI / QCRI)",
+          "title_ar": "مركز قطر للذكاء الاصطناعي (QCAI / QCRI)",
+          "url": "https://qcai.qcri.org/",
+          "org": "HBKU / QCRI"
+        },
+        {
+          "title_en": "Qatar Science & Technology Park (QSTP)",
+          "title_ar": "واحة قطر للعلوم والتكنولوجيا",
+          "url": "https://qstp.qa/",
+          "org": "Qatar Foundation"
+        },
+        {
+          "title_en": "Qatar Research, Development and Innovation Council (QRDI)",
+          "title_ar": "مجلس قطر للبحث والتطوير والابتكار",
+          "url": "https://qrdi.org.qa/",
+          "org": "QRDI"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Nascent sector anchored by QCRI & QSTP",
+      "short_blurb_ar": "دليل سياقي · قطاع ناشئ يرتكز على QCRI وQSTP",
+      "meta_desc_en": "Honest context guide to embodied AI and humanoid robotics in Qatar: current state of research at QCRI, CMU-Q, QSTP, and Qatar National AI Strategy.",
+      "meta_desc_ar": "دليل سياقي موضوعي حول الذكاء الاصطناعي المجسّد والروبوتات البشرية في قطر: واقع الأبحاث في QCRI وCMU-Q وQSTP والاستراتيجية الوطنية للذكاء الاصطناعي.",
+      "context_note_en": "Editorial note: Qatar does not currently host commercial humanoid-robot manufacturing plants. This page documents the verified academic research labs, national AI strategy, and deep-tech hubs where embodied and physical AI work is emerging.",
+      "context_note_ar": "ملاحظة تحريرية: لا تحتضن قطر حالياً مصانع تجارية لإنتاج الروبوتات البشرية. توثّق هذه الصفحة المختبرات الأكاديمية والاستراتيجية الوطنية وحاضنات التقنية العميقة التي تشهد بدايات أبحاث الذكاء الاصطناعي المجسّد.",
+      "intro_en": [
+        "Embodied AI—connecting foundation models and perception systems to physical robots operating in real environments—is at an early, research-led stage in Qatar. Unlike global humanoid-hardware manufacturing hubs in the US or China, Qatar currently has no domestic commercial humanoid robot OEMs.",
+        "What does exist is a focused research and deployment ecosystem anchored in Education City. The Qatar Center for Artificial Intelligence (QCAI) at QCRI/HBKU, Carnegie Mellon University in Qatar (CMU-Q), and Qatar University conduct research in computer vision, autonomous navigation, and agricultural/industrial robotics, while Qatar Science & Technology Park (QSTP) incubates applied AI startups.",
+        "At the regional level, Qatar hosts Web Summit Qatar annually in Doha, drawing international robotics and physical-AI demonstrations, while the Ministry of Communications and Information Technology (MCIT) oversees the Qatar National AI Strategy and sovereign compute partnerships that could support future physical-AI workloads."
+      ],
+      "intro_ar": [
+        "لا يزال الذكاء الاصطناعي المجسّد — أي ربط النماذج التأسيسية وأنظمة الإدراك بالروبوتات الفيزيائية — في مرحلة مبكرة تقودها الأبحاث في قطر. وعلى عكس مراكز تصنيع الروبوتات البشرية في الولايات المتحدة والصين، لا توجد حالياً شركات محلية في قطر لتصنيع الروبوتات البشرية تجارياً.",
+        "في المقابل، تمتلك قطر منظومة بحثية مركزة في المدينة التعليمية، حيث يعمل مركز قطر للذكاء الاصطناعي (QCAI) في معهد QCRI، وجامعة كارنيجي ميلون في قطر، وجامعة قطر على أبحاث الرؤية الحاسوبية والملاحة الذاتية وروبوتات الزراعة، بينما تحتضن واحة قطر للعلوم والتكنولوجيا (QSTP) الشركات التقنية الناشئة.",
+        "وعلى الصعيد الإقليمي، تستضيف الدوحة سنوياً قمة الويب قطر (Web Summit Qatar) التي تستقطب عروضاً دولية للروبوتات والذكاء الاصطناعي، فيما تشرف وزارة الاتصالات وتكنولوجيا المعلومات على الاستراتيجية الوطنية للذكاء الاصطناعي."
+      ],
+      "columns_en": [
+        "Ecosystem Anchor",
+        "Role in Embodied / Physical AI",
+        "Location",
+        "Status"
+      ],
+      "columns_ar": [
+        "الجهة المحورية",
+        "الدور في الذكاء الاصطناعي المجسّد",
+        "الموقع",
+        "الوضع الحالي"
+      ],
+      "entries": [
+        {
+          "name_en": "Qatar Center for Artificial Intelligence (QCAI / QCRI)",
+          "name_ar": "مركز قطر للذكاء الاصطناعي (QCAI / QCRI)",
+          "cols_en": [
+            "Foundation models, Arabic AI & perception research",
+            "Education City, Al Rayyan",
+            "Active national research institute (HBKU)"
+          ],
+          "cols_ar": [
+            "أبحاث النماذج التأسيسية والذكاء الاصطناعي العربي والإدراك",
+            "المدينة التعليمية، الريان",
+            "معهد أبحاث وطني نشط (جامعة حمد بن خليفة)"
+          ],
+          "url": "https://qcai.qcri.org/"
+        },
+        {
+          "name_en": "CMU-Q AI & Autonomous Robotics Projects",
+          "name_ar": "مشاريع الذكاء الاصطناعي والروبوتات الذاتية — CMU-Q",
+          "cols_en": [
+            "Applied autonomous robotics (e.g. Greenhouse-5.0 agri-robotics)",
+            "Education City, Al Rayyan",
+            "Active university research"
+          ],
+          "cols_ar": [
+            "روبوتات ذاتية تطبيقية (مثل Greenhouse-5.0 للزراعة)",
+            "المدينة التعليمية، الريان",
+            "أبحاث جامعية نشطة"
+          ],
+          "url": "https://www.qatar.cmu.edu/projects/greenhouse-5-0-ai-robotics-for-automated-data-collection-analytics-and-decision-support-in-greenhouse-farming/"
+        },
+        {
+          "name_en": "Qatar Science & Technology Park (QSTP)",
+          "name_ar": "واحة قطر للعلوم والتكنولوجيا (QSTP)",
+          "cols_en": [
+            "Deep-tech incubation, AI Week & corporate R&D hosting",
+            "Education City, Al Rayyan",
+            "Active tech free zone & incubator"
+          ],
+          "cols_ar": [
+            "احتضان التقنيات العميقة وأسبوع الذكاء الاصطناعي والبحث والتطوير",
+            "المدينة التعليمية، الريان",
+            "منطقة حرة وحاضنة تقنية نشطة"
+          ],
+          "url": "https://qstp.qa/"
+        },
+        {
+          "name_en": "Ministry of Communications and Information Technology (MCIT)",
+          "name_ar": "وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)",
+          "cols_en": [
+            "National AI Strategy, Digital Agenda 2030 & regulatory policy",
+            "Doha",
+            "National policy authority"
+          ],
+          "cols_ar": [
+            "الاستراتيجية الوطنية للذكاء الاصطناعي والأجندة الرقمية 2030",
+            "الدوحة",
+            "الجهة التنظيمية الوطنية"
+          ],
+          "url": "https://www.mcit.gov.qa/"
+        },
+        {
+          "name_en": "Web Summit Qatar",
+          "name_ar": "قمة الويب قطر (Web Summit Qatar)",
+          "cols_en": [
+            "Annual international tech forum showcasing global AI & robotics startups",
+            "DECC, Doha",
+            "Annual event (since 2024)"
+          ],
+          "cols_ar": [
+            "ملتقى تقني دولي سنوي يستعرض شركات الذكاء الاصطناعي والروبوتات",
+            "مركز الدوحة للمعارض والمؤتمرات",
+            "فعالية سنوية (منذ 2024)"
+          ],
+          "url": "https://qatar.websummit.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "No Domestic Humanoid Manufacturing Yet",
+          "text": "As of late 2026, Qatar's physical-AI activity is centred on university research, autonomous inspection/agriculture pilots, and imported industrial or surgical systems rather than local humanoid manufacturing."
+        },
+        {
+          "title": "Digital Agenda 2030",
+          "text": "MCIT's Digital Agenda 2030 prioritises cloud infrastructure, sovereign AI models, and applied automation across logistics, energy, and healthcare."
+        },
+        {
+          "title": "Regional Context",
+          "text": "Across the GCC, embodied AI deployments are currently led by pilot programmes in logistics, port automation, and hospitality rather than mass humanoid adoption."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "غياب التصنيع المحلي للروبوتات البشرية حالياً",
+          "text": "حتى أواخر 2026، يتركز نشاط الذكاء الاصطناعي الفيزيائي في قطر في الأبحاث الجامعية وتجارب الزراعة والفحص والأنظمة الجراحية المستوردة."
+        },
+        {
+          "title": "الأجندة الرقمية 2030",
+          "text": "تضع الأجندة الرقمية 2030 لوزارة الاتصالات البنية السحابية والذكاء الاصطناعي السيادي والأتمتة في اللوجستيات والطاقة والصحة ضمن أولوياتها."
+        },
+        {
+          "title": "السياق الإقليمي",
+          "text": "على مستوى دول الخليج، تقتصر تطبيقات الذكاء الاصطناعي المجسّد حالياً على برامج تجريبية في اللوجستيات والموانئ والضيافة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Qatar Center for Artificial Intelligence (QCAI)",
+          "title_ar": "مركز قطر للذكاء الاصطناعي (QCAI)",
+          "url": "https://qcai.qcri.org/",
+          "org": "QCRI / HBKU"
+        },
+        {
+          "title_en": "CMU-Q — Greenhouse-5.0 AI Robotics Project",
+          "title_ar": "كارنيجي ميلون قطر — مشروع Greenhouse-5.0",
+          "url": "https://www.qatar.cmu.edu/projects/greenhouse-5-0-ai-robotics-for-automated-data-collection-analytics-and-decision-support-in-greenhouse-farming/",
+          "org": "CMU-Q"
+        },
+        {
+          "title_en": "Ministry of Communications and Information Technology (MCIT)",
+          "title_ar": "وزارة الاتصالات وتكنولوجيا المعلومات",
+          "url": "https://www.mcit.gov.qa/",
+          "org": "MCIT Qatar"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Natural-diamond & pearl market, MoCI rules",
+      "short_blurb_ar": "دليل سياقي · سوق يغلب عليه الألماس الطبيعي واللؤلؤ",
+      "meta_desc_en": "Honest context guide to lab-grown diamonds in Qatar: market preference for natural diamonds and pearls, Doha Jewellery & Watches Exhibition (DJWE), and MoCI hallmarking rules.",
+      "meta_desc_ar": "دليل سياقي حول الألماس المزروع مخبرياً في قطر: هيمنة الألماس الطبيعي واللؤلؤ الخليجي، معرض الدوحة للمجوهرات والساعات، ولوائح وزارة التجارة والصناعة والدمغ.",
+      "context_note_en": "Editorial note: Qatar's jewellery market remains overwhelmingly focused on natural diamonds, 21K/22K gold, and natural Arabian Gulf pearls. There is no large dedicated lab-grown diamond retail district in Doha; this guide explains the real local market, trade show context, and consumer protection rules.",
+      "context_note_ar": "ملاحظة تحريرية: يظل سوق المجوهرات في قطر متمحوراً بقوة حول الألماس الطبيعي والذهب عيار 21 و22 واللؤلؤ الطبيعي. ولا يوجد قطاع تجزئة واسع مخصص للألماس المزروع مخبرياً في الدوحة؛ يوضح هذا الدليل واقع السوق والمعارض ولوائح حماية المستهلك.",
+      "intro_en": [
+        "Qatar is a premier Gulf luxury jewellery market—anchored annually by the Doha Jewellery & Watches Exhibition (DJWE), whose 22nd edition in September–October 2026 hosted over 500 brands from 30 countries. Culturally and commercially, Qatari and GCC fine-jewellery buyers strongly favour natural diamonds, high-karat gold, and natural Gulf pearls as heirloom stores of value.",
+        "Lab-grown (synthetic) diamonds exist only as a small niche in Qatar, encountered mainly through select international fashion-jewellery retailers, online cross-border orders, or bespoke requests rather than standalone lab-grown flagship boutiques.",
+        "Buyers considering either natural or lab-grown stones in Qatar should insist on independent gemological certification (such as GIA or IGI, which explicitly distinguishes natural from laboratory-grown diamonds) and clear written disclosure on the invoice in line with Ministry of Commerce and Industry (MoCI) consumer protection standards."
+      ],
+      "intro_ar": [
+        "تُعد قطر من أبرز أسواق المجوهرات الفاخرة في الخليج، ويتصدرها سنوياً معرض الدوحة للمجوهرات والساعات (DJWE) الذي استقطبت نسخته الـ 22 في سبتمبر–أكتوبر 2026 أكثر من 500 علامة تجارية من 30 دولة. ويفضّل المستهلكون في قطر والخليج ثقافياً وتجارياً الألماس الطبيعي والذهب عالي العيار واللؤلؤ الطبيعي كأصول متوارثة.",
+        "أما الألماس المزروع مخبرياً فيشكّل شريحة محدودة جداً في السوق القطرية، ويظهر غالباً عبر بعض علامات المجوهرات العصرية الدولية أو الطلبات الإلكترونية، دون وجود سوق تجزئة مستقل واسع له في الدوحة.",
+        "ويُنصح المشترون عند اقتناء الألماس الطبيعي أو المخبري بطلب شهادة مختبر مستقل (مثل GIA أو IGI التي تميّز بوضوح بين الطبيعي والمخبري) مع إفصاح خطي صريح في الفاتورة وفق ضوابط وزارة التجارة والصناعة."
+      ],
+      "columns_en": [
+        "Institution / Event",
+        "Role in Qatar's Jewellery Sector",
+        "Location",
+        "Key Note"
+      ],
+      "columns_ar": [
+        "الجهة / الفعالية",
+        "الدور في قطاع المجوهرات القطري",
+        "الموقع",
+        "ملاحظة أساسية"
+      ],
+      "entries": [
+        {
+          "name_en": "Doha Jewellery & Watches Exhibition (DJWE)",
+          "name_ar": "معرض الدوحة للمجوهرات والساعات (DJWE)",
+          "cols_en": [
+            "Flagship Annual Luxury Jewellery Exhibition",
+            "DECC, Doha",
+            "22nd edition (Sep–Oct 2026) featured 500+ brands from 30 countries; predominantly natural diamonds & haute joaillerie"
+          ],
+          "cols_ar": [
+            "المعرض السنوي الأبرز للمجوهرات والساعات",
+            "مركز الدوحة للمعارض والمؤتمرات",
+            "ضمت النسخة 22 (سبتمبر–أكتوبر 2026) أكثر من 500 علامة من 30 دولة، يغلب عليها الألماس الطبيعي"
+          ],
+          "url": "https://www.djwe.com/"
+        },
+        {
+          "name_en": "Qatar General Organization for Standardization (QS) — Precious Metals Lab",
+          "name_ar": "الهيئة القطرية للمواصفات والتقييس — مختبر المعادن الثمينة",
+          "cols_en": [
+            "Official Assay, Hallmarking & Gemstone Testing",
+            "Doha",
+            "Regulates precious-metal purity hallmarking and gemstone verification in Qatar"
+          ],
+          "cols_ar": [
+            "فحص ودمغ المعادن الثمينة والأحجار الكريمة",
+            "الدوحة",
+            "تشرف على فحص عيارات المعادن الثمينة ودمغها والتحقق من الأحجار الكريمة"
+          ],
+          "url": "https://www.qs.org.qa/"
+        },
+        {
+          "name_en": "Ministry of Commerce and Industry (MoCI) — Consumer Protection",
+          "name_ar": "وزارة التجارة والصناعة — حماية المستهلك",
+          "cols_en": [
+            "Commercial Disclosure & Anti-Fraud Oversight",
+            "Doha (Hotline 16001)",
+            "Enforces accurate invoice descriptions and prohibits misrepresenting synthetic stones as natural"
+          ],
+          "cols_ar": [
+            "الرقابة التجارية ومكافحة الغش",
+            "الدوحة (الخط الساخن 16001)",
+            "تُلزم بالإفصاح الدقيق في الفواتير وتمنع بيع الأحجار المخبرية على أنها طبيعية"
+          ],
+          "url": "https://www.moci.gov.qa/"
+        },
+        {
+          "name_en": "Doha Gold Souq (Al Najada / Souq Waqif)",
+          "name_ar": "سوق الذهب بالدوحة (النجادة / سوق واقف)",
+          "cols_en": [
+            "Traditional Gold & Natural Jewellery Hub",
+            "Central Doha",
+            "Concentrated hub for hallmarked 21K/22K gold and natural-diamond bridal jewellery"
+          ],
+          "cols_ar": [
+            "مركز الذهب والمجوهرات التقليدي",
+            "وسط الدوحة",
+            "مركز رئيسي للذهب المدموغ عيار 21 و22 ومجوهرات الألماس الطبيعي"
+          ],
+          "url": "https://visitqatar.com/"
+        },
+        {
+          "name_en": "GIA & IGI Certification Standards (International Reference)",
+          "name_ar": "معايير شهادات GIA وIGI الدولية",
+          "cols_en": [
+            "Independent Diamond Grading & Origin Disclosure",
+            "Global / Accepted in Qatar",
+            "Standard independent reports clearly separating Natural Diamonds from Laboratory-Grown Diamonds"
+          ],
+          "cols_ar": [
+            "تصنيف الألماس والإفصاح عن المنشأ",
+            "عالمي / معتمد في قطر",
+            "تقارير مختبرية مستقلة تفصل بوضوح بين الألماس الطبيعي والمزروع مخبرياً"
+          ],
+          "url": "https://www.gia.edu/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Mandatory Disclosure",
+          "text": "Under GCC and Qatari commercial fraud regulations, retailers must disclose whether a stone is natural or laboratory-grown; passing off a synthetic diamond as natural is illegal."
+        },
+        {
+          "title": "Hallmarking & Assay",
+          "text": "Gold and precious metals sold in Qatar are subject to assay and hallmarking under the Qatar General Organization for Standardization (QS)."
+        },
+        {
+          "title": "Regional Trade Context",
+          "text": "Dubai (DMCC) is the primary GCC wholesale trading centre for both natural and lab-grown diamonds, whereas Doha functions primarily as a high-end luxury retail and collector market."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإفصاح الإلزامي",
+          "text": "بموجب أنظمة مكافحة الغش التجاري في قطر والخليج، يجب الإفصاح بوضوح عما إذا كان الألماس طبيعياً أم مزروعاً مخبرياً."
+        },
+        {
+          "title": "الفحص والدمغ",
+          "text": "تخضع المعادن الثمينة المباعة في قطر لفحص ودمغ الهيئة القطرية للمواصفات والتقييس (QS)."
+        },
+        {
+          "title": "السياق التجاري الإقليمي",
+          "text": "تُعد دبي (مركز دبي للسلع المتعددة) المركز الإقليمي الرئيسي لتجارة الجملة للألماس، فيما تركز الدوحة على سوق التجزئة الفاخرة والمقتنين."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Doha Jewellery & Watches Exhibition (DJWE)",
+          "title_ar": "معرض الدوحة للمجوهرات والساعات",
+          "url": "https://www.djwe.com/",
+          "org": "Visit Qatar / DJWE"
+        },
+        {
+          "title_en": "The Peninsula Qatar — 22nd DJWE Concludes (Oct 2026)",
+          "title_ar": "صحيفة ذا بينينسولا — ختام النسخة 22 من معرض الدوحة للمجوهرات (أكتوبر 2026)",
+          "url": "https://thepeninsulaqatar.com/article/04/10/2026/22nd-edition-of-doha-jewellery-watches-exhibition-concludes",
+          "org": "The Peninsula Qatar"
+        },
+        {
+          "title_en": "Qatar General Organization for Standardization (QS)",
+          "title_ar": "الهيئة القطرية للمواصفات والتقييس",
+          "url": "https://www.qs.org.qa/",
+          "org": "QS Qatar"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "7 national pillars · Fanar 2.0, MCIT & Doha clouds",
+      "short_blurb_ar": "7 ركائز وطنية · فنار 2.0 وMCIT والسحب السيادية بالدوحة",
+      "meta_desc_en": "Verified guide to sovereign AI in Qatar: MCIT National AI Strategy, Fanar 2.0 Arabic LLM by QCRI/HBKU, Google Cloud & Microsoft Azure Doha regions, and Ooredoo NVIDIA AI cloud.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي في قطر: الاستراتيجية الوطنية للذكاء الاصطناعي، نموذج فنار 2.0 العربي من QCRI، مناطق غوغل كلاود ومايكروسوفت أزور بالدوحة، ومنصة أريدُ السيادية.",
+      "intro_en": [
+        "Qatar has built one of the Middle East's clearest sovereign AI architectures, combining domestic Arabic foundation-model research with in-country hyperscale cloud regions and sovereign GPU infrastructure. Policy is led by the Ministry of Communications and Information Technology (MCIT) under the Qatar National Artificial Intelligence Strategy and Digital Agenda 2030.",
+        "On the model layer, the Qatar Computing Research Institute (QCRI) at Hamad Bin Khalifa University developed Fanar—Qatar's flagship Arabic-centric large language model—followed by Fanar 2.0 in 2026, specifically engineered for Arabic dialects, Islamic and regional cultural knowledge, and sovereign government deployment.",
+        "On the infrastructure layer, Doha hosts both a Google Cloud Region (me-central1) and a Microsoft Azure Qatar Central Cloud Region, complemented by Ooredoo Qatar's NVIDIA Cloud Partner sovereign AI platform—which signed a strategic sovereign AI deployment partnership with Commercial Bank in December 2026."
+      ],
+      "intro_ar": [
+        "طوّرت قطر واحدة من أوضح منظومات الذكاء الاصطناعي السيادي في الشرق الأوسط، عبر الجمع بين أبحاث النماذج اللغوية العربية محلياً ومناطق السحابة الكبرى داخل الدولة والبنية التحتية للحوسبة الفائقة. وتقود وزارة الاتصالات وتكنولوجيا المعلومات (MCIT) السياسات ضمن الاستراتيجية الوطنية للذكاء الاصطناعي والأجندة الرقمية 2030.",
+        "وعلى مستوى النماذج، طوّر معهد قطر لبحوث الحوسبة (QCRI) بجامعة حمد بن خليفة مشروع «فنار» (Fanar) كنموذج لغوي عربي رائد، تلاه إطلاق «فنار 2.0» في عام 2026 المصمم للغة العربية ولهجاتها والمعرفة الثقافية الإقليمية.",
+        "وعلى مستوى البنية التحتية، تستضيف الدوحة منطقة سحابية لغوغل كلاود (me-central1) ومنطقة مايكروسوفت أزور وسط قطر، إلى جانب منصة أريدُ قطر للذكاء الاصطناعي السيادي بالشراكة مع NVIDIA، والتي وقّعت في ديسمبر 2026 شراكة استراتيجية مع البنك التجاري القطري."
+      ],
+      "columns_en": [
+        "Initiative / Infrastructure",
+        "Layer",
+        "Operator / Authority",
+        "Verified Scope"
+      ],
+      "columns_ar": [
+        "المبادرة / البنية التحتية",
+        "الطبقة",
+        "المشغّل / الجهة",
+        "النطاق الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "Fanar & Fanar 2.0 Arabic LLM",
+          "name_ar": "نموذج فنار وفنار 2.0 العربي (Fanar)",
+          "cols_en": [
+            "Sovereign Arabic Foundation Model",
+            "QCRI / Hamad Bin Khalifa University",
+            "Multimodal Arabic-first LLM & app upgraded to Fanar 2.0 in 2026 with MCIT backing"
+          ],
+          "cols_ar": [
+            "نموذج لغوي عربي سيادي",
+            "معهد QCRI / جامعة حمد بن خليفة",
+            "نموذج عربي متعدد الوسائط وتطبيق حُدِّث إلى فنار 2.0 في 2026 بدعم وزارة الاتصالات"
+          ],
+          "url": "https://fanar.qa/"
+        },
+        {
+          "name_en": "Qatar National AI Strategy & Digital Agenda 2030",
+          "name_ar": "الاستراتيجية الوطنية للذكاء الاصطناعي والأجندة الرقمية 2030",
+          "cols_en": [
+            "National Policy & Governance",
+            "Ministry of Communications & Information Technology (MCIT)",
+            "Sets national AI ethics, data governance, talent & public-sector adoption targets"
+          ],
+          "cols_ar": [
+            "السياسة الوطنية والحوكمة",
+            "وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)",
+            "تحدد أخلاقيات الذكاء الاصطناعي وحوكمة البيانات وتبني القطاع العام"
+          ],
+          "url": "https://www.mcit.gov.qa/"
+        },
+        {
+          "name_en": "Ooredoo Qatar Sovereign AI Cloud (NVIDIA Cloud Partner)",
+          "name_ar": "سحابة أريدُ قطر للذكاء الاصطناعي السيادي (NVIDIA)",
+          "cols_en": [
+            "Sovereign GPU Compute",
+            "Ooredoo Qatar",
+            "In-country NVIDIA-powered sovereign AI infrastructure; Dec 2026 partnership with Commercial Bank"
+          ],
+          "cols_ar": [
+            "حوسبة GPU سيادية داخل الدولة",
+            "أريدُ قطر",
+            "بنية ذكاء اصطناعي سيادية مدعومة من NVIDIA؛ شراكة ديسمبر 2026 مع البنك التجاري"
+          ],
+          "url": "https://www.ooredoo.qa/"
+        },
+        {
+          "name_en": "Google Cloud Doha Region (me-central1)",
+          "name_ar": "منطقة غوغل كلاود الدوحة (me-central1)",
+          "cols_en": [
+            "In-Country Hyperscale Cloud",
+            "Google Cloud",
+            "Three-zone Doha cloud region supporting local data residency and enterprise AI services"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل الدولة",
+            "غوغل كلاود",
+            "منطقة سحابية من 3 نطاقات بالدوحة تدعم توطين البيانات وخدمات الذكاء الاصطناعي"
+          ],
+          "url": "https://cloud.google.com/about/locations"
+        },
+        {
+          "name_en": "Microsoft Azure Qatar Central Cloud Region",
+          "name_ar": "منطقة مايكروسوفت أزور وسط قطر",
+          "cols_en": [
+            "In-Country Hyperscale Cloud",
+            "Microsoft",
+            "Enterprise cloud & AI region in Doha enabling public-sector & financial data residency"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل الدولة",
+            "مايكروسوفت",
+            "منطقة سحابية في الدوحة تدعم توطين بيانات القطاعين العام والمالي"
+          ],
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "name_en": "National Cyber Security Agency (NCSA) — Data Privacy",
+          "name_ar": "الوكالة الوطنية للأمن السيبراني — حماية البيانات",
+          "cols_en": [
+            "Data Sovereignty & Compliance",
+            "NCSA Qatar",
+            "Oversees Qatar Personal Data Privacy Protection Law (Law No. 13 of 2016) & cloud compliance"
+          ],
+          "cols_ar": [
+            "سيادة البيانات والامتثال",
+            "الوكالة الوطنية للأمن السيبراني",
+            "تشرف على قانون حماية خصوصية البيانات الشخصية رقم 13 لسنة 2016 والامتثال السحابي"
+          ],
+          "url": "https://ncsa.gov.qa/"
+        },
+        {
+          "name_en": "Qatar Center for Artificial Intelligence (QCAI)",
+          "name_ar": "مركز قطر للذكاء الاصطناعي (QCAI)",
+          "cols_en": [
+            "National AI Research Hub",
+            "QCRI / HBKU",
+            "Coordinates national Arabic NLP, AI policy advice, and applied sector research"
+          ],
+          "cols_ar": [
+            "مركز الأبحاث الوطني للذكاء الاصطناعي",
+            "QCRI / جامعة حمد بن خليفة",
+            "ينسّق أبحاث معالجة اللغة العربية واستشارات سياسات الذكاء الاصطناعي"
+          ],
+          "url": "https://qcai.qcri.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Data Residency Law",
+          "text": "Qatar was the first GCC country to enact a standalone national data protection law (Law No. 13 of 2016 on Personal Data Privacy Protection), enforced by the National Cyber Security Agency."
+        },
+        {
+          "title": "Arabic AI Sovereignty",
+          "text": "Fanar 2.0 (QCRI/HBKU) focuses on high-accuracy Modern Standard Arabic and Gulf/MENA dialects to reduce reliance on foreign English-centric LLMs for public services."
+        },
+        {
+          "title": "Banking & Sovereign Compute",
+          "text": "In December 2026, Commercial Bank and Ooredoo Qatar signed a strategic partnership to deploy a sovereign AI platform hosted entirely inside Qatar."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون حماية البيانات الشخصية",
+          "text": "كانت قطر أول دولة خليجية تُصدر قانوناً مستقلاً لحماية خصوصية البيانات الشخصية (القانون رقم 13 لسنة 2016) تحت إشراف الوكالة الوطنية للأمن السيبراني."
+        },
+        {
+          "title": "سيادة الذكاء الاصطناعي العربي",
+          "text": "يركز نموذج فنار 2.0 على دقة اللغة العربية الفصحى واللهجات الخليجية والعربية لتقليل الاعتماد على النماذج الأجنبية في الخدمات العامة."
+        },
+        {
+          "title": "الحوسبة السيادية للقطاع المصرفي",
+          "text": "في ديسمبر 2026، وقّع البنك التجاري وأريدُ قطر شراكة استراتيجية لإطلاق منصة ذكاء اصطناعي سيادي مستضافة بالكامل داخل قطر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The Peninsula Qatar — Commercial Bank & Ooredoo Launch Sovereign AI Platform (Dec 2026)",
+          "title_ar": "صحيفة ذا بينينسولا — شراكة البنك التجاري وأريدُ لمنصة الذكاء الاصطناعي السيادي (ديسمبر 2026)",
+          "url": "https://thepeninsulaqatar.com/article/22/12/2026/commercial-bank-ooredoo-qatar-sign-strategic-partnership-to-launch-sovereign-ai-platform",
+          "org": "The Peninsula Qatar"
+        },
+        {
+          "title_en": "Middle East AI News — Qatar's Fanar 2.0 Arabic AI Platform (Mar 2026)",
+          "title_ar": "ميدل إيست إيه آي نيوز — ترقية منصة فنار 2.0 القطرية (مارس 2026)",
+          "url": "https://www.middleeastainews.com/p/qatars-national-ai-platforms-powerful",
+          "org": "Middle East AI News"
+        },
+        {
+          "title_en": "MCIT Qatar — Cloud & AI Initiatives",
+          "title_ar": "وزارة الاتصالات وتكنولوجيا المعلومات — مبادرات السحابة والذكاء الاصطناعي",
+          "url": "https://www.mcit.gov.qa/",
+          "org": "MCIT Qatar"
+        },
+        {
+          "title_en": "National Cyber Security Agency (NCSA Qatar)",
+          "title_ar": "الوكالة الوطنية للأمن السيبراني — قطر",
+          "url": "https://ncsa.gov.qa/",
+          "org": "NCSA Qatar"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "6 verified venues & festivals · Al Shahaniya & Hejen",
+      "short_blurb_ar": "6 ميادين ومهرجانات موثّقة · الشحانية ولجنة سباق الهجن",
+      "meta_desc_en": "Verified guide to camel racing in Qatar: Al Shahaniya Camel Racetrack, Hejen Racing Committee, H.H. the Amir's Sword Festival, Founder's Festival, and robot jockeys.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن والتقاليد في قطر: ميدان الشحانية، اللجنة المنظمة لسباق الهجن، مهرجان سيف سمو الأمير، ومهرجان المؤسس، والراكب الآلي.",
+      "intro_en": [
+        "Camel racing is one of Qatar's most cherished heritage sports, overseen officially by the Hejen Racing Committee (Organizing Committee for Camel Racing). The sport's national centrepiece is the Al Shahaniya Camel Racetrack, located roughly 40 minutes west of central Doha.",
+        "The primary racing season runs from October to April, when cooler desert temperatures allow morning and afternoon heats across age and distance categories. Major annual festivals—including the Founder Sheikh Jassim bin Mohammed bin Thani Purebred Arabian Camel Festival in December and His Highness the Amir's Sword Camel Festival in the spring—draw owners and spectators from across the GCC.",
+        "Since 2005, Qatar has used lightweight remote-controlled robotic jockeys mounted on the camels' saddles, controlled by trainers driving alongside the track in 4x4 vehicles—preserving the speed and excitement of the heritage sport while ensuring child-welfare standards."
+      ],
+      "intro_ar": [
+        "تُعد سباقات الهجن من أعرق الرياضات التراثية في قطر، وتشرف عليها رسمياً اللجنة المنظمة لسباق الهجن. ويحتضن ميدان الشحانية لسباقات الهجن — على بُعد نحو 40 دقيقة غرب الدوحة — أبرز السباقات والمهرجانات الوطنية.",
+        "يمتد موسم السباقات الرئيسي من أكتوبر إلى أبريل مع اعتدال الأجواء الصحراوية، وتتوزع الأشواط حسب الفئات العمرية والمسافات. وتستقطب المهرجانات الكبرى مثل مهرجان المؤسس الشيخ جاسم بن محمد بن ثاني في ديسمبر ومهرجان سيف سمو الأمير في الربيع ملاك الهجن من مختلف دول الخليج.",
+        "ومنذ عام 2005، اعتمدت قطر الراكب الآلي الخفيف الموجه عن بُعد لتوجيه المطايا أثناء السباق من قِبل المضمرين المرافقين بمحاذاة المضمار، بما يحفظ أصالة الرياضة ويحقق معايير السلامة."
+      ],
+      "columns_en": [
+        "Venue / Event / Body",
+        "Category",
+        "Location / Timing",
+        "Verified Details"
+      ],
+      "columns_ar": [
+        "الميدان / المهرجان / الجهة",
+        "الفئة",
+        "الموقع / التوقيت",
+        "التفاصيل الموثّقة"
+      ],
+      "entries": [
+        {
+          "name_en": "Al Shahaniya Camel Racetrack",
+          "name_ar": "ميدان الشحانية لسباقات الهجن",
+          "cols_en": [
+            "Premier National Racetrack",
+            "Al Shahaniya (west of Doha)",
+            "Hosts domestic & GCC championship races; open to visitors for morning training & race days"
+          ],
+          "cols_ar": [
+            "الميدان الوطني الرئيسي",
+            "الشحانية (غرب الدوحة)",
+            "يستضيف البطولات المحلية والخليجية؛ مفتوح للزوار في التدريبات الصباحية وأيام السباق"
+          ],
+          "url": "https://visitqatar.com/intl-en/things-to-do/adventures/camel-racing"
+        },
+        {
+          "name_en": "Hejen Racing Committee",
+          "name_ar": "اللجنة المنظمة لسباق الهجن",
+          "cols_en": [
+            "Official Governing Body",
+            "Al Shahaniya, Qatar",
+            "Publishes official season calendars, rules, race results & registration for owners"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية الرسمية",
+            "الشحانية، قطر",
+            "تصدر جداول الموسم الرسمي واللوائح ونتائج الأشواط وتسجيل الملاك"
+          ],
+          "url": "https://www.hejen.qa/"
+        },
+        {
+          "name_en": "H.H. the Amir's Sword Camel Festival",
+          "name_ar": "مهرجان سيف سمو الأمير للهجن",
+          "cols_en": [
+            "Flagship Annual Championship",
+            "Al Shahaniya · Spring (Mar/Apr)",
+            "Highest-prestige annual camel racing festival in Qatar with golden sword & trophy rounds"
+          ],
+          "cols_ar": [
+            "البطولة السنوية الأبرز",
+            "الشحانية · الربيع (مارس/أبريل)",
+            "أرفع مهرجان سنوي لسباقات الهجن في قطر يتوج بالسيف الذهبي والرموز"
+          ],
+          "url": "https://www.hejen.qa/"
+        },
+        {
+          "name_en": "Founder Sheikh Jassim bin Mohammed bin Thani Camel Festival",
+          "name_ar": "مهرجان المؤسس الشيخ جاسم بن محمد بن ثاني للهجن",
+          "cols_en": [
+            "Major Heritage Festival",
+            "Al Shahaniya · December",
+            "Held around Qatar National Day; features open sheikhs' races and tribesmen's races"
+          ],
+          "cols_ar": [
+            "مهرجان تراثي رئيسي",
+            "الشحانية · ديسمبر",
+            "يُقام تزامناً مع اليوم الوطني؛ يضم أشواط أصحاب السمو والشيوخ وأشواط أبناء القبائل"
+          ],
+          "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/preparations-complete-for-founders-camel-festival"
+        },
+        {
+          "name_en": "Al Shahaniya Camel Veterinary & Breeding Ecosystem",
+          "name_ar": "منظومة رعاية وتربية الهجن في الشحانية",
+          "cols_en": [
+            "Heritage Husbandry & Veterinary Care",
+            "Al Shahaniya",
+            "Dedicated camel enclosures (ezbas), specialist veterinary care & training tracks"
+          ],
+          "cols_ar": [
+            "العزب والرعاية البيطرية والتدريب",
+            "الشحانية",
+            "عزب مخصصة لتربية الهجن الأصيلة وعيادات بيطرية متخصصة ومضامير تدريب"
+          ],
+          "url": "https://www.hejen.qa/"
+        },
+        {
+          "name_en": "Souq Waqif Camel Pen",
+          "name_ar": "حظيرة الهجن في سوق واقف",
+          "cols_en": [
+            "Urban Heritage Landmark",
+            "Souq Waqif, Central Doha",
+            "Accessible city-centre encounter with Qatari camels near the Emiri Diwan"
+          ],
+          "cols_ar": [
+            "معلم تراثي في وسط المدينة",
+            "سوق واقف، وسط الدوحة",
+            "موقع سهل الوصول للتعرف على الإبل القطرية قرب الديوان الأميري"
+          ],
+          "url": "https://visitqatar.com/intl-en/things-to-do/city-breaks/souq-waqif"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Season & Visitor Timing",
+          "text": "Races run mainly from October to April. Visitors can observe early-morning training sessions (typically 6:00–9:00 AM) at Al Shahaniya free of charge."
+        },
+        {
+          "title": "Robot Jockeys Since 2005",
+          "text": "Qatar replaced human child jockeys with remote-controlled lightweight robotic jockeys in 2005, equipped with two-way radio and small whip actuators."
+        },
+        {
+          "title": "Broadcast & Results",
+          "text": "Official festival races are broadcast live on Al Rayyan TV and published by Qatar News Agency (QNA) and the Hejen Racing Committee (hejen.qa)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الموسم وأوقات الزيارة",
+          "text": "تُقام السباقات أساساً من أكتوبر إلى أبريل، ويمكن للزوار مشاهدة التدريبات الصباحية (عادة 6:00–9:00 صباحاً) في الشحانية مجاناً."
+        },
+        {
+          "title": "الراكب الآلي منذ 2005",
+          "text": "اعتمدت قطر الراكب الآلي الخفيف الموجه عن بُعد منذ عام 2005 لضمان معايير السلامة وحماية الأطفال."
+        },
+        {
+          "title": "البث والنتائج الرسمية",
+          "text": "تُنقل المهرجانات الكبرى مباشرة عبر قناة الريان وتُوثّق نتائجها وكالة الأنباء القطرية (قنا) واللجنة المنظمة لسباق الهجن (hejen.qa)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Hejen Racing Committee (Official Portal)",
+          "title_ar": "اللجنة المنظمة لسباق الهجن — الموقع الرسمي",
+          "url": "https://www.hejen.qa/",
+          "org": "Hejen Racing Committee"
+        },
+        {
+          "title_en": "Visit Qatar — Camel Racing at Al Shahaniya",
+          "title_ar": "زوروا قطر — سباقات الهجن في الشحانية",
+          "url": "https://visitqatar.com/intl-en/things-to-do/adventures/camel-racing",
+          "org": "Qatar Tourism"
+        },
+        {
+          "title_en": "Qatar News Agency — Founder's Camel Festival (Dec 2026)",
+          "title_ar": "وكالة الأنباء القطرية — مهرجان المؤسس لسباق الهجن (ديسمبر 2026)",
+          "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/preparations-complete-for-founders-camel-festival",
+          "org": "QNA"
+        }
+      ]
+    }
+  }
+}
