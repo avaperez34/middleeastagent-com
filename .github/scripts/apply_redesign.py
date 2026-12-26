@@ -2094,5 +2094,19 @@ def mea_main():
     open(os.path.join(ROOT,"robots.txt"),"w",encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: https://{D}/sitemap.xml\n")
     print(f"{D}: generated {total_pages} pages.")
 
+
+def _sync_mea_network_counts():
+    import glob
+    for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in (".git", ".github", "node_modules")]
+        for f in files:
+            if not f.endswith(".html"): continue
+            fp = os.path.join(root, f)
+            h = open(fp, encoding="utf-8", errors="ignore").read()
+            nh = h.replace("16 site Infinitle", "18-site Infinitle").replace("16-site Infinitle", "18-site Infinitle").replace("16 sites", "18 sites").replace("16 موقع", "18 موقع")
+            if nh != h:
+                open(fp, "w", encoding="utf-8").write(nh)
+
 if __name__ == "__main__":
+    _sync_mea_network_counts()
     mea_main()
