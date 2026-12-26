@@ -1,0 +1,2832 @@
+{
+  "country": "morocco",
+  "updated": "2026-12-26",
+  "country_meta_fr": {
+    "name": "Maroc",
+    "capital": "Rabat",
+    "intro": "Le Maroc, dont la capitale est Rabat, réunit neuf biens inscrits au patrimoine mondial de l'UNESCO, six tables classées au MENA's 50 Best 2026, les zones industrielles de Tanger Med et Casablanca Finance City, ainsi que le supercalculateur africain Toubkal à l'UM6P. Les 17 guides vérifiés reposent sur des sources officielles et indépendantes.",
+    "photo": "Marrakech et montagnes de l'Atlas"
+  },
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "10 heritage sites & museums · All 9 UNESCO World Heritage Sites (Fez, Marrakech, Rabat, Volubilis, Essaouira) & Musée Yves Saint Laurent",
+      "short_blurb_ar": "10 مواقع تراثية ومتاحف · مواقع اليونسكو التسعة في المغرب (فاس، مراكش، الرباط، وليلي، الصويرة) ومتحف إيف سان لوران",
+      "short_blurb_fr": "10 sites & musées · Les 9 sites UNESCO du Maroc (Fès, Marrakech, Rabat, Volubilis, Essaouira) & Musée YSL",
+      "meta_desc_en": "Verified guide to Morocco's heritage and museums: all 9 UNESCO World Heritage Sites (Fez, Marrakech, Rabat, Meknes, Volubilis, Aït-Ben-Haddou, Essaouira, Tetouan, El Jadida) plus Musée Yves Saint Laurent and Hassan II Mosque.",
+      "meta_desc_ar": "دليل موثّق لتراث المغرب ومتاحفه: مواقع التراث العالمي التسعة لليونسكو (فاس، مراكش، الرباط، مكناس، وليلي، آيت بن حدو، الصويرة، تطوان، الجديدة) ومسجد الحسن الثاني.",
+      "meta_desc_fr": "Guide vérifié du patrimoine et des musées du Maroc : les 9 biens inscrits à l'UNESCO (Fès, Marrakech, Rabat, Meknès, Volubilis, Aït-Ben-Haddou, Essaouira, Tétouan, El Jadida) et les grands musées.",
+      "intro_en": [
+        "Morocco holds nine cultural properties inscribed on the UNESCO World Heritage List—spanning imperial medinas (Fez, Marrakech, Meknes, Rabat), Roman Volubilis, Portuguese Mazagan (El Jadida), Atlantic Essaouira, Andalusian Tetouan, and the earthen ksar of Aït-Ben-Haddou.",
+        "Museum stewardship is anchored by the Fondation Nationale des Musées (FNM), alongside landmark private foundations such as Jardin Majorelle and Musée Yves Saint Laurent Marrakech."
+      ],
+      "intro_ar": [
+        "يضم المغرب تسعة مواقع ثقافية مسجلة على قائمة التراث العالمي لليونسكو، تشمل المدن العتيقة لفاس ومراكش ومكناس والرباط وتطوان والصويرة، والموقع الروماني وليلي وقصر آيت بن حدو ومدينة الجديدة.",
+        "وتتولى المؤسسة الوطنية للمتاحف (FNM) إدارة المتاحف الوطنية، إلى جانب مؤسسات ثقافية بارزة كحديقة ماجوريل ومتحف إيف سان لوران بمراكش."
+      ],
+      "intro_fr": [
+        "Le Maroc compte neuf biens culturels inscrits sur la Liste du patrimoine mondial de l'UNESCO : les médinas impériales de Fès, Marrakech, Meknès et Rabat, le site romain de Volubilis, Aït-Ben-Haddou, Essaouira, Tétouan et la cité portugaise de Mazagan (El Jadida).",
+        "Les musées nationaux sont fédérés par la Fondation Nationale des Musées (FNM), aux côtés d'institutions privées majeures comme le Jardin Majorelle et le Musée Yves Saint Laurent Marrakech."
+      ],
+      "columns_en": [
+        "Site / Museum",
+        "Designation",
+        "City / Region",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المتحف",
+        "التصنيف",
+        "المدينة / الجهة",
+        "أبرز المعالم"
+      ],
+      "columns_fr": [
+        "Site / Musée",
+        "Statut",
+        "Ville / Région",
+        "Points clés"
+      ],
+      "entries": [
+        {
+          "name_en": "Medina of Fez",
+          "name_ar": "المدينة العتيقة لفاس",
+          "name_fr": "Médina de Fès",
+          "cols_en": [
+            "UNESCO World Heritage (1981)",
+            "Fez",
+            "World's largest contiguous car-free urban medina and home to Al-Qarawiyyin (founded 859 CE)"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1981)",
+            "فاس",
+            "أكبر مدينة عتيقة خالية من السيارات وموطن جامعة القرويين (859 م)"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1981)",
+            "Fès",
+            "Plus grande médina piétonne au monde et université Al-Qarawiyyin (859)"
+          ],
+          "url": "https://whc.unesco.org/en/list/170/"
+        },
+        {
+          "name_en": "Medina of Marrakesh",
+          "name_ar": "المدينة العتيقة لمراكش",
+          "name_fr": "Médina de Marrakech",
+          "cols_en": [
+            "UNESCO World Heritage (1985)",
+            "Marrakech",
+            "Koutoubia Mosque, Bahia & El Badi Palaces, Saadian Tombs, and Jemaa el-Fnaa square"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1985)",
+            "مراكش",
+            "جامع الكتبية وقصر الباهية والبديع وساحة جامع الفنا"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1985)",
+            "Marrakech",
+            "Koutoubia, palais de la Bahia et El Badi, tombeaux Saadiens et place Jemaa el-Fna"
+          ],
+          "url": "https://whc.unesco.org/en/list/331/"
+        },
+        {
+          "name_en": "Rabat, Modern Capital and Historic City",
+          "name_ar": "الرباط — العاصمة الحديثة والمدينة التاريخية",
+          "name_fr": "Rabat, capitale moderne et ville historique",
+          "cols_en": [
+            "UNESCO World Heritage (2012)",
+            "Rabat",
+            "Kasbah of the Udayas, Hassan Tower, Chellah, and early-20th-century planned urbanism"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2012)",
+            "الرباط",
+            "قصبة الأوداية وصومعة حسان وشالة والعمارة الحضرية الحديثة"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (2012)",
+            "Rabat",
+            "Kasbah des Oudayas, tour Hassan, Chellah et urbanisme du XXe siècle"
+          ],
+          "url": "https://whc.unesco.org/en/list/1401/"
+        },
+        {
+          "name_en": "Ksar of Aït-Ben-Haddou",
+          "name_ar": "قصر آيت بن حدو",
+          "name_fr": "Ksar d'Aït-Ben-Haddou",
+          "cols_en": [
+            "UNESCO World Heritage (1987)",
+            "Ouarzazate (Drâa-Tafilalet)",
+            "Iconic earthen-clay fortified caravan ksar along the historic trans-Saharan route"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1987)",
+            "ورزازات",
+            "قصر طيني محصّن شهير على طريق القوافل الصحراوية التاريخي"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1987)",
+            "Ouarzazate",
+            "Ksar fortifié en terre crue emblématique de la route transsaharienne"
+          ],
+          "url": "https://whc.unesco.org/en/list/444/"
+        },
+        {
+          "name_en": "Archaeological Site of Volubilis",
+          "name_ar": "موقع وليلي الأثري",
+          "name_fr": "Site archéologique de Volubilis",
+          "cols_en": [
+            "UNESCO World Heritage (1997)",
+            "Near Meknes",
+            "Best-preserved Roman city in North Africa with intact in-situ mosaics and triumphal arch"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1997)",
+            "قرب مكناس",
+            "أفضل مدينة رومانية محفوظة في شمال أفريقيا بلوحات فسيفساء أصلية"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1997)",
+            "Près de Meknès",
+            "Cité romaine la mieux conservée d'Afrique du Nord et ses mosaïques in situ"
+          ],
+          "url": "https://whc.unesco.org/en/list/836/"
+        },
+        {
+          "name_en": "Medina of Essaouira (formerly Mogador)",
+          "name_ar": "المدينة العتيقة للصويرة",
+          "name_fr": "Médina d'Essaouira (anciennement Mogador)",
+          "cols_en": [
+            "UNESCO World Heritage (2001)",
+            "Essaouira",
+            "18th-century fortified Atlantic seaport blending North African and European military architecture"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2001)",
+            "الصويرة",
+            "ميناء أطلسي محصّن من القرن الثامن عشر بعمارة فريدة"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (2001)",
+            "Essaouira",
+            "Port atlantique fortifié du XVIIIe siècle"
+          ],
+          "url": "https://whc.unesco.org/en/list/753/"
+        },
+        {
+          "name_en": "Historic City of Meknes, Medina of Tétouan & El Jadida",
+          "name_ar": "مكناس وتطوان والمدينة البرتغالية الجديدة",
+          "name_fr": "Meknès, Médina de Tétouan & Cité portugaise d'El Jadida",
+          "cols_en": [
+            "Three UNESCO World Heritage Sites",
+            "Meknes, Tétouan & El Jadida",
+            "Bab Mansour & Ismaili capital (1996), Andalusian Tétouan (1997), and Mazagan cistern (2004)"
+          ],
+          "cols_ar": [
+            "ثلاثة مواقع لليونسكو",
+            "مكناس وتطوان والجديدة",
+            "باب منصور بمكناس، تطوان الأندلسية والمسقاة البرتغالية بالجديدة"
+          ],
+          "cols_fr": [
+            "Trois sites UNESCO",
+            "Meknès, Tétouan & El Jadida",
+            "Bab Mansour (1996), Tétouan andalouse (1997) et citerne de Mazagan (2004)"
+          ],
+          "url": "https://whc.unesco.org/en/statesparties/ma/"
+        },
+        {
+          "name_en": "Musée Yves Saint Laurent Marrakech & Jardin Majorelle",
+          "name_ar": "متحف إيف سان لوران وحديقة ماجوريل بمراكش",
+          "name_fr": "Musée Yves Saint Laurent Marrakech & Jardin Majorelle",
+          "cols_en": [
+            "Cultural Foundation & Museum",
+            "Marrakech",
+            "Studio KO-designed couture museum, Berber Museum, and Jacques Majorelle's botanical garden"
+          ],
+          "cols_ar": [
+            "مؤسسة ثقافية ومتحف",
+            "مراكش",
+            "متحف الأزياء بتصميم ستوديو KO والمتحف الأمازيغي وحديقة ماجوريل"
+          ],
+          "cols_fr": [
+            "Fondation culturelle & musée",
+            "Marrakech",
+            "Musée de couture (Studio KO), Musée berbère et jardin botanique Majorelle"
+          ],
+          "url": "https://www.museeyslmarrakech.com/en/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Nine UNESCO World Heritage Sites",
+          "text": "Morocco has 9 cultural properties inscribed on UNESCO's World Heritage List plus rich intangible heritage including Jemaa el-Fnaa and Tan-Tan Moussem."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تسعة مواقع للتراث العالمي",
+          "text": "يضم المغرب 9 مواقع ثقافية مسجلة على قائمة اليونسكو إضافة إلى تراث ثقافي غير مادي غني مثل ساحة جامع الفنا وموسم طانطان."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Neuf biens UNESCO",
+          "text": "Le Maroc compte 9 biens culturels au patrimoine mondial ainsi que plusieurs éléments au patrimoine immatériel (Jemaa el-Fna, Moussem de Tan-Tan)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Morocco",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – المغرب",
+          "title_fr": "UNESCO – Patrimoine mondial Maroc",
+          "url": "https://whc.unesco.org/en/statesparties/ma/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Musée Yves Saint Laurent Marrakech",
+          "title_ar": "متحف إيف سان لوران مراكش",
+          "title_fr": "Musée Yves Saint Laurent Marrakech",
+          "url": "https://www.museeyslmarrakech.com/en/",
+          "org": "Fondation Jardin Majorelle"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "6 accredited international schools · Lycée Lyautey (1921), Casablanca American School, Rabat American School, Lycée Descartes & GWA",
+      "short_blurb_ar": "6 مدارس دولية معتمدة · ليسيه ليوطي، الأمريكية بالدار البيضاء، الأمريكية بالرباط وليسيه ديكارت",
+      "short_blurb_fr": "6 écoles internationales accréditées · Lycée Lyautey, CAS, Rabat American School, Lycée Descartes & GWA",
+      "meta_desc_en": "Verified guide to accredited international schools in Morocco (Casablanca & Rabat): Casablanca American School (CAS), Rabat American School (RAS), Lycée Lyautey, Lycée Descartes, George Washington Academy, and American School of Marrakesh.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في المغرب (الدار البيضاء والرباط ومراكش): المدرسة الأمريكية بالدار البيضاء والرباط، ليسيه ليوطي وليسيه ديكارت.",
+      "meta_desc_fr": "Guide vérifié des écoles internationales au Maroc : Lycée Lyautey (AEFE), Casablanca American School, Rabat American School, Lycée Descartes et George Washington Academy.",
+      "intro_en": [
+        "Morocco hosts one of the largest AEFE French international school networks in the world alongside established American, IB, and British campuses in Casablanca, Rabat, Tangier, and Marrakech."
+      ],
+      "intro_ar": [
+        "يضم المغرب واحدة من أكبر شبكات المدارس الفرنسية الدولية (AEFE) في العالم إلى جانب مدارس أمريكية وبريطانية وبكالوريا دولية عريقة في الدار البيضاء والرباط وطنجة ومراكش."
+      ],
+      "intro_fr": [
+        "Le Maroc accueille l'un des plus vastes réseaux d'établissements français AEFE au monde, aux côtés d'écoles américaines, IB et britanniques réputées à Casablanca, Rabat, Tanger et Marrakech."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "City",
+        "Accreditation / Profile"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "المدينة",
+        "الاعتماد والنبذة"
+      ],
+      "columns_fr": [
+        "Établissement",
+        "Programme",
+        "Ville",
+        "Accréditation & profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Casablanca American School (CAS)",
+          "name_ar": "المدرسة الأمريكية بالدار البيضاء (CAS)",
+          "name_fr": "Casablanca American School (CAS)",
+          "cols_en": [
+            "American / IB Diploma",
+            "Casablanca",
+            "Founded 1973; non-profit NEASC and IB accredited K–12 school"
+          ],
+          "cols_ar": [
+            "أمريكي / البكالوريا الدولية",
+            "الدار البيضاء",
+            "تأسست عام 1973؛ مدرسة غير ربحية معتمدة من NEASC وIB"
+          ],
+          "cols_fr": [
+            "Américain / IB Diploma",
+            "Casablanca",
+            "Fondée en 1973 ; école à but non lucratif accréditée NEASC et IB"
+          ],
+          "url": "https://www.cas.ac.ma/"
+        },
+        {
+          "name_en": "Rabat American School (RAS)",
+          "name_ar": "المدرسة الأمريكية بالرباط (RAS)",
+          "name_fr": "Rabat American School (RAS)",
+          "cols_en": [
+            "American / IB Diploma",
+            "Rabat",
+            "Founded 1962; non-profit diplomatic & international school accredited by MSA and IB"
+          ],
+          "cols_ar": [
+            "أمريكي / البكالوريا الدولية",
+            "الرباط",
+            "تأسست عام 1962؛ مدرسة دولية غير ربحية معتمدة من MSA وIB"
+          ],
+          "cols_fr": [
+            "Américain / IB Diploma",
+            "Rabat",
+            "Fondée en 1962 ; école internationale accréditée MSA et IB"
+          ],
+          "url": "https://www.ras.ma/"
+        },
+        {
+          "name_en": "Lycée Lyautey (AEFE)",
+          "name_ar": "ليسيه ليوطي الفرنسي (AEFE)",
+          "name_fr": "Lycée Lyautey (AEFE)",
+          "cols_en": [
+            "French National (Baccalauréat)",
+            "Casablanca",
+            "Founded 1921; one of the largest AEFE-managed French lycées globally"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي (البكالوريا الفرنسية)",
+            "الدار البيضاء",
+            "تأسس عام 1921؛ أحد أكبر المعاهد الفرنسية التابعة لـ AEFE عالمياً"
+          ],
+          "cols_fr": [
+            "Baccalauréat français",
+            "Casablanca",
+            "Fondé en 1921 ; l'un des plus grands lycées français en gestion directe AEFE"
+          ],
+          "url": "https://www.lyceelyautey.org/"
+        },
+        {
+          "name_en": "Lycée Descartes (AEFE)",
+          "name_ar": "ليسيه ديكارت بالرباط (AEFE)",
+          "name_fr": "Lycée Descartes (AEFE)",
+          "cols_en": [
+            "French National (Baccalauréat)",
+            "Rabat",
+            "Flagship AEFE-managed French secondary school in Morocco's capital"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي (البكالوريا الفرنسية)",
+            "الرباط",
+            "أبرز ثانوية فرنسية تابعة لـ AEFE في العاصمة الرباط"
+          ],
+          "cols_fr": [
+            "Baccalauréat français",
+            "Rabat",
+            "Lycée français de référence en gestion directe AEFE dans la capitale"
+          ],
+          "url": "https://www.lycee-descartes.ac.ma/"
+        },
+        {
+          "name_en": "George Washington Academy (GWA)",
+          "name_ar": "أكاديمية جورج واشنطن (GWA)",
+          "name_fr": "George Washington Academy (GWA)",
+          "cols_en": [
+            "American / AP",
+            "Dar Bouazza, Casablanca",
+            "Founded 1998; MSA-accredited American international school with trilingual enrichment"
+          ],
+          "cols_ar": [
+            "أمريكي / AP",
+            "دار بوعزة، الدار البيضاء",
+            "تأسست عام 1998 ومعتمدة من MSA مع برامج ثلاثية اللغة"
+          ],
+          "cols_fr": [
+            "Américain / AP",
+            "Dar Bouazza, Casablanca",
+            "Fondée en 1998 ; école américaine accréditée MSA"
+          ],
+          "url": "https://www.gwa.ac.ma/"
+        },
+        {
+          "name_en": "American School of Marrakesh (ASM)",
+          "name_ar": "المدرسة الأمريكية بمراكش (ASM)",
+          "name_fr": "American School of Marrakesh (ASM)",
+          "cols_en": [
+            "American / AP",
+            "Marrakech",
+            "Founded 1995; non-profit MSA-accredited K–12 school serving Marrakech's international community"
+          ],
+          "cols_ar": [
+            "أمريكي / AP",
+            "مراكش",
+            "تأسست عام 1995 ومعتمدة من MSA وتخدم الجالية الدولية في مراكش"
+          ],
+          "cols_fr": [
+            "Américain / AP",
+            "Marrakech",
+            "Fondée en 1995 ; école K–12 à but non lucratif accréditée MSA"
+          ],
+          "url": "https://www.asm.ac.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Multilingual Pathways",
+          "text": "International schools in Morocco typically combine English or French core instruction with Arabic and Spanish/French language tracks."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المسارات متعددة اللغات",
+          "text": "تجمع المدارس الدولية في المغرب عادة بين التعليم الأساسي بالفرنسية أو الإنجليزية مع العربية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Parcours multilingues",
+          "text": "Les écoles internationales au Maroc associent couramment enseignement français ou américain, arabe et langues étrangères."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Casablanca American School",
+          "title_ar": "المدرسة الأمريكية بالدار البيضاء",
+          "title_fr": "Casablanca American School",
+          "url": "https://www.cas.ac.ma/",
+          "org": "CAS"
+        },
+        {
+          "title_en": "Lycée Lyautey Casablanca",
+          "title_ar": "ليسيه ليوطي الدار البيضاء",
+          "title_fr": "Lycée Lyautey Casablanca",
+          "url": "https://www.lyceelyautey.org/",
+          "org": "AEFE"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "5 prime urban & resort hubs · Casa Anfa, Marrakech Palmeraie, Rabat Souissi, Tangier Bay & ANCFCC land registry",
+      "short_blurb_ar": "5 مناطق عقارية ومطورون · كازا أنفا، نخيل مراكش، السويسي بالرباط، خليج طنجة والوكالة الوطنية للمحافظة العقارية",
+      "short_blurb_fr": "5 pôles résidentiels & fonciers · Casa Anfa, Palmeraie de Marrakech, Souissi Rabat, Tanger & ANCFCC",
+      "meta_desc_en": "Verified guide to Morocco's property communities and land registry: Casa Anfa (Casablanca Finance City), Rabat Souissi & Bouregreg, Marrakech Palmeraie, Tangier, and ANCFCC title rules.",
+      "meta_desc_ar": "دليل موثّق للمجتمعات العقارية في المغرب: كازا أنفا، السويسي بالرباط، نخيل مراكش، طنجة والوكالة الوطنية للمحافظة العقارية (ANCFCC).",
+      "meta_desc_fr": "Guide vérifié de l'immobilier résidentiel au Maroc : Casa Anfa (CFC), Souissi et Bouregreg à Rabat, Palmeraie de Marrakech, Tanger et registre foncier ANCFCC.",
+      "intro_en": [
+        "Morocco's flagship residential districts include Casablanca's Anfa and new Casa Anfa urban quarter, Rabat's diplomatic Souissi and Bouregreg Marina, Marrakech's historic Medina riads and Palmeraie golf estates, and Tangier's Mediterranean bay.",
+        "Freehold ownership by foreign individuals is permitted for urban, residential, and commercial titled property (Titre Foncier) registered with the National Agency for Land Conservation, Cadastre and Cartography (ANCFCC); agricultural land requires specific non-agricultural vocation clearance (AVNA)."
+      ],
+      "intro_ar": [
+        "تشمل أبرز الأحياء والمجمعات السكنية في المغرب حي أنفا وكازا أنفا بالدار البيضاء، وحي السويسي ومارينا أبي رقراق بالرباط، والرياضات التاريخية والنخيل بمراكش، وخليج طنجة.",
+        "ويُسمح للأجانب بتملك العقارات الحضرية المحفّظة (رسم عقاري) عبر الوكالة الوطنية للمحافظة العقارية (ANCFCC)، بينما تخضع الأراضي الفلاحية لشهادة الصبغة غير الفلاحية."
+      ],
+      "intro_fr": [
+        "L'immobilier résidentiel haut de gamme se concentre à Casablanca (Anfa, Casa Anfa), Rabat (Souissi, Bouregreg), Marrakech (riads de la médina et domaines de la Palmeraie) et Tanger.",
+        "Les étrangers peuvent acquérir librement des biens urbains titrés enregistrés auprès de l'ANCFCC ; les terrains agricoles nécessitent une attestation de vocation non agricole (AVNA)."
+      ],
+      "columns_en": [
+        "District / Authority",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Quartier / Autorité",
+        "Type",
+        "Localisation",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "ANCFCC – National Land Registry & Cadastre",
+          "name_ar": "الوكالة الوطنية للمحافظة العقارية والمسح العقاري (ANCFCC)",
+          "name_fr": "ANCFCC – Conservation foncière et cadastre",
+          "cols_en": [
+            "Government Land Registry",
+            "Nationwide",
+            "Official authority issuing Titre Foncier (freehold title deeds) and digital Muhafadati tracking"
+          ],
+          "cols_ar": [
+            "الوكالة الرسمية للتحفيظ العقاري",
+            "على مستوى المملكة",
+            "الجهة الرسمية لإصدار الرسوم العقارية (Titre Foncier) وخدمة محافظتي الرقمية"
+          ],
+          "cols_fr": [
+            "Registre foncier officiel",
+            "National",
+            "Autorité délivrant le Titre foncier et le suivi numérique Muhafadati"
+          ],
+          "url": "https://www.ancfcc.gov.ma/"
+        },
+        {
+          "name_en": "Casa Anfa & Casablanca Finance City District",
+          "name_ar": "كازا أنفا وقطب الدار البيضاء المالي",
+          "name_fr": "Casa Anfa & Casablanca Finance City",
+          "cols_en": [
+            "Master-Planned Urban Hub",
+            "Casablanca",
+            "350-hectare sustainable business, residential, and park district built on the former Anfa airport"
+          ],
+          "cols_ar": [
+            "قطب حضري ومالي مخطط",
+            "الدار البيضاء",
+            "مشروع حضري مستدام بمساحة 350 هكتاراً للأعمال والسكن والحدائق"
+          ],
+          "cols_fr": [
+            "Pôle urbain & financier",
+            "Casablanca",
+            "Quartier durable de 350 hectares mêlant bureaux CFC, résidences et parcs"
+          ],
+          "url": "https://casablancafinancecity.com/"
+        },
+        {
+          "name_en": "Bouregreg Valley & Rabat Souissi",
+          "name_ar": "وادي أبي رقراق وحي السويسي بالرباط",
+          "name_fr": "Vallée du Bouregreg & Rabat Souissi",
+          "cols_en": [
+            "Diplomatic & Waterfront Districts",
+            "Rabat–Salé",
+            "Embassy quarter of Souissi alongside the Bouregreg Marina, Grand Theatre of Rabat, and Mohammed VI Tower"
+          ],
+          "cols_ar": [
+            "حي دبلوماسي وواجهة نهرية",
+            "الرباط — سلا",
+            "حي السفارات بالسويسي ومارينا أبي رقراق وبرج محمد السادس والمسرح الكبير"
+          ],
+          "cols_fr": [
+            "Quartier diplomatique & marina",
+            "Rabat–Salé",
+            "Ambassades à Souissi, marina du Bouregreg, Grand Théâtre et Tour Mohammed VI"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        },
+        {
+          "name_en": "Marrakech Palmeraie, Hivernage & Historic Riads",
+          "name_ar": "نخيل مراكش والحي الشتوي والرياضات التاريخية",
+          "name_fr": "Palmeraie, Hivernage & Riads de Marrakech",
+          "cols_en": [
+            "Resort & Heritage Residential",
+            "Marrakech",
+            "Golf-front villas along Route de l'Ourika/Amizmiz, Hivernage residences, and restored medina riads"
+          ],
+          "cols_ar": [
+            "فيلات منتجعات ورياضات تراثية",
+            "مراكش",
+            "فيلات الغولف والحي الشتوي والرياضات التاريخية المرممة بالمدينة العتيقة"
+          ],
+          "cols_fr": [
+            "Villas & riads patrimoniaux",
+            "Marrakech",
+            "Domaines golfiques, quartier de l'Hivernage et riads restaurés en médina"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        },
+        {
+          "name_en": "Office des Changes (Foreign Currency Repatriation)",
+          "name_ar": "مكتب الصرف المغربي (تحويل عوائد الاستثمار)",
+          "name_fr": "Office des Changes (Garantie de retransfert)",
+          "cols_en": [
+            "Currency Regulator",
+            "Nationwide",
+            "Guarantees full repatriation of proceeds and capital gains when property is funded in foreign currency via a convertible dirham account"
+          ],
+          "cols_ar": [
+            "هيئة تنظيم الصرف",
+            "على مستوى المملكة",
+            "يضمن حرية تحويل عوائد البيع والأرباح عند الشراء بعملة أجنبية عبر حساب درهم قابل للتحويل"
+          ],
+          "cols_fr": [
+            "Régulateur des changes",
+            "National",
+            "Garantit le retransfert intégral du capital et des plus-values pour les investissements en devises"
+          ],
+          "url": "https://www.oc.gov.ma/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Convertible Dirham Rule",
+          "text": "Foreign buyers should transfer purchase funds in foreign currency through a Moroccan bank (documented for the Office des Changes) to secure guaranteed repatriation rights upon resale."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قاعدة الدرهم القابل للتحويل",
+          "text": "ينبغي للمشتري الأجنبي تحويل ثمن العقار بالعملة الأجنبية عبر بنك مغربي وتوثيقه لدى مكتب الصرف لضمان حق إعادة التحويل عند البيع."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Régime de convertibilité",
+          "text": "Le règlement par virement en devises via une banque marocaine (déclaré à l'Office des Changes) garantit le libre retransfert lors de la revente."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "ANCFCC – National Land Registry",
+          "title_ar": "الوكالة الوطنية للمحافظة العقارية",
+          "title_fr": "ANCFCC – Conservation foncière",
+          "url": "https://www.ancfcc.gov.ma/",
+          "org": "ANCFCC"
+        },
+        {
+          "title_en": "Office des Changes Morocco",
+          "title_ar": "مكتب الصرف المغربي",
+          "title_fr": "Office des Changes Maroc",
+          "url": "https://www.oc.gov.ma/en",
+          "org": "Office des Changes"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "6 MENA's 50 Best 2026 restaurants · Table 3 Casablanca (#11), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 & Farmers",
+      "short_blurb_ar": "6 مطاعم في قائمة 50 أفضل مطعم 2026 · Table 3 الدار البيضاء (#11) وLa Grande Table Marocaine (#19) وأربعة مطاعم بمراكش",
+      "short_blurb_fr": "6 tables au MENA's 50 Best 2026 · Table 3 Casablanca (#11), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 & Farmers",
+      "meta_desc_en": "Verified guide to fine dining in Morocco from MENA's 50 Best Restaurants 2026: Table 3 Casablanca (#11, Best in Morocco), La Grande Table Marocaine (#19, Art of Hospitality), Le Petit Cornichon (#21), Sesamo (#24), +61 (#31), and Farmers (#49).",
+      "meta_desc_ar": "دليل موثّق للمطاعم الراقية في المغرب وفق قائمة أفضل 50 مطعماً 2026: Table 3 بالدار البيضاء (#11، أفضل مطعم في المغرب) وخمسة مطاعم في مراكش.",
+      "meta_desc_fr": "Guide vérifié de la gastronomie au Maroc (MENA's 50 Best 2026) : Table 3 Casablanca (#11, Meilleur restaurant du Maroc), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 et Farmers.",
+      "intro_en": [
+        "Morocco placed six restaurants on Middle East & North Africa's 50 Best Restaurants 2026—second only to the UAE—led by Table 3 in Casablanca (#11, Best Restaurant in Morocco) and five Marrakech dining rooms including La Grande Table Marocaine at Royal Mansour (#19, winner of the 2026 Art of Hospitality Award) and Farmers (#49, Sustainable Restaurant Award)."
+      ],
+      "intro_ar": [
+        "حجز المغرب ستة مقاعد في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026، يتصدرها مطعم Table 3 بالدار البيضاء (#11، أفضل مطعم في المغرب) وخمسة مطاعم في مراكش منها La Grande Table Marocaine في رويال منصور (#19 وجائزة فن الضيافة 2026)."
+      ],
+      "intro_fr": [
+        "Le Maroc place six restaurants dans le classement MENA's 50 Best Restaurants 2026 : Table 3 à Casablanca (#11, Meilleur restaurant du Maroc) et cinq tables à Marrakech, dont La Grande Table Marocaine au Royal Mansour (#19, Prix de l'Art de l'hospitalité 2026) et Farmers (#49, Prix du restaurant durable)."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "City",
+        "MENA's 50 Best 2026"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "المدينة",
+        "تصنيف 50 أفضل مطعم 2026"
+      ],
+      "columns_fr": [
+        "Restaurant",
+        "Cuisine",
+        "Ville",
+        "MENA's 50 Best 2026"
+      ],
+      "entries": [
+        {
+          "name_en": "Table 3 (Chef Fayçal Bettioui)",
+          "name_ar": "تيبل 3 (Table 3)",
+          "name_fr": "Table 3 (Chef Fayçal Bettioui)",
+          "cols_en": [
+            "Contemporary Moroccan–French",
+            "Casablanca",
+            "No. 11 on MENA's 50 Best 2026 & Best Restaurant in Morocco 2026"
+          ],
+          "cols_ar": [
+            "مغربي فرنسي معاصر",
+            "الدار البيضاء",
+            "المرتبة 11 في قائمة 2026 وأفضل مطعم في المغرب"
+          ],
+          "cols_fr": [
+            "Gastronomie maroco-française contemporaine",
+            "Casablanca",
+            "N° 11 du MENA's 50 Best 2026 & Meilleur restaurant du Maroc"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "La Grande Table Marocaine (Royal Mansour)",
+          "name_ar": "لا غراند تابل ماروكين (رويال منصور)",
+          "name_fr": "La Grande Table Marocaine (Royal Mansour)",
+          "cols_en": [
+            "Haute Moroccan Gastronomy",
+            "Marrakech",
+            "No. 19 on MENA's 50 Best 2026 & Art of Hospitality Award 2026"
+          ],
+          "cols_ar": [
+            "مطبخ مغربي راقٍ",
+            "مراكش",
+            "المرتبة 19 في قائمة 2026 وجائزة فن الضيافة 2026"
+          ],
+          "cols_fr": [
+            "Haute gastronomie marocaine",
+            "Marrakech",
+            "N° 19 du MENA's 50 Best 2026 & Prix de l'Art de l'hospitalité 2026"
+          ],
+          "url": "https://www.royalmansour.com/en/marrakech/"
+        },
+        {
+          "name_en": "Le Petit Cornichon",
+          "name_ar": "لو بوتي كورنيشون",
+          "name_fr": "Le Petit Cornichon",
+          "cols_en": [
+            "Modern French Bistronomy",
+            "Guéliz, Marrakech",
+            "No. 21 on MENA's 50 Best 2026"
+          ],
+          "cols_ar": [
+            "مطبخ فرنسي معاصر",
+            "جيليز، مراكش",
+            "المرتبة 21 في قائمة أفضل 50 مطعماً 2026"
+          ],
+          "cols_fr": [
+            "Bistronomie française contemporaine",
+            "Guéliz, Marrakech",
+            "N° 21 du MENA's 50 Best Restaurants 2026"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "Sesamo (Royal Mansour)",
+          "name_ar": "سيزامو (رويال منصور)",
+          "name_fr": "Sesamo (Royal Mansour)",
+          "cols_en": [
+            "Fine Italian (Alajmo Brothers)",
+            "Marrakech",
+            "No. 24 on MENA's 50 Best 2026"
+          ],
+          "cols_ar": [
+            "مطبخ إيطالي راقٍ",
+            "مراكش",
+            "المرتبة 24 في قائمة أفضل 50 مطعماً 2026"
+          ],
+          "cols_fr": [
+            "Haute cuisine italienne (Frères Alajmo)",
+            "Marrakech",
+            "N° 24 du MENA's 50 Best Restaurants 2026"
+          ],
+          "url": "https://www.royalmansour.com/en/marrakech/"
+        },
+        {
+          "name_en": "+61",
+          "name_ar": "مطعم +61",
+          "name_fr": "+61",
+          "cols_en": [
+            "Contemporary Australian–Moroccan",
+            "Guéliz, Marrakech",
+            "No. 31 on MENA's 50 Best 2026"
+          ],
+          "cols_ar": [
+            "معاصر بمنتجات مغربية محلية",
+            "جيليز، مراكش",
+            "المرتبة 31 في قائمة أفضل 50 مطعماً 2026"
+          ],
+          "cols_fr": [
+            "Cuisine contemporaine de terroir",
+            "Guéliz, Marrakech",
+            "N° 31 du MENA's 50 Best Restaurants 2026"
+          ],
+          "url": "https://www.plus61.com/"
+        },
+        {
+          "name_en": "Farmers",
+          "name_ar": "فارمرز (Farmers)",
+          "name_fr": "Farmers",
+          "cols_en": [
+            "Farm-to-Table Sustainable Dining",
+            "Marrakech",
+            "No. 49 on MENA's 50 Best 2026 & Sustainable Restaurant Award 2026"
+          ],
+          "cols_ar": [
+            "مطبخ مستدام من المزرعة للمائدة",
+            "مراكش",
+            "المرتبة 49 في قائمة 2026 وجائزة المطعم المستدام 2026"
+          ],
+          "cols_fr": [
+            "Table durable de la ferme à l'assiette",
+            "Marrakech",
+            "N° 49 du MENA's 50 Best 2026 & Prix du restaurant durable"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's 50 Best 2026 Stronghold",
+          "text": "Six Moroccan restaurants appeared on the 2026 MENA's 50 Best list—five in Marrakech and No. 11 Table 3 in Casablanca."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حضور قوي في 2026",
+          "text": "دخلت ستة مطاعم مغربية قائمة 2026 (خمسة في مراكش ومطعم Table 3 بالدار البيضاء في المركز 11)."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Six tables classées en 2026",
+          "text": "Cinq adresses à Marrakech et Table 3 à Casablanca (#11) figurent au palmarès MENA's 50 Best 2026."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MENA's 50 Best Restaurants 2026",
+          "title_ar": "قائمة أفضل 50 مطعماً 2026",
+          "title_fr": "MENA's 50 Best Restaurants 2026",
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50",
+          "org": "50 Best"
+        },
+        {
+          "title_en": "Condé Nast Traveller ME – MENA's 50 Best 2026",
+          "title_ar": "كوندي ناست ترافلر – قائمة 2026",
+          "title_fr": "Condé Nast Traveller ME – Liste 2026",
+          "url": "https://www.cntravellerme.com/story/these-are-the-middle-east-and-north-africas-50-best-restaurants-for-2026",
+          "org": "Condé Nast Traveller"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "5 premier economic hubs · Casablanca Finance City (CFC), Tanger Med Zones (TFZ), Midparc Aerospace & AMDIE",
+      "short_blurb_ar": "5 أقطاب اقتصادية ومناطق تسريع صناعي · القطب المالي للدار البيضاء، طنجة المتوسط وميدبارك للطيران",
+      "short_blurb_fr": "5 pôles économiques & ZAI · Casablanca Finance City (CFC), Tanger Med Zones, Midparc & AMDIE",
+      "meta_desc_en": "Verified guide to Morocco's industrial acceleration zones and financial hubs: Casablanca Finance City (CFC), Tanger Med Zones (Tangier Free Zone), Midparc Aerospace, Technopolis Rabat, and AMDIE.",
+      "meta_desc_ar": "دليل موثّق لمناطق التسريع الصناعي والأقطاب المالية في المغرب: القطب المالي للدار البيضاء (CFC)، مناطق طنجة المتوسط، ميدبارك والوكالة المغربية للاستثمار.",
+      "meta_desc_fr": "Guide vérifié des zones d'accélération industrielle (ZAI) et pôles financiers au Maroc : Casablanca Finance City (CFC), Tanger Med Zones, Midparc et AMDIE.",
+      "intro_en": [
+        "Morocco has rebranded its traditional free zones as Industrial Acceleration Zones (Zones d'Accélération Industrielle – ZAI), anchored by Tanger Med Zones (Africa's leading Mediterranean container and automotive-export hub) and Casablanca Finance City (CFC), Africa's premier regional financial and corporate-headquarters hub."
+      ],
+      "intro_ar": [
+        "يطلق المغرب على مناطقه الحرة اسم مناطق التسريع الصناعي (ZAI)، وتتصدرها مناطق طنجة المتوسط (الأولى أفريقياً ومتوسطياً في الحاويات وتصدير السيارات) والقطب المالي للدار البيضاء (CFC) كأبرز مركز مالي في أفريقيا."
+      ],
+      "intro_fr": [
+        "Les anciennes zones franches marocaines opèrent sous le statut de Zones d'Accélération Industrielle (ZAI), dominées par Tanger Med Zones (premier hub portuaire et automobile d'Afrique) et Casablanca Finance City (CFC), place financière de référence sur le continent."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Type",
+        "Location",
+        "Focus & Incentives"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "النوع",
+        "الموقع",
+        "التخصص والحوافز"
+      ],
+      "columns_fr": [
+        "Zone / Autorité",
+        "Type",
+        "Localisation",
+        "Spécialité & avantages"
+      ],
+      "entries": [
+        {
+          "name_en": "Casablanca Finance City (CFC)",
+          "name_ar": "القطب المالي للدار البيضاء (CFC)",
+          "name_fr": "Casablanca Finance City (CFC)",
+          "cols_en": [
+            "Financial & Regional HQ Hub",
+            "Casablanca",
+            "Africa's top-ranked financial centre offering 5-year CIT exemption followed by 20% capped rate, simplified visas, and FX freedom"
+          ],
+          "cols_ar": [
+            "قطب مالي ومقار إقليمية",
+            "الدار البيضاء",
+            "المركز المالي الأول في أفريقيا بإعفاء ضريبي 5 سنوات وتسهيلات تأشيرات وصرف"
+          ],
+          "cols_fr": [
+            "Place financière & sièges régionaux",
+            "Casablanca",
+            "Première place financière d'Afrique : exonération IS 5 ans, facilités de change et visas"
+          ],
+          "url": "https://casablancafinancecity.com/"
+        },
+        {
+          "name_en": "Tanger Med Zones (Tangier Free Zone & Automotive City)",
+          "name_ar": "مناطق طنجة المتوسط (المنطقة الحرة طنجة)",
+          "name_fr": "Tanger Med Zones (TFZ & Automotive City)",
+          "cols_en": [
+            "Industrial Acceleration Zones (ZAI)",
+            "Tangier–Tetouan",
+            "1,200+ international industrial companies across automotive, aerospace, and logistics beside Africa's #1 container port"
+          ],
+          "cols_ar": [
+            "مناطق تسريع صناعي",
+            "طنجة — تطوان",
+            "أكثر من 1200 شركة صناعية عالمية في السيارات والطيران واللوجستيات بجوار ميناء طنجة المتوسط"
+          ],
+          "cols_fr": [
+            "Zones d'Accélération Industrielle",
+            "Tanger–Tétouan",
+            "Plus de 1 200 entreprises (automobile, aéronautique, logistique) adossées au port Tanger Med"
+          ],
+          "url": "https://www.tangermedzones.com/"
+        },
+        {
+          "name_en": "Midparc Casablanca (Aerospace ZAI)",
+          "name_ar": "ميدبارك الدار البيضاء (منطقة صناعة الطيران)",
+          "name_fr": "Midparc Casablanca (ZAI Aéronautique)",
+          "cols_en": [
+            "Aerospace Industrial Zone",
+            "Nouaceur, Casablanca",
+            "Dedicated aerospace & defence manufacturing zone near Mohammed V International Airport"
+          ],
+          "cols_ar": [
+            "منطقة صناعية للطيران",
+            "النواصر، الدار البيضاء",
+            "منطقة متخصصة في صناعة أجزاء الطائرات قرب مطار محمد الخامس الدولي"
+          ],
+          "cols_fr": [
+            "Zone industrielle aéronautique",
+            "Nouaceur, Casablanca",
+            "Parc industriel dédié à l'aéronautique près de l'aéroport Mohammed V"
+          ],
+          "url": "https://www.midparc.com/"
+        },
+        {
+          "name_en": "Technopolis Rabat",
+          "name_ar": "تكنوبوليس الرباط",
+          "name_fr": "Technopolis Rabat",
+          "cols_en": [
+            "ICT & Offshoring Park",
+            "Salé / Rabat",
+            "Flagship IT, engineering, and R&D offshoring park near Rabat"
+          ],
+          "cols_ar": [
+            "مجمع تكنولوجيا وترحيل خدمات",
+            "سلا / الرباط",
+            "قطب رائد لترحيل الخدمات التكنولوجية والهندسية والبحث والتطوير"
+          ],
+          "cols_fr": [
+            "Parc TIC & offshoring",
+            "Salé / Rabat",
+            "Pôle d'ingénierie informatique, R&D et services délocalisés"
+          ],
+          "url": "https://morocconow.com/"
+        },
+        {
+          "name_en": "AMDIE – Moroccan Investment & Export Development Agency",
+          "name_ar": "الوكالة المغربية لتنمية الاستثمارات والصادرات (AMDIE)",
+          "name_fr": "AMDIE – Agence marocaine de développement des investissements",
+          "cols_en": [
+            "National Investment Agency",
+            "Rabat",
+            "Administers Morocco's New Investment Charter grants and strategic project approvals"
+          ],
+          "cols_ar": [
+            "الوكالة الوطنية للاستثمار",
+            "الرباط",
+            "تشرف على منح ميثاق الاستثمار الجديد ودعم المشاريع الاستراتيجية"
+          ],
+          "cols_fr": [
+            "Agence nationale d'investissement",
+            "Rabat",
+            "Gère les primes de la Nouvelle Charte de l'Investissement"
+          ],
+          "url": "https://morocconow.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Trade Agreements",
+          "text": "Morocco holds Free Trade Agreements with both the European Union and the United States, plus AfCFTA and GAFTA."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اتفاقيات التجارة الحرة",
+          "text": "يرتبط المغرب باتفاقيات تجارة حرة مع الاتحاد الأوروبي والولايات المتحدة ومنطقة التجارة الحرة الأفريقية والعربية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Accords de libre-échange",
+          "text": "Le Maroc bénéficie d'accords de libre-échange avec l'Union européenne, les États-Unis, la ZLECAf et la Grande zone arabe."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Casablanca Finance City",
+          "title_ar": "القطب المالي للدار البيضاء",
+          "title_fr": "Casablanca Finance City",
+          "url": "https://casablancafinancecity.com/",
+          "org": "CFC"
+        },
+        {
+          "title_en": "Tanger Med Zones",
+          "title_ar": "مناطق طنجة المتوسط",
+          "title_fr": "Tanger Med Zones",
+          "url": "https://www.tangermedzones.com/",
+          "org": "Tanger Med"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "4 hospital-grade dermatology & aesthetic centres · Cheikh Khalifa, Cheikh Zaid, Akdital & CNOM-licensed specialists",
+      "short_blurb_ar": "4 مراكز ومستشفيات معتمدة للجلدية والتجميل · مستشفى الشيخ خليفة، الشيخ زايد ومجموعة أكديطال",
+      "short_blurb_fr": "4 centres hospitaliers de dermatologie & esthétique · Hôpital Cheikh Khalifa, Cheikh Zaid & Groupe Akdital",
+      "meta_desc_en": "Verified guide to hospital-based dermatology and reconstructive/aesthetic medicine in Morocco: Hôpital Universitaire International Cheikh Khalifa, Cheikh Zaid Rabat, and Akdital Group under CNOM oversight.",
+      "meta_desc_ar": "دليل موثّق لطب الجلدية والتجميل الطبي داخل المستشفيات المعتمدة في المغرب: مستشفى الشيخ خليفة، مستشفى الشيخ زايد بالرباط ومجموعة أكديطال.",
+      "meta_desc_fr": "Guide vérifié de la dermatologie et chirurgie esthétique hospitalière au Maroc : Hôpital Cheikh Khalifa (Casablanca), Cheikh Zaid (Rabat) et Groupe Akdital.",
+      "intro_en": [
+        "Medical dermatology and reconstructive/aesthetic surgery in Morocco are regulated by the Ministry of Health and Social Protection and the Conseil National de l'Ordre des Médecins (CNOM). Patients should verify CNOM specialist registration and prioritise university or major private hospital departments in Casablanca, Rabat, and Marrakech."
+      ],
+      "intro_ar": [
+        "يخضع طب الجلدية وجراحة التجميل في المغرب لرقابة وزارة الصحة والحماية الاجتماعية والهيئة الوطنية للطبيبات والأطباء (CNOM)، مع توصية بتفضيل أقسام المستشفيات الجامعية والخاصة الكبرى."
+      ],
+      "intro_fr": [
+        "La dermatologie médicale et la chirurgie plastique au Maroc sont encadrées par le ministère de la Santé et le Conseil national de l'Ordre des médecins (CNOM). Il est recommandé de privilégier les services hospitaliers agréés."
+      ],
+      "columns_en": [
+        "Hospital / Group",
+        "Specialty",
+        "City",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المستشفى / المجموعة",
+        "التخصص",
+        "المدينة",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Établissement / Groupe",
+        "Spécialité",
+        "Ville",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Hôpital Universitaire International Cheikh Khalifa (HCK)",
+          "name_ar": "المستشفى الجامعي الدولي الشيخ خليفة",
+          "name_fr": "Hôpital Universitaire International Cheikh Khalifa",
+          "cols_en": [
+            "Academic Dermatology & Plastic Surgery",
+            "Casablanca",
+            "Flagship non-profit foundation teaching hospital (Fondation Mohammed VI des Sciences et de la Santé)"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل جامعية",
+            "الدار البيضاء",
+            "مستشفى جامعي غير ربحي رائد تابع لمؤسسة محمد السادس للعلوم والصحة"
+          ],
+          "cols_fr": [
+            "Dermatologie & chirurgie plastique universitaire",
+            "Casablanca",
+            "CHU de référence de la Fondation Mohammed VI des Sciences et de la Santé"
+          ],
+          "url": "https://www.hck.ma/"
+        },
+        {
+          "name_en": "Hôpital Universitaire International Cheikh Zaid",
+          "name_ar": "المستشفى الجامعي الدولي الشيخ زايد",
+          "name_fr": "Hôpital Universitaire International Cheikh Zaid",
+          "cols_en": [
+            "Academic Dermatology & Reconstructive Surgery",
+            "Rabat",
+            "Major non-profit teaching hospital affiliated with UIASS in Morocco's capital"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة ترميم وتجميل",
+            "الرباط",
+            "مستشفى جامعي رائد في العاصمة الرباط"
+          ],
+          "cols_fr": [
+            "Dermatologie & chirurgie reconstructrice",
+            "Rabat",
+            "Grand hôpital universitaire à but non lucratif dans la capitale"
+          ],
+          "url": "https://www.hcz.ma/"
+        },
+        {
+          "name_en": "Akdital Group (Listed Private Hospitals)",
+          "name_ar": "مجموعة أكديطال الصحية",
+          "name_fr": "Groupe Akdital",
+          "cols_en": [
+            "Multi-Specialty Hospital Network",
+            "Casablanca, Rabat, Marrakech & Tangier",
+            "Casablanca Stock Exchange-listed hospital network operating licensed specialist departments"
+          ],
+          "cols_ar": [
+            "شبكة مستشفيات متعددة التخصصات",
+            "الدار البيضاء والرباط ومراكش وطنجة",
+            "أكبر مجموعة مستشفيات خاصة مدرجة في بورصة الدار البيضاء"
+          ],
+          "cols_fr": [
+            "Réseau hospitalier coté en bourse",
+            "Casablanca, Rabat, Marrakech & Tanger",
+            "Premier groupe privé de cliniques coté à la Bourse de Casablanca"
+          ],
+          "url": "https://akdital.ma/"
+        },
+        {
+          "name_en": "CNOM – Conseil National de l'Ordre des Médecins",
+          "name_ar": "الهيئة الوطنية للطبيبات والأطباء (CNOM)",
+          "name_fr": "CNOM – Ordre national des médecins du Maroc",
+          "cols_en": [
+            "Official Medical Regulator",
+            "Rabat (Nationwide)",
+            "Statutory body governing physician licensing and medical ethics in Morocco"
+          ],
+          "cols_ar": [
+            "الهيئة التنظيمية للأطباء",
+            "الرباط (على مستوى المملكة)",
+            "الهيئة القانونية المشرفة على تسجيل الأطباء وأخلاقيات المهنة"
+          ],
+          "cols_fr": [
+            "Autorité ordinale nationale",
+            "Rabat (National)",
+            "Instance officielle encadrant l'exercice et la déontologie médicale"
+          ],
+          "url": "https://www.cnom.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Verification",
+          "text": "Confirm every dermatologist or plastic surgeon's registration with the Conseil National de l'Ordre des Médecins (CNOM)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من الطبيب",
+          "text": "يُوصى بالتحقق من تسجيل الطبيب الاختصاصي لدى الهيئة الوطنية للطبيبات والأطباء (CNOM)."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Vérification ordinale",
+          "text": "Vérifiez toujours l'inscription du praticien au tableau du Conseil national de l'Ordre des médecins (CNOM)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Hôpital Universitaire International Cheikh Khalifa",
+          "title_ar": "المستشفى الجامعي الدولي الشيخ خليفة",
+          "title_fr": "Hôpital Cheikh Khalifa",
+          "url": "https://www.hck.ma/",
+          "org": "HCK"
+        },
+        {
+          "title_en": "Akdital Group",
+          "title_ar": "مجموعة أكديطال",
+          "title_fr": "Groupe Akdital",
+          "url": "https://akdital.ma/",
+          "org": "Akdital"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "5 flagship hospitals · HCK Casablanca, Cheikh Zaid Rabat, Mohammed VI University Hospital (UM6SS), Akdital & Oncorad",
+      "short_blurb_ar": "5 مستشفيات رائدة · الشيخ خليفة بالدار البيضاء، الشيخ زايد بالرباط، مستشفى محمد السادس الجامعي وأكديطال",
+      "short_blurb_fr": "5 hôpitaux de référence · HCK Casablanca, Cheikh Zaid Rabat, HUIM6, Groupe Akdital & CHU Ibn Sina",
+      "meta_desc_en": "Verified guide to Morocco's top hospitals: Hôpital Universitaire International Cheikh Khalifa, Hôpital Universitaire International Cheikh Zaid, HUIM6 Bouskoura, Akdital Group, and CHU Ibn Sina Rabat.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في المغرب: مستشفى الشيخ خليفة بالدار البيضاء، مستشفى الشيخ زايد بالرباط، المستشفى الجامعي الدولي محمد السادس ومجموعة أكديطال.",
+      "meta_desc_fr": "Guide vérifié des grands hôpitaux du Maroc : Hôpital Cheikh Khalifa, Cheikh Zaid, Hôpital Universitaire International Mohammed VI et Groupe Akdital.",
+      "intro_en": [
+        "Morocco's tertiary hospital network has expanded rapidly through non-profit international university hospitals (Fondation Mohammed VI des Sciences et de la Santé, Cheikh Zaid Foundation) and Casablanca-listed private networks led by Akdital."
+      ],
+      "intro_ar": [
+        "شهدت شبكة المستشفيات التخصصية في المغرب توسعاً كبيراً عبر المستشفيات الجامعية الدولية غير الربحية ومجموعات المستشفيات الخاصة المدرجة في البورصة وعلى رأسها أكديطال."
+      ],
+      "intro_fr": [
+        "L'offre hospitalière tertiaire marocaine s'appuie sur de grands CHU internationaux à but non lucratif (Fondation Mohammed VI des Sciences et de la Santé, Fondation Cheikh Zaid) et sur des groupes privés cotés comme Akdital."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Type",
+        "City",
+        "Core Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "النوع",
+        "المدينة",
+        "أبرز التخصصات"
+      ],
+      "columns_fr": [
+        "Hôpital",
+        "Statut",
+        "Ville",
+        "Spécialités clés"
+      ],
+      "entries": [
+        {
+          "name_en": "Hôpital Universitaire International Cheikh Khalifa (HCK)",
+          "name_ar": "المستشفى الجامعي الدولي الشيخ خليفة",
+          "name_fr": "Hôpital Universitaire International Cheikh Khalifa",
+          "cols_en": [
+            "Non-Profit University Hospital",
+            "Casablanca",
+            "Oncology, cardiology, neurosurgery, organ transplantation, and 24/7 emergency"
+          ],
+          "cols_ar": [
+            "مستشفى جامعي غير ربحي",
+            "الدار البيضاء",
+            "الأورام والقلب وجراحة الأعصاب وزراعة الأعضاء والطوارئ"
+          ],
+          "cols_fr": [
+            "CHU à but non lucratif",
+            "Casablanca",
+            "Oncologie, cardiologie, neurochirurgie et transplantation"
+          ],
+          "url": "https://www.hck.ma/"
+        },
+        {
+          "name_en": "Hôpital Universitaire International Cheikh Zaid",
+          "name_ar": "المستشفى الجامعي الدولي الشيخ زايد",
+          "name_fr": "Hôpital Universitaire International Cheikh Zaid",
+          "cols_en": [
+            "Non-Profit University Hospital",
+            "Rabat",
+            "Cardiothoracic surgery, oncology, orthopaedics, and international patient care"
+          ],
+          "cols_ar": [
+            "مستشفى جامعي غير ربحي",
+            "الرباط",
+            "جراحة القلب والصدر والأورام والعظام ورعاية المرضى الدوليين"
+          ],
+          "cols_fr": [
+            "CHU à but non lucratif",
+            "Rabat",
+            "Chirurgie cardiaque, oncologie, orthopédie et accueil international"
+          ],
+          "url": "https://www.hcz.ma/"
+        },
+        {
+          "name_en": "Hôpital Universitaire International Mohammed VI (HUIM6)",
+          "name_ar": "المستشفى الجامعي الدولي محمد السادس",
+          "name_fr": "Hôpital Universitaire International Mohammed VI",
+          "cols_en": [
+            "Non-Profit Academic Hospital",
+            "Bouskoura, Casablanca",
+            "325-bed tertiary teaching hospital of UM6SS with robotic surgery and oncology"
+          ],
+          "cols_ar": [
+            "مستشفى جامعي غير ربحي",
+            "بوسكورة، الدار البيضاء",
+            "مستشفى جامعي يضم 325 سريراً للجراحة الروبوتية والأورام"
+          ],
+          "cols_fr": [
+            "CHU académique",
+            "Bouskoura, Casablanca",
+            "CHU de 325 lits de l'UM6SS doté de chirurgie robotique"
+          ],
+          "url": "https://www.hck.ma/"
+        },
+        {
+          "name_en": "Akdital Group (25+ Hospitals Nationwide)",
+          "name_ar": "مجموعة أكديطال الصحية",
+          "name_fr": "Groupe Akdital",
+          "cols_en": [
+            "CSE-Listed Private Hospital Group",
+            "Casablanca, Rabat, Marrakech, Tangier, Fez",
+            "Cardiology, oncology, intensive care, and multi-specialty surgery"
+          ],
+          "cols_ar": [
+            "مجموعة مستشفيات خاصة مدرجة",
+            "الدار البيضاء والرباط ومراكش وطنجة وفاس",
+            "أمراض القلب والأورام والعناية المركزة والجراحة متعددة التخصصات"
+          ],
+          "cols_fr": [
+            "Groupe privé coté à Casablanca",
+            "National",
+            "Cardiologie, oncologie, réanimation et chirurgie multidisciplinaire"
+          ],
+          "url": "https://akdital.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Numbers",
+          "text": "In Morocco, dial 15 for Civil Protection / Ambulance, 19 for urban police, and 177 for Royal Gendarmerie."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أرقام الطوارئ",
+          "text": "الوقاية المدنية والإسعاف: 15، الشرطة: 19، الدرك الملكي: 177."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Numéros d'urgence",
+          "text": "Protection civile / ambulance : 15 ; Police : 19 ; Gendarmerie royale : 177."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Hôpital Universitaire International Cheikh Khalifa",
+          "title_ar": "مستشفى الشيخ خليفة",
+          "title_fr": "Hôpital Cheikh Khalifa",
+          "url": "https://www.hck.ma/",
+          "org": "HCK"
+        },
+        {
+          "title_en": "Hôpital Universitaire International Cheikh Zaid",
+          "title_ar": "مستشفى الشيخ زايد",
+          "title_fr": "Hôpital Cheikh Zaid",
+          "url": "https://www.hcz.ma/",
+          "org": "HCZ"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "5 historic palaces & institutions · La Mamounia (1923), Royal Mansour, University of Al-Qarawiyyin (859) & Royal Golf Dar Es Salam",
+      "short_blurb_ar": "5 قصور ومؤسسات عريقة · المأمونية (1923)، رويال منصور، جامعة القرويين (859) والغولف الملكي دار السلام",
+      "short_blurb_fr": "5 institutions & palaces historiques · La Mamounia (1923), Royal Mansour, Al-Qarawiyyin (859) & Royal Golf Dar Es Salam",
+      "meta_desc_en": "Verified guide to Morocco's historic institutions and grand-hotel heritage: La Mamounia (1923), Royal Mansour Marrakech, University of Al-Qarawiyyin (859 CE), Royal Golf Dar Es Salam, and Villa des Arts.",
+      "meta_desc_ar": "دليل موثّق للقصور والمؤسسات العريقة في المغرب: فندق المأمونية (1923)، رويال منصور مراكش، جامعة القرويين (859 م) والغولف الملكي دار السلام.",
+      "meta_desc_fr": "Guide vérifié des institutions historiques du Maroc : La Mamounia (1923), Royal Mansour Marrakech, Al-Qarawiyyin (859) et Royal Golf Dar Es Salam.",
+      "intro_en": [
+        "Morocco preserves an unbroken line of craftsmanship, scholarship, and royal hospitality—from the 9th-century University of Al-Qarawiyyin in Fez to Marrakech's 1923 palace hotel La Mamounia and the master-artisan zellige, cedarwood, and tadelakt halls of Royal Mansour."
+      ],
+      "intro_ar": [
+        "يحافظ المغرب على استمرارية فريدة للحرفية والعمارة والضيافة العريقة، من جامعة القرويين بفاس (859 م) إلى فندق المأمونية التاريخي (1923) وقصر رويال منصور الذي شيده أمهر الحرفيين المغاربة."
+      ],
+      "intro_fr": [
+        "Le Maroc perpétue une lignée ininterrompue de savoir-faire et d'hospitalité, de l'université Al-Qarawiyyin de Fès (859) au palace La Mamounia (1923) et aux riads ciselés du Royal Mansour."
+      ],
+      "columns_en": [
+        "Institution / Landmark",
+        "Founded",
+        "City",
+        "Heritage Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة / المعلم",
+        "التأسيس",
+        "المدينة",
+        "الطابع التراثي"
+      ],
+      "columns_fr": [
+        "Institution / Lieu",
+        "Fondation",
+        "Ville",
+        "Profil patrimonial"
+      ],
+      "entries": [
+        {
+          "name_en": "La Mamounia",
+          "name_ar": "فندق المأمونية",
+          "name_fr": "La Mamounia",
+          "cols_en": [
+            "1923 (18th-century royal gardens)",
+            "Marrakech",
+            "Art Deco & Moorish palace hotel set in 8 hectares of olive and citrus gardens"
+          ],
+          "cols_ar": [
+            "1923 (حدائق ملكية من القرن 18)",
+            "مراكش",
+            "قصر فندقي يجمع بين الآرت ديكو والعمارة المغربية وسط 8 هكتارات من الحدائق"
+          ],
+          "cols_fr": [
+            "1923 (jardins royaux du XVIIIe)",
+            "Marrakech",
+            "Palace Art déco et arabo-andalou au cœur de 8 hectares de jardins"
+          ],
+          "url": "https://mamounia.com/en/"
+        },
+        {
+          "name_en": "Royal Mansour Marrakech",
+          "name_ar": "رويال منصور مراكش",
+          "name_fr": "Royal Mansour Marrakech",
+          "cols_en": [
+            "2010 (1,500 master artisans)",
+            "Marrakech",
+            "All-riad palace estate built as a living showcase of Moroccan zellige, carved cedar, and stucco craftsmanship"
+          ],
+          "cols_ar": [
+            "2010 (بمشاركة 1500 حرفي ماهر)",
+            "مراكش",
+            "قصر من الرياضات الخاصة يُعد تحفة للحرفية المغربية في الزليج والجبس والخشب"
+          ],
+          "cols_fr": [
+            "2010 (1 500 maîtres artisans)",
+            "Marrakech",
+            "Domaine de riads privés conçu comme vitrine des arts décoratifs marocains"
+          ],
+          "url": "https://www.royalmansour.com/en/marrakech/"
+        },
+        {
+          "name_en": "University of Al-Qarawiyyin & Historic Library",
+          "name_ar": "جامعة وخزانة القرويين",
+          "name_fr": "Université et bibliothèque Al-Qarawiyyin",
+          "cols_en": [
+            "859 CE",
+            "Fez",
+            "Founded by Fatima al-Fihri; recognised by UNESCO as the oldest continually operating degree-granting institution"
+          ],
+          "cols_ar": [
+            "859 م",
+            "فاس",
+            "أسستها فاطمة الفهرية وتُعد أقدم جامعة مستمرة في العالم وفق اليونسكو"
+          ],
+          "cols_fr": [
+            "859",
+            "Fès",
+            "Fondée par Fatima al-Fihri, reconnue par l'UNESCO comme la plus ancienne université en activité"
+          ],
+          "url": "https://whc.unesco.org/en/list/170/"
+        },
+        {
+          "name_en": "Royal Golf Dar Es Salam",
+          "name_ar": "الغولف الملكي دار السلام",
+          "name_fr": "Royal Golf Dar Es Salam",
+          "cols_en": [
+            "1971 (Robert Trent Jones)",
+            "Rabat",
+            "440-hectare cork-oak forest club hosting the Trophée Hassan II"
+          ],
+          "cols_ar": [
+            "1971 (روبرت ترنت جونز)",
+            "الرباط",
+            "نادٍ عريق على مساحة 440 هكتاراً يستضيف جائزة الحسن الثاني للغولف"
+          ],
+          "cols_fr": [
+            "1971 (Robert Trent Jones)",
+            "Rabat",
+            "Club historique de 440 hectares accueillant le Trophée Hassan II"
+          ],
+          "url": "https://royalgolfdaressalam.com/"
+        },
+        {
+          "name_en": "Salon du Cheval d'El Jadida & Tbourida",
+          "name_ar": "معرض الفرس بالجديدة وتقليد التبوريدة",
+          "name_fr": "Salon du Cheval d'El Jadida & Tbourida",
+          "cols_en": [
+            "UNESCO Intangible Heritage (2021)",
+            "El Jadida / Nationwide",
+            "Annual international celebration of Moroccan Barb and Arab-Barb equestrian heritage"
+          ],
+          "cols_ar": [
+            "تراث غير مادي لليونسكو (2021)",
+            "الجديدة / على مستوى المملكة",
+            "احتفاء دولي سنوي بالفرس البربري والعربي البربري وتقليد التبوريدة"
+          ],
+          "cols_fr": [
+            "Patrimoine immatériel UNESCO (2021)",
+            "El Jadida / National",
+            "Rendez-vous international du cheval barbe et de la Tbourida"
+          ],
+          "url": "https://ich.unesco.org/en/RL/tbourida-01483"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO Intangible Heritage",
+          "text": "Morocco's traditional equestrian Tbourida was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2021."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التراث غير المادي لليونسكو",
+          "text": "أُدرج فن التبوريدة الفروسي المغربي على القائمة التمثيلية للتراث الثقافي غير المادي لليونسكو عام 2021."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Patrimoine immatériel UNESCO",
+          "text": "La Tbourida marocaine est inscrite au patrimoine culturel immatériel de l'humanité de l'UNESCO depuis 2021."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "La Mamounia Marrakech",
+          "title_ar": "فندق المأمونية مراكش",
+          "title_fr": "La Mamounia Marrakech",
+          "url": "https://mamounia.com/en/",
+          "org": "La Mamounia"
+        },
+        {
+          "title_en": "Royal Mansour Marrakech",
+          "title_ar": "رويال منصور مراكش",
+          "title_fr": "Royal Mansour Marrakech",
+          "url": "https://www.royalmansour.com/en/marrakech/",
+          "org": "Royal Mansour"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "5 ultra-luxury hotels & private wealth hubs · Royal Mansour, Amanjena, Mandarin Oriental Marrakech, Four Seasons & Attijariwafa Private",
+      "short_blurb_ar": "5 فنادق فائقة الفخامة ومصرفية خاصة · رويال منصور، أمانجينا، ماندارين أورينتال، فورسيزونز والتجاري وفا بنك",
+      "short_blurb_fr": "5 palaces & services privés · Royal Mansour, Amanjena, Mandarin Oriental Marrakech, Four Seasons & Banque Privée",
+      "meta_desc_en": "Verified guide to luxury hospitality and private banking in Morocco: Royal Mansour (Marrakech & Casablanca), Amanjena, Mandarin Oriental Marrakech, Four Seasons Rabat at Kasr Al Bahr, and Attijariwafa Bank Private Banking.",
+      "meta_desc_ar": "دليل موثّق للضيافة الفاخرة والمصرفية الخاصة في المغرب: رويال منصور، أمانجينا، ماندارين أورينتال مراكش، فورسيزونز الرباط والبنك الخاص للتجاري وفا بنك.",
+      "meta_desc_fr": "Guide vérifié de l'hôtellerie de luxe et banque privée au Maroc : Royal Mansour, Amanjena, Mandarin Oriental Marrakech, Four Seasons Rabat et Attijariwafa bank.",
+      "intro_en": [
+        "Morocco is Africa's benchmark destination for ultra-luxury hospitality—anchored by Marrakech's palace hotels (Royal Mansour, La Mamounia, Amanjena, Mandarin Oriental) and recent oceanfront flagships including Four Seasons Hotel Rabat at Kasr Al Bahr and Royal Mansour Casablanca."
+      ],
+      "intro_ar": [
+        "يُعد المغرب الوجهة المرجعية للضيافة فائقة الفخامة في أفريقيا، بقيادة قصور مراكش الفندقية (رويال منصور، المأمونية، أمانجينا، ماندارين أورينتال) والفنادق الساحلية الجديدة في الرباط والدار البيضاء وطنجة."
+      ],
+      "intro_fr": [
+        "Le Maroc s'impose comme la référence africaine de l'hôtellerie de luxe, porté par les palaces de Marrakech (Royal Mansour, La Mamounia, Amanjena, Mandarin Oriental) et les nouvelles adresses de Rabat et Casablanca."
+      ],
+      "columns_en": [
+        "Property / Provider",
+        "Category",
+        "City",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنشأة / المزود",
+        "الفئة",
+        "المدينة",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Établissement / Acteur",
+        "Catégorie",
+        "Ville",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Amanjena",
+          "name_ar": "منتجع أمانجينا (Amanjena)",
+          "name_fr": "Amanjena",
+          "cols_en": [
+            "Ultra-Luxury Resort",
+            "Marrakech",
+            "Aman's first African resort; rose-walled pavilions and maisons framing a serene central basin"
+          ],
+          "cols_ar": [
+            "منتجع فائق الفخامة",
+            "مراكش",
+            "أول منتجع لعلامة أمان في أفريقيا بأجنحة وفيلات حول حوض مائي هادئ"
+          ],
+          "cols_fr": [
+            "Resort ultra-luxe",
+            "Marrakech",
+            "Premier resort Aman d'Afrique : pavillons ocre autour d'un bassin central"
+          ],
+          "url": "https://www.aman.com/resorts/amanjena"
+        },
+        {
+          "name_en": "Mandarin Oriental, Marrakech",
+          "name_ar": "ماندارين أورينتال مراكش",
+          "name_fr": "Mandarin Oriental, Marrakech",
+          "cols_en": [
+            "Ultra-Luxury Villa Resort",
+            "Marrakech",
+            "54 private pool villas and 9 suites set across 20 hectares of olive groves facing the Atlas Mountains"
+          ],
+          "cols_ar": [
+            "منتجع فيلات فائق الفخامة",
+            "مراكش",
+            "54 فيلا بمسابح خاصة وسط 20 هكتاراً من بساتين الزيتون مقابل جبال الأطلس"
+          ],
+          "cols_fr": [
+            "Resort de villas ultra-luxe",
+            "Marrakech",
+            "54 villas avec piscine privée au cœur de 20 hectares face à l'Atlas"
+          ],
+          "url": "https://www.mandarinoriental.com/en/marrakech/la-medina"
+        },
+        {
+          "name_en": "Four Seasons Hotel Rabat at Kasr Al Bahr",
+          "name_ar": "فندق فورسيزونز الرباط قصر البحر",
+          "name_fr": "Four Seasons Hotel Rabat at Kasr Al Bahr",
+          "cols_en": [
+            "Oceanfront Palace Hotel",
+            "Rabat",
+            "Restored 18th-century royal oceanfront palace overlooking the Atlantic"
+          ],
+          "cols_ar": [
+            "فندق قصر على المحيط الأطلسي",
+            "الرباط",
+            "قصر ملكي تاريخي مرمم من القرن الثامن عشر مطل مباشرة على المحيط الأطلسي"
+          ],
+          "cols_fr": [
+            "Palace face à l'Atlantique",
+            "Rabat",
+            "Ancien palais royal du XVIIIe siècle restauré face à l'océan"
+          ],
+          "url": "https://www.fourseasons.com/rabat/"
+        },
+        {
+          "name_en": "Royal Mansour Casablanca",
+          "name_ar": "رويال منصور الدار البيضاء",
+          "name_fr": "Royal Mansour Casablanca",
+          "cols_en": [
+            "Iconic Urban Palace Hotel",
+            "Casablanca",
+            "Reimagined 1950s modernist landmark in central Casablanca with rooftop dining"
+          ],
+          "cols_ar": [
+            "فندق قصر حضري",
+            "الدار البيضاء",
+            "إعادة إحياء لمعلم الدار البيضاء الفندقي العريق من الخمسينيات"
+          ],
+          "cols_fr": [
+            "Palace urbain emblématique",
+            "Casablanca",
+            "Réouverture du palace moderniste des années 1950 au cœur de Casablanca"
+          ],
+          "url": "https://www.royalmansour.com/en/casablanca/"
+        },
+        {
+          "name_en": "Attijariwafa bank – Banque Privée",
+          "name_ar": "التجاري وفا بنك — البنك الخاص",
+          "name_fr": "Attijariwafa bank – Banque Privée",
+          "cols_en": [
+            "Private Banking",
+            "Casablanca & Nationwide",
+            "Wealth management division of Morocco's largest banking group, supervised by Bank Al-Maghrib"
+          ],
+          "cols_ar": [
+            "مصرفية خاصة",
+            "الدار البيضاء والمملكة",
+            "إدارة الثروات لدى أكبر مجموعة مصرفية مغربية تحت إشراف بنك المغرب"
+          ],
+          "cols_fr": [
+            "Banque privée",
+            "Casablanca & National",
+            "Gestion de patrimoine du premier groupe bancaire marocain, supervisé par Bank Al-Maghrib"
+          ],
+          "url": "https://www.attijariwafabank.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Executive Aviation",
+          "text": "Marrakech Menara (RAK), Casablanca Mohammed V (CMN), Rabat–Salé (RBA), and Tangier (TNG) offer dedicated FBO executive terminals."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الطيران الخاص",
+          "text": "تضم مطارات مراكش المنارة ومحمد الخامس بالدار البيضاء والرباط وطنجة محطات مخصصة للطيران الخاص."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Aviation privée",
+          "text": "Les aéroports de Marrakech (RAK), Casablanca (CMN), Rabat (RBA) et Tanger (TNG) disposent de terminaux dédiés à l'aviation d'affaires."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Royal Mansour Collection",
+          "title_ar": "مجموعة رويال منصور",
+          "title_fr": "Collection Royal Mansour",
+          "url": "https://www.royalmansour.com/en/marrakech/",
+          "org": "Royal Mansour"
+        },
+        {
+          "title_en": "Four Seasons Hotel Rabat",
+          "title_ar": "فندق فورسيزونز الرباط",
+          "title_fr": "Four Seasons Hotel Rabat",
+          "url": "https://www.fourseasons.com/rabat/",
+          "org": "Four Seasons"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "6 major cities · Casablanca, Rabat, Marrakech, Tangier, Fez & Agadir/Essaouira",
+      "short_blurb_ar": "6 مدن رئيسية · الدار البيضاء، الرباط، مراكش، طنجة، فاس وأكادير/الصويرة",
+      "short_blurb_fr": "6 grandes villes · Casablanca, Rabat, Marrakech, Tanger, Fès & Essaouira",
+      "meta_desc_en": "Verified guide to Morocco's main cities: Casablanca, Rabat, Marrakech, Tangier, Fez, and Essaouira—connected by Africa's first high-speed rail (Al Boraq).",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن المغربية: الدار البيضاء، الرباط، مراكش، طنجة، فاس والصويرة المرتبطة بقطار البراق فائق السرعة.",
+      "meta_desc_fr": "Guide vérifié des grandes villes du Maroc : Casablanca, Rabat, Marrakech, Tanger, Fès et Essaouira, reliées par le train à grande vitesse Al Boraq.",
+      "intro_en": [
+        "Morocco's Atlantic–Mediterranean corridor links Tangier, Rabat, and Casablanca via Africa's first high-speed train (ONCF Al Boraq, 320 km/h), while Marrakech and Fez anchor the country's imperial interior heritage."
+      ],
+      "intro_ar": [
+        "يربط قطار البراق فائق السرعة (أول قطار فائق السرعة في أفريقيا) مدن طنجة والرباط والدار البيضاء، فيما تتصدر مراكش وفاس التراث الإمبراطوري العريق."
+      ],
+      "intro_fr": [
+        "L'axe atlantique Tanger–Rabat–Casablanca est desservi par Al Boraq (premier TGV d'Afrique, 320 km/h), tandis que Marrakech et Fès incarnent le patrimoine impérial intérieur."
+      ],
+      "columns_en": [
+        "City",
+        "Region",
+        "Role",
+        "Key Highlights"
+      ],
+      "columns_ar": [
+        "المدينة",
+        "الجهة",
+        "الدور",
+        "أبرز المعالم"
+      ],
+      "columns_fr": [
+        "Ville",
+        "Région",
+        "Rôle",
+        "Repères clés"
+      ],
+      "entries": [
+        {
+          "name_en": "Casablanca",
+          "name_ar": "الدار البيضاء",
+          "name_fr": "Casablanca",
+          "cols_en": [
+            "Atlantic Coast",
+            "Economic & financial capital",
+            "Hassan II Mosque, Casablanca Finance City, Art Deco downtown, Anfa Corniche"
+          ],
+          "cols_ar": [
+            "الساحل الأطلسي",
+            "العاصمة الاقتصادية والمالية",
+            "مسجد الحسن الثاني، القطب المالي CFC وعمارة الآرت ديكو وأنفا"
+          ],
+          "cols_fr": [
+            "Côte atlantique",
+            "Capitale économique et financière",
+            "Mosquée Hassan II, Casablanca Finance City, centre Art déco et Anfa"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        },
+        {
+          "name_en": "Rabat",
+          "name_ar": "الرباط",
+          "name_fr": "Rabat",
+          "cols_en": [
+            "Atlantic Coast",
+            "National capital & UNESCO city",
+            "Kasbah of the Udayas, Hassan Tower, Mohammed VI Museum of Modern Art, Souissi"
+          ],
+          "cols_ar": [
+            "الساحل الأطلسي",
+            "العاصمة السياسية ومدينة اليونسكو",
+            "قصبة الأوداية، صومعة حسان، متحف محمد السادس للفن الحديث والسويسي"
+          ],
+          "cols_fr": [
+            "Côte atlantique",
+            "Capitale administrative classée UNESCO",
+            "Kasbah des Oudayas, tour Hassan, Musée Mohammed VI et Souissi"
+          ],
+          "url": "https://whc.unesco.org/en/list/1401/"
+        },
+        {
+          "name_en": "Marrakech",
+          "name_ar": "مراكش",
+          "name_fr": "Marrakech",
+          "cols_en": [
+            "Atlas Foothills",
+            "Cultural, luxury hospitality & dining capital",
+            "UNESCO Medina, Guéliz, Jardin Majorelle, 5 MENA's 50 Best 2026 restaurants"
+          ],
+          "cols_ar": [
+            "سفوح الأطلس",
+            "عاصمة السياحة والضيافة الفاخرة والطهي",
+            "المدينة العتيقة، جيليز، حديقة ماجوريل و5 مطاعم في قائمة 2026"
+          ],
+          "cols_fr": [
+            "Piémont de l'Atlas",
+            "Capitale culturelle et gastronomique",
+            "Médina UNESCO, Guéliz, Jardin Majorelle et 5 tables MENA's 50 Best 2026"
+          ],
+          "url": "https://whc.unesco.org/en/list/331/"
+        },
+        {
+          "name_en": "Tangier",
+          "name_ar": "طنجة",
+          "name_fr": "Tanger",
+          "cols_en": [
+            "Strait of Gibraltar",
+            "Industrial, maritime & cosmopolitan gateway",
+            "Tanger Med Port, Kasbah, Cap Spartel, and Al Boraq northern terminus"
+          ],
+          "cols_ar": [
+            "مضيق جبل طارق",
+            "بوابة بحرية وصناعية ومتوسطية",
+            "ميناء طنجة المتوسط والقصبة ورأس سبارطيل ومحطة قطار البراق"
+          ],
+          "cols_fr": [
+            "Détroit de Gibraltar",
+            "Porte maritime et industrielle",
+            "Port Tanger Med, Kasbah, Cap Spartel et terminus nord d'Al Boraq"
+          ],
+          "url": "https://www.tangermedzones.com/"
+        },
+        {
+          "name_en": "Fez",
+          "name_ar": "فاس",
+          "name_fr": "Fès",
+          "cols_en": [
+            "Northern Interior",
+            "Spiritual, artisan & scholarly capital",
+            "UNESCO Medina, Al-Qarawiyyin, Chouara tanneries, and zellige/brasswork guilds"
+          ],
+          "cols_ar": [
+            "الداخل الشمالي",
+            "العاصمة الروحية والعلمية والحرفية",
+            "المدينة العتيقة، جامعة القرويين، المدابغ التقليدية وحرف الزليج"
+          ],
+          "cols_fr": [
+            "Intérieur nord",
+            "Capitale spirituelle et artisanale",
+            "Médina UNESCO, Al-Qarawiyyin, tanneries et maîtres artisans"
+          ],
+          "url": "https://whc.unesco.org/en/list/170/"
+        },
+        {
+          "name_en": "Essaouira",
+          "name_ar": "الصويرة",
+          "name_fr": "Essaouira",
+          "cols_en": [
+            "Atlantic Coast",
+            "UNESCO fortified port & music city",
+            "Skala ramparts, wood-marquetry ateliers, kitesurfing, and Gnaoua Festival"
+          ],
+          "cols_ar": [
+            "الساحل الأطلسي",
+            "ميناء محصّن مدرج باليونسكو ومدينة الموسيقى",
+            "أسوار الصقالة وحرف العرعار ومهرجان كناوة العالمي"
+          ],
+          "cols_fr": [
+            "Côte atlantique",
+            "Port fortifié UNESCO & ville musicale",
+            "Remparts de la Skala, marqueterie de thuya et Festival Gnaoua"
+          ],
+          "url": "https://whc.unesco.org/en/list/753/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Al Boraq High-Speed Rail",
+          "text": "ONCF's Al Boraq connects Tangier to Casablanca in 2 hours 10 minutes via Kenitra and Rabat."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قطار البراق فائق السرعة",
+          "text": "يربط قطار البراق طنجة بالدار البيضاء في ساعتين وعشر دقائق مروراً بالقنيطرة والرباط."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "TGV Al Boraq",
+          "text": "Al Boraq relie Tanger à Casablanca en 2 h 10 via Kénitra et Rabat."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Morocco – Official Tourism Portal",
+          "title_ar": "المكتب الوطني المغربي للسياحة",
+          "title_fr": "Visit Morocco – ONMT",
+          "url": "https://www.visitmorocco.com/en",
+          "org": "ONMT"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "5 retail & artisan destinations · Morocco Mall, AnfaPlace, M Avenue Marrakech, Guéliz boutiques & Medina souks",
+      "short_blurb_ar": "5 وجهات تسوق وحرف · موروكو مول، أنفا بليس، إم أفنيو مراكش وأسواق الصناعة التقليدية",
+      "short_blurb_fr": "5 destinations shopping & artisanat · Morocco Mall, AnfaPlace, M Avenue Marrakech, Guéliz & souks",
+      "meta_desc_en": "Verified guide to shopping and artisan markets in Morocco: Morocco Mall Casablanca, AnfaPlace Mall, M Avenue Marrakech, Arribat Center Rabat, and historic medina souks.",
+      "meta_desc_ar": "دليل موثّق للتسوق وأسواق الصناعة التقليدية في المغرب: موروكو مول، أنفا بليس، إم أفنيو مراكش، الرباط سنتر وأسواق فاس ومراكش.",
+      "meta_desc_fr": "Guide vérifié du shopping et de l'artisanat au Maroc : Morocco Mall, AnfaPlace, M Avenue Marrakech, Arribat Center Rabat et souks historiques.",
+      "intro_en": [
+        "Shopping in Morocco bridges major Atlantic retail centres in Casablanca and Rabat, Marrakech's contemporary designer promenades (M Avenue and Guéliz), and centuries-old artisan guilds in the medinas of Fez and Marrakech."
+      ],
+      "intro_ar": [
+        "يجمع التسوق في المغرب بين المراكز التجارية الكبرى في الدار البيضاء والرباط، وممرات المصممين المعاصرين في مراكش، وأسواق الصناعة التقليدية العريقة في فاس ومراكش."
+      ],
+      "intro_fr": [
+        "Le shopping au Maroc mêle grands centres commerciaux atlantiques, promenades contemporaines de créateurs à Marrakech (M Avenue, Guéliz) et corporations artisanales millénaires."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "City",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "المدينة",
+        "أبرز المزايا"
+      ],
+      "columns_fr": [
+        "Destination",
+        "Type",
+        "Ville",
+        "Points forts"
+      ],
+      "entries": [
+        {
+          "name_en": "Morocco Mall",
+          "name_ar": "موروكو مول",
+          "name_fr": "Morocco Mall",
+          "cols_en": [
+            "Flagship Regional Mall",
+            "Corniche, Casablanca",
+            "Africa's largest destination mall with luxury boutiques, Galeries Lafayette-style department retail, and Aquadream aquarium"
+          ],
+          "cols_ar": [
+            "أكبر مركز تسوق في أفريقيا",
+            "كورنيش الدار البيضاء",
+            "يضم علامات فاخرة وأكواريوم ضخم ومطاعم مطلة على المحيط"
+          ],
+          "cols_fr": [
+            "Grand centre commercial",
+            "Corniche, Casablanca",
+            "Boutiques de luxe, enseignes internationales et aquarium géant"
+          ],
+          "url": "https://www.moroccomall.ma/"
+        },
+        {
+          "name_en": "M Avenue Marrakech",
+          "name_ar": "إم أفنيو مراكش (M Avenue)",
+          "name_fr": "M Avenue Marrakech",
+          "cols_en": [
+            "Open-Air Lifestyle Promenade",
+            "Hivernage, Marrakech",
+            "500-metre avenue of boutiques, dining, Meydene cultural centre, and Four Seasons adjacent"
+          ],
+          "cols_ar": [
+            "ممشى تسوق وثقافة مفتوح",
+            "الحي الشتوي، مراكش",
+            "شارع مفتوح بطول 500 متر للبوتيكات والمطاعم ومركز ميدان الثقافي"
+          ],
+          "cols_fr": [
+            "Promenade lifestyle & culture",
+            "Hivernage, Marrakech",
+            "Avenue piétonne de 500 m réunissant boutiques, gastronomie et centre culturel Meydene"
+          ],
+          "url": "https://mavenue.ma/"
+        },
+        {
+          "name_en": "Arribat Center",
+          "name_ar": "أرباط سنتر (Arribat Center)",
+          "name_fr": "Arribat Center",
+          "cols_en": [
+            "Mixed-Use Urban Mall",
+            "Agdal, Rabat",
+            "Rabat's flagship contemporary retail, dining, and Marriott hotel complex"
+          ],
+          "cols_ar": [
+            "مركز تسوق وفندق حديث",
+            "أكدال، الرباط",
+            "أبرز مركز تسوق ومطاعم عصري في العاصمة الرباط"
+          ],
+          "cols_fr": [
+            "Centre commercial urbain",
+            "Agdal, Rabat",
+            "Complexe moderne de shopping, restauration et hôtellerie au cœur d'Agdal"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        },
+        {
+          "name_en": "Marrakech & Fez Artisan Souks (Ensemble Artisanal)",
+          "name_ar": "أسواق الصناعة التقليدية بفاس ومراكش",
+          "name_fr": "Souks artisanaux & Ensembles artisanaux",
+          "cols_en": [
+            "Heritage Crafts & Fixed-Price Guilds",
+            "Fez & Marrakech",
+            "Hand-knotted Berber rugs, Fez ceramics, leatherwork, brass lanterns, and argan cooperatives"
+          ],
+          "cols_ar": [
+            "حرف تقليدية وأسواق تراثية",
+            "فاس ومراكش",
+            "الزرابي الأمازيغية وخزف فاس والجلديات والنحاسيات وتعاونيات الأركان"
+          ],
+          "cols_fr": [
+            "Artisanat traditionnel",
+            "Fès & Marrakech",
+            "Tapis berbères, céramiques de Fès, maroquinerie et coopératives d'argan"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT Refund (Détaxe)",
+          "text": "Non-resident visitors spending MAD 2,000 or more on eligible goods at participating stores may claim a 20% VAT refund at airport customs upon departure."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "استرداد الضريبة للزوار",
+          "text": "يمكن للزوار غير المقيمين استرداد ضريبة القيمة المضافة على المشتريات المؤهلة بدءاً من 2000 درهم في المطار عند المغادرة."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Détaxe touristique",
+          "text": "Les visiteurs non-résidents peuvent bénéficier de la détaxe (TVA 20 %) à partir de 2 000 MAD d'achats dans les boutiques agréées."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Morocco Mall Casablanca",
+          "title_ar": "موروكو مول",
+          "title_fr": "Morocco Mall",
+          "url": "https://www.moroccomall.ma/",
+          "org": "Morocco Mall"
+        },
+        {
+          "title_en": "M Avenue Marrakech",
+          "title_ar": "إم أفنيو مراكش",
+          "title_fr": "M Avenue Marrakech",
+          "url": "https://mavenue.ma/",
+          "org": "M Avenue"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "5 official visitor & rail portals · Acces Maroc e-Visa, Royal Air Maroc, ONCF Al Boraq Rail & Bank Al-Maghrib",
+      "short_blurb_ar": "5 بوابات رسمية للزوار والنقل · التأشيرة الإلكترونية، الخطوط الملكية المغربية، قطار البراق وبنك المغرب",
+      "short_blurb_fr": "5 portails officiels · e-Visa Accès Maroc, Royal Air Maroc, ONCF (Al Boraq) & Bank Al-Maghrib",
+      "meta_desc_en": "Verified practical guide to visiting Morocco: official e-Visa portal (acces-maroc.ma), Moroccan Dirham (MAD) currency rules, ONCF Al Boraq high-speed rail, Royal Air Maroc, and ANRT telecoms.",
+      "meta_desc_ar": "دليل عملي موثّق لزيارة المغرب: بوابة التأشيرة الإلكترونية الرسمية، قواعد الدرهم المغربي، قطار البراق (ONCF)، الخطوط الملكية المغربية وتنظيم الاتصالات.",
+      "meta_desc_fr": "Guide pratique vérifié pour visiter le Maroc : e-Visa officiel (acces-maroc.ma), dirham marocain (MAD), TGV ONCF Al Boraq, Royal Air Maroc et télécoms.",
+      "intro_en": [
+        "Citizens of the EU, UK, US, Canada, and GCC countries enter Morocco visa-free for up to 90 days; other eligible nationalities apply online through the Ministry of Foreign Affairs e-Visa portal (acces-maroc.ma).",
+        "The Moroccan Dirham (MAD) is a restricted currency—foreign visitors should keep exchange receipts to convert leftover dirhams back at departure. Arabic and Amazigh are official languages, and French is widely spoken alongside growing English proficiency."
+      ],
+      "intro_ar": [
+        "يدخل مواطنو العديد من الدول (بما فيها دول مجلس التعاون الخليجي والاتحاد الأوروبي والولايات المتحدة) إلى المغرب دون تأشيرة لمدة تصل إلى 90 يوماً، بينما يتقدم المؤهلون عبر بوابة التأشيرة الإلكترونية الرسمية (acces-maroc.ma).",
+        "العملة الرسمية هي الدرهم المغربي (MAD)، واللغتان الرسميتان هما العربية والأمازيغية مع انتشار واسع للفرنسية."
+      ],
+      "intro_fr": [
+        "Les ressortissants de nombreux pays (UE, CCG, Royaume-Uni, États-Unis, Canada) sont exemptés de visa jusqu'à 90 jours ; les autres nationalités éligibles passent par le portail officiel acces-maroc.ma.",
+        "Le dirham marocain (MAD) étant une devise réglementée, conservez vos bordereaux de change pour reconvertir un éventuel reliquat au départ."
+      ],
+      "columns_en": [
+        "Authority / Service",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / الخدمة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "columns_fr": [
+        "Autorité / Service",
+        "Catégorie",
+        "Couverture",
+        "Informations officielles"
+      ],
+      "entries": [
+        {
+          "name_en": "Accès Maroc – Official e-Visa Portal",
+          "name_ar": "البوابة الرسمية للتأشيرة الإلكترونية المغربية (Accès Maroc)",
+          "name_fr": "Accès Maroc – Portail officiel e-Visa",
+          "cols_en": [
+            "Visas & Entry",
+            "Nationwide",
+            "Official Ministry of Foreign Affairs portal for electronic visas and AEVM authorisations"
+          ],
+          "cols_ar": [
+            "التأشيرات والدخول",
+            "على مستوى المملكة",
+            "البوابة الرسمية لوزارة الشؤون الخارجية للتأشيرات الإلكترونية"
+          ],
+          "cols_fr": [
+            "Visas & entrée",
+            "National",
+            "Portail officiel du ministère des Affaires étrangères pour l'e-Visa"
+          ],
+          "url": "https://www.acces-maroc.ma/"
+        },
+        {
+          "name_en": "ONCF (Moroccan Railways & Al Boraq High-Speed Rail)",
+          "name_ar": "المكتب الوطني للسكك الحديدية (ONCF) وقطار البراق",
+          "name_fr": "ONCF (Chemins de fer & TGV Al Boraq)",
+          "cols_en": [
+            "National Rail",
+            "Tangier–Rabat–Casablanca–Marrakech–Fez",
+            "Official rail operator running 320 km/h Al Boraq and intercity Atlas trains"
+          ],
+          "cols_ar": [
+            "السكك الحديدية الوطنية",
+            "طنجة — الرباط — الدار البيضاء — مراكش — فاس",
+            "المشغل الرسمي لقطار البراق فائق السرعة وقطارات الأطلس"
+          ],
+          "cols_fr": [
+            "Réseau ferroviaire national",
+            "Tanger–Rabat–Casablanca–Marrakech–Fès",
+            "Opérateur officiel du TGV Al Boraq et des trains interurbains"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Al_Boraq"
+        },
+        {
+          "name_en": "Royal Air Maroc (RAM)",
+          "name_ar": "الخطوط الملكية المغربية",
+          "name_fr": "Royal Air Maroc (RAM)",
+          "cols_en": [
+            "National Flag Carrier",
+            "Casablanca (CMN) Hub",
+            "oneworld alliance carrier connecting Casablanca with Africa, Europe, the Middle East, and the Americas"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "مطار محمد الخامس بالدار البيضاء",
+            "عضو تحالف oneworld يربط الدار البيضاء بأفريقيا وأوروبا والشرق الأوسط والأمريكيتين"
+          ],
+          "cols_fr": [
+            "Compagnie nationale",
+            "Hub Casablanca (CMN)",
+            "Membre de oneworld reliant Casablanca à l'Afrique, l'Europe, le Moyen-Orient et les Amériques"
+          ],
+          "url": "https://www.royalairmaroc.com/"
+        },
+        {
+          "name_en": "Bank Al-Maghrib (Central Bank of Morocco)",
+          "name_ar": "بنك المغرب (البنك المركزي)",
+          "name_fr": "Bank Al-Maghrib (Banque centrale)",
+          "cols_en": [
+            "Currency & Banking",
+            "Nationwide",
+            "Official MAD exchange rates and banking supervision"
+          ],
+          "cols_ar": [
+            "العملة والبنوك",
+            "على مستوى المملكة",
+            "أسعار الصرف الرسمية للدرهم والرقابة المصرفية"
+          ],
+          "cols_fr": [
+            "Devise & banques",
+            "National",
+            "Taux de change officiels du MAD et supervision bancaire"
+          ],
+          "url": "https://www.bkam.ma/en/"
+        },
+        {
+          "name_en": "ANRT (National Telecoms Regulatory Agency)",
+          "name_ar": "الوكالة الوطنية لتقنين المواصلات (ANRT)",
+          "name_fr": "ANRT (Régulateur des télécoms)",
+          "cols_en": [
+            "Telecoms & SIMs",
+            "Nationwide",
+            "Regulator for Maroc Telecom, Orange Maroc, and inwi mobile networks"
+          ],
+          "cols_ar": [
+            "الاتصالات وشرائح الهاتف",
+            "على مستوى المملكة",
+            "الجهة المنظمة لشبكات اتصالات المغرب وأورنج وإنوي"
+          ],
+          "cols_fr": [
+            "Télécoms & cartes SIM",
+            "National",
+            "Régulateur des opérateurs Maroc Telecom, Orange Maroc et inwi"
+          ],
+          "url": "https://www.anrt.ma/en"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Drone Prohibition",
+          "text": "Importing or flying civilian drones in Morocco without prior authorisation from the Directorate General of Civil Aviation and Ministry of Interior is strictly prohibited; unapproved drones are confiscated at customs."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حظر الطائرات المسيّرة",
+          "text": "يُحظر إدخال أو تشغيل الطائرات المسيّرة (الدرونز) إلى المغرب دون ترخيص مسبق من السلطات المختصة."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Interdiction des drones",
+          "text": "L'importation et l'utilisation de drones civils sans autorisation préalable sont strictement interdites au Maroc (saisie en douane)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Accès Maroc e-Visa Portal",
+          "title_ar": "بوابة التأشيرة الإلكترونية المغربية",
+          "title_fr": "Portail e-Visa Accès Maroc",
+          "url": "https://www.acces-maroc.ma/",
+          "org": "MFA Morocco"
+        },
+        {
+          "title_en": "ONCF Moroccan Railways",
+          "title_ar": "المكتب الوطني للسكك الحديدية",
+          "title_fr": "ONCF",
+          "url": "https://en.wikipedia.org/wiki/Al_Boraq",
+          "org": "ONCF"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "4 university & industrial robotics hubs · UM6P Benguerir, UIR Rabat, Al Akhawayn & automotive factory automation",
+      "short_blurb_ar": "4 مراكز جامعية وصناعية للروبوتات · جامعة محمد السادس متعددة التخصصات، الجامعة الدولية بالرباط والأخوين",
+      "short_blurb_fr": "4 pôles universitaires & industriels · UM6P Benguérir, UIR Rabat, Al Akhawayn & robotique automobile",
+      "meta_desc_en": "Verified guide to robotics in Morocco: Mohammed VI Polytechnic University (UM6P Benguerir), Université Internationale de Rabat (UIR), Al Akhawayn University, and industrial automotive robotics in Tangier/Kenitra.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في المغرب: جامعة محمد السادس متعددة التخصصات التقنية (UM6P)، الجامعة الدولية بالرباط، جامعة الأخوين وأتمتة مصانع السيارات.",
+      "meta_desc_fr": "Guide vérifié de la robotique au Maroc : UM6P Benguérir, Université Internationale de Rabat (UIR), Al Akhawayn et automatisation automobile.",
+      "intro_en": [
+        "Morocco's robotics ecosystem bridges Africa's largest automotive-manufacturing assembly lines (Renault Tangier and Stellantis Kenitra, heavily automated with industrial robots) and applied engineering research at Mohammed VI Polytechnic University (UM6P) in Benguerir and Université Internationale de Rabat (UIR)."
+      ],
+      "intro_ar": [
+        "يربط قطاع الروبوتات في المغرب بين أكبر مصانع السيارات المؤتمتة في أفريقيا (طنجة والقنيطرة) والأبحاث الهندسية التطبيقية في جامعة محمد السادس متعددة التخصصات التقنية ببنجرير والجامعة الدولية بالرباط."
+      ],
+      "intro_fr": [
+        "L'écosystème robotique marocain associe l'automatisation des usines automobiles de Tanger et Kénitra à la recherche appliquée de l'UM6P (Benguérir) et de l'Université Internationale de Rabat (UIR)."
+      ],
+      "columns_en": [
+        "Institution",
+        "Type",
+        "Location",
+        "Robotics Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "النوع",
+        "الموقع",
+        "مجال الروبوتات"
+      ],
+      "columns_fr": [
+        "Institution",
+        "Type",
+        "Localisation",
+        "Spécialité robotique"
+      ],
+      "entries": [
+        {
+          "name_en": "Mohammed VI Polytechnic University (UM6P)",
+          "name_ar": "جامعة محمد السادس متعددة التخصصات التقنية (UM6P)",
+          "name_fr": "Université Mohammed VI Polytechnique (UM6P)",
+          "cols_en": [
+            "Applied Research University",
+            "Benguerir (near Marrakech)",
+            "College of Computing, agricultural/industrial robotics, autonomous drones, and Green Energy Park"
+          ],
+          "cols_ar": [
+            "جامعة بحثية تطبيقية",
+            "بنجرير (قرب مراكش)",
+            "كلية الحوسبة والروبوتات الصناعية والزراعية والأنظمة الذاتية"
+          ],
+          "cols_fr": [
+            "Université de recherche appliquée",
+            "Benguérir",
+            "College of Computing, robotique agricole et industrielle, systèmes autonomes"
+          ],
+          "url": "https://um6p.ma/"
+        },
+        {
+          "name_en": "Université Internationale de Rabat (UIR)",
+          "name_ar": "الجامعة الدولية بالرباط (UIR)",
+          "name_fr": "Université Internationale de Rabat (UIR)",
+          "cols_en": [
+            "Research University",
+            "Technopolis, Rabat–Salé",
+            "Aerospace, automotive, mechatronics, and robotics engineering labs"
+          ],
+          "cols_ar": [
+            "جامعة بحثية",
+            "تكنوبوليس، الرباط",
+            "مختبرات هندسة الطيران والسيارات والميكاترونكس والروبوتات"
+          ],
+          "cols_fr": [
+            "Université de recherche",
+            "Technopolis, Rabat–Salé",
+            "Laboratoires de génie aérospatial, automobile, mécatronique et robotique"
+          ],
+          "url": "https://en.wikipedia.org/wiki/International_University_of_Rabat"
+        },
+        {
+          "name_en": "Al Akhawayn University (AUI)",
+          "name_ar": "جامعة الأخوين بإفران",
+          "name_fr": "Université Al Akhawayn (AUI)",
+          "cols_en": [
+            "American-Model Public University",
+            "Ifrane",
+            "School of Science and Engineering robotics and embedded-systems labs"
+          ],
+          "cols_ar": [
+            "جامعة عمومية بالنظام الأمريكي",
+            "إفران",
+            "مختبرات الروبوتات والأنظمة المدمجة بكلية العلوم والهندسة"
+          ],
+          "cols_fr": [
+            "Université publique de modèle américain",
+            "Ifrane",
+            "Laboratoires de robotique et systèmes embarqués"
+          ],
+          "url": "https://aui.ma/"
+        },
+        {
+          "name_en": "MAScIR (Moroccan Foundation for Advanced Science, Innovation & Research)",
+          "name_ar": "مؤسسة ماسير للعلوم المتقدمة والابتكار والبحث (MAScIR)",
+          "name_fr": "Fondation MAScIR (UM6P)",
+          "cols_en": [
+            "Applied R&D Centre",
+            "Rabat / Benguerir",
+            "Microelectronics, embedded optics, sensors, and smart industrial systems R&D"
+          ],
+          "cols_ar": [
+            "مركز بحث وتطوير تطبيقي",
+            "الرباط / بنجرير",
+            "الإلكترونيات الدقيقة والمستشعرات والأنظمة الصناعية الذكية"
+          ],
+          "cols_fr": [
+            "Centre de R&D appliquée",
+            "Rabat / Benguérir",
+            "Microélectronique, capteurs optiques et systèmes industriels intelligents"
+          ],
+          "url": "https://um6p.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Industrial Automation Driver",
+          "text": "Morocco is Africa's largest passenger-car producer, driving strong local demand for industrial-robotics integration and maintenance engineers."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "محرك الأتمتة الصناعية",
+          "text": "يُعد المغرب أكبر منتج للسيارات السياحية في أفريقيا، ما يخلق طلباً قوياً على مهندسي الأتمتة والروبوتات الصناعية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Moteur industriel",
+          "text": "Premier constructeur automobile d'Afrique, le Maroc génère une forte demande en intégration et maintenance robotique industrielle."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UM6P – Mohammed VI Polytechnic University",
+          "title_ar": "جامعة محمد السادس متعددة التخصصات",
+          "title_fr": "UM6P",
+          "url": "https://um6p.ma/",
+          "org": "UM6P"
+        },
+        {
+          "title_en": "MAScIR Foundation",
+          "title_ar": "مؤسسة MAScIR",
+          "title_fr": "Fondation MAScIR",
+          "url": "https://um6p.ma/",
+          "org": "MAScIR"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Emerging R&D stage · UM6P AI Movement & automotive embedded software; no commercial humanoid builders",
+      "short_blurb_ar": "مرحلة بحث وتطوير ناشئة · مركز الذكاء الاصطناعي بـ UM6P والبرمجيات المدمجة للسيارات دون تصنيع روبوتات بشرية",
+      "short_blurb_fr": "Stade R&D émergent · UM6P Ai Movement & ingénierie automobile embarquée ; pas de fabricants d'humanoïdes",
+      "meta_desc_en": "Honest overview of embodied AI in Morocco: UM6P Ai Movement (UNESCO Category II AI Centre) and automotive embedded-systems engineering in Rabat/Casablanca, with no commercial humanoid manufacturing.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي المجسّد في المغرب: مركز Ai Movement في UM6P والبرمجيات المدمجة للسيارات دون تصنيع تجاري للروبوتات البشرية.",
+      "meta_desc_fr": "État des lieux vérifié de l'IA incarnée au Maroc : centre Ai Movement (UM6P / UNESCO) et ingénierie embarquée automobile, sans fabrication commerciale de robots humanoïdes.",
+      "context_note_en": "Editorial note: Morocco does not currently manufacture commercial humanoid robots. Embodied-AI activity sits in applied research at UM6P's Ai Movement (UNESCO Category II Centre for AI) and automotive/aerospace embedded engineering centres in Rabat and Casablanca.",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد حالياً مصانع تجارية للروبوتات البشرية في المغرب؛ ويتركز النشاط في الأبحاث التطبيقية بمركز Ai Movement التابع لـ UM6P ومراكز هندسة البرمجيات المدمجة للسيارات والطيران.",
+      "context_note_fr": "Note éditoriale : le Maroc ne fabrique pas encore de robots humanoïdes commerciaux. Les travaux liés à l'IA incarnée relèvent de la recherche appliquée à l'UM6P (Ai Movement) et des centres d'ingénierie embarquée automobile et aéronautique.",
+      "intro_en": [
+        "Morocco's strengths in aerospace, automotive engineering, and renewable-powered HPC create a credible research foundation for autonomous industrial and agricultural systems."
+      ],
+      "intro_ar": [
+        "توفر قاعدة المغرب الصناعية في السيارات والطيران والحوسبة الفائقة أساساً بحثياً متيناً لتطوير الأنظمة الذاتية في الصناعة والزراعة."
+      ],
+      "intro_fr": [
+        "Les filières automobile, aéronautique et le calcul haute performance offrent une base de recherche solide pour les systèmes autonomes industriels et agricoles."
+      ],
+      "columns_en": [
+        "Institution",
+        "Role",
+        "Location",
+        "Relevance"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "الدور",
+        "الموقع",
+        "الصلة"
+      ],
+      "columns_fr": [
+        "Institution",
+        "Rôle",
+        "Localisation",
+        "Pertinence"
+      ],
+      "entries": [
+        {
+          "name_en": "Ai Movement – International AI Center of Morocco (UM6P)",
+          "name_ar": "مركز الذكاء الاصطناعي الدولي بالمغرب (Ai Movement – UM6P)",
+          "name_fr": "Ai Movement – Centre international d'IA du Maroc (UM6P)",
+          "cols_en": [
+            "UNESCO Category II AI Centre",
+            "Rabat",
+            "Applied AI, robotics, computer vision, and African AI capacity-building"
+          ],
+          "cols_ar": [
+            "مركز ذكاء اصطناعي فئة ثانية لليونسكو",
+            "الرباط",
+            "أبحاث الذكاء الاصطناعي التطبيقي والروبوتات والرؤية الحاسوبية"
+          ],
+          "cols_fr": [
+            "Centre IA de catégorie II UNESCO",
+            "Rabat",
+            "IA appliquée, robotique, vision par ordinateur et formation africaine"
+          ],
+          "url": "https://aim.um6p.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO Category II Status",
+          "text": "UM6P's Ai Movement in Rabat was designated a UNESCO Category II Centre for Artificial Intelligence serving Africa."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تصنيف اليونسكو",
+          "text": "صنّفت اليونسكو مركز Ai Movement بالرباط مركزاً من الفئة الثانية للذكاء الاصطناعي على مستوى القارة الأفريقية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Statut UNESCO",
+          "text": "Le centre Ai Movement de l'UM6P à Rabat bénéficie du statut de centre de catégorie II de l'UNESCO pour l'Afrique."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ai Movement – UM6P",
+          "title_ar": "مركز Ai Movement – UM6P",
+          "title_fr": "Ai Movement – UM6P",
+          "url": "https://aim.um6p.ma/",
+          "org": "UM6P"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Minimal local market · Traditional 18k gold & natural diamonds dominate under Customs hallmarking",
+      "short_blurb_ar": "سوق محلي محدود جداً · هيمنة الذهب عيار 18 والألماس الطبيعي تحت رقابة الجمارك",
+      "short_blurb_fr": "Marché très réduit · L'or 18 carats et le diamant naturel dominent sous poinçon douanier",
+      "meta_desc_en": "Honest context on lab-grown diamonds in Morocco: 18k gold and natural diamonds dominate Casablanca, Rabat, and Marrakech fine-jewellery trade; hallmarking is overseen by ADII.",
+      "meta_desc_ar": "نظرة موثّقة حول الألماس المصنّع مخبرياً في المغرب: يهيمن الذهب عيار 18 والألماس الطبيعي تحت رقابة إدارة الجمارك والضرائب غير المباشرة.",
+      "meta_desc_fr": "État des lieux vérifié des diamants de laboratoire au Maroc : l'or 18 carats et le diamant naturel dominent, sous contrôle du poinçon de l'ADII.",
+      "context_note_en": "Editorial note: Morocco's jewellery market is heavily centred on 18k gold (traditional bridal beldi and modern styles) and certified natural diamonds. Lab-grown diamonds have very limited retail penetration and no domestic production.",
+      "context_note_ar": "ملاحظة تحريرية: يرتكز سوق المجوهرات المغربي على الذهب عيار 18 والألماس الطبيعي المعتمد، بينما يبقى الألماس المصنّع مخبرياً هامشياً دون تصنيع محلي.",
+      "context_note_fr": "Note éditoriale : la joaillerie marocaine reste très largement orientée vers l'or 18 carats et les diamants naturels certifiés ; les diamants de laboratoire restent marginaux sans production locale.",
+      "intro_en": [
+        "Precious-metal hallmarking (poinçon) in Morocco is administered by the Administration des Douanes et Impôts Indirects (ADII), while diamond authenticity and natural-vs-lab origin are verified via GIA certificates."
+      ],
+      "intro_ar": [
+        "تتولى إدارة الجمارك والضرائب غير المباشرة (ADII) دمغ المعادن النفيسة في المغرب، بينما تُعتمد شهادات GIA الدولية لتوثيق الألماس."
+      ],
+      "intro_fr": [
+        "Le poinçonnage des métaux précieux relève de l'Administration des Douanes et Impôts Indirects (ADII), tandis que l'origine naturelle ou de laboratoire d'un diamant se vérifie par certificat GIA."
+      ],
+      "columns_en": [
+        "Authority / Standard",
+        "Role",
+        "Scope",
+        "Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / المعيار",
+        "الدور",
+        "النطاق",
+        "التوجيه"
+      ],
+      "columns_fr": [
+        "Autorité / Standard",
+        "Rôle",
+        "Portée",
+        "Conseil"
+      ],
+      "entries": [
+        {
+          "name_en": "ADII – Precious Metals Guarantee & Hallmarking",
+          "name_ar": "إدارة الجمارك والضرائب غير المباشرة (مراقبة المعادن النفيسة)",
+          "name_fr": "ADII – Garantie des métaux précieux",
+          "cols_en": [
+            "National Assay Authority",
+            "Morocco",
+            "Official state hallmarking (ram's head / eagle stamps) for gold and platinum jewellery"
+          ],
+          "cols_ar": [
+            "هيئة دمغ المعادن النفيسة",
+            "المغرب",
+            "الجهة الرسمية المسؤولة عن طابع ضمان الذهب والبلاتين"
+          ],
+          "cols_fr": [
+            "Autorité nationale de poinçonnage",
+            "Maroc",
+            "Contrôle légal et poinçon officiel de l'or et du platine"
+          ],
+          "url": "https://www.douane.gov.ma/"
+        },
+        {
+          "name_en": "Gemological Institute of America (GIA)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "name_fr": "Gemological Institute of America (GIA)",
+          "cols_en": [
+            "International Grading Standard",
+            "Global",
+            "Standard independent grading report to distinguish natural from laboratory-grown diamonds"
+          ],
+          "cols_ar": [
+            "معيار تصنيف دولي",
+            "عالمي",
+            "الشهادة المستقلة الأبرز للتمييز بين الألماس الطبيعي والمخبري"
+          ],
+          "cols_fr": [
+            "Standard international",
+            "Mondial",
+            "Certificat indépendant de référence pour l'origine et la qualité du diamant"
+          ],
+          "url": "https://www.gia.edu/laboratory-grown-diamond"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Hallmark Check",
+          "text": "Always verify the official ADII hallmark on gold pieces and request an independent GIA dossier for diamonds."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من الطابع",
+          "text": "ينبغي دائماً التحقق من طابع الضمان الرسمي على الذهب وطلب شهادة GIA مستقلة للألماس."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Contrôle du poinçon",
+          "text": "Vérifiez toujours le poinçon officiel de l'ADII sur l'or et exigez un certificat GIA pour tout diamant."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "ADII – Moroccan Customs",
+          "title_ar": "إدارة الجمارك والضرائب غير المباشرة",
+          "title_fr": "ADII – Douanes marocaines",
+          "url": "https://www.douane.gov.ma/",
+          "org": "ADII"
+        },
+        {
+          "title_en": "GIA – Laboratory-Grown Diamonds",
+          "title_ar": "معهد GIA",
+          "title_fr": "GIA – Diamants de laboratoire",
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "org": "GIA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 national AI & HPC pillars · Toubkal Supercomputer (UM6P, Africa's fastest), Digital Morocco 2030 & CNDP",
+      "short_blurb_ar": "5 ركائز وطنية للذكاء الاصطناعي · الحاسوب الفائق توبقال (الأقوى في أفريقيا)، المغرب الرقمي 2030 واللجنة الوطنية لحماية المعطيات",
+      "short_blurb_fr": "5 piliers IA & HPC · Supercalculateur Toubkal (UM6P, n° 1 en Afrique), Maroc Digital 2030 & CNDP",
+      "meta_desc_en": "Verified guide to sovereign AI and digital infrastructure in Morocco: UM6P Toubkal Supercomputer (African Supercomputing Center), Digital Morocco 2030, CNDP (Law 09-08), and renewable-powered data centres.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي في المغرب: الحاسوب الفائق توبقال (UM6P)، استراتيجية المغرب الرقمي 2030، اللجنة الوطنية لمراقبة حماية المعطيات الشخصية (CNDP).",
+      "meta_desc_fr": "Guide vérifié de l'IA souveraine au Maroc : supercalculateur Toubkal (UM6P), stratégie Maroc Digital 2030, CNDP (loi 09-08) et datacenters alimentés en énergies renouvelables.",
+      "intro_en": [
+        "Morocco leads North Africa in sovereign scientific compute via the African Supercomputing Center at UM6P in Benguerir—home to Toubkal, Africa's most powerful supercomputer—paired with the government's Digital Morocco 2030 strategy and statutory personal-data governance under the CNDP (Law No. 09-08)."
+      ],
+      "intro_ar": [
+        "يتصدر المغرب شمال أفريقيا في الحوسبة العلمية الفائقة عبر المركز الأفريقي للحوسبة الفائقة بجامعة محمد السادس (توبقال، أقوى حاسوب فائق في أفريقيا)، إلى جانب استراتيجية المغرب الرقمي 2030 وحماية المعطيات الشخصية عبر اللجنة الوطنية CNDP."
+      ],
+      "intro_fr": [
+        "Le Maroc dispose d'une infrastructure de calcul souveraine majeure avec le supercalculateur Toubkal de l'UM6P à Benguérir (plus puissant d'Afrique), appuyée par la stratégie Maroc Digital 2030 et la protection des données sous l'autorité de la CNDP (loi n° 09-08)."
+      ],
+      "columns_en": [
+        "Institution / Infrastructure",
+        "Role",
+        "Location",
+        "Key Scope"
+      ],
+      "columns_ar": [
+        "الجهة / البنية التحتية",
+        "الدور",
+        "الموقع",
+        "النطاق الرئيسي"
+      ],
+      "columns_fr": [
+        "Institution / Infrastructure",
+        "Rôle",
+        "Localisation",
+        "Portée"
+      ],
+      "entries": [
+        {
+          "name_en": "African Supercomputing Center – Toubkal (UM6P)",
+          "name_ar": "المركز الأفريقي للحوسبة الفائقة — الحاسوب الفائق توبقال (UM6P)",
+          "name_fr": "African Supercomputing Center – Toubkal (UM6P)",
+          "cols_en": [
+            "Sovereign HPC & AI Compute",
+            "Benguerir",
+            "Africa's most powerful supercomputer (TOP500-ranked), powering AI, climate, and scientific workloads"
+          ],
+          "cols_ar": [
+            "حوسبة فائقة سيادية للذكاء الاصطناعي",
+            "بنجرير",
+            "أقوى حاسوب فائق في أفريقيا ومصنّف ضمن TOP500 لتطبيقات الذكاء الاصطناعي والعلوم"
+          ],
+          "cols_fr": [
+            "Calcul haute performance souverain",
+            "Benguérir",
+            "Supercalculateur le plus puissant d'Afrique (classé TOP500) dédié à l'IA et à la recherche"
+          ],
+          "url": "https://um6p.ma/"
+        },
+        {
+          "name_en": "Digital Development Agency (ADD) – Digital Morocco 2030",
+          "name_ar": "وكالة التنمية الرقمية (ADD) — المغرب الرقمي 2030",
+          "name_fr": "Agence de Développement du Digital (ADD) – Maroc Digital 2030",
+          "cols_en": [
+            "National Digital Strategy",
+            "Rabat",
+            "Implements e-government, sovereign cloud, and national digital talent goals through 2030"
+          ],
+          "cols_ar": [
+            "الاستراتيجية الرقمية الوطنية",
+            "الرباط",
+            "تنفيذ الحكومة الإلكترونية والسحابة السيادية وتكوين الكفاءات الرقمية حتى 2030"
+          ],
+          "cols_fr": [
+            "Stratégie numérique nationale",
+            "Rabat",
+            "Déploiement de l'e-gouvernement, du cloud souverain et des talents numériques"
+          ],
+          "url": "https://um6p.ma/"
+        },
+        {
+          "name_en": "CNDP – National Commission for the Control of Personal Data Protection",
+          "name_ar": "اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP)",
+          "name_fr": "CNDP – Commission nationale de contrôle de la protection des données",
+          "cols_en": [
+            "Data Protection Authority",
+            "Rabat",
+            "Independent regulator enforcing Morocco's Law No. 09-08 on personal data and AI privacy compliance"
+          ],
+          "cols_ar": [
+            "هيئة حماية المعطيات الشخصية",
+            "الرباط",
+            "هيئة مستقلة تطبق القانون 09-08 لحماية المعطيات الشخصية والامتثال في الذكاء الاصطناعي"
+          ],
+          "cols_fr": [
+            "Autorité de protection des données",
+            "Rabat",
+            "Régulateur indépendant appliquant la loi n° 09-08 sur les données personnelles"
+          ],
+          "url": "https://www.cndp.ma/"
+        },
+        {
+          "name_en": "N+ONE Datacenters (Casablanca & Benguerir)",
+          "name_ar": "مراكز بيانات N+ONE (الدار البيضاء وبنجرير)",
+          "name_fr": "N+ONE Datacenters",
+          "cols_en": [
+            "Tier III Commercial Data Centres",
+            "Casablanca / Nouaceur",
+            "Carrier-neutral Moroccan cloud and colocation operator serving enterprise and sovereign workloads"
+          ],
+          "cols_ar": [
+            "مراكز بيانات تجارية Tier III",
+            "الدار البيضاء / النواصر",
+            "مشغل مغربي محايد لمراكز البيانات والحوسبة السحابية"
+          ],
+          "cols_fr": [
+            "Datacenters Tier III neutres",
+            "Casablanca / Nouaceur",
+            "Opérateur marocain de colocation et cloud souverain"
+          ],
+          "url": "https://nplusone.ma/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Green Compute Advantage",
+          "text": "Morocco's large-scale solar and wind capacity (Noor Ouarzazate and southern wind farms) positions it as a renewable-powered data-centre corridor for Europe and Africa."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ميزة الطاقة النظيفة للحوسبة",
+          "text": "تمنح قدرات المغرب في الطاقة الشمسية والريحية (مثل محطة نور ورزازات) ميزة تنافسية لمراكز البيانات الخضراء بين أوروبا وأفريقيا."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Atout énergétique vert",
+          "text": "Les parcs solaires et éoliens marocains (dont Noor Ouarzazate) positionnent le pays comme hub de datacenters décarbonés entre l'Europe et l'Afrique."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "African Supercomputing Center (UM6P Toubkal)",
+          "title_ar": "المركز الأفريقي للحوسبة الفائقة (توبقال)",
+          "title_fr": "African Supercomputing Center (UM6P)",
+          "url": "https://um6p.ma/",
+          "org": "UM6P"
+        },
+        {
+          "title_en": "CNDP Morocco",
+          "title_ar": "اللجنة الوطنية لحماية المعطيات الشخصية",
+          "title_fr": "CNDP Maroc",
+          "url": "https://www.cndp.ma/",
+          "org": "CNDP"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "3 verified Saharan heritage events · Tan-Tan Moussem (UNESCO Intangible Heritage) & UAE–Morocco joint races",
+      "short_blurb_ar": "3 فعاليات تراثية صحراوية موثّقة · موسم طانطان (تراث غير مادي لليونسكو) وسباقات الهجن الصحراوية",
+      "short_blurb_fr": "3 rendez-vous sahariens vérifiés · Moussem de Tan-Tan (UNESCO) & courses de dromadaires du Sud",
+      "meta_desc_en": "Verified guide to camel racing and Saharan dromedary heritage in Morocco: the UNESCO-inscribed Moussem of Tan-Tan (featuring traditional and UAE-supported camel races) and Guelmim's historic camel market.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن وتراث الإبل الصحراوي في المغرب: موسم طانطان المدرج على قائمة اليونسكو للتراث غير المادي وسوق كلميم التاريخي.",
+      "meta_desc_fr": "Guide vérifié des courses de dromadaires au Maroc : le Moussem de Tan-Tan (patrimoine immatériel UNESCO) et le patrimoine camelin de Guelmim.",
+      "intro_en": [
+        "Southern Morocco preserves a vibrant Saharan dromedary-racing and nomadic heritage centred on the annual Moussem of Tan-Tan—inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2008—where traditional Saharan camel races are held alongside joint championships supported by the UAE Camel Racing Federation."
+      ],
+      "intro_ar": [
+        "يحافظ جنوب المغرب على تراث صحراوي حيّ لسباقات الإبل يتصدره موسم طانطان السنوي المدرج على قائمة اليونسكو للتراث الثقافي غير المادي منذ عام 2008، حيث تُنظم سباقات الهجن الصحراوية بشراكة وتعاون مغربي إماراتي متواصل."
+      ],
+      "intro_fr": [
+        "Le Sud marocain perpétue un riche patrimoine camelin saharien autour du Moussem de Tan-Tan — inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2008 — qui accueille des courses traditionnelles de dromadaires ainsi que des compétitions organisées avec la Fédération émiratie des courses de chameaux."
+      ],
+      "columns_en": [
+        "Festival / Heritage Hub",
+        "Designation",
+        "Region",
+        "Details"
+      ],
+      "columns_ar": [
+        "المهرجان / المركز",
+        "التصنيف",
+        "الجهة",
+        "التفاصيل"
+      ],
+      "columns_fr": [
+        "Festival / Lieu",
+        "Statut",
+        "Région",
+        "Détails"
+      ],
+      "entries": [
+        {
+          "name_en": "Moussem of Tan-Tan (Camel Racing & Nomadic Gathering)",
+          "name_ar": "موسم طانطان (سباقات الهجن والتراث الصحراوي)",
+          "name_fr": "Moussem de Tan-Tan (Courses de dromadaires)",
+          "cols_en": [
+            "UNESCO Intangible Cultural Heritage (2008)",
+            "Tan-Tan (Guelmim–Oued Noun)",
+            "Annual gathering of over 30 Saharan nomadic tribes featuring formal camel races, Tbourida, and poetry"
+          ],
+          "cols_ar": [
+            "تراث ثقافي غير مادي لليونسكو (2008)",
+            "طانطان (كلميم — واد نون)",
+            "ملتقى سنوي لأكثر من 30 قبيلة صحراوية يتخلله سباقات الهجن والتبوريدة والشعر الحساني"
+          ],
+          "cols_fr": [
+            "Patrimoine immatériel UNESCO (2008)",
+            "Tan-Tan (Guelmim–Oued Noun)",
+            "Rassemblement annuel de plus de 30 tribus nomades avec courses de dromadaires et Tbourida"
+          ],
+          "url": "https://ich.unesco.org/en/RL/moussem-of-tan-tan-00168"
+        },
+        {
+          "name_en": "Guelmim Historic Camel Market (Amhayrich)",
+          "name_ar": "سوق أمهيريش التاريخي للإبل بكلميم",
+          "name_fr": "Marché aux dromadaires de Guelmim (Amhayrich)",
+          "cols_en": [
+            "Traditional Saharan Market",
+            "Guelmim (Gateway to the Sahara)",
+            "Centuries-old Saturday dromedary trading market linking southern Morocco and Saharan breeders"
+          ],
+          "cols_ar": [
+            "سوق صحراوي تقليدي",
+            "كلميم (باب الصحراء)",
+            "سوق أسبوعي عريق لتجارة الإبل يربط مربي الإبل في جنوب المغرب والصحراء"
+          ],
+          "cols_fr": [
+            "Marché saharien traditionnel",
+            "Guelmim",
+            "Marché hebdomadaire historique du samedi dédié au commerce des dromadaires"
+          ],
+          "url": "https://www.visitmorocco.com/en"
+        },
+        {
+          "name_en": "Fondation Almouggar (Tan-Tan Moussem Organiser)",
+          "name_ar": "مؤسسة ألموكار (المنظمة لموسم طانطان)",
+          "name_fr": "Fondation Almouggar (Moussem de Tan-Tan)",
+          "cols_en": [
+            "Cultural Foundation",
+            "Tan-Tan / Rabat",
+            "Non-profit foundation safeguarding the Tan-Tan Moussem and Saharan camel-racing heritage"
+          ],
+          "cols_ar": [
+            "مؤسسة ثقافية",
+            "طانطان / الرباط",
+            "المؤسسة المشرفة على تنظيم موسم طانطان وصون تراث الإبل الصحراوي"
+          ],
+          "cols_fr": [
+            "Fondation culturelle",
+            "Tan-Tan / Rabat",
+            "Fondation organisatrice du Moussem de Tan-Tan et des courses de dromadaires"
+          ],
+          "url": "https://ich.unesco.org/en/RL/moussem-of-tan-tan-00168"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO Recognition",
+          "text": "The Moussem of Tan-Tan was proclaimed a Masterpiece of the Oral and Intangible Heritage of Humanity in 2005 and inscribed on UNESCO's Representative List in 2008."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اعتراف اليونسكو",
+          "text": "صنّفت اليونسكو موسم طانطان ضمن روائع التراث الشفهي وغير المادي للبشرية عام 2005 وأدرجته رسمياً عام 2008."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Reconnaissance UNESCO",
+          "text": "Proclamé chef-d'œuvre du patrimoine oral et immatériel en 2005, le Moussem de Tan-Tan est inscrit sur la Liste représentative de l'UNESCO depuis 2008."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO – Moussem of Tan-Tan",
+          "title_ar": "اليونسكو – موسم طانطان",
+          "title_fr": "UNESCO – Le Moussem de Tan-Tan",
+          "url": "https://ich.unesco.org/en/RL/moussem-of-tan-tan-00168",
+          "org": "UNESCO"
+        }
+      ]
+    }
+  }
+}
