@@ -1,0 +1,2485 @@
+{
+  "country": "jordan",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "9 heritage sites & museums · All 7 UNESCO sites including Petra, Wadi Rum & Umm Al-Jimāl",
+      "short_blurb_ar": "9 مواقع تراثية ومتاحف · مواقع اليونسكو السبعة بما فيها البتراء ووادي رم وأم الجمال",
+      "meta_desc_en": "Verified guide to Jordan's heritage and museums: all 7 UNESCO World Heritage Sites (Petra, Wadi Rum, As-Salt, Baptism Site, Umm Al-Jimāl, Quseir Amra, Um er-Rasas) plus the Jordan Museum and Jerash.",
+      "meta_desc_ar": "دليل موثّق لتراث الأردن ومتاحفه: مواقع التراث العالمي السبعة لليونسكو (البتراء، وادي رم، السلط، المغطس، أم الجمال، قصير عمرة، أم الرصاص) ومتحف الأردن وجرش.",
+      "intro_en": [
+        "Jordan preserves seven properties inscribed on the UNESCO World Heritage List, including Umm Al-Jimāl (inscribed in July 2024), the rock-cut Nabataean city of Petra, the mixed natural-cultural desert reserve of Wadi Rum, and the historic town of As-Salt.",
+        "Antiquities conservation is overseen by the Department of Antiquities of Jordan (Ministry of Tourism and Antiquities), alongside the Petra Development and Tourism Region Authority (PDTRA) and the Jordan Museum in Amman."
+      ],
+      "intro_ar": [
+        "تضم المملكة الأردنية الهاشمية سبعة مواقع مسجلة على قائمة التراث العالمي لليونسكو، أحدثها أم الجمال (أُدرجت في يوليو 2024)، إلى جانب مدينة البتراء النبطية الوردية ومحمية وادي رم والسلط والمغطس.",
+        "وتتولى دائرة الآثار العامة (وزارة السياحة والآثار) وسلطة إقليم البتراء التنموي السياحي ومتحف الأردن في عمّان صون هذا التراث وإدارته."
+      ],
+      "columns_en": [
+        "Site / Museum",
+        "Designation",
+        "Region",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المتحف",
+        "التصنيف",
+        "المنطقة",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Petra",
+          "name_ar": "البتراء",
+          "cols_en": [
+            "UNESCO World Heritage (1985)",
+            "Ma'an Governorate",
+            "Nabataean rock-cut capital featuring the Siq, Al-Khazneh (Treasury), and Ad-Deir Monastery"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1985)",
+            "محافظة معان",
+            "العاصمة النبطية المنحوتة في الصخر الوردي وتضم السيق والخزنة والدير"
+          ],
+          "url": "https://whc.unesco.org/en/list/326/"
+        },
+        {
+          "name_en": "Wadi Rum Protected Area",
+          "name_ar": "محمية وادي رم",
+          "cols_en": [
+            "UNESCO Mixed Heritage (2011)",
+            "Aqaba Governorate",
+            "74,000-hectare sandstone desert with 25,000 rock carvings and Nabataean inscriptions"
+          ],
+          "cols_ar": [
+            "تراث عالمي مختلط لليونسكو (2011)",
+            "محافظة العقبة",
+            "محمية صحراوية تضم 25 ألف نقش صخري ونقوش ثمودية ونبطية"
+          ],
+          "url": "https://whc.unesco.org/en/list/1377/"
+        },
+        {
+          "name_en": "Baptism Site 'Bethany Beyond the Jordan' (Al-Maghtas)",
+          "name_ar": "المغطس (بيت عنيا عبر الأردن)",
+          "cols_en": [
+            "UNESCO World Heritage (2015)",
+            "Balqa Governorate (Jordan Valley)",
+            "Archaeological pilgrimage site on the eastern bank of the Jordan River"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2015)",
+            "محافظة البلقاء (وادي الأردن)",
+            "موقع حج أثري على الضفة الشرقية لنهر الأردن"
+          ],
+          "url": "https://whc.unesco.org/en/list/1446/"
+        },
+        {
+          "name_en": "As-Salt – The Place of Tolerance and Urban Hospitality",
+          "name_ar": "السلط — مكان التسامح والضيافة الحضرية",
+          "cols_en": [
+            "UNESCO World Heritage (2021)",
+            "Balqa Governorate",
+            "Late Ottoman yellow-limestone town celebrated for historic merchant mansions and coexistence"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2021)",
+            "محافظة البلقاء",
+            "مدينة تاريخية بحجرها الجيري الأصفر ومبانيها العثمانية المتأخرة"
+          ],
+          "url": "https://whc.unesco.org/en/list/689/"
+        },
+        {
+          "name_en": "Umm Al-Jimāl",
+          "name_ar": "أم الجمال",
+          "cols_en": [
+            "UNESCO World Heritage (2024)",
+            "Mafraq Governorate",
+            "Black-basalt Roman, Byzantine, and early Islamic rural settlement in northern Jordan"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2024)",
+            "محافظة المفرق",
+            "مستوطنة أثرية من الحجر البازلتي الأسود من العصور الرومانية والبيزنطية والإسلامية المبكرة"
+          ],
+          "url": "https://whc.unesco.org/en/list/1721/"
+        },
+        {
+          "name_en": "Quseir Amra",
+          "name_ar": "قصير عمرة",
+          "cols_en": [
+            "UNESCO World Heritage (1985)",
+            "Zarqa Governorate",
+            "Early 8th-century Umayyad desert bathhouse renowned for frescoes and zodiac dome"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1985)",
+            "محافظة الزرقاء",
+            "قصر وحمام أموي من أوائل القرن الثامن اشتهر بلوحاته الجدارية وقبته الفلكية"
+          ],
+          "url": "https://whc.unesco.org/en/list/327/"
+        },
+        {
+          "name_en": "Um er-Rasas (Kastrom Mefa'a)",
+          "name_ar": "أم الرصاص",
+          "cols_en": [
+            "UNESCO World Heritage (2004)",
+            "Amman Governorate",
+            "Roman-Byzantine-early Islamic site famous for the 8th-century mosaic floor of St. Stephen's Church"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2004)",
+            "محافظة العاصمة عمّان",
+            "موقع أثري اشتهر بأرضية الفسيفساء التاريخية في كنيسة القديس إسطفان"
+          ],
+          "url": "https://whc.unesco.org/en/list/1093/"
+        },
+        {
+          "name_en": "The Jordan Museum",
+          "name_ar": "متحف الأردن",
+          "cols_en": [
+            "National Museum",
+            "Ras Al-Ain, Amman",
+            "Houses the 9,000-year-old Ain Ghazal lime-plaster statues and the Copper Scroll of the Dead Sea Scrolls"
+          ],
+          "cols_ar": [
+            "متحف وطني",
+            "رأس العين، عمّان",
+            "يضم تماثيل عين غزال التي يعود عمرها لـ 9000 عام والمخطوطة النحاسية من مخطوطات البحر الميت"
+          ],
+          "url": "https://www.jordanmuseum.jo/en"
+        },
+        {
+          "name_en": "Jerash Archaeological Site (Gerasa)",
+          "name_ar": "مدينة جرش الأثرية",
+          "cols_en": [
+            "National Archaeological Park",
+            "Jerash Governorate",
+            "One of the best-preserved Greco-Roman Decapolis cities in the Levant, with Oval Plaza and Cardo Maximus"
+          ],
+          "cols_ar": [
+            "موقع أثري وطني",
+            "محافظة جرش",
+            "من أكثر مدن الديكابوليس الرومانية حفظاً في بلاد الشام بساحتها البيضاوية وشارع الأعمدة"
+          ],
+          "url": "https://international.visitjordan.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Seven UNESCO World Heritage Sites",
+          "text": "With Umm Al-Jimāl's inscription in July 2024, Jordan has 6 cultural and 1 mixed (Wadi Rum) UNESCO World Heritage Sites."
+        },
+        {
+          "title": "Jordan Pass Coverage",
+          "text": "The official Jordan Pass bundles entry to Petra, Jerash, Amman Citadel, Wadi Rum, and over 40 sites with a tourist visa-fee waiver for stays of at least three consecutive nights."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "سبعة مواقع للتراث العالمي",
+          "text": "بإدراج أم الجمال في يوليو 2024، ارتفع عدد مواقع اليونسكو في الأردن إلى 6 مواقع ثقافية وموقع مختلط واحد (وادي رم)."
+        },
+        {
+          "title": "التذكرة الموحدة (Jordan Pass)",
+          "text": "تتيح التذكرة الموحدة دخول البتراء وجرش وقلعة عمّان ووادي رم وأكثر من 40 موقعاً أثرياً مع الإعفاء من رسوم التأشيرة عند الإقامة ثلاث ليالٍ متتالية على الأقل."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Jordan",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – الأردن",
+          "url": "https://whc.unesco.org/en/statesparties/jo/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Visit Jordan – Official Tourism Board",
+          "title_ar": "هيئة تنشيط السياحة الأردنية",
+          "url": "https://international.visitjordan.com/",
+          "org": "Jordan Tourism Board"
+        },
+        {
+          "title_en": "The Jordan Museum",
+          "title_ar": "متحف الأردن",
+          "url": "https://www.jordanmuseum.jo/en",
+          "org": "Jordan Museum"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "7 accredited international schools · King's Academy, ABS, ACS Amman, IAA, ICS & French Lycée",
+      "short_blurb_ar": "7 مدارس دولية معتمدة · كينغز أكاديمي، البكالوريا عمّان، الأمريكية، الدولية والفرنسية",
+      "meta_desc_en": "Verified guide to accredited international schools in Jordan (Amman & Madaba): King's Academy, Amman Baccalaureate School, American Community School, International Academy Amman, ICS, and Lycée Français.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في الأردن (عمّان ومأدبا): كينغز أكاديمي، مدرسة البكالوريا عمّان، المدرسة الأمريكية، الأكاديمية الدولية عمّان والليسيه الفرنسي.",
+      "intro_en": [
+        "Amman and nearby Madaba host a strong cluster of non-profit and accredited international schools serving diplomatic, expatriate, and Jordanian families, offering IB, American AP, British IGCSE/A-Level, and French Baccalauréat pathways.",
+        "Schools operate under Jordan's Ministry of Education alongside international accreditation from NEASC, CIS, IB, COBIS, and AEFE."
+      ],
+      "intro_ar": [
+        "تضم عمّان ومأدبا نخبة من المدارس الدولية المعتمدة وغير الربحية التي تخدم العائلات الدبلوماسية والمغتربة والأردنية بمناهج البكالوريا الدولية والأمريكي والبريطاني والفرنسي.",
+        "تعمل المدارس بترخيص وزارة التربية والتعليم الأردنية إلى جانب اعتمادات دولية مثل NEASC وCIS وIB وCOBIS وAEFE."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Location",
+        "Profile & Accreditation"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الموقع",
+        "الاعتماد والملاحظات"
+      ],
+      "entries": [
+        {
+          "name_en": "King's Academy",
+          "name_ar": "كينغز أكاديمي",
+          "cols_en": [
+            "American AP / Boarding & Day (Grades 7–12)",
+            "Madaba (south of Amman)",
+            "Founded 2007 on the Deerfield Academy model; NEASC and CIS accredited"
+          ],
+          "cols_ar": [
+            "أمريكي AP / داخلي ونهاري (الصفوف 7–12)",
+            "مأدبا (جنوب عمّان)",
+            "تأسست عام 2007 ومعتمدة من NEASC وCIS"
+          ],
+          "url": "https://www.kingsacademy.edu.jo/"
+        },
+        {
+          "name_en": "Amman Baccalaureate School (ABS)",
+          "name_ar": "مدرسة البكالوريا — عمّان (ABS)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "Dabouq, Amman",
+            "Founded 1981; non-profit bilingual IB World School accredited by CIS and NEASC"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية الكاملة (PYP/MYP/DP)",
+            "دابوق، عمّان",
+            "تأسست عام 1981؛ مدرسة غير ربحية ثنائية اللغة ومعتمدة من CIS وNEASC"
+          ],
+          "url": "https://www.abs.edu.jo/"
+        },
+        {
+          "name_en": "American Community School in Amman (ACS)",
+          "name_ar": "المدرسة الأمريكية في عمّان (ACS)",
+          "cols_en": [
+            "American / IB Diploma / AP",
+            "Al-Jandaweel, Amman",
+            "Founded 1957; non-profit KG–12 school accredited by MSA"
+          ],
+          "cols_ar": [
+            "أمريكي / البكالوريا الدولية / AP",
+            "الجندويل، عمّان",
+            "تأسست عام 1957؛ مدرسة غير ربحية معتمدة من MSA"
+          ],
+          "url": "https://www.acsamman.edu.jo/"
+        },
+        {
+          "name_en": "International Academy – Amman (IAA)",
+          "name_ar": "الأكاديمية الدولية — عمّان (IAA)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "Dabouq, Amman",
+            "Founded 2004; non-profit CIS and NEASC accredited IB World School"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية الكاملة",
+            "دابوق، عمّان",
+            "تأسست عام 2004؛ مدرسة دولية غير ربحية معتمدة من CIS وNEASC"
+          ],
+          "url": "https://www.iaa.edu.jo/"
+        },
+        {
+          "name_en": "International Community School (ICS Amman)",
+          "name_ar": "المدرسة الدولية المجتمعية (ICS عمّان)",
+          "cols_en": [
+            "British (IGCSE, A-Level, BTEC)",
+            "Na'ur / Airport Road, Amman",
+            "Founded 1953; non-profit COBIS and BSO accredited British school"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE وA-Level)",
+            "طريق المطار / ناعور، عمّان",
+            "تأسست عام 1953؛ مدرسة بريطانية غير ربحية معتمدة من COBIS وBSO"
+          ],
+          "url": "https://www.ics.edu.jo/"
+        },
+        {
+          "name_en": "Amman Academy (Nord Anglia)",
+          "name_ar": "أكاديمية عمّان (نورد أنجليا)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP)",
+            "Khalda, Amman",
+            "Established 1991; Nord Anglia Education IB World School"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية الكاملة",
+            "خلدا، عمّان",
+            "تأسست عام 1991 وتتبع مجموعة نورد أنجليا للتعليم الدولي"
+          ],
+          "url": "https://www.nordangliaeducation.com/amman-academy"
+        },
+        {
+          "name_en": "Lycée Français International d'Amman (LFIA)",
+          "name_ar": "الليسيه الفرنسي الدولي في عمّان",
+          "cols_en": [
+            "French National (Baccalauréat)",
+            "Deir Ghbar, Amman",
+            "AEFE-affiliated French curriculum school serving maternal through Terminale"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي (البكالوريا الفرنسية)",
+            "دير غبار، عمّان",
+            "مدرسة معتمدة ضمن شبكة AEFE الفرنسية في عمّان"
+          ],
+          "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-international-damman"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Bilingual Equivalency",
+          "text": "Students seeking Jordanian Tawjihi equivalency for local university admission must meet Ministry of Education requirements on Arabic and subject combinations."
+        },
+        {
+          "title": "West Amman Cluster",
+          "text": "Most international campuses are located in West Amman (Dabouq, Abdoun, Deir Ghbar, Khalda) or along Airport Road and Madaba."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "معادلة الثانوية العامة",
+          "text": "تخضع معادلة الشهادات الدولية بالثانوية العامة الأردنية (التوجيهي) لتعليمات وزارة التربية والتعليم بشأن المواد المطلوبة واللغة العربية."
+        },
+        {
+          "title": "التمركز في غرب عمّان",
+          "text": "تتركز معظم المدارس الدولية في غرب عمّان (دابوق، عبدون، دير غبار، خلدا) وطريق المطار ومأدبا."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "King's Academy Official Website",
+          "title_ar": "الموقع الرسمي لكينغز أكاديمي",
+          "url": "https://www.kingsacademy.edu.jo/",
+          "org": "King's Academy"
+        },
+        {
+          "title_en": "Amman Baccalaureate School",
+          "title_ar": "مدرسة البكالوريا عمّان",
+          "url": "https://www.abs.edu.jo/",
+          "org": "ABS"
+        },
+        {
+          "title_en": "ACS Amman",
+          "title_ar": "المدرسة الأمريكية في عمّان",
+          "url": "https://www.acsamman.edu.jo/",
+          "org": "ACS"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "6 master developments & residential districts · Abdali, Ayla Oasis Aqaba, Saraya Aqaba & West Amman",
+      "short_blurb_ar": "6 مشاريع عمرانية وأحياء سكنية رئيسية · العبدلي، أيلة العقبة، سرايا العقبة وغرب عمّان",
+      "meta_desc_en": "Verified guide to Jordan's property communities and master developments: The Abdali (Amman), Ayla Oasis Aqaba, Saraya Aqaba, West Amman villas, and Department of Land and Survey ownership rules.",
+      "meta_desc_ar": "دليل موثّق للمجتمعات العقارية في الأردن: مشروع العبدلي، واحة أيلة العقبة، سرايا العقبة، أحياء غرب عمّان وضوابط التملك في دائرة الأراضي والمساحة.",
+      "intro_en": [
+        "Jordan's premier urban and resort real estate centres on West Amman's residential neighbourhoods (Abdoun, Dabouq, Sweifieh, Deir Ghbar), the mixed-use Abdali downtown district in central Amman, and Red Sea lagoon communities in Aqaba such as Ayla Oasis and Saraya Aqaba.",
+        "Real estate registration is administered by the Department of Land and Survey (DLS), with foreign ownership permitted under Law No. 13 of 2019 (Real Estate Property Law) subject to reciprocity and Cabinet approval rules."
+      ],
+      "intro_ar": [
+        "يرتكز السوق العقاري الراقي في الأردن في أحياء غرب عمّان السكنية (عبدون ودابوق ودير غبار)، ومشروع العبدلي متعدد الاستخدامات في قلب العاصمة، ومجتمعات البحيرات الساحلية في العقبة مثل واحة أيلة وسرايا العقبة.",
+        "وتتولى دائرة الأراضي والمساحة تسجيل العقارات، وينظم قانون الملكية العقارية رقم 13 لسنة 2019 ضوابط تملك غير الأردنيين."
+      ],
+      "columns_en": [
+        "Development / Authority",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المشروع / الجهة",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "The Abdali (Amman's New Downtown)",
+          "name_ar": "مشروع العبدلي (وسط عمّان الجديد)",
+          "cols_en": [
+            "Mixed-Use Urban District",
+            "Central Amman",
+            "384,000 sq m master-planned business, residential, retail, and medical hub including The Boulevard"
+          ],
+          "cols_ar": [
+            "مشروع حضري متعدد الاستخدامات",
+            "وسط عمّان",
+            "مركز حديث للأعمال والسكن والتسوق والطب يضم البوليفارد وأبراجاً سكنية وتجارية"
+          ],
+          "url": "https://www.abdali.jo/"
+        },
+        {
+          "name_en": "Ayla Oasis",
+          "name_ar": "واحة أيلة",
+          "cols_en": [
+            "Waterfront Resort Community",
+            "Aqaba (Red Sea)",
+            "4.3 million sq m lagoon development with marina, Greg Norman golf course, residences, and hotels"
+          ],
+          "cols_ar": [
+            "مجتمع ساحلي متكامل",
+            "العقبة (البحر الأحمر)",
+            "مشروع بحيرات صناعية بمساحة 4.3 مليون م² يضم مارينا وملعب غولف وفنادق ومساكن"
+          ],
+          "url": "https://www.ayla.com.jo/"
+        },
+        {
+          "name_en": "Saraya Aqaba",
+          "name_ar": "سرايا العقبة",
+          "cols_en": [
+            "Lagoon & Mixed-Use Community",
+            "Aqaba",
+            "Man-made beachfront lagoon community developed by Eagle Hills Jordan with residences and waterpark"
+          ],
+          "cols_ar": [
+            "مجتمع بحيرات شاطئية",
+            "العقبة",
+            "مشروع ساحلي من تطوير إيجل هيلز الأردن يضم مساكن وفنادق وحديقة مائية"
+          ],
+          "url": "https://eaglehills.com/en/our-developments/jordan/saraya-aqaba"
+        },
+        {
+          "name_en": "Al Ma'abar / Marsa Zayed (Eagle Hills Jordan)",
+          "name_ar": "مرسى زايد (إيجل هيلز الأردن)",
+          "cols_en": [
+            "Master Waterfront Project",
+            "Aqaba",
+            "Multi-phase Red Sea waterfront redevelopment incorporating residential quarters and cruise terminal"
+          ],
+          "cols_ar": [
+            "مشروع واجهة بحرية",
+            "العقبة",
+            "تطوير متعدد المراحل على الواجهة البحرية للعقبة يضم أحياء سكنية وميناء للرحلات البحرية"
+          ],
+          "url": "https://eaglehills.com/en/our-developments/jordan"
+        },
+        {
+          "name_en": "Aqaba Development Corporation (ADC)",
+          "name_ar": "شركة تطوير العقبة (ADC)",
+          "cols_en": [
+            "Master Infrastructure Developer",
+            "Aqaba Special Economic Zone",
+            "State-owned development arm of ASEZA managing land, ports, and strategic tourism zones"
+          ],
+          "cols_ar": [
+            "المطور الرئيسي للبنية التحتية",
+            "منطقة العقبة الاقتصادية الخاصة",
+            "الذراع التطويرية لسلطة منطقة العقبة لإدارة الأراضي والموانئ والمشاريع الاستراتيجية"
+          ],
+          "url": "https://invest.jo/en/aqaba-special-economic-zone"
+        },
+        {
+          "name_en": "Department of Land and Survey (DLS)",
+          "name_ar": "دائرة الأراضي والمساحة الأردنية",
+          "cols_en": [
+            "Government Registry",
+            "Nationwide",
+            "Official title deed (Kushan) registry and authority overseeing non-Jordanian property approvals"
+          ],
+          "cols_ar": [
+            "السجل العقاري الرسمي",
+            "على مستوى المملكة",
+            "الجهة الرسمية المسؤولة عن سندات التسجيل (القوشان) وموافقات تملك غير الأردنيين"
+          ],
+          "url": "https://invest.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Foreign Ownership & Residency",
+          "text": "Under Jordan's Real Estate Property Law (No. 13 of 2019), non-Jordanians may purchase up to two residential apartments without Cabinet approval (subject to reciprocity), and property investments meeting Ministry of Investment thresholds qualify for five-year renewable residency."
+        },
+        {
+          "title": "Aqaba Special Regime",
+          "text": "Inside the Aqaba Special Economic Zone (ASEZ), special tax and customs incentives apply to both residential and commercial property developments."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تملك غير الأردنيين والإقامة",
+          "text": "يتيح قانون الملكية العقارية لغير الأردنيين تملك شقتين سكنيتين وفق مبدأ المعاملة بالمثل، كما تتيح استثمارات عقارية محددة الحصول على إقامة لمدة خمس سنوات قابلة للتجديد."
+        },
+        {
+          "title": "نظام العقبة الخاص",
+          "text": "تطبق منطقة العقبة الاقتصادية الخاصة حوافز ضريبية وجمركية خاصة على التطوير العقاري والسكني."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The Abdali Official Website",
+          "title_ar": "الموقع الرسمي لمشروع العبدلي",
+          "url": "https://www.abdali.jo/",
+          "org": "Abdali Investment"
+        },
+        {
+          "title_en": "Ayla Oasis Aqaba",
+          "title_ar": "واحة أيلة العقبة",
+          "url": "https://www.ayla.com.jo/",
+          "org": "Ayla"
+        },
+        {
+          "title_en": "Invest Jordan – Ministry of Investment",
+          "title_ar": "وزارة الاستثمار الأردنية",
+          "url": "https://invest.jo/",
+          "org": "MoIN"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "6 acclaimed Amman restaurants · Shams Al Balad (#26), Alee (#28) & Dara Dining (#30) on MENA's 50 Best 2026",
+      "short_blurb_ar": "6 مطاعم بارزة في عمّان · شمس البلد (#26)، علي (#28) ودارا (#30) في قائمة 50 أفضل مطعم 2026",
+      "meta_desc_en": "Verified guide to fine dining in Jordan: Shams Al Balad (Best Restaurant in Jordan 2026), Alee, Dara Dining by Sara Aqel, Fakhreldin, Sufra, and La Capitale at Four Seasons Amman.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الراقية في الأردن: شمس البلد (أفضل مطعم في الأردن 2026)، علي، دارا دايننغ، فخر الدين، سفرة ولا كابيتال في فورسيزونز عمّان.",
+      "intro_en": [
+        "Amman has emerged as one of the Levant's most distinctive contemporary dining capitals, placing three restaurants on Middle East & North Africa's 50 Best Restaurants 2026: Shams Al Balad (#26, Best Restaurant in Jordan), Alee (#28), and Dara Dining by Sara Aqel (#30).",
+        "Alongside this chef-driven wave in Jabal Amman and Abdoun, heritage Levantine dining rooms such as Fakhreldin and Sufra remain enduring Amman institutions."
+      ],
+      "intro_ar": [
+        "برزت عمّان كإحدى أبرز عواصم الطهي المعاصر في بلاد الشام، حيث دخلت ثلاثة مطاعم أردنية قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا لعام 2026: شمس البلد (#26، أفضل مطعم في الأردن)، وعلي (#28)، ودارا دايننغ (#30).",
+        "وإلى جانب هذا الجيل الجديد في جبل عمّان وعبدون، تحافظ مطاعم المطبخ الشامي العريقة مثل فخر الدين وسفرة على مكانتها الراسخة."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "Location",
+        "Recognition / Notes"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "الموقع",
+        "التصنيف والملاحظات"
+      ],
+      "entries": [
+        {
+          "name_en": "Shams Al Balad",
+          "name_ar": "شمس البلد",
+          "cols_en": [
+            "Farm-to-Table Levantine",
+            "Jabal Amman",
+            "No. 26 on MENA's 50 Best Restaurants 2026 & Best Restaurant in Jordan 2026"
+          ],
+          "cols_ar": [
+            "مطبخ شامي موسمي من المزرعة للمائدة",
+            "جبل عمّان",
+            "المرتبة 26 في قائمة أفضل 50 مطعماً 2026 وأفضل مطعم في الأردن"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "Alee",
+          "name_ar": "علي (Alee)",
+          "cols_en": [
+            "Contemporary Levantine Tasting Menu",
+            "Jabal Amman",
+            "No. 28 on MENA's 50 Best Restaurants 2026; founded by Chef Ali Ghzawi"
+          ],
+          "cols_ar": [
+            "مطبخ شامي معاصر",
+            "جبل عمّان",
+            "المرتبة 28 في قائمة أفضل 50 مطعماً 2026 بإشراف الشيف علي الغزاوي"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "Dara Dining by Sara Aqel",
+          "name_ar": "دارا دايننغ (سارة عقل)",
+          "cols_en": [
+            "Mediterranean–Levantine",
+            "Jabal Amman (3rd Circle)",
+            "No. 30 on MENA's 50 Best Restaurants 2026; housed in a restored 1940s stone villa"
+          ],
+          "cols_ar": [
+            "متوسطي شامي",
+            "جبل عمّان (الدوار الثالث)",
+            "المرتبة 30 في قائمة أفضل 50 مطعماً 2026 في فيلا حجرية تاريخية من الأربعينيات"
+          ],
+          "url": "https://dara.jo/pages/dara-dining"
+        },
+        {
+          "name_en": "Fakhreldin Restaurant",
+          "name_ar": "مطعم فخر الدين",
+          "cols_en": [
+            "Classic Lebanese & Levantine",
+            "Jabal Amman (1st Circle)",
+            "Landmark fine-dining villa in the former residence of former Prime Minister Fawzi Al-Mulki"
+          ],
+          "cols_ar": [
+            "لبناني وشامي كلاسيكي",
+            "جبل عمّان (الدوار الأول)",
+            "مطعم عريق في فيلا تاريخية بقلب جبل عمّان"
+          ],
+          "url": "https://www.fakhreldin.com/"
+        },
+        {
+          "name_en": "Sufra Restaurant",
+          "name_ar": "مطعم سفرة",
+          "cols_en": [
+            "Traditional Jordanian",
+            "Rainbow Street, Jabal Amman",
+            "Heritage villa specialising in Jordanian mansaf, clay-pot stews, and mezze"
+          ],
+          "cols_ar": [
+            "مطبخ أردني تراثي",
+            "شارع الرينبو، جبل عمّان",
+            "بيت تراثي متخصص في المنسف والفخارات والأطباق الأردنية الأصيلة"
+          ],
+          "url": "https://romerogroup.jo/sufra/"
+        },
+        {
+          "name_en": "La Capitale (Four Seasons Hotel Amman)",
+          "name_ar": "لا كابيتال (فندق فورسيزونز عمّان)",
+          "cols_en": [
+            "French Brasserie",
+            "5th Circle, Amman",
+            "Refined French brasserie inside Amman's flagship luxury hotel"
+          ],
+          "cols_ar": [
+            "براسيري فرنسي راقٍ",
+            "الدوار الخامس، عمّان",
+            "مطعم فرنسي راقٍ داخل فندق فورسيزونز عمّان"
+          ],
+          "url": "https://www.fourseasons.com/amman/dining/restaurants/la_capitale/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's 50 Best 2026",
+          "text": "Jordan placed three Amman restaurants on the 2026 MENA's 50 Best list (#26 Shams Al Balad, #28 Alee, #30 Dara Dining)."
+        },
+        {
+          "title": "Dining Districts",
+          "text": "Jabal Amman (1st–3rd Circles and Rainbow Street), Jabal Al-Weibdeh, and Abdoun concentrate the majority of Amman's fine-dining venues."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قائمة أفضل 50 مطعماً 2026",
+          "text": "حجزت عمّان ثلاثة مقاعد في قائمة 2026 لأفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا (#26 شمس البلد، #28 علي، #30 دارا)."
+        },
+        {
+          "title": "أحياء المطاعم الراقية",
+          "text": "تتركز أبرز المطاعم الراقية في جبل عمّان وجبل اللويبدة وعبدون."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MENA's 50 Best Restaurants 2026",
+          "title_ar": "قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026",
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50",
+          "org": "50 Best"
+        },
+        {
+          "title_en": "Condé Nast Traveller ME – MENA's 50 Best 2026",
+          "title_ar": "كوندي ناست ترافلر – قائمة 2026",
+          "url": "https://www.cntravellerme.com/story/these-are-the-middle-east-and-north-africas-50-best-restaurants-for-2026",
+          "org": "Condé Nast Traveller"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "6 special zones & investment authorities · ASEZA Aqaba, King Hussein Business Park & Jordan Free Zones",
+      "short_blurb_ar": "6 مناطق خاصة وهيئات استثمارية · سلطة العقبة الخاصة، مجمع الملك الحسين للأعمال والمناطق الحرة",
+      "meta_desc_en": "Verified guide to Jordan's free zones and business setup: Aqaba Special Economic Zone (ASEZA), King Hussein Business Park (KHBP), Jordan Free & Development Zones Group, and Ministry of Investment.",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة وتأسيس الأعمال في الأردن: منطقة العقبة الاقتصادية الخاصة، مجمع الملك الحسين للأعمال، مجموعة المناطق الحرة والتنموية ووزارة الاستثمار.",
+      "intro_en": [
+        "Jordan offers duty-free and reduced-tax business environments led by the Aqaba Special Economic Zone Authority (ASEZA)—with a flat 5% corporate income tax rate on qualifying registered enterprises—alongside the Jordan Free and Development Zones Group (JFDZ) and technology-focused Development Zones such as King Hussein Business Park (KHBP) in Amman.",
+        "Foreign investment licensing and incentives are coordinated by the Ministry of Investment (Invest Jordan) under the Investment Environment Law No. 21 of 2022."
+      ],
+      "intro_ar": [
+        "يوفر الأردن بيئات أعمال ذات حوافز ضريبية وجمركية خاصة، تتصدرها منطقة العقبة الاقتصادية الخاصة (بضريبة دخل 5% للمؤسسات المسجلة المؤهلة)، إلى جانب مجموعة المناطق الحرة والتنموية ومجمع الملك الحسين للأعمال في عمّان.",
+        "وتتولى وزارة الاستثمار (Invest Jordan) تنسيق التراخيص والحوافز وفق قانون البيئة الاستثمارية رقم 21 لسنة 2022."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Regulator",
+        "Location",
+        "Focus & Tax Regime"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "الجهة المنظمة",
+        "الموقع",
+        "التخصص والنظام الضريبي"
+      ],
+      "entries": [
+        {
+          "name_en": "Aqaba Special Economic Zone Authority (ASEZA)",
+          "name_ar": "سلطة منطقة العقبة الاقتصادية الخاصة (ASEZA)",
+          "cols_en": [
+            "Independent Authority",
+            "Aqaba (Red Sea)",
+            "375 sq km duty-free zone with 5% corporate income tax on qualifying activities, ports, and logistics"
+          ],
+          "cols_ar": [
+            "هيئة مستقلة",
+            "العقبة (البحر الأحمر)",
+            "منطقة اقتصادية بمساحة 375 كم² مع ضريبة دخل 5% وإعفاءات جمركية وموانئ ولوجستيات"
+          ],
+          "url": "https://invest.jo/en/aqaba-special-economic-zone"
+        },
+        {
+          "name_en": "King Hussein Business Park (KHBP)",
+          "name_ar": "مجمع الملك الحسين للأعمال",
+          "cols_en": [
+            "Development Zone",
+            "West Amman",
+            "Amman's flagship ICT, software, fintech, and regional headquarters development zone"
+          ],
+          "cols_ar": [
+            "منطقة تنموية",
+            "غرب عمّان",
+            "أبرز مجمع في عمّان لشركات التكنولوجيا والبرمجيات والتقنية المالية والمقار الإقليمية"
+          ],
+          "url": "https://www.businesspark-jo.com/"
+        },
+        {
+          "name_en": "Ministry of Investment (Invest Jordan)",
+          "name_ar": "وزارة الاستثمار الأردنية (Invest Jordan)",
+          "cols_en": [
+            "National Ministry",
+            "Amman",
+            "Single-window licensing, investor protection, and Investment Environment Law (2022) administration"
+          ],
+          "cols_ar": [
+            "وزارة وطنية",
+            "عمّان",
+            "النافذة الاستثمارية الموحدة وإدارة حوافز قانون البيئة الاستثمارية 2022"
+          ],
+          "url": "https://invest.jo/"
+        },
+        {
+          "name_en": "Jordan Free and Development Zones Group (JFDZ)",
+          "name_ar": "مجموعة المناطق الحرة والمناطق التنموية الأردنية",
+          "cols_en": [
+            "State Group",
+            "Zarqa, Sahab, Queen Alia Airport & Dead Sea",
+            "Operates Jordan's public free zones (including Zarqa Free Zone) and Dead Sea Development Zone"
+          ],
+          "cols_ar": [
+            "مجموعة حكومية",
+            "الزرقاء، سحاب، مطار الملكة علياء والبحر الميت",
+            "تدير المناطق الحرة العامة مثل المنطقة الحرة بالزرقاء والمنطقة التنموية للبحر الميت"
+          ],
+          "url": "https://www.jfdz.jo/"
+        },
+        {
+          "name_en": "Jordan Industrial Estates Company (JIEC)",
+          "name_ar": "شركة المدن الصناعية الأردنية",
+          "cols_en": [
+            "Industrial Estates Developer",
+            "Sahab, Al-Hassan (Irbid), Aqaba & Nationwide",
+            "Manages Jordan's industrial estates benefiting from US–Jordan and EU–Jordan trade agreements"
+          ],
+          "cols_ar": [
+            "مطور المدن الصناعية",
+            "سحاب، الحسن (إربد)، العقبة ومناطق المملكة",
+            "تدير المدن الصناعية المستفيدة من اتفاقيات التجارة الحرة مع الولايات المتحدة والاتحاد الأوروبي"
+          ],
+          "url": "https://www.jiec.com/"
+        },
+        {
+          "name_en": "Companies Control Department (CCD)",
+          "name_ar": "دائرة مراقبة الشركات",
+          "cols_en": [
+            "Commercial Registry",
+            "Amman / Online",
+            "Official electronic company registration portal for LLCs, foreign branches, and regional offices"
+          ],
+          "cols_ar": [
+            "السجل التجاري للشركات",
+            "عمّان / إلكترونياً",
+            "البوابة الرسمية لتسجيل الشركات ذات المسؤولية المحدودة وفروع الشركات الأجنبية"
+          ],
+          "url": "https://invest.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Free Trade Access",
+          "text": "Jordan holds bilateral Free Trade Agreements with the United States, Canada, Singapore, the EU Association Agreement, and GAFTA, enabling tariff-free export manufacturing."
+        },
+        {
+          "title": "Currency Stability",
+          "text": "The Jordanian Dinar (JOD) has been pegged to the US Dollar at approximately 0.709 JOD per USD since 1995, providing predictable cross-border capital repatriation."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اتفاقيات التجارة الحرة",
+          "text": "يرتبط الأردن باتفاقيات تجارة حرة مع الولايات المتحدة والاتحاد الأوروبي وكندا وسنغافورة ومنطقة التجارة العربية الكبرى."
+        },
+        {
+          "title": "استقرار العملة",
+          "text": "يرتبط الدينار الأردني بالدولار الأمريكي بسعر صرف ثابت منذ عام 1995 (نحو 0.709 دينار للدولار)، ما يعزز استقرار الاستثمار."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Invest Jordan – Aqaba Special Economic Zone",
+          "title_ar": "وزارة الاستثمار – منطقة العقبة الاقتصادية الخاصة",
+          "url": "https://invest.jo/en/aqaba-special-economic-zone",
+          "org": "Ministry of Investment"
+        },
+        {
+          "title_en": "King Hussein Business Park",
+          "title_ar": "مجمع الملك الحسين للأعمال",
+          "url": "https://www.businesspark-jo.com/",
+          "org": "KHBP"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "5 hospital dermatology & wellness centres · Dead Sea mineral clinics & JCI hospital departments",
+      "short_blurb_ar": "5 مراكز جلدية وعافية طبية · عيادات البحر الميت العلاجية وأقسام المستشفيات المعتمدة",
+      "meta_desc_en": "Verified guide to dermatology, aesthetic medicine, and Dead Sea climatotherapy in Jordan: Abdali Hospital, Specialty Hospital, Jordan Hospital, and Dead Sea dermatology wellness centres.",
+      "meta_desc_ar": "دليل موثّق للجلدية والتجميل الطبي والعلاج المناخي في البحر الميت بالأردن: مستشفى العبدلي، المستشفى التخصصي، مستشفى الأردن ومراكز البحر الميت.",
+      "intro_en": [
+        "Jordan pairs hospital-based dermatology and reconstructive surgery in Amman—regulated by the Ministry of Health and the Jordan Medical Association—with internationally studied Dead Sea climatotherapy, where high mineral salinity and filtered UV radiation support natural dermatological care for psoriasis and eczema.",
+        "Patients seeking medical aesthetics in Amman should verify that providers are board-certified dermatologists or plastic surgeons practising in Ministry of Health-licensed facilities."
+      ],
+      "intro_ar": [
+        "يجمع الأردن بين أقسام الجلدية وجراحة التجميل داخل المستشفيات المعتمدة في عمّان (تحت إشراف وزارة الصحة ونقابة الأطباء الأردنية)، والعلاج المناخي الفريد في البحر الميت لمرضى الصدفية والأمراض الجلدية.",
+        "ويُوصى بالتأكد من اعتماد الطبيب المختص وترخيص المنشأة لدى وزارة الصحة الأردنية."
+      ],
+      "columns_en": [
+        "Facility / Centre",
+        "Specialty",
+        "Location",
+        "Verification / Profile"
+      ],
+      "columns_ar": [
+        "المنشأة / المركز",
+        "التخصص",
+        "الموقع",
+        "الاعتماد والنبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "Abdali Hospital – Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى العبدلي — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Hospital Dermatology & Plastic Surgery",
+            "Abdali, Amman",
+            "JCI-accredited 200-bed multi-specialty hospital with licensed dermatology and reconstructive specialists"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل بمستشفى معتمد",
+            "العبدلي، عمّان",
+            "مستشفى متعدد التخصصات معتمد من JCI يضم عيادات جلدية وجراحة تجميل"
+          ],
+          "url": "https://www.abdalihospital.com/"
+        },
+        {
+          "name_en": "The Specialty Hospital – Dermatology & Plastic Surgery",
+          "name_ar": "المستشفى التخصصي — الجلدية والتجميل",
+          "cols_en": [
+            "Hospital Dermatology & Laser",
+            "Shmeisani, Amman",
+            "JCI-accredited hospital serving domestic and regional medical-tourism patients"
+          ],
+          "cols_ar": [
+            "جلدية وليزر بمستشفى معتمد",
+            "الشميساني، عمّان",
+            "مستشفى معتمد من JCI يستقبل المرضى من الأردن والمنطقة"
+          ],
+          "url": "https://www.specialty-hospital.com/"
+        },
+        {
+          "name_en": "Jordan Hospital – Dermatology & Aesthetic Surgery",
+          "name_ar": "مستشفى الأردن — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Hospital Dermatology & Surgery",
+            "Queen Noor Street, Amman",
+            "Established JCI-accredited teaching and tertiary hospital in central Amman"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل",
+            "شارع الملكة نور، عمّان",
+            "مستشفى تخصصي وتعليمي عريق معتمد من JCI في عمّان"
+          ],
+          "url": "https://www.jordan-hospital.com/"
+        },
+        {
+          "name_en": "Dead Sea Medical Center (Mövenpick / Zara Spa Zone)",
+          "name_ar": "المركز الطبي في البحر الميت (منطقة منتجع موفنبيك)",
+          "cols_en": [
+            "Climatotherapy & Dermatology",
+            "Sweimeh, Dead Sea",
+            "Dedicated dermatology climatotherapy facility for psoriasis, vitiligo, and atopic dermatitis"
+          ],
+          "cols_ar": [
+            "علاج مناخي وجلدية",
+            "سويمة، البحر الميت",
+            "مركز طبي متخصص في العلاج المناخي للأمراض الجلدية كالصدفية والأكزيما"
+          ],
+          "url": "https://international.visitjordan.com/"
+        },
+        {
+          "name_en": "Ma'in Hot Springs Resort & Spa",
+          "name_ar": "منتجع وسبا حمامات ماعين",
+          "cols_en": [
+            "Thermal Mineral Wellness",
+            "Madaba Governorate",
+            "Natural hyper-thermal mineral waterfalls used for balneotherapy and musculoskeletal recovery"
+          ],
+          "cols_ar": [
+            "عافية بالمياه المعدنية الساخنة",
+            "محافظة مأدبا",
+            "شلالات مياه معدنية ساخنة طبيعية للاستشفاء والسياحة العلاجية"
+          ],
+          "url": "https://mainhotsprings.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Medical Regulation",
+          "text": "Cosmetic injectables, medical lasers, and surgical procedures are regulated by Jordan's Ministry of Health and the Jordan Food and Drug Administration (JFDA)."
+        },
+        {
+          "title": "Dead Sea Climatotherapy",
+          "text": "At roughly 430 metres below sea level, the Dead Sea's atmospheric layer filters UVB rays while high magnesium-bromide water supports supervised dermatological protocols."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الرقابة الطبية والدوائية",
+          "text": "تخضع الإجراءات التجميلية الطبية والليزر ومستحضرات الحقن لرقابة وزارة الصحة والمؤسسة العامة للغذاء والدواء الأردنية (JFDA)."
+        },
+        {
+          "title": "العلاج المناخي في البحر الميت",
+          "text": "يوفر انخفاض البحر الميت بنحو 430 متراً دون سطح البحر وتركيزه المعدني العالي بيئة معتمدة دولياً للعلاج الجلدي المناخي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Abdali Hospital Official Site",
+          "title_ar": "الموقع الرسمي لمستشفى العبدلي",
+          "url": "https://www.abdalihospital.com/",
+          "org": "Abdali Hospital"
+        },
+        {
+          "title_en": "Visit Jordan – Health & Wellness",
+          "title_ar": "هيئة تنشيط السياحة – السياحة العلاجية والاستشفائية",
+          "url": "https://international.visitjordan.com/",
+          "org": "Jordan Tourism Board"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "6 leading JCI-accredited hospitals · King Hussein Cancer Center, Abdali, Specialty & Jordan Hospital",
+      "short_blurb_ar": "6 مستشفيات رائدة معتمدة دولياً · مركز الحسين للسرطان، العبدلي، التخصصي ومستشفى الأردن",
+      "meta_desc_en": "Verified guide to Jordan's top hospitals and medical-tourism centres: King Hussein Cancer Center (KHCC), Abdali Hospital, The Specialty Hospital, Jordan Hospital, Arab Medical Center, and Istishari Hospital.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في الأردن: مركز الحسين للسرطان، مستشفى العبدلي، المستشفى التخصصي، مستشفى الأردن، المركز العربي الطبي والمستشفى الاستشاري.",
+      "intro_en": [
+        "Jordan is consistently ranked among the top medical-tourism destinations in the Middle East and North Africa, attracting patients from across the Levant, Iraq, the Gulf, and North Africa for oncology, cardiology, orthopaedics, fertility, and complex surgery.",
+        "Hospitals hold accreditation from both the Joint Commission International (JCI) and Jordan's Health Care Accreditation Council (HCAC)."
+      ],
+      "intro_ar": [
+        "يُصنّف الأردن باستمرار ضمن أبرز وجهات السياحة العلاجية في الشرق الأوسط وشمال أفريقيا، مستقطباً مرضى من مختلف الدول العربية لعلاج الأورام والقلب وجراحة العظام والخصوبة والجراحات المعقدة.",
+        "وتحمل المستشفيات الرائدة اعتمادات اللجنة الدولية المشتركة (JCI) ومجلس اعتماد المؤسسات الصحية الأردني (HCAC)."
+      ],
+      "columns_en": [
+        "Hospital / Centre",
+        "Accreditation",
+        "Location",
+        "Core Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى / المركز",
+        "الاعتماد",
+        "الموقع",
+        "أبرز التخصصات"
+      ],
+      "entries": [
+        {
+          "name_en": "King Hussein Cancer Center (KHCC)",
+          "name_ar": "مركز الحسين للسرطان (KHCC)",
+          "cols_en": [
+            "JCI + Magnet Designated",
+            "Jubeiha, Amman",
+            "Region's premier non-profit comprehensive adult and paediatric oncology and bone-marrow transplant centre"
+          ],
+          "cols_ar": [
+            "معتمد JCI + شهادة Magnet",
+            "الجبيهة، عمّان",
+            "أبرز مركز غير ربحي متكامل لعلاج وأبحاث السرطان وزراعة نخاع العظم في المنطقة"
+          ],
+          "url": "https://www.khcc.jo/"
+        },
+        {
+          "name_en": "Abdali Hospital",
+          "name_ar": "مستشفى العبدلي",
+          "cols_en": [
+            "JCI Accredited (Renewed)",
+            "Abdali, Amman",
+            "200-bed tertiary hospital founded by Clemenceau Medical Center founders; cardiology, spine, orthopaedics, and oncology"
+          ],
+          "cols_ar": [
+            "معتمد JCI",
+            "العبدلي، عمّان",
+            "مستشفى تخصصي يضم 200 سرير للقلب والعمود الفقري والعظام والأورام"
+          ],
+          "url": "https://www.abdalihospital.com/"
+        },
+        {
+          "name_en": "The Specialty Hospital",
+          "name_ar": "المستشفى التخصصي",
+          "cols_en": [
+            "JCI & HCAC Accredited",
+            "Shmeisani, Amman",
+            "Multi-specialty private hospital with dedicated international patient department"
+          ],
+          "cols_ar": [
+            "معتمد JCI وHCAC",
+            "الشميساني، عمّان",
+            "مستشفى خاص متعدد التخصصات مع قسم متخصص للسياحة العلاجية"
+          ],
+          "url": "https://www.specialty-hospital.com/"
+        },
+        {
+          "name_en": "Jordan Hospital",
+          "name_ar": "مستشفى الأردن",
+          "cols_en": [
+            "JCI & HCAC Accredited",
+            "Amman",
+            "Major private tertiary and teaching hospital covering cardiac surgery, transplants, and trauma"
+          ],
+          "cols_ar": [
+            "معتمد JCI وHCAC",
+            "عمّان",
+            "مستشفى تخصصي وتعليمي رائد في جراحة القلب وزراعة الأعضاء والطوارئ"
+          ],
+          "url": "https://www.jordan-hospital.com/"
+        },
+        {
+          "name_en": "Arab Medical Center (AMC)",
+          "name_ar": "المركز العربي الطبي (AMC)",
+          "cols_en": [
+            "JCI & HCAC Accredited",
+            "5th Circle, Amman",
+            "Private tertiary hospital recognised for cardiology, cardiothoracic surgery, and maternity"
+          ],
+          "cols_ar": [
+            "معتمد JCI وHCAC",
+            "الدوار الخامس، عمّان",
+            "مستشفى خاص بارز في أمراض وجراحة القلب والولادة"
+          ],
+          "url": "https://amc-hospital.com/"
+        },
+        {
+          "name_en": "Istishari Hospital",
+          "name_ar": "المستشفى الاستشاري",
+          "cols_en": [
+            "JCI & HCAC Accredited",
+            "Al-Kindi Street, Amman",
+            "Private multi-specialty surgical hospital with strong international patient services"
+          ],
+          "cols_ar": [
+            "معتمد JCI وHCAC",
+            "شارع الكندي، عمّان",
+            "مستشفى جراحي متعدد التخصصات مع خدمات متكاملة للمرضى الدوليين"
+          ],
+          "url": "https://istisharihospital.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "National Accreditation (HCAC)",
+          "text": "The Health Care Accreditation Council (HCAC) is an ISQua-accredited Jordanian non-profit setting clinical quality standards across public and private hospitals."
+        },
+        {
+          "title": "Emergency Dispatch",
+          "text": "Jordan's unified emergency number for ambulance, police, and civil defence is 911."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مجلس اعتماد المؤسسات الصحية (HCAC)",
+          "text": "هيئة أردنية معتمدة دولياً من ISQua تضع معايير جودة الرعاية الصحية وسلامة المرضى في المستشفيات."
+        },
+        {
+          "title": "رقم الطوارئ الموحد",
+          "text": "رقم الطوارئ الموحد للإسعاف والشرطة والدفاع المدني في الأردن هو 911."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "King Hussein Cancer Center (KHCC)",
+          "title_ar": "مركز الحسين للسرطان",
+          "url": "https://www.khcc.jo/",
+          "org": "KHCC"
+        },
+        {
+          "title_en": "Health Care Accreditation Council (HCAC)",
+          "title_ar": "مجلس اعتماد المؤسسات الصحية الأردني",
+          "url": "https://hcac.jo/",
+          "org": "HCAC"
+        },
+        {
+          "title_en": "Private Hospitals Association – Jordan",
+          "title_ar": "جمعية المستشفيات الخاصة الأردنية",
+          "url": "https://phajordan.org/",
+          "org": "PHA Jordan"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 heritage institutions & historic landmarks · Royal Automobile Museum, Darat al Funun, Royal Equestrian Club & Jabal Amman",
+      "short_blurb_ar": "6 مؤسسات ومعالم تراثية عريقة · متحف السيارات الملكي، دارة الفنون، نادي الفروسية الملكي وجبل عمّان",
+      "meta_desc_en": "Verified guide to Jordan's heritage culture, equestrian traditions, historic villas, and patronage institutions: Royal Automobile Museum, Darat al Funun, Royal Jordanian Equestrian Federation, and Jordan River Foundation.",
+      "meta_desc_ar": "دليل موثّق للثقافة التراثية والفروسية والمؤسسات العريقة في الأردن: متحف السيارات الملكي، دارة الفنون، الاتحاد الملكي للفروسية ومؤسسة نهر الأردن.",
+      "intro_en": [
+        "Jordan's heritage and patronage culture blends Hashemite equestrian and desert traditions with early-20th-century Levantine stone-villa architecture across Jabal Amman, Jabal Al-Weibdeh, and As-Salt.",
+        "Cultural preservation is anchored by non-profit arts and craft institutions such as Darat al Funun (Khalid Shoman Foundation), the Jordan National Gallery of Fine Arts, the Royal Automobile Museum, and the Jordan River Foundation's artisan cooperatives."
+      ],
+      "intro_ar": [
+        "يمزج الموروث الثقافي الأردني بين تقاليد الفروسية العربية الأصيلة وعمارة الفيلات الحجرية الشامية من مطلع القرن العشرين في جبل عمّان وجبل اللويبدة والسلط.",
+        "وتتولى مؤسسات ثقافية وفنية راسخة صون هذا الإرث مثل دارة الفنون (مؤسسة خالد شومان)، والمتحف الوطني الأردني للفنون الجميلة، ومتحف السيارات الملكي، ومؤسسة نهر الأردن."
+      ],
+      "columns_en": [
+        "Institution / Landmark",
+        "Established",
+        "Location",
+        "Cultural Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة / المعلم",
+        "التأسيس",
+        "الموقع",
+        "الطابع الثقافي"
+      ],
+      "entries": [
+        {
+          "name_en": "Darat al Funun (The Khalid Shoman Foundation)",
+          "name_ar": "دارة الفنون (مؤسسة خالد شومان)",
+          "cols_en": [
+            "1993 (1920s–30s villas)",
+            "Jabal Al-Weibdeh, Amman",
+            "Six restored historic stone buildings surrounding a 6th-century Byzantine ruin, showcasing Arab contemporary art"
+          ],
+          "cols_ar": [
+            "1993 (مبانٍ من عشرينيات القرن الماضي)",
+            "جبل اللويبدة، عمّان",
+            "مجمع فني وثقافي في مبانٍ حجرية تاريخية يعرض الفنون العربية المعاصرة"
+          ],
+          "url": "https://daratalfunun.org/"
+        },
+        {
+          "name_en": "Jordan National Gallery of Fine Arts",
+          "name_ar": "المتحف الوطني الأردني للفنون الجميلة",
+          "cols_en": [
+            "1980",
+            "Jabal Al-Weibdeh, Amman",
+            "Holds one of the largest collections of modern and contemporary art from the Arab and Islamic worlds"
+          ],
+          "cols_ar": [
+            "1980",
+            "جبل اللويبدة، عمّان",
+            "يضم واحدة من أكبر مجموعات الفن الحديث والمعاصر في العالمين العربي والإسلامي"
+          ],
+          "url": "https://nationalgallery.org/"
+        },
+        {
+          "name_en": "The Royal Automobile Museum",
+          "name_ar": "متحف السيارات الملكي",
+          "cols_en": [
+            "2003",
+            "King Hussein Park, Amman",
+            "Preserves the historic vehicle collection of King Hussein, tracing Jordan's modern history since 1916"
+          ],
+          "cols_ar": [
+            "2003",
+            "حدائق الحسين، عمّان",
+            "يضم مجموعة السيارات الملكية التاريخية التي توثّق تاريخ الأردن الحديث منذ عام 1916"
+          ],
+          "url": "https://museums.visitjordan.com/en/Museum/22"
+        },
+        {
+          "name_en": "Jordan River Foundation (JRF) Craft Showroom",
+          "name_ar": "مؤسسة نهر الأردن — صالة الحرف اليدوية",
+          "cols_en": [
+            "1995",
+            "Jabal Amman",
+            "Preserves traditional Bani Hamida weaving, Wadi Al-Rayan basketry, and Jordanian embroidery"
+          ],
+          "cols_ar": [
+            "1995",
+            "جبل عمّان",
+            "تحافظ على حياكة بني حميدة والسلال التقليدية والتطريز الأردني الأصيل"
+          ],
+          "url": "https://www.jordanriver.jo/"
+        },
+        {
+          "name_en": "The Tiraz Centre (Widad Kawar Home for Arab Dress)",
+          "name_ar": "مركز طراز (دار وداد قعوار للثوب العربي)",
+          "cols_en": [
+            "2014 (60+ year archive)",
+            "Abdoun, Amman",
+            "Houses the world's largest private archive of historic Palestinian, Jordanian, and Levantine embroidered textiles"
+          ],
+          "cols_ar": [
+            "2014 (أرشيف يمتد لأكثر من 60 عاماً)",
+            "عبدون، عمّان",
+            "يضم أكبر أرشيف خاص في العالم للأثواب والمطرزات الأردنية والفلسطينية والشامية"
+          ],
+          "url": "https://www.tirazcentre.org/"
+        },
+        {
+          "name_en": "Royal Society for the Conservation of Nature (RSCN) – Wild Jordan",
+          "name_ar": "الجمعية الملكية لحماية الطبيعة — برية الأردن",
+          "cols_en": [
+            "1966",
+            "Jabal Amman & Reserves Nationwide",
+            "Pioneering conservation body managing Dana, Feynan Ecolodge, and Azraq reserves"
+          ],
+          "cols_ar": [
+            "1966",
+            "جبل عمّان والمحميات الطبيعية",
+            "الجهة الرائدة في إدارة المحميات الطبيعية كضانا وفينان والأزرق"
+          ],
+          "url": "https://www.rscn.org.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Historic Stone Architecture",
+          "text": "Amman's distinctive cream-white Ajloun limestone villas in Jabal Amman and Jabal Al-Weibdeh represent the capital's 1920s–1950s architectural heritage."
+        },
+        {
+          "title": "Arabian Horse Heritage",
+          "text": "The Royal Stables in Amman preserve purebred Arabian horse bloodlines (Asil) closely linked to Jordan's Hashemite heritage."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "العمارة الحجرية العريقة",
+          "text": "تتميز أحياء جبل عمّان واللويبدة بفيلات الحجر الأردني الأبيض التي تعود لعشرينيات إلى خمسينيات القرن الماضي."
+        },
+        {
+          "title": "تراث الخيول العربية الأصيلة",
+          "text": "تحفظ الإسطبلات الملكية في عمّان سلالات الخيول العربية الأصيلة المرتبطة بالتراث الأردني."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Darat al Funun",
+          "title_ar": "دارة الفنون",
+          "url": "https://daratalfunun.org/",
+          "org": "Khalid Shoman Foundation"
+        },
+        {
+          "title_en": "The Royal Automobile Museum",
+          "title_ar": "متحف السيارات الملكي",
+          "url": "https://museums.visitjordan.com/en/Museum/22",
+          "org": "RAM"
+        },
+        {
+          "title_en": "Royal Society for the Conservation of Nature (RSCN)",
+          "title_ar": "الجمعية الملكية لحماية الطبيعة",
+          "url": "https://www.rscn.org.jo/",
+          "org": "RSCN"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "6 luxury hotels, desert camps & private banking · Four Seasons, St. Regis, Ritz-Carlton, Kempinski Dead Sea & Arab Bank Elite",
+      "short_blurb_ar": "6 فنادق فاخرة ومصرفية خاصة · فورسيزونز، سانت ريجيس، ريتز كارلتون، كمبينسكي البحر الميت والبنك العربي",
+      "meta_desc_en": "Verified guide to luxury hospitality, Red Sea marinas, and private banking in Jordan: Four Seasons Amman, The Ritz-Carlton Amman, The St. Regis Amman, Kempinski Ishtar Dead Sea, and Arab Bank Private Banking.",
+      "meta_desc_ar": "دليل موثّق للضيافة الفاخرة والخدمات الخاصة في الأردن: فورسيزونز عمّان، ريتز كارلتون، سانت ريجيس، كمبينسكي عشتار البحر الميت والبنك العربي.",
+      "intro_en": [
+        "Jordan's luxury hospitality centres on West Amman's 5th Circle corridor—where Four Seasons, The Ritz-Carlton, and The St. Regis sit within minutes of one another—alongside five-star mineral-spa resorts on the Dead Sea, Red Sea marina properties in Aqaba, and eco-luxury desert camps in Wadi Rum and Feynan.",
+        "Private wealth management is led by Arab Bank (headquartered in Amman) and regional banks supervised by the Central Bank of Jordan."
+      ],
+      "intro_ar": [
+        "تتركز الضيافة الفاخرة في الأردن في محيط الدوار الخامس بغرب عمّان — حيث تجاور فنادق فورسيزونز وريتز كارلتون وسانت ريجيس — إلى جانب منتجعات البحر الميت الفاخرة ومراسي العقبة ومخيمات وادي رم البيئية الراقية.",
+        "ويقود البنك العربي (ومقره الرئيسي عمّان) خدمات المصرفية الخاصة وإدارة الثروات تحت إشراف البنك المركزي الأردني."
+      ],
+      "columns_en": [
+        "Property / Provider",
+        "Category",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنشأة / المزود",
+        "الفئة",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "Four Seasons Hotel Amman",
+          "name_ar": "فندق فورسيزونز عمّان",
+          "cols_en": [
+            "Ultra-Luxury Hotel",
+            "5th Circle, Amman",
+            "Hilltop flagship hotel overlooking West Amman with spa, indoor/outdoor pools, and La Capitale"
+          ],
+          "cols_ar": [
+            "فندق فاخر",
+            "الدوار الخامس، عمّان",
+            "فندق رائد يطل على غرب عمّان ويضم سبا ومطعم لا كابيتال"
+          ],
+          "url": "https://www.fourseasons.com/amman/"
+        },
+        {
+          "name_en": "The Ritz-Carlton, Amman",
+          "name_ar": "فندق ريتز كارلتون عمّان",
+          "cols_en": [
+            "Ultra-Luxury Hotel & Residences",
+            "5th Circle, Amman",
+            "Landmark twin-tower hotel and branded residences with Club Lounge and Roberto's restaurant"
+          ],
+          "cols_ar": [
+            "فندق ومساكن فاخرة",
+            "الدوار الخامس، عمّان",
+            "برجان فاخران للفندق والمساكن الخاصة مع نادٍ ومطاعم راقية"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/ammrz-the-ritz-carlton-amman/overview/"
+        },
+        {
+          "name_en": "The St. Regis Amman",
+          "name_ar": "فندق سانت ريجيس عمّان",
+          "cols_en": [
+            "Ultra-Luxury Hotel",
+            "Abdoun, Amman",
+            "17-storey luxury hotel featuring St. Regis Butler Service and Iridium Spa"
+          ],
+          "cols_ar": [
+            "فندق فاخر",
+            "عبدون، عمّان",
+            "فندق فاخر في عبدون يقدم خدمة الباتلر وإيريديوم سبا"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/ammxr-the-st-regis-amman/overview/"
+        },
+        {
+          "name_en": "Kempinski Hotel Ishtar Dead Sea",
+          "name_ar": "فندق كمبينسكي عشتار البحر الميت",
+          "cols_en": [
+            "Luxury Mineral Resort",
+            "Sweimeh, Dead Sea",
+            "Five-star Dead Sea resort with private beach, infinity pools, and one of the region's largest spas"
+          ],
+          "cols_ar": [
+            "منتجع فاخر على البحر الميت",
+            "سويمة، البحر الميت",
+            "منتجع خمس نجوم بشاطئ خاص ومسابح متدرجة وسبا عالمي"
+          ],
+          "url": "https://www.kempinski.com/en/hotel-ishtar"
+        },
+        {
+          "name_en": "Feynan Ecolodge (EcoHotels / RSCN)",
+          "name_ar": "نُزل فينان البيئي",
+          "cols_en": [
+            "Award-Winning Eco-Lodge",
+            "Dana Biosphere Reserve",
+            "Solar-powered, candle-lit desert lodge run in partnership with RSCN and local Bedouin communities"
+          ],
+          "cols_ar": [
+            "نُزل بيئي عالمي",
+            "محمية ضانا للمحيط الحيوي",
+            "نُزل صحراوي يعمل بالطاقة الشمسية والشموع بشراكة مع الجمعية الملكية لحماية الطبيعة"
+          ],
+          "url": "https://ecohotels.me/feynan"
+        },
+        {
+          "name_en": "Arab Bank – Elite & Private Banking",
+          "name_ar": "البنك العربي — خدمات إيليت والمصرفية الخاصة",
+          "cols_en": [
+            "Private Banking",
+            "Amman (Global HQ)",
+            "Flagship private-banking network of Jordan's largest financial institution"
+          ],
+          "cols_ar": [
+            "مصرفية خاصة",
+            "عمّان (المقر الرئيسي العالمي)",
+            "الخدمات المصرفية الخاصة وإدارة الثروات لدى أكبر مؤسسة مصرفية أردنية"
+          ],
+          "url": "https://www.arabbank.com.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Private Aviation Gateways",
+          "text": "Executive aviation operates through Queen Alia International Airport (AMM), Amman Civil Airport / Marka (ADJ), and King Hussein International Airport in Aqaba (AQJ)."
+        },
+        {
+          "title": "Yachting in Aqaba",
+          "text": "Ayla Marina and Royal Yacht Club of Jordan in Aqaba provide Red Sea berthing and customs clearance for visiting yachts."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "بوابات الطيران الخاص",
+          "text": "تعمل رحلات الطيران الخاص عبر مطار الملكة علياء الدولي ومطار عمّان المدني (ماركا) ومطار الملك الحسين الدولي بالعقبة."
+        },
+        {
+          "title": "مراسي اليخوت في العقبة",
+          "text": "يوفر مرسى واحة أيلة ونادي اليخوت الملكي في العقبة خدمات رسو وتخليص لليخوت الزائرة على البحر الأحمر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Four Seasons Hotel Amman",
+          "title_ar": "فندق فورسيزونز عمّان",
+          "url": "https://www.fourseasons.com/amman/",
+          "org": "Four Seasons"
+        },
+        {
+          "title_en": "Arab Bank Jordan",
+          "title_ar": "البنك العربي الأردن",
+          "url": "https://www.arabbank.com.jo/",
+          "org": "Arab Bank"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "7 cities & Amman quarters · Jabal Amman, Abdoun, Dabouq, Aqaba, Petra/Wadi Musa, Madaba & Irbid",
+      "short_blurb_ar": "7 مدن وأحياء رئيسية · جبل عمّان، عبدون، دابوق، العقبة، وادي موسى (البتراء)، مأدبا وإربد",
+      "meta_desc_en": "Verified guide to Jordan's key cities and Amman neighbourhoods: Jabal Amman, Jabal Al-Weibdeh, Abdoun, Dabouq, Aqaba, Wadi Musa (Petra), Madaba, and Irbid.",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن الأردنية وأحياء عمّان: جبل عمّان، جبل اللويبدة، عبدون، دابوق، العقبة، وادي موسى، مأدبا وإربد.",
+      "intro_en": [
+        "Jordan's compact geography makes it possible to travel from the hilltop capital of Amman to the Dead Sea in under an hour, to Petra in three hours, and to the Red Sea port of Aqaba in four hours along the Desert Highway.",
+        "Within Amman, historic hills such as Jabal Amman and Jabal Al-Weibdeh anchor arts and dining, while Abdoun, Dabouq, and Abdali house diplomatic missions, international schools, and modern corporate offices."
+      ],
+      "intro_ar": [
+        "تتيح المساحة المتماسكة للأردن التنقل من العاصمة عمّان إلى البحر الميت في أقل من ساعة، وإلى البتراء في ثلاث ساعات، وإلى العقبة على البحر الأحمر في أربع ساعات.",
+        "وداخل عمّان، تتصدر تلال جبل عمّان وجبل اللويبدة المشهد الثقافي والمطاعم، بينما تضم عبدون ودابوق والعبدلي السفارات والمدارس الدولية ومقار الشركات الحديثة."
+      ],
+      "columns_en": [
+        "City / Quarter",
+        "Region",
+        "Character",
+        "Key Anchors"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "المنطقة",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Jabal Amman & Rainbow Street",
+          "name_ar": "جبل عمّان وشارع الرينبو",
+          "cols_en": [
+            "Central Amman",
+            "Historic hilltop dining & cultural quarter",
+            "1920s–40s stone villas, Shams Al Balad, Alee, Dara Dining, and Jordan River Foundation"
+          ],
+          "cols_ar": [
+            "وسط عمّان",
+            "حي تراثي للمطاعم والثقافة",
+            "فيلات حجرية تاريخية ومطاعم شمس البلد وعلي ودارا ومؤسسة نهر الأردن"
+          ],
+          "url": "https://international.visitjordan.com/"
+        },
+        {
+          "name_en": "Jabal Al-Weibdeh",
+          "name_ar": "جبل اللويبدة",
+          "cols_en": [
+            "Central Amman",
+            "Bohemian arts & gallery neighbourhood",
+            "Darat al Funun, Jordan National Gallery of Fine Arts, Paris Circle cafés"
+          ],
+          "cols_ar": [
+            "وسط عمّان",
+            "حي الفنون والمعارض والمقاهي",
+            "دارة الفنون والمتحف الوطني للفنون الجميلة ودوار باريس"
+          ],
+          "url": "https://daratalfunun.org/"
+        },
+        {
+          "name_en": "Abdoun & 5th Circle",
+          "name_ar": "عبدون والدوار الخامس",
+          "cols_en": [
+            "West Amman",
+            "Diplomatic, residential & luxury hotel hub",
+            "Embassies, Four Seasons, Ritz-Carlton, St. Regis, and Taj Lifestyle Center"
+          ],
+          "cols_ar": [
+            "غرب عمّان",
+            "مركز السفارات والفنادق الفاخرة",
+            "السفارات وفنادق فورسيزونز وريتز كارلتون وسانت ريجيس وتاج مول"
+          ],
+          "url": "https://international.visitjordan.com/"
+        },
+        {
+          "name_en": "Dabouq",
+          "name_ar": "دابوق",
+          "cols_en": [
+            "West Amman",
+            "Low-density villa & international school district",
+            "Amman Baccalaureate School, International Academy Amman, King Hussein Park"
+          ],
+          "cols_ar": [
+            "غرب عمّان",
+            "حي فيلات هادئ ومدارس دولية",
+            "مدرسة البكالوريا عمّان والأكاديمية الدولية وحدائق الحسين"
+          ],
+          "url": "https://www.abs.edu.jo/"
+        },
+        {
+          "name_en": "Aqaba",
+          "name_ar": "العقبة",
+          "cols_en": [
+            "Southern Jordan (Red Sea)",
+            "Port, diving & Special Economic Zone city",
+            "ASEZA duty-free zone, Ayla Oasis, Red Sea coral reefs, and Wadi Rum gateway"
+          ],
+          "cols_ar": [
+            "جنوب الأردن (البحر الأحمر)",
+            "ميناء ومنطقة اقتصادية خاصة ومدينة غوص",
+            "سلطة العقبة الخاصة وواحة أيلة والشعاب المرجانية وبوابة وادي رم"
+          ],
+          "url": "https://invest.jo/en/aqaba-special-economic-zone"
+        },
+        {
+          "name_en": "Wadi Musa (Petra)",
+          "name_ar": "وادي موسى (البتراء)",
+          "cols_en": [
+            "Ma'an Governorate",
+            "Gateway town to Petra Archaeological Park",
+            "Petra Visitor Center, Petra Museum, and hospitality corridor"
+          ],
+          "cols_ar": [
+            "محافظة معان",
+            "بوابة مدينة البتراء الأثرية",
+            "مركز زوار البتراء ومتحف البتراء والفنادق المحيطة"
+          ],
+          "url": "https://whc.unesco.org/en/list/326/"
+        },
+        {
+          "name_en": "Madaba",
+          "name_ar": "مأدبا",
+          "cols_en": [
+            "Central Jordan (south of Amman)",
+            "City of Mosaics",
+            "6th-century Madaba Mosaic Map of the Holy Land, Mount Nebo, and King's Academy"
+          ],
+          "cols_ar": [
+            "وسط الأردن (جنوب عمّان)",
+            "مدينة الفسيفساء",
+            "خريطة مأدبا الفسيفسائية من القرن السادس وجبل نيبو وكينغز أكاديمي"
+          ],
+          "url": "https://international.visitjordan.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Governorates",
+          "text": "Jordan is divided into 12 governorates; Greater Amman Municipality administers the capital region."
+        },
+        {
+          "title": "Transport Network",
+          "text": "Amman's Bus Rapid Transit (BRT) connects central districts, while JETT coaches and domestic flights link Amman with Aqaba and Petra."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المحافظات",
+          "text": "ينقسم الأردن إلى 12 محافظة، وتتولى أمانة عمّان الكبرى إدارة منطقة العاصمة."
+        },
+        {
+          "title": "شبكة التنقل",
+          "text": "يربط الباص السريع (BRT) أحياء عمّان الرئيسية، فيما تربط حافلات جت والرحلات الداخلية عمّان بالبتراء والعقبة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Visit Jordan – Destinations",
+          "title_ar": "هيئة تنشيط السياحة الأردنية",
+          "url": "https://international.visitjordan.com/",
+          "org": "Jordan Tourism Board"
+        },
+        {
+          "title_en": "Department of Statistics – Jordan",
+          "title_ar": "دائرة الإحصاءات العامة الأردنية",
+          "url": "https://dosweb.dos.gov.jo/",
+          "org": "DoS Jordan"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "6 malls, lifestyle promenades & artisan souks · Taj Lifestyle, Abdali Mall, City Mall & Souk JARA",
+      "short_blurb_ar": "6 مراكز تسوق وممرات تجارية · تاج مول، العبدلي مول، سيتي مول وسوق جارا",
+      "meta_desc_en": "Verified guide to shopping in Amman and Aqaba: Taj Lifestyle Center, Abdali Mall, The Boulevard, City Mall, Mecca Mall, and Rainbow Street / Jabal Amman artisan boutiques.",
+      "meta_desc_ar": "دليل موثّق للتسوق في عمّان والعقبة: تاج لايف ستايل، العبدلي مول، البوليفارد، سيتي مول وبوتيكات الحرف الأردنية في جبل عمّان.",
+      "intro_en": [
+        "Amman's modern retail centres on West Amman malls—led by Taj Lifestyle Center in Abdoun, Abdali Mall and The Boulevard in central Amman, and City Mall—complemented by curated Jordanian design boutiques on Rainbow Street and seasonal open-air craft markets such as Souk JARA."
+      ],
+      "intro_ar": [
+        "يتركز التسوق الحديث في عمّان في مراكز غرب ووسط المدينة وعلى رأسها تاج لايف ستايل في عبدون، والعبدلي مول والبوليفارد، وسيتي مول، إلى جانب بوتيكات التصميم الأردني في شارع الرينبو وأسواق الحرف الموسمية كسوق جارا."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "TAJ Lifestyle Center",
+          "name_ar": "تاج لايف ستايل (TAJ Mall)",
+          "cols_en": [
+            "Upscale Shopping Mall",
+            "Abdoun, Amman",
+            "West Amman's flagship lifestyle mall with international fashion, cinema, and terrace dining"
+          ],
+          "cols_ar": [
+            "مركز تسوق راقٍ",
+            "عبدون، عمّان",
+            "أبرز مركز تسوق عصري في غرب عمّان للأزياء العالمية والسينما والمطاعم"
+          ],
+          "url": "https://www.tajlifestyle.com/"
+        },
+        {
+          "name_en": "Abdali Mall",
+          "name_ar": "العبدلي مول",
+          "cols_en": [
+            "Open-Air Urban Mall",
+            "The Abdali, Central Amman",
+            "Bioclimatic open-air design mall in Amman's new downtown with international retail and dining"
+          ],
+          "cols_ar": [
+            "مركز تسوق حضري مفتوح",
+            "العبدلي، وسط عمّان",
+            "مركز تسوق بتصميم مفتوح صديق للبيئة في قلب مشروع العبدلي"
+          ],
+          "url": "https://www.abdalimall.com/"
+        },
+        {
+          "name_en": "The Boulevard (Abdali)",
+          "name_ar": "البوليفارد (العبدلي)",
+          "cols_en": [
+            "Pedestrian Promenade",
+            "The Abdali, Amman",
+            "370-metre pedestrian retail, café, and cultural promenade hosting seasonal markets"
+          ],
+          "cols_ar": [
+            "ممشى تجاري وثقافي",
+            "العبدلي، عمّان",
+            "ممشى مفتوح بطول 370 متراً للمتاجر والمقاهي والفعاليات الموسمية"
+          ],
+          "url": "https://www.abdali.jo/"
+        },
+        {
+          "name_en": "City Mall Amman",
+          "name_ar": "سيتي مول عمّان",
+          "cols_en": [
+            "Regional Mall",
+            "King Abdullah II Street, Amman",
+            "Major family mall housing international fashion brands, Carrefour, and Grand Cinemas"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "شارع الملك عبدالله الثاني، عمّان",
+            "مركز تسوق عائلي كبير يضم علامات أزياء عالمية ودور سينما"
+          ],
+          "url": "https://www.citymall.jo/"
+        },
+        {
+          "name_en": "Mecca Mall",
+          "name_ar": "مكة مول",
+          "cols_en": [
+            "Regional Mall",
+            "Mecca Street, Amman",
+            "One of Amman's largest shopping complexes with 450+ retail outlets"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "شارع مكة، عمّان",
+            "أحد أكبر المجمعات التجارية في عمّان ويضم أكثر من 450 متجراً"
+          ],
+          "url": "https://www.meccamall.jo/"
+        },
+        {
+          "name_en": "Wild Jordan Center & JRF Artisan Showrooms",
+          "name_ar": "مركز برية الأردن وصالات مؤسسة نهر الأردن",
+          "cols_en": [
+            "Artisan & Heritage Boutiques",
+            "Jabal Amman",
+            "Verified social-enterprise shops selling Dead Sea cosmetics, ceramics, and traditional weaves"
+          ],
+          "cols_ar": [
+            "بوتيكات حرفية وتراثية",
+            "جبل عمّان",
+            "متاجر رسمية لمشاريع الحرف اليدوية الأردنية ومستحضرات البحر الميت الطبيعية"
+          ],
+          "url": "https://www.jordanriver.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Tax-Free Shopping & Aqaba",
+          "text": "Jordan's standard general sales tax is 16%; Aqaba Special Economic Zone applies a lower 7% sales tax and duty-free customs regime on many consumer goods."
+        },
+        {
+          "title": "Souk JARA",
+          "text": "The Jabal Amman Residents Association (JARA) hosts the open-air Souk JARA artisan and antique market on Fridays from May through September."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الضريبة والتسوق في العقبة",
+          "text": "تبلغ ضريبة المبيعات العامة 16% في معظم المملكة، بينما تنخفض إلى 7% مع إعفاءات جمركية داخل منطقة العقبة الاقتصادية الخاصة."
+        },
+        {
+          "title": "سوق جارا الموسمي",
+          "text": "يُقام سوق جارا المفتوح للحرف اليدوية والتحف كل يوم جمعة في جبل عمّان خلال الفترة من مايو إلى سبتمبر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "TAJ Lifestyle Center",
+          "title_ar": "تاج لايف ستايل",
+          "url": "https://www.tajlifestyle.com/",
+          "org": "TAJ"
+        },
+        {
+          "title_en": "Abdali Mall",
+          "title_ar": "العبدلي مول",
+          "url": "https://www.abdalimall.com/",
+          "org": "Abdali Mall"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "6 official visitor & resident portals · Jordan Pass, e-Visa, Central Bank of Jordan, Royal Jordanian & JETT",
+      "short_blurb_ar": "6 بوابات رسمية للزوار والمقيمين · Jordan Pass، التأشيرة، البنك المركزي والملكية الأردنية",
+      "meta_desc_en": "Verified practical guide to visiting and living in Jordan: official Jordan Pass, e-Visa rules, Jordanian Dinar (JOD) peg, Royal Jordanian, telecoms (TRC), and local customs.",
+      "meta_desc_ar": "دليل عملي موثّق للزيارة والإقامة في الأردن: التذكرة الموحدة Jordan Pass، التأشيرات، الدينار الأردني، الملكية الأردنية، تنظيم الاتصالات والآداب المحلية.",
+      "intro_en": [
+        "Many nationalities are eligible for a visa on arrival at Queen Alia International Airport (AMM) or via Jordan's Ministry of Interior e-Services portal. Visitors staying at least three consecutive nights benefit significantly from purchasing the official Jordan Pass before arrival, which waives the tourist visa fee and includes Petra and 40+ heritage sites.",
+        "Jordan uses the Jordanian Dinar (JOD), pegged to the US Dollar. Card payments are widely accepted in Amman and Aqaba hotels, malls, and ride-hailing apps."
+      ],
+      "intro_ar": [
+        "تُمنح التأشيرة عند الوصول في مطار الملكة علياء الدولي للعديد من الجنسيات أو عبر البوابة الإلكترونية لوزارة الداخلية الأردنية، وتتيح التذكرة الموحدة (Jordan Pass) الإعفاء من رسوم التأشيرة السياحية لمن يقيم ثلاث ليالٍ متتالية على الأقل مع دخول البتراء وأكثر من 40 موقعاً.",
+        "العملة الرسمية هي الدينار الأردني (JOD) المرتبط بسعر صرف ثابت بالدولار الأمريكي، وتُقبل البطاقات المصرفية على نطاق واسع في عمّان والعقبة."
+      ],
+      "columns_en": [
+        "Service / Authority",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الخدمة / الجهة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Official Jordan Pass (Ministry of Tourism)",
+          "name_ar": "التذكرة الموحدة الأردنية (Jordan Pass)",
+          "cols_en": [
+            "Visas & Heritage Entry",
+            "Nationwide",
+            "Official MoTA portal bundling Petra + 40 heritage sites and visa-fee waiver for 3+ night stays"
+          ],
+          "cols_ar": [
+            "التأشيرة ودخول المواقع",
+            "على مستوى المملكة",
+            "البوابة الرسمية لوزارة السياحة لدخول البتراء و40 موقعاً مع إعفاء رسوم التأشيرة"
+          ],
+          "url": "https://www.jordanpass.jo/"
+        },
+        {
+          "name_en": "Central Bank of Jordan (CBJ)",
+          "name_ar": "البنك المركزي الأردني",
+          "cols_en": [
+            "Currency & Banking",
+            "Nationwide",
+            "Official JOD exchange rates (pegged to USD) and banking supervision"
+          ],
+          "cols_ar": [
+            "العملة والبنوك",
+            "على مستوى المملكة",
+            "أسعار صرف الدينار الأردني والرقابة المصرفية"
+          ],
+          "url": "https://www.cbj.gov.jo/"
+        },
+        {
+          "name_en": "Royal Jordanian Airlines",
+          "name_ar": "الخطوط الجوية الملكية الأردنية",
+          "cols_en": [
+            "National Flag Carrier",
+            "Queen Alia International Airport (AMM)",
+            "oneworld alliance carrier linking Amman with Aqaba, Middle East, Europe, and North America"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "مطار الملكة علياء الدولي",
+            "عضو تحالف oneworld تربط عمّان بالعقبة والشرق الأوسط وأوروبا وأمريكا الشمالية"
+          ],
+          "url": "https://www.rj.com/"
+        },
+        {
+          "name_en": "JETT (Jordan Express Tourist Transport)",
+          "name_ar": "شركة النقليات السياحية الأردنية (جت)",
+          "cols_en": [
+            "Intercity Coaches",
+            "Amman, Petra, Aqaba & Dead Sea",
+            "Scheduled air-conditioned intercity buses between Amman, Petra, Wadi Rum, Dead Sea, and Aqaba"
+          ],
+          "cols_ar": [
+            "نقل سياحي بين المدن",
+            "عمّان، البتراء، العقبة والبحر الميت",
+            "حافلات منتظمة مكيفة تربط عمّان بالبتراء ووادي رم والبحر الميت والعقبة"
+          ],
+          "url": "https://www.jett.com.jo/"
+        },
+        {
+          "name_en": "Telecommunications Regulatory Commission (TRC)",
+          "name_ar": "هيئة تنظيم قطاع الاتصالات (TRC)",
+          "cols_en": [
+            "Telecoms & Mobile SIMs",
+            "Nationwide",
+            "Regulator for Jordan's mobile networks (Zain, Orange Jordan, Umniah)"
+          ],
+          "cols_ar": [
+            "الاتصالات وشرائح الهاتف",
+            "على مستوى المملكة",
+            "الجهة المنظمة لشبكات المحمول (زين، أورنج الأردن، أمنية)"
+          ],
+          "url": "https://trc.gov.jo/"
+        },
+        {
+          "name_en": "Visit Jordan (Jordan Tourism Board)",
+          "name_ar": "هيئة تنشيط السياحة الأردنية",
+          "cols_en": [
+            "Official Tourism Portal",
+            "Nationwide",
+            "Official destination information, licensed tour operators, and travel advisories"
+          ],
+          "cols_ar": [
+            "البوابة السياحية الرسمية",
+            "على مستوى المملكة",
+            "معلومات الوجهات ومنظمو الرحلات المرخصون والإرشادات السياحية"
+          ],
+          "url": "https://international.visitjordan.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Working Week & Emergency",
+          "text": "The official working week is Sunday to Thursday (Friday–Saturday weekend). Unified emergency number is 911."
+        },
+        {
+          "title": "Drone Restrictions",
+          "text": "Bringing or flying recreational drones in Jordan requires prior written approval from the Civil Aviation Regulatory Commission (CARC); unapproved drones are held at customs."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أيام العمل والطوارئ",
+          "text": "أيام العمل الرسمية من الأحد إلى الخميس، والعطلة يومي الجمعة والسبت. رقم الطوارئ الموحد 911."
+        },
+        {
+          "title": "قيود الطائرات المسيّرة",
+          "text": "يتطلب إدخال أو تشغيل الطائرات المسيّرة (الدرونز) موافقة مسبقة من هيئة تنظيم الطيران المدني الأردنية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Jordan Pass Official Portal",
+          "title_ar": "بوابة Jordan Pass الرسمية",
+          "url": "https://www.jordanpass.jo/",
+          "org": "MoTA Jordan"
+        },
+        {
+          "title_en": "Central Bank of Jordan",
+          "title_ar": "البنك المركزي الأردني",
+          "url": "https://www.cbj.gov.jo/",
+          "org": "CBJ"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "5 engineering universities & STEM robotics hubs · PSUT, JUST, University of Jordan, GJU & Jubilee Center",
+      "short_blurb_ar": "5 جامعات هندسية ومراكز روبوتات · جامعة الأميرة سمية، العلوم والتكنولوجيا، الأردنية والألمانية الأردنية",
+      "meta_desc_en": "Verified guide to robotics education, university labs, and competitions in Jordan: Princess Sumaya University for Technology (PSUT), JUST, University of Jordan, German Jordanian University, and Jubilee Center.",
+      "meta_desc_ar": "دليل موثّق لتعليم وأبحاث الروبوتات في الأردن: جامعة الأميرة سمية للتكنولوجيا، جامعة العلوم والتكنولوجيا، الجامعة الأردنية والجامعة الألمانية الأردنية.",
+      "intro_en": [
+        "Jordan punches above its size in STEM education and robotics competitions across the Levant, led by Princess Sumaya University for Technology (PSUT), Jordan University of Science and Technology (JUST), the University of Jordan, and the German Jordanian University (GJU).",
+        "Jordanian student teams regularly host and compete in Arab Robotics Championship events, SUMO/Line-Follower tournaments, and international engineering challenges."
+      ],
+      "intro_ar": [
+        "يتمتع الأردن بحضور بارز في تعليم العلوم والهندسة ومسابقات الروبوتات في بلاد الشام، بقيادة جامعة الأميرة سمية للتكنولوجيا وجامعة العلوم والتكنولوجيا والجامعة الأردنية والجامعة الألمانية الأردنية.",
+        "وتشارك الفرق الطلابية الأردنية وتستضيف بانتظام بطولات الروبوت العربية ومسابقات البرمجة والأنظمة الذكية."
+      ],
+      "columns_en": [
+        "Institution / Hub",
+        "Type",
+        "Location",
+        "Robotics Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة / المركز",
+        "النوع",
+        "الموقع",
+        "مجال الروبوتات"
+      ],
+      "entries": [
+        {
+          "name_en": "Princess Sumaya University for Technology (PSUT)",
+          "name_ar": "جامعة الأميرة سمية للتكنولوجيا (PSUT)",
+          "cols_en": [
+            "Non-Profit Tech University",
+            "Al-Jubeiha, Amman",
+            "Owned by the Royal Scientific Society; flagship robotics labs, AI/computer engineering, and national robotics competitions"
+          ],
+          "cols_ar": [
+            "جامعة تكنولوجية غير ربحية",
+            "الجبيهة، عمّان",
+            "تابعة للجمعية العلمية الملكية وتضم مختبرات روبوتات وذكاء اصطناعي وتستضيف مسابقات وطنية"
+          ],
+          "url": "https://www.psut.edu.jo/"
+        },
+        {
+          "name_en": "Jordan University of Science and Technology (JUST)",
+          "name_ar": "جامعة العلوم والتكنولوجيا الأردنية (JUST)",
+          "cols_en": [
+            "Public Research University",
+            "Irbid",
+            "Major engineering campus with mechatronics, biomedical, and autonomous-systems research"
+          ],
+          "cols_ar": [
+            "جامعة بحثية حكومية",
+            "إربد",
+            "صرح هندسي رائد في أبحاث الميكاترونكس والهندسة الطبية الحيوية والأنظمة الذكية"
+          ],
+          "url": "https://www.just.edu.jo/"
+        },
+        {
+          "name_en": "German Jordanian University (GJU)",
+          "name_ar": "الجامعة الألمانية الأردنية (GJU)",
+          "cols_en": [
+            "Public Applied-Sciences University",
+            "Madaba",
+            "German Fachhochschule model offering Mechatronics Engineering with mandatory industry year in Germany"
+          ],
+          "cols_ar": [
+            "جامعة علوم تطبيقية حكومية",
+            "مأدبا",
+            "نموذج جامعات العلوم التطبيقية الألمانية في هندسة الميكاترونكس مع سنة تدريبية في ألمانيا"
+          ],
+          "url": "https://www.gju.edu.jo/"
+        },
+        {
+          "name_en": "The University of Jordan – School of Engineering",
+          "name_ar": "الجامعة الأردنية — كلية الهندسة",
+          "cols_en": [
+            "Public Research University",
+            "Amman",
+            "Offers dedicated Mechatronics Engineering degree and industrial automation research labs"
+          ],
+          "cols_ar": [
+            "جامعة بحثية حكومية",
+            "عمّان",
+            "تقدم برنامج هندسة الميكاترونكس ومختبرات الأتمتة الصناعية والتحكم"
+          ],
+          "url": "https://www.ju.edu.jo/"
+        },
+        {
+          "name_en": "Royal Scientific Society (RSS)",
+          "name_ar": "الجمعية العلمية الملكية",
+          "cols_en": [
+            "National Applied Research Institution",
+            "Amman",
+            "Jordan's largest applied research institution supporting industrial technology, testing, and innovation"
+          ],
+          "cols_ar": [
+            "مؤسسة أبحاث تطبيقية وطنية",
+            "عمّان",
+            "أكبر مؤسسة بحثية تطبيقية في الأردن لدعم التكنولوجيا الصناعية والابتكار"
+          ],
+          "url": "https://www.rss.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Applied Engineering Ties",
+          "text": "Jordan's mechatronics programmes—especially GJU's German industrial placement model and PSUT's ICT focus—supply automation engineers across both Jordan and the Gulf."
+        },
+        {
+          "title": "Youth Robotics",
+          "text": "The Arab Robotics Association, founded in Amman, coordinates annual regional youth robotics championships across Arab states."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الارتباط الصناعي والهندسي",
+          "text": "تربط برامج الميكاترونكس في الأردن — لا سيما نموذج الجامعة الألمانية الأردنية — الخريجين بسوق العمل الصناعي في الأردن والخليج وأوروبا."
+        },
+        {
+          "title": "روبوتات الشباب",
+          "text": "تُعد عمّان مقراً للجمعية العربية للروبوت التي تنسق البطولات العربية السنوية لروبوتات الشباب."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Princess Sumaya University for Technology (PSUT)",
+          "title_ar": "جامعة الأميرة سمية للتكنولوجيا",
+          "url": "https://www.psut.edu.jo/",
+          "org": "PSUT"
+        },
+        {
+          "title_en": "German Jordanian University (GJU)",
+          "title_ar": "الجامعة الألمانية الأردنية",
+          "url": "https://www.gju.edu.jo/",
+          "org": "GJU"
+        },
+        {
+          "title_en": "Royal Scientific Society (RSS)",
+          "title_ar": "الجمعية العلمية الملكية",
+          "url": "https://www.rss.jo/",
+          "org": "RSS"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Nascent academic niche · Software & AI engineering strong; no commercial humanoid manufacturing",
+      "short_blurb_ar": "قطاع بحثي ناشئ · قوة في هندسة البرمجيات دون تصنيع تجاري للروبوتات البشرية",
+      "meta_desc_en": "Honest overview of embodied AI in Jordan: university computer-vision and mechatronics labs at PSUT and JUST, software export strength, and current absence of commercial humanoid robotics manufacturing.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي المجسّد في الأردن: مختبرات الجامعات البحثية وقوة قطاع البرمجيات، مع غياب التصنيع التجاري للروبوتات البشرية حالياً.",
+      "context_note_en": "Editorial note: Jordan does not currently host commercial humanoid-robot manufacturers or large-scale embodied-AI hardware factories. Activity is concentrated in academic mechatronics and computer-vision research at PSUT, JUST, and GJU, alongside Amman's strong software-engineering and AI-services export sector.",
+      "context_note_ar": "ملاحظة تحريرية: لا يضم الأردن حالياً مصانع تجارية للروبوتات البشرية أو أنظمة الذكاء الاصطناعي المجسّد على نطاق واسع، ويتركز النشاط في الأبحاث الجامعية للرؤية الحاسوبية والميكاترونكس وقطاع تصدير البرمجيات في عمّان.",
+      "intro_en": [
+        "Jordan's comparative advantage in technology lies in software engineering, Arabic natural-language processing, and ICT services rather than heavy robotics hardware fabrication.",
+        "Research in autonomous navigation, sensor integration, and machine vision takes place primarily within university engineering schools and applied research units supported by the Royal Scientific Society and int@j (ICT Association of Jordan)."
+      ],
+      "intro_ar": [
+        "تتمثل الميزة التنافسية للأردن في هندسة البرمجيات ومعالجة اللغة العربية وتصدير خدمات تكنولوجيا المعلومات أكثر من تصنيع العتاد الروبوتي الثقيل.",
+        "وتُجرى أبحاث الرؤية الحاسوبية والملاحة الذاتية داخل كليات الهندسة والجمعية العلمية الملكية بدعم من منظومة جمعية إنتاج (int@j)."
+      ],
+      "columns_en": [
+        "Institution",
+        "Role",
+        "Location",
+        "Relevance"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "الدور",
+        "الموقع",
+        "الصلة بالقطاع"
+      ],
+      "entries": [
+        {
+          "name_en": "int@j – Information and Communications Technology Association of Jordan",
+          "name_ar": "جمعية شركات تقنية المعلومات والاتصالات (إنتاج)",
+          "cols_en": [
+            "Industry Association",
+            "Amman",
+            "Represents Jordan's ICT, software-engineering, and AI services companies"
+          ],
+          "cols_ar": [
+            "جمعية قطاعية",
+            "عمّان",
+            "تمثل شركات تكنولوجيا المعلومات والبرمجيات والذكاء الاصطناعي في الأردن"
+          ],
+          "url": "https://intaj.net/"
+        },
+        {
+          "name_en": "Princess Sumaya University for Technology (PSUT) – AI & Robotics",
+          "name_ar": "جامعة الأميرة سمية — الذكاء الاصطناعي والروبوتات",
+          "cols_en": [
+            "Academic Research",
+            "Amman",
+            "Undergraduate and graduate research in computer vision, machine learning, and autonomous systems"
+          ],
+          "cols_ar": [
+            "بحث أكاديمي",
+            "عمّان",
+            "أبحاث الرؤية الحاسوبية وتعلم الآلة والأنظمة ذاتية التحكم"
+          ],
+          "url": "https://www.psut.edu.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Software-First Ecosystem",
+          "text": "Amman's tech sector focuses on enterprise software, Arabic AI, gaming, and regional engineering centres rather than physical humanoid hardware."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "منظومة تركز على البرمجيات",
+          "text": "يركز قطاع التكنولوجيا في عمّان على البرمجيات والذكاء الاصطناعي العربي والألعاب ومراكز الهندسة الإقليمية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "int@j – ICT Association of Jordan",
+          "title_ar": "جمعية إنتاج لتقنية المعلومات",
+          "url": "https://intaj.net/",
+          "org": "int@j"
+        },
+        {
+          "title_en": "PSUT Official Website",
+          "title_ar": "جامعة الأميرة سمية للتكنولوجيا",
+          "url": "https://www.psut.edu.jo/",
+          "org": "PSUT"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Minimal local market · Traditional 21k/18k gold & natural diamonds dominate under JSMO hallmarking",
+      "short_blurb_ar": "سوق محلي محدود جداً · هيمنة الذهب والألماس الطبيعي تحت رقابة المواصفات والمقاييس",
+      "meta_desc_en": "Honest overview of lab-grown diamonds in Jordan: dominance of 21k gold and natural diamonds, hallmarking by the Jordan Standards and Metrology Organization (JSMO), and certification standards.",
+      "meta_desc_ar": "نظرة موثّقة على الألماس المصنّع مخبرياً في الأردن: هيمنة الذهب عيار 21 والألماس الطبيعي ودور مؤسسة المواصفات والمقاييس الأردنية.",
+      "context_note_en": "Editorial note: Lab-grown diamonds have minimal retail presence in Jordan, and there is no domestic laboratory-diamond production. Jordanian jewellery demand is strongly anchored in 21k/18k gold and GIA-certified natural diamonds.",
+      "context_note_ar": "ملاحظة تحريرية: يُعد حضور الألماس المصنّع مخبرياً محدوداً للغاية في السوق الأردني دون أي إنتاج محلي، حيث يتركز الإقبال على الذهب عيار 21 و18 والألماس الطبيعي المعتمد.",
+      "intro_en": [
+        "Jordan's jewellery trade—centred on downtown Amman's historic Gold Souk and upscale West Amman boutiques in Abdoun and Sweifieh—remains heavily weighted toward hallmarked gold bullion and traditional natural-diamond jewellery.",
+        "Precious-metal assaying and hallmarking are regulated by the Jordan Standards and Metrology Organization (JSMO), while natural and laboratory-grown diamonds are verified using international gemological reports such as GIA."
+      ],
+      "intro_ar": [
+        "يرتكز سوق المجوهرات في الأردن — من سوق الذهب التاريخي بوسط البلد إلى متاجر عبدون والصويفية — على الذهب المدموغ والألماس الطبيعي.",
+        "وتتولى مؤسسة المواصفات والمقاييس الأردنية (JSMO) فحص ودمغ المعادن الثمينة، فيما تُعتمد الشهادات الدولية مثل GIA لتوثيق الألماس."
+      ],
+      "columns_en": [
+        "Authority / Standard",
+        "Role",
+        "Scope",
+        "Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / المعيار",
+        "الدور",
+        "النطاق",
+        "التوجيه"
+      ],
+      "entries": [
+        {
+          "name_en": "Jordan Standards and Metrology Organization (JSMO)",
+          "name_ar": "مؤسسة المواصفات والمقاييس الأردنية (JSMO)",
+          "cols_en": [
+            "National Hallmarking Authority",
+            "Jordan",
+            "Official body responsible for precious-metal assaying, hallmarking, and consumer protection"
+          ],
+          "cols_ar": [
+            "هيئة الدمغ والمواصفات الوطنية",
+            "الأردن",
+            "الجهة الرسمية المسؤولة عن فحص ودمغ المعادن الثمينة وحماية المستهلك"
+          ],
+          "url": "https://www.iso.org/member/1841.html"
+        },
+        {
+          "name_en": "Gemological Institute of America (GIA)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "cols_en": [
+            "International Grading Standard",
+            "Global",
+            "Primary independent certification requested by Jordanian jewellers for natural or lab-grown diamonds"
+          ],
+          "cols_ar": [
+            "معيار تصنيف دولي",
+            "عالمي",
+            "الشهادة المستقلة الأبرز لتحديد نوع الألماس وجودته"
+          ],
+          "url": "https://www.gia.edu/laboratory-grown-diamond"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Verification Advice",
+          "text": "Any buyer purchasing a lab-grown diamond in Jordan should require clear written disclosure on the invoice plus an independent GIA grading dossier."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "نصيحة التحقق",
+          "text": "ينبغي دائماً طلب إفصاح كتابي واضح على الفاتورة مرفقاً بشهادة تصنيف مستقلة عند شراء أي ألماس مصنّع مخبرياً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Jordan Standards and Metrology Organization (JSMO)",
+          "title_ar": "مؤسسة المواصفات والمقاييس الأردنية",
+          "url": "https://www.iso.org/member/1841.html",
+          "org": "JSMO"
+        },
+        {
+          "title_en": "GIA – Laboratory-Grown Diamonds",
+          "title_ar": "معهد GIA – الألماس المصنّع مخبرياً",
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "org": "GIA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 national AI & digital pillars · Jordan AI Strategy 2023–2027 (MoDEE), Personal Data Law 2023 & NCSC",
+      "short_blurb_ar": "5 ركائز وطنية للذكاء الاصطناعي · الاستراتيجية الأردنية 2023–2027 وقانون حماية البيانات 2023",
+      "meta_desc_en": "Verified guide to sovereign AI and digital policy in Jordan: Jordanian AI Strategy & Implementation Plan (2023–2027), MoDEE, Personal Data Protection Law No. 24 of 2023, NCSC, and Aqaba Digital Hub.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي والسياسة الرقمية في الأردن: الاستراتيجية الأردنية للذكاء الاصطناعي 2023–2027، وزارة الاقتصاد الرقمي، قانون حماية البيانات 2023 والمركز الوطني للأمن السيبراني.",
+      "intro_en": [
+        "Jordan approved its Jordanian Artificial Intelligence Strategy and Implementation Plan (2023–2027) under the Ministry of Digital Economy and Entrepreneurship (MoDEE), paired with a national AI Code of Ethics and Personal Data Protection Law No. 24 of 2023 (effective March 2024).",
+        "On infrastructure, Aqaba serves as Jordan's Red Sea subsea-cable landing gateway—anchored by the Aqaba Digital Hub—connecting the Levant and Gulf to Europe and Asia."
+      ],
+      "intro_ar": [
+        "أقرّ الأردن الاستراتيجية الأردنية للذكاء الاصطناعي والخطة التنفيذية (2023–2027) تحت إشراف وزارة الاقتصاد الرقمي والريادة، إلى جانب ميثاق أخلاقيات الذكاء الاصطناعي وقانون حماية البيانات الشخصية رقم 24 لسنة 2023.",
+        "وعلى صعيد البنية التحتية، تمثل العقبة بوابة الكابلات البحرية للأردن عبر مركز العقبة الرقمي (Aqaba Digital Hub) الذي يربط بلاد الشام والخليج بأوروبا وآسيا."
+      ],
+      "columns_en": [
+        "Institution / Pillar",
+        "Role",
+        "Location",
+        "Key Mandate"
+      ],
+      "columns_ar": [
+        "الجهة / الركيزة",
+        "الدور",
+        "الموقع",
+        "الاختصاص الرئيسي"
+      ],
+      "entries": [
+        {
+          "name_en": "Ministry of Digital Economy and Entrepreneurship (MoDEE)",
+          "name_ar": "وزارة الاقتصاد الرقمي والريادة (MoDEE)",
+          "cols_en": [
+            "Lead Ministry",
+            "Amman",
+            "Leads Jordan's AI Strategy 2023–2027, Sanad digital identity, and national cloud initiatives"
+          ],
+          "cols_ar": [
+            "الوزارة المسؤولة",
+            "عمّان",
+            "تقود استراتيجية الذكاء الاصطناعي 2023–2027 والهوية الرقمية (سند) والتحول الرقمي"
+          ],
+          "url": "https://depp.oecd.org/policies/JOR628"
+        },
+        {
+          "name_en": "Jordanian AI Strategy & Implementation Plan (2023–2027)",
+          "name_ar": "الاستراتيجية الأردنية للذكاء الاصطناعي (2023–2027)",
+          "cols_en": [
+            "National Policy",
+            "Nationwide",
+            "Five-year roadmap covering governance, Arabic AI R&D, talent, and public-sector deployment"
+          ],
+          "cols_ar": [
+            "سياسة وطنية",
+            "على مستوى المملكة",
+            "خارطة طريق خمسية تغطي الحوكمة والبحث العلمي وتطوير الكفاءات وتطبيقات القطاع العام"
+          ],
+          "url": "https://dig.watch/resource/jordanian-artificial-intelligence-strategy-and-implementation-plan-2023-2027"
+        },
+        {
+          "name_en": "National Cyber Security Center (NCSC Jordan)",
+          "name_ar": "المركز الوطني للأمن السيبراني الأردني",
+          "cols_en": [
+            "Cybersecurity Regulator",
+            "Amman",
+            "Protects national critical digital infrastructure and sets cybersecurity compliance rules"
+          ],
+          "cols_ar": [
+            "جهة تنظيم الأمن السيبراني",
+            "عمّان",
+            "يحمي البنية التحتية الرقمية الحيوية ويضع ضوابط الامتثال السيبراني"
+          ],
+          "url": "https://ncsc.jo/"
+        },
+        {
+          "name_en": "Aqaba Digital Hub (NaiTel / Aqaba DC)",
+          "name_ar": "مركز العقبة الرقمي (Aqaba Digital Hub)",
+          "cols_en": [
+            "Subsea Gateway & Tier III Data Centre",
+            "Aqaba",
+            "Carrier-neutral subsea-cable landing station and Tier III hyperscale-ready data centre on the Red Sea"
+          ],
+          "cols_ar": [
+            "بوابة كابلات بحرية ومركز بيانات",
+            "العقبة",
+            "محطة إنزال محايدة للكابلات البحرية ومركز بيانات فئة Tier III على البحر الأحمر"
+          ],
+          "url": "https://www.aqabadigitalhub.com/"
+        },
+        {
+          "name_en": "National Center for Innovation (NCI / HCST)",
+          "name_ar": "المركز الوطني للابتكار (المجلس الأعلى للعلوم والتكنولوجيا)",
+          "cols_en": [
+            "National Innovation Body",
+            "Amman",
+            "Coordinates national R&D and technology transfer under the Higher Council for Science and Technology"
+          ],
+          "cols_ar": [
+            "مركز الابتكار الوطني",
+            "عمّان",
+            "ينسق البحث والتطوير ونقل التكنولوجيا تحت مظلة المجلس الأعلى للعلوم والتكنولوجيا"
+          ],
+          "url": "https://www.rss.jo/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Personal Data Protection Law No. 24 of 2023",
+          "text": "Entered into force in March 2024, establishing a Personal Data Protection Council under MoDEE and statutory consent and cross-border transfer rules."
+        },
+        {
+          "title": "Sanad Digital Identity",
+          "text": "Jordan's national e-government platform Sanad provides unified digital identity and access to hundreds of public services."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون حماية البيانات الشخصية رقم 24 لسنة 2023",
+          "text": "دخل حيّز التنفيذ في مارس 2024 وأنشأ مجلس حماية البيانات الشخصية لتنظيم معالجة البيانات ونقلها عبر الحدود."
+        },
+        {
+          "title": "تطبيق سند للهوية الرقمية",
+          "text": "يوفر تطبيق سند هوية رقمية موحدة للوصول إلى مئات الخدمات الحكومية الإلكترونية في الأردن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Digital Watch Observatory – Jordan AI Strategy 2023–2027",
+          "title_ar": "مرصد Digital Watch – استراتيجية الأردن للذكاء الاصطناعي",
+          "url": "https://dig.watch/resource/jordanian-artificial-intelligence-strategy-and-implementation-plan-2023-2027",
+          "org": "Digital Watch"
+        },
+        {
+          "title_en": "Ministry of Digital Economy and Entrepreneurship (MoDEE)",
+          "title_ar": "وزارة الاقتصاد الرقمي والريادة",
+          "url": "https://depp.oecd.org/policies/JOR628",
+          "org": "MoDEE"
+        },
+        {
+          "title_en": "National Cyber Security Center (NCSC Jordan)",
+          "title_ar": "المركز الوطني للأمن السيبراني",
+          "url": "https://ncsc.jo/",
+          "org": "NCSC"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "3 verified venues & heritage festivals · Sheikh Zayed Camel Racing Track at Wadi Disah (Wadi Rum)",
+      "short_blurb_ar": "3 مضامير ومهرجانات موثّقة · مضمار الشيخ زايد لسباقات الهجن في وادي الديسة (وادي رم)",
+      "meta_desc_en": "Verified guide to camel racing in Jordan: the Sheikh Zayed bin Sultan Al Nahyan Camel Racing Track at Wadi Disah near Wadi Rum, Jordan Camel Racing Committee, and annual Bedouin festivals.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن في الأردن: مضمار الشيخ زايد لسباقات الهجن في وادي الديسة قرب وادي رم، ولجنة سباقات الهجن الأردنية والمهرجانات البدوية السنوية.",
+      "intro_en": [
+        "Camel racing is a living Bedouin heritage tradition in southern Jordan, anchored at the Sheikh Zayed bin Sultan Al Nahyan Camel Racing Track in Wadi Disah (adjacent to Wadi Rum in Aqaba Governorate).",
+        "The annual Sheikh Zayed Camel Racing Festival—held with support from the UAE Camel Racing Federation and Jordan's Camel Racing Committee under the Jordan Olympic Committee—brings together tribal owners from southern Jordan and neighbouring Arab states using robot jockeys."
+      ],
+      "intro_ar": [
+        "تُعد سباقات الهجن تقليداً بدوياً أصيلاً في جنوب الأردن، ويُعد مضمار الشيخ زايد بن سلطان آل نهيان لسباقات الهجن في وادي الديسة (قرب وادي رم بمحافظة العقبة) المضمار الرئيسي في المملكة.",
+        "ويستقطب مهرجان الشيخ زايد السنوي لسباقات الهجن ملاك الهجن من جنوب الأردن والدول العربية الشقيقة بالتعاون مع اتحاد الإمارات لسباقات الهجن واللجنة الأولمبية الأردنية."
+      ],
+      "columns_en": [
+        "Venue / Organisation",
+        "Role",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المضمار / الجهة",
+        "الدور",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "Sheikh Zayed bin Sultan Al Nahyan Camel Racing Track (Wadi Disah)",
+          "name_ar": "مضمار الشيخ زايد لسباقات الهجن (وادي الديسة)",
+          "cols_en": [
+            "National Camel Racing Track",
+            "Wadi Disah / Wadi Rum, Aqaba Governorate",
+            "Jordan's flagship desert racing track hosting the annual Sheikh Zayed Camel Racing Festival"
+          ],
+          "cols_ar": [
+            "المضمار الوطني لسباقات الهجن",
+            "وادي الديسة / وادي رم، العقبة",
+            "المضمار الرئيسي في الأردن ويستضيف مهرجان الشيخ زايد السنوي لسباقات الهجن"
+          ],
+          "url": "https://international.visitjordan.com/"
+        },
+        {
+          "name_en": "Jordan Olympic Committee (Heritage Sports Oversight)",
+          "name_ar": "اللجنة الأولمبية الأردنية",
+          "cols_en": [
+            "National Sports Umbrella",
+            "Amman",
+            "Umbrella sports body overseeing accredited national committees including the Jordan Camel Racing Committee"
+          ],
+          "cols_ar": [
+            "المظلة الرياضية الوطنية",
+            "عمّان",
+            "المظلة الوطنية للاتحادات واللجان الرياضية المعتمدة في المملكة"
+          ],
+          "url": "https://www.joc.jo/"
+        },
+        {
+          "name_en": "Wadi Rum Protected Area (ASEZA)",
+          "name_ar": "محمية وادي رم الطبيعية",
+          "cols_en": [
+            "Heritage & Desert Tourism Hub",
+            "Aqaba Governorate",
+            "Adjacent UNESCO World Heritage desert home to southern Jordan's Bedouin camel-breeding tribes"
+          ],
+          "cols_ar": [
+            "محمية وتراث صحراوي",
+            "محافظة العقبة",
+            "موقع التراث العالمي المجاور وموطن القبائل البدوية العريقة في تربية الهجن"
+          ],
+          "url": "https://whc.unesco.org/en/list/1377/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Festival Season",
+          "text": "Major races in Wadi Disah are held in the cooler autumn and winter months (typically October–March) with multi-kilometre heats across age categories."
+        },
+        {
+          "title": "Modern Rules",
+          "text": "Formal races at the Sheikh Zayed track follow Arab Camel Racing Federation rules, including remote-controlled robot jockeys."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "موسم المهرجانات",
+          "text": "تُقام السباقات الرئيسية في وادي الديسة خلال فصلي الخريف والشتاء (عادة من أكتوبر إلى مارس) عبر أشواط لمسافات متعددة."
+        },
+        {
+          "title": "الأنظمة الحديثة",
+          "text": "تُطبق السباقات الرسمية في مضمار الشيخ زايد لوائح الاتحاد العربي لسباقات الهجن بما في ذلك استخدام الراكب الآلي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Jordan Olympic Committee",
+          "title_ar": "اللجنة الأولمبية الأردنية",
+          "url": "https://www.joc.jo/",
+          "org": "JOC"
+        },
+        {
+          "title_en": "UNESCO – Wadi Rum Protected Area",
+          "title_ar": "اليونسكو – محمية وادي رم",
+          "url": "https://whc.unesco.org/en/list/1377/",
+          "org": "UNESCO"
+        }
+      ]
+    }
+  }
+}
