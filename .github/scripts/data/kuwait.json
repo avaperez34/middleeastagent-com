@@ -1,0 +1,2792 @@
+{
+  "country": "kuwait",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "8 cultural & heritage landmarks · Sadu House, Souq Al-Mubarakiya & Failaka",
+      "short_blurb_ar": "8 معالم تراثية وثقافية · بيت السدو وسوق المباركية وفيلكا",
+      "meta_desc_en": "Verified guide to Kuwait's heritage and cultural identity: Kuwait Towers, Souq Al-Mubarakiya, Sadu House, Sheikh Abdullah Al Salem Cultural Centre, JACC, and Failaka Island.",
+      "meta_desc_ar": "دليل موثّق للتراث والهوية الثقافية في الكويت: أبراج الكويت، سوق المباركية، بيت السدو، مركز الشيخ عبدالله السالم الثقافي، مركز جابر الأحمد الثقافي وجزيرة فيلكا.",
+      "intro_en": [
+        "Kuwait's identity is shaped by centuries of maritime trade, dhow shipbuilding, pearl diving, and Bedouin textile heritage—anchored culturally by the tradition of the diwaniya, the neighbourhood reception hall where Kuwaitis gather for civic, business, and social conversation.",
+        "Heritage preservation is overseen by the National Council for Culture, Arts and Letters (NCCAL), alongside landmark institutions such as the Sheikh Abdullah Al Salem Cultural Centre (one of the world's largest museum complexes), the Sheikh Jaber Al-Ahmad Cultural Centre (JACC), and Sadu House, which preserves traditional Bedouin Al-Sadu weaving inscribed on UNESCO's Intangible Cultural Heritage list.",
+        "In the heart of Kuwait City, Souq Al-Mubarakiya preserves over two centuries of living market life, while Failaka Island off the coast holds Bronze Age Dilmun and Hellenistic archaeological remains."
+      ],
+      "intro_ar": [
+        "تشكّلت الهوية الكويتية عبر قرون من التجارة البحرية وصناعة السفن الخشبية والغوص على اللؤلؤ وحياكة السدو البدوية، وتتجسد اجتماعياً في تقليد الديوانية العريق الذي يجمع الكويتيين للنقاش الاجتماعي والثقافي والمدني.",
+        "يشرف المجلس الوطني للثقافة والفنون والآداب (NCCAL) على صون التراث الوطني، إلى جانب صروح كبرى مثل مركز الشيخ عبدالله السالم الثقافي ومركز الشيخ جابر الأحمد الثقافي وبيت السدو الذي يصون حرفة حياكة السدو المسجلة في قائمة التراث الثقافي غير المادي لليونسكو.",
+        "وفي قلب مدينة الكويت، يحفظ سوق المباركية أكثر من قرنين من الحياة التجارية التقليدية، بينما تضم جزيرة فيلكا آثاراً تعود إلى حضارة دلمون والعصر الهلنستي."
+      ],
+      "columns_en": [
+        "Landmark / Institution",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المعلم / المؤسسة",
+        "الفئة",
+        "الموقع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Sheikh Abdullah Al Salem Cultural Centre (ASCC)",
+          "name_ar": "مركز الشيخ عبدالله السالم الثقافي",
+          "cols_en": [
+            "National Museum Complex",
+            "Salmiya, Kuwait",
+            "22 galleries across Natural History, Science, Space, Arabic-Islamic Science & Fine Arts"
+          ],
+          "cols_ar": [
+            "مجمع متاحف وطني",
+            "السالمية، الكويت",
+            "22 قاعة تشمل التاريخ الطبيعي والعلوم والفضاء والعلوم العربية الإسلامية والفنون"
+          ],
+          "url": "https://www.ascckw.com/"
+        },
+        {
+          "name_en": "Souq Al-Mubarakiya",
+          "name_ar": "سوق المباركية",
+          "cols_en": [
+            "Historic Traditional Market",
+            "Kuwait City (Al-Asimah)",
+            "200-year-old heritage souq for spices, dates, oud, gold, antiques & traditional Kuwaiti dining"
+          ],
+          "cols_ar": [
+            "سوق تراثي تاريخي",
+            "مدينة الكويت (العاصمة)",
+            "سوق عريق منذ أكثر من 200 عام للتوابل والتمور والعود والذهب والمأكولات الكويتية"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        },
+        {
+          "name_en": "Kuwait Towers",
+          "name_ar": "أبراج الكويت",
+          "cols_en": [
+            "National Architectural Icon",
+            "Arabian Gulf Street, Sharq",
+            "Inaugurated 1979; UNESCO Tentative List modern heritage landmark with observation sphere"
+          ],
+          "cols_ar": [
+            "معلم معماري وطني",
+            "شارع الخليج العربي، شرق",
+            "افتُتحت عام 1979؛ أيقونة معمارية كويتية مدرجة في القائمة التمهيدية لليونسكو"
+          ],
+          "url": "https://www.kuwaittowers.com/"
+        },
+        {
+          "name_en": "Sadu House (Al Sadu Society)",
+          "name_ar": "بيت السدو (جمعية السدو)",
+          "cols_en": [
+            "Intangible Heritage & Weaving Museum",
+            "Arabian Gulf Street, Kuwait City",
+            "Preserves traditional Bedouin Al-Sadu weaving (UNESCO Intangible Cultural Heritage)"
+          ],
+          "cols_ar": [
+            "متحف التراث غير المادي وحياكة السدو",
+            "شارع الخليج العربي، مدينة الكويت",
+            "يصون حرفة حياكة السدو التقليدية المسجلة في اليونسكو للتراث غير المادي"
+          ],
+          "url": "https://alsadu.org.kw/"
+        },
+        {
+          "name_en": "Sheikh Jaber Al-Ahmad Cultural Centre (JACC)",
+          "name_ar": "مركز الشيخ جابر الأحمد الثقافي",
+          "cols_en": [
+            "Performing Arts & Cultural Centre",
+            "Kuwait City",
+            "National opera house, concert halls, music centre & architectural landmark"
+          ],
+          "cols_ar": [
+            "مركز فنون أدائية وثقافية",
+            "مدينة الكويت",
+            "دار الأوبرا الوطنية وقاعات الموسيقى والمسرح في قلب العاصمة"
+          ],
+          "url": "https://www.jacc-kw.com/"
+        },
+        {
+          "name_en": "Tareq Rajab Museum",
+          "name_ar": "متحف طارق رجب",
+          "cols_en": [
+            "Private Islamic Art & Ethnography Museum",
+            "Jabriya, Kuwait",
+            "Founded 1980; rare Islamic manuscripts, calligraphy, ceramics, jewellery & Gulf costumes"
+          ],
+          "cols_ar": [
+            "متحف خاص للفن الإسلامي والتراث",
+            "الجابرية، الكويت",
+            "تأسس عام 1980؛ يضم مخطوطات نادرة وخطاً عربياً وخزفاً ومجوهرات وأزياء خليجية"
+          ],
+          "url": "https://www.trmkt.com/"
+        },
+        {
+          "name_en": "Dar al-Athar al-Islamiyyah (Amricani Cultural Centre)",
+          "name_ar": "دار الآثار الإسلامية (المركز الأمريكاني الثقافي)",
+          "cols_en": [
+            "Islamic Art Institution",
+            "Kuwait City",
+            "Custodian of the Al-Sabah Collection of Islamic art housed in the historic 1914 hospital building"
+          ],
+          "cols_ar": [
+            "مؤسسة الفن الإسلامي",
+            "مدينة الكويت",
+            "تشرف على مجموعة الصباح للفن الإسلامي في مبنى المستشفى الأمريكاني التاريخي"
+          ],
+          "url": "https://darmuseum.org.kw/"
+        },
+        {
+          "name_en": "Failaka Island Archaeological Sites",
+          "name_ar": "المواقع الأثرية في جزيرة فيلكا",
+          "cols_en": [
+            "Archaeological Heritage Island",
+            "20 km off Kuwait City (Arabian Gulf)",
+            "Dilmun Bronze Age settlements, Hellenistic fortress remains & historic Kuwaiti village"
+          ],
+          "cols_ar": [
+            "جزيرة أثرية تاريخية",
+            "20 كم قبالة مدينة الكويت",
+            "مستوطنات حضارة دلمون وآثار قلعة هلنستية وقرية كويتية تاريخية"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "UNESCO Intangible Heritage — Al-Sadu",
+          "text": "Traditional Bedouin Al-Sadu weaving was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, championed in Kuwait by Sadu House."
+        },
+        {
+          "title": "The Diwaniya Institution",
+          "text": "Kuwait's diwaniya culture is a protected social tradition where families and civic leaders host open weekly gatherings."
+        },
+        {
+          "title": "NCCAL Oversight",
+          "text": "The National Council for Culture, Arts and Letters (nccal.gov.kw) manages Kuwait's museums, archaeological sites, and heritage festivals."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حياكة السدو في اليونسكو",
+          "text": "أُدرجت حياكة السدو البدوية التقليدية في القائمة التمثيلية للتراث الثقافي غير المادي لليونسكو، ويمثل بيت السدو حاضنتها في الكويت."
+        },
+        {
+          "title": "مؤسسة الديوانية الكويتية",
+          "text": "تُعد الديوانية تقليداً اجتماعياً كويتياً أصيلاً يجمع الأسر والشخصيات في لقاءات أسبوعية مفتوحة."
+        },
+        {
+          "title": "المجلس الوطني للثقافة والفنون والآداب",
+          "text": "يدير المجلس (nccal.gov.kw) المتاحف والمواقع الأثرية والمهرجانات الثقافية في دولة الكويت."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "National Council for Culture, Arts and Letters (NCCAL)",
+          "title_ar": "المجلس الوطني للثقافة والفنون والآداب",
+          "url": "https://www.nccal.gov.kw/",
+          "org": "NCCAL Kuwait"
+        },
+        {
+          "title_en": "Sheikh Abdullah Al Salem Cultural Centre",
+          "title_ar": "مركز الشيخ عبدالله السالم الثقافي",
+          "url": "https://www.ascckw.com/",
+          "org": "ASCC Kuwait"
+        },
+        {
+          "title_en": "Al Sadu Society (Sadu House)",
+          "title_ar": "جمعية السدو (بيت السدو)",
+          "url": "https://alsadu.org.kw/",
+          "org": "Al Sadu Society"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "8 accredited schools · BSK, ASK, AIS, NES & KES",
+      "short_blurb_ar": "8 مدارس دولية معتمدة · BSK وASK وAIS وNES وKES",
+      "meta_desc_en": "Verified directory of accredited international schools in Kuwait: British School of Kuwait, American School of Kuwait, AIS Kuwait, New English School, KES, and Lycée Français.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في الكويت: المدرسة البريطانية، الأمريكية، الدولية الأمريكية، الإنجليزية الحديثة، الإنجليزية الكويتية، والثانوية الفرنسية.",
+      "intro_en": [
+        "Kuwait has one of the oldest and most established international school ecosystems in the Gulf, with several leading British and American schools founded in the 1960s and 1970s. Private and foreign schools are licensed and supervised by the Ministry of Education's General Directorate of Private Education.",
+        "British curriculum campuses hold UK-recognised British Schools Overseas (BSO) inspections and Council of British International Schools (COBIS) membership, while American and International Baccalaureate (IB) schools hold accreditations from MSA, NEASC, CIS, and the IBO.",
+        "Most campuses are located in Salwa, Hawalli, Jabriya, Salmiya, and Maidan Hawalli. Families should verify current MOE licensing, international accreditation reports, and approved tuition fees directly with each school."
+      ],
+      "intro_ar": [
+        "تمتلك الكويت واحدة من أقدم وأرسخ منظومات المدارس الدولية في الخليج، حيث تأسست أبرز مدارسها البريطانية والأمريكية منذ الستينيات والسبعينيات. وتخضع جميع المدارس الخاصة والأجنبية لإشراف الإدارة العامة للتعليم الخاص بوزارة التربية.",
+        "تحمل المدارس البريطانية البارزة اعتمادات BSO وCOBIS، بينما تحمل المدارس الأمريكية ومدارس البكالوريا الدولية اعتمادات MSA وNEASC وCIS وIBO.",
+        "تتركز معظم المدارس في سلوى وحولي والجابرية والسالمية وميدان حولي، ويُنصح بالتحقق من تقارير الاعتماد والرسوم المعتمدة مباشرة عبر إدارات القبول."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Accreditation",
+        "Area"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الاعتماد",
+        "المنطقة"
+      ],
+      "entries": [
+        {
+          "name_en": "The British School of Kuwait (BSK)",
+          "name_ar": "المدرسة البريطانية في الكويت (BSK)",
+          "cols_en": [
+            "British (EYFS to A-Level · Nord Anglia)",
+            "BSO, COBIS, CIS",
+            "Salwa, Kuwait"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level · نورد أنغليا)",
+            "BSO، COBIS، CIS",
+            "سلوى، الكويت"
+          ],
+          "url": "https://www.bsk.edu.kw/"
+        },
+        {
+          "name_en": "The American School of Kuwait (ASK)",
+          "name_ar": "المدرسة الأمريكية في الكويت (ASK)",
+          "cols_en": [
+            "American (AP)",
+            "MSA, CIS · Founded 1964",
+            "Hawalli, Kuwait"
+          ],
+          "cols_ar": [
+            "أمريكي (AP)",
+            "MSA، CIS · تأسست 1964",
+            "حولي، الكويت"
+          ],
+          "url": "https://www.ask.edu.kw/"
+        },
+        {
+          "name_en": "American International School of Kuwait (AIS)",
+          "name_ar": "المدرسة الأمريكية الدولية في الكويت (AIS)",
+          "cols_en": [
+            "IB Continuum (PYP, MYP, DP) & US Diploma",
+            "IBO, MSA, CIS",
+            "Maidan Hawalli, Kuwait"
+          ],
+          "cols_ar": [
+            "بكالوريا دولية شاملة ودبلوم أمريكي",
+            "IBO، MSA، CIS",
+            "ميدان حولي، الكويت"
+          ],
+          "url": "https://www.ais.edu.kw/"
+        },
+        {
+          "name_en": "The New English School (NES)",
+          "name_ar": "المدرسة الإنجليزية الحديثة (NES)",
+          "cols_en": [
+            "British (EYFS to A-Level)",
+            "BSO, COBIS · Founded 1969",
+            "Jabriya, Kuwait"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level)",
+            "BSO، COBIS · تأسست 1969",
+            "الجابرية، الكويت"
+          ],
+          "url": "https://www.neskt.com/"
+        },
+        {
+          "name_en": "Kuwait English School (KES)",
+          "name_ar": "مدرسة الكويت الإنجليزية (KES)",
+          "cols_en": [
+            "British (EYFS to A-Level)",
+            "BSO, COBIS, CIS · Founded 1978",
+            "Salwa, Kuwait"
+          ],
+          "cols_ar": [
+            "بريطاني (حتى A-Level)",
+            "BSO، COBIS، CIS · تأسست 1978",
+            "سلوى، الكويت"
+          ],
+          "url": "https://www.kes.edu.kw/"
+        },
+        {
+          "name_en": "Universal American School (UAS)",
+          "name_ar": "المدرسة الأمريكية العالمية (UAS)",
+          "cols_en": [
+            "American (AP) & IB Diploma",
+            "NEASC, CIS, IBO",
+            "Hawalli, Kuwait"
+          ],
+          "cols_ar": [
+            "أمريكي (AP) وبكالوريا دولية",
+            "NEASC، CIS، IBO",
+            "حولي، الكويت"
+          ],
+          "url": "https://www.uas.edu.kw/"
+        },
+        {
+          "name_en": "Kuwait National English School (KNES)",
+          "name_ar": "المدرسة الإنجليزية الوطنية الكويتية (KNES)",
+          "cols_en": [
+            "British (IGCSE to A-Level)",
+            "BSO, COBIS, CIS",
+            "Hawalli, Kuwait"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE حتى A-Level)",
+            "BSO، COBIS، CIS",
+            "حولي، الكويت"
+          ],
+          "url": "https://www.knes.edu.kw/"
+        },
+        {
+          "name_en": "Lycée Français de Koweït (LFK)",
+          "name_ar": "الثانوية الفرنسية في الكويت (LFK)",
+          "cols_en": [
+            "French National Curriculum (Baccalauréat)",
+            "AEFE Partner School",
+            "Salmiya, Kuwait"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "شريك وكالة AEFE",
+            "السالمية، الكويت"
+          ],
+          "url": "https://www.lfkoweit.edu.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MOE Private Education Oversight",
+          "text": "All foreign and international schools in Kuwait are licensed by the Ministry of Education (moe.edu.kw) and subject to regulated tuition caps."
+        },
+        {
+          "title": "Arabic & Islamic Studies",
+          "text": "Private schools in Kuwait are required to provide Arabic language instruction and Islamic Studies (for Muslim students) in accordance with MOE rules."
+        },
+        {
+          "title": "BSO Inspection Transparency",
+          "text": "Leading British schools in Kuwait (such as NES, BSK, KES, and KNES) publish independent British Schools Overseas (BSO) inspection reports."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "إشراف الإدارة العامة للتعليم الخاص",
+          "text": "تخضع جميع المدارس الدولية لترخيص وزارة التربية الكويتية وضوابط الرسوم الدراسية المعتمدة."
+        },
+        {
+          "title": "اللغة العربية والتربية الإسلامية",
+          "text": "تُلزم المدارس الخاصة بتدريس اللغة العربية والتربية الإسلامية (للطلاب المسلمين) وفق لوائح الوزارة."
+        },
+        {
+          "title": "تقارير تفتيش BSO",
+          "text": "تنشر أبرز المدارس البريطانية في الكويت تقارير تفتيش المدارس البريطانية في الخارج (BSO) بشفافية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait English School — Accreditations & Affiliations",
+          "title_ar": "مدرسة الكويت الإنجليزية — الاعتمادات",
+          "url": "https://www.kes.edu.kw/welcome-to-kes/accreditations-and-affiliations/",
+          "org": "KES Kuwait"
+        },
+        {
+          "title_en": "American International School of Kuwait — School Profile",
+          "title_ar": "المدرسة الأمريكية الدولية في الكويت — ملف المدرسة",
+          "url": "https://ais.edu.kw/about/school-profile/",
+          "org": "AIS Kuwait"
+        },
+        {
+          "title_en": "The British School of Kuwait",
+          "title_ar": "المدرسة البريطانية في الكويت",
+          "url": "https://www.bsk.edu.kw/",
+          "org": "BSK"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "6 residential areas & legal framework · Law 74/1979 & 7/2025",
+      "short_blurb_ar": "6 مناطق سكنية والإطار القانوني · مرسوم 74/1979 وتعديل 7/2025",
+      "meta_desc_en": "Verified guide to real estate and residential communities in Kuwait: Decree-Law No. 74 of 1979 and 2025 amendments on non-Kuwaiti ownership, GCC rights, and key expat & residential districts.",
+      "meta_desc_ar": "دليل موثّق للعقارات والمجمعات السكنية في الكويت: المرسوم بقانون 74 لسنة 1979 وتعديلاته في 2025 حول تملك غير الكويتيين، وأبرز المناطق السكنية.",
+      "intro_en": [
+        "Unlike the UAE or Qatar, Kuwait maintains one of the Gulf's most restrictive foreign real-estate ownership frameworks. Non-Kuwaiti ownership is governed by Decree-Law No. 74 of 1979 (amended by Decree-Law No. 7 of 2025), under which GCC nationals enjoy broad residential ownership rights, Arab nationals face strict residency, reciprocity, and single-residence conditions (requiring Cabinet/Council of Ministers approval), and non-Arab foreign individuals are generally unable to buy freehold land—making Kuwait overwhelmingly a rental market for expatriates.",
+        "Expatriate residential demand concentrates in coastal and central investment-zoned districts such as Salmiya, Hawalli, Sharq, Bneid Al-Qar, Shaab Al-Bahri, Mahboula, and Sabah Al-Salem, while Kuwaiti family villas predominate in low-density residential suburbs like Abdullah Al-Salem, Mishref, Bayan, and Salwa.",
+        "Major mixed-use and waterfront developments are led by Kuwaiti listed developers including Mabanee Company, Tamdeen Group, and Salhia Real Estate, with title registration overseen by the Ministry of Justice Real Estate Registration Department."
+      ],
+      "intro_ar": [
+        "على خلاف الإمارات وقطر، تتبع الكويت أحد أكثر أطر تملك الأجانب للعقار تحفظاً في الخليج، ويخضع ذلك للمرسوم بقانون رقم 74 لسنة 1979 (وتعديلاته بموجب المرسوم بقانون رقم 7 لسنة 2025). ويتمتع مواطنو دول مجلس التعاون الخليجي بحقوق تملك أوسع، بينما يخضع غير الكويتيين من الجنسيات العربية لشروط إقامة ومعاملة بالمثل وموافقة مجلس الوزراء، مما يجعل سوق الوافدين سوق إيجار بالدرجة الأولى.",
+        "ويتركز السكن الاستثماري للوافدين في مناطق مثل السالمية وحولي وشرق وبنيد القار والشعب البحري وصباح السالم والمهبولة، بينما تسود فلل السكن الخاص للعائلات الكويتية في ضواحي عبدالله السالم ومشرف وبيان وسلوى.",
+        "وتقود شركات كويتية مدرجة مثل المباني وتمدين والصالحية أبرز المشاريع التجارية والمتعددة الاستخدامات، فيما تتولى إدارة التسجيل العقاري بوزارة العدل توثيق الملكيات."
+      ],
+      "columns_en": [
+        "District / Area",
+        "Governorate",
+        "Zoning / Tenure Note",
+        "Residential Profile"
+      ],
+      "columns_ar": [
+        "المنطقة / الحي",
+        "المحافظة",
+        "طبيعة التنظيم / التملك",
+        "الطابع السكني"
+      ],
+      "entries": [
+        {
+          "name_en": "Salmiya & Ras Salmiya",
+          "name_ar": "السالمية ورأس السالمية",
+          "cols_en": [
+            "Hawalli",
+            "Investment-zoned apartments (rental)",
+            "Coastal hub with sea-view towers, Marina Crescent, cafés & international clinics"
+          ],
+          "cols_ar": [
+            "حولي",
+            "سكن استثماري (إيجار)",
+            "حي ساحلي يضم أبراجاً مطلة على البحر ومارينا كريسنت ومقاهي وعيادات"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        },
+        {
+          "name_en": "Sharq & Bneid Al-Qar",
+          "name_ar": "شرق وبنيد القار",
+          "cols_en": [
+            "Al-Asimah (Capital)",
+            "Commercial & high-rise investment residential",
+            "Central business skyline, Kuwait Towers proximity, executive towers & hospitals"
+          ],
+          "cols_ar": [
+            "العاصمة",
+            "تجاري وسكن استثماري عالٍ",
+            "قلب الأبراج التجارية وقرب أبراج الكويت وأبراج التنفيذيين والمستشفيات"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        },
+        {
+          "name_en": "Shaab Al-Bahri & Salwa",
+          "name_ar": "الشعب البحري وسلوى",
+          "cols_en": [
+            "Hawalli",
+            "Seafront apartments & family villa compounds",
+            "Popular with expatriate families near BSK, KES and Arabian Gulf Road"
+          ],
+          "cols_ar": [
+            "حولي",
+            "شقق بحرية ومجمعات فلل عائلية",
+            "مفضلة للعائلات المقيمة لقربها من المدارس البريطانية وشارع الخليج"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        },
+        {
+          "name_en": "Sabah Al-Salem & Messila",
+          "name_ar": "صباح السالم والمسيلة",
+          "cols_en": [
+            "Mubarak Al-Kabeer",
+            "Modern residential apartments & beachfront compounds",
+            "Newer high-rise residential towers and coastal family compounds"
+          ],
+          "cols_ar": [
+            "مبارك الكبير",
+            "أبراج سكنية حديثة ومجمعات شاطئية",
+            "أبراج حديثة ومجمعات عائلية على الشريط الساحلي"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        },
+        {
+          "name_en": "Abdullah Al-Salem, Mishref & Bayan",
+          "name_ar": "ضاحية عبدالله السالم ومشرف وبيان",
+          "cols_en": [
+            "Al-Asimah / Hawalli",
+            "Private residential (Kuwaiti & eligible GCC freehold)",
+            "Prime low-density Kuwaiti villa suburbs with diplomatic residences"
+          ],
+          "cols_ar": [
+            "العاصمة / حولي",
+            "سكن خاص (تملك كويتي وخليجي)",
+            "أرقى ضواحي الفلل السكنية الهادئة ومقار السكن الدبلوماسي"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        },
+        {
+          "name_en": "Al-Khiran (Sabah Al-Ahmad Sea City)",
+          "name_ar": "الخيران (مدينة صباح الأحمد البحرية)",
+          "cols_en": [
+            "Al-Ahmadi",
+            "Waterfront chalet & marina community",
+            "Private man-made canal waterways and weekend coastal chalets in southern Kuwait"
+          ],
+          "cols_ar": [
+            "الأحمدي",
+            "مجمع شاليهات ومراسي مائية",
+            "قنوات بحرية صناعية ومراسي وشاليهات ساحلية في جنوب الكويت"
+          ],
+          "url": "https://www.moj.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Decree-Law No. 74/1979 & Law No. 7/2025",
+          "text": "Governs non-Kuwaiti real estate ownership; 2025 amendments updated rules around corporate/fund ownership and certain real-estate entities while preserving strict limits on individual foreign land ownership."
+        },
+        {
+          "title": "GCC Citizens' Rights",
+          "text": "Citizens of GCC member states enjoy reciprocal rights to own residential property in Kuwait subject to statutory limits."
+        },
+        {
+          "title": "Expatriate Rental Standards",
+          "text": "Standard residential leases in Kuwait run for 1 year, typically paid monthly with 1 month's refundable security deposit."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المرسوم بقانون 74/1979 وتعديل 7/2025",
+          "text": "ينظم تملك غير الكويتيين للعقارات، وقد حدّث تعديل 2025 بعض ضوابط تملك الشركات والصناديق مع الإبقاء على القيود المشددة لتملك الأفراد الأجانب."
+        },
+        {
+          "title": "حقوق مواطني مجلس التعاون",
+          "text": "يتمتع مواطنو دول الخليج بحقوق تملك عقاري سكني في الكويت وفق الضوابط القانونية."
+        },
+        {
+          "title": "عقود الإيجار للمقيمين",
+          "text": "تمتد عقود الإيجار السكنية عادةً لسنة واحدة بدفع شهري وتأمين مسترد يعادل إيجار شهر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Lexis Middle East — Kuwait Decree-Law No. 74/1979",
+          "title_ar": "ليكسيس الشرق الأوسط — المرسوم بقانون 74 لسنة 1979",
+          "url": "https://www.lexismiddleeast.com/law/Kuwait/DecreeLaw_74_1979/en",
+          "org": "Lexis Middle East"
+        },
+        {
+          "title_en": "Ministry of Justice Kuwait — Real Estate Registration",
+          "title_ar": "وزارة العدل الكويتية — التسجيل العقاري",
+          "url": "https://www.moj.gov.kw/",
+          "org": "MOJ Kuwait"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "8 acclaimed restaurants · Four Seasons, Waldorf & local icons",
+      "short_blurb_ar": "8 مطاعم بارزة · فورسيزونز ووالدورف ومطاعم كويتية رائدة",
+      "meta_desc_en": "Verified guide to fine dining in Kuwait: Sintoho & Dai Forni at Four Seasons Kuwait, ROKA at Waldorf Astoria, White Robata, Dar Hamad, and Murouj / Prestige dining.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الفاخرة في الكويت: سينتوهو وداي فورني في فورسيزونز الكويت، روكا في والدورف أستوريا، وايت روباتا، دار حمد ومطاعم برستيج ومروج.",
+      "intro_en": [
+        "Kuwait does not yet have a dedicated MICHELIN Guide edition, yet Kuwait City is widely recognised across the Gulf for having one of the most sophisticated, design-driven restaurant and specialty-coffee cultures in the Middle East. Local restaurateurs and international hospitality groups set a remarkably high bar for ingredient sourcing and culinary craft.",
+        "Hotel fine dining is led by Four Seasons Hotel Kuwait at Burj Alshaya (home to rooftop venues Dai Forni and Sintoho) and Waldorf Astoria Kuwait at The Avenues (housing ROKA Kuwait and Ava).",
+        "Homegrown Kuwaiti concepts—including Dar Hamad for elevated Kuwaiti heritage cuisine, White Robata at Sheikh Jaber Al-Ahmad Cultural Centre, and Tabel / dining hubs at The Avenues Prestige and Murouj—anchor the city's vibrant zero-proof gastronomy."
+      ],
+      "intro_ar": [
+        "رغم عدم صدور نسخة خاصة بدليل ميشلان في الكويت حتى الآن، تشتهر مدينة الكويت خليجياً بامتلاكها واحدة من أكثر ثقافات المطاعم والقهوة المختصة تطوراً وإبداعاً في الشرق الأوسط، بفضل رواد المطاعم الكويتيين ومجموعات الضيافة العالمية.",
+        "وتتصدر مطاعم الفنادق الفاخرة كل من فندق فورسيزونز الكويت في برج الشايع (مطعمي داي فورني وسينتوهو) وفندق والدورف أستوريا الكويت في الأفنيوز (مطعم روكا الكويت).",
+        "كما تبرز مفاهيم كويتية محلية رفيعة مثل دار حمد للمطبخ الكويتي الأصيل ووايت روباتا في مركز جابر الأحمد الثقافي، ضمن مشهد طهي خالٍ من الكحول بالكامل."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "الموقع",
+        "الطابع"
+      ],
+      "entries": [
+        {
+          "name_en": "Sintoho",
+          "name_ar": "سينتوهو (Sintoho)",
+          "cols_en": [
+            "Contemporary Pan-Asian (Singapore, Tokyo, Hong Kong)",
+            "Four Seasons Hotel Kuwait, Burj Alshaya",
+            "21st-floor skyline fine dining with sushi bar & robata grill"
+          ],
+          "cols_ar": [
+            "آسيوي معاصر (سنغافورة وطوكيو وهونغ كونغ)",
+            "فندق فورسيزونز الكويت، برج الشايع",
+            "مطعم فاخر في الطابق 21 بإطلالة على أفق المدينة"
+          ],
+          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/sintoho/"
+        },
+        {
+          "name_en": "Dai Forni",
+          "name_ar": "داي فورني (Dai Forni)",
+          "cols_en": [
+            "Fine Italian",
+            "Four Seasons Hotel Kuwait, Burj Alshaya",
+            "Rooftop Italian fine dining featuring wood-fired ovens and panoramic city views"
+          ],
+          "cols_ar": [
+            "إيطالي فاخر",
+            "فندق فورسيزونز الكويت، برج الشايع",
+            "مطبخ إيطالي راقٍ بأفران الحطب وإطلالات بانورامية على الكويت"
+          ],
+          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/dai_forni/"
+        },
+        {
+          "name_en": "ROKA Kuwait",
+          "name_ar": "روكا الكويت (ROKA)",
+          "cols_en": [
+            "Contemporary Japanese Robatayaki",
+            "Waldorf Astoria Kuwait, The Avenues",
+            "International robatayaki flagship offering charcoal-grilled seafood & wagyu"
+          ],
+          "cols_ar": [
+            "ياباني روباتاياكي معاصر",
+            "والدورف أستوريا الكويت، الأفنيوز",
+            "فرع العلامة العالمية للمشويات اليابانية على الفحم"
+          ],
+          "url": "https://www.rokarestaurant.com/en/roka-kuwait"
+        },
+        {
+          "name_en": "Dar Hamad",
+          "name_ar": "دار حمد",
+          "cols_en": [
+            "Elevated Traditional Kuwaiti",
+            "Arabian Gulf Road, Salmiya",
+            "Heritage Kuwaiti home-style dining serving machboos, mutabbaq zubaidi & coastal classics"
+          ],
+          "cols_ar": [
+            "كويتي تراثي راقٍ",
+            "شارع الخليج العربي، السالمية",
+            "مطبخ كويتي أصيل يقدم المجبوس ومطبق الزبيدي في أجواء تراثية"
+          ],
+          "url": "https://www.darhamad.com/"
+        },
+        {
+          "name_en": "White Robata",
+          "name_ar": "وايت روباتا (White Robata)",
+          "cols_en": [
+            "Modern Japanese Fusion",
+            "Sheikh Jaber Al-Ahmad Cultural Centre (JACC)",
+            "Acclaimed Kuwaiti-founded contemporary Japanese dining room overlooking JACC fountains"
+          ],
+          "cols_ar": [
+            "ياباني عصري مبتكر",
+            "مركز الشيخ جابر الأحمد الثقافي",
+            "مفهوم كويتي رائد للمطبخ الياباني الحديث بإطلالة على نوافير المركز"
+          ],
+          "url": "https://www.jacc-kw.com/"
+        },
+        {
+          "name_en": "Al Boom Steak & Seafood Restaurant",
+          "name_ar": "مطعم البوم للمأكولات البحرية والستيك",
+          "cols_en": [
+            "Seafood & Prime Steaks",
+            "Radisson Blu Hotel Kuwait, Salwa",
+            "Iconic dining inside a hand-built traditional wooden Kuwaiti dhow (boom)"
+          ],
+          "cols_ar": [
+            "مأكولات بحرية وستيك",
+            "فندق راديسون بلو الكويت، سلوى",
+            "تجربة طعام تاريخية داخل سفينة بوم خشبية كويتية تقليدية"
+          ],
+          "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kuwait"
+        },
+        {
+          "name_en": "Riccardo",
+          "name_ar": "ريكاردو (Riccardo)",
+          "cols_en": [
+            "Classic Fine Italian",
+            "The St. Regis Kuwait (Sheraton Complex)",
+            "Longstanding Kuwait City institution for white-tablecloth Italian service"
+          ],
+          "cols_ar": [
+            "إيطالي كلاسيكي فاخر",
+            "فندق سانت ريجيس الكويت",
+            "أحد أعرق المطاعم الإيطالية الراقية في مدينة الكويت"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/"
+        },
+        {
+          "name_en": "Freej Swaeleh",
+          "name_ar": "فريج صويلح",
+          "cols_en": [
+            "Classic Kuwaiti Heritage",
+            "Salmiya & Souq Al-Mubarakiya",
+            "Beloved traditional Kuwaiti dining institution known for Gulf seafood & rice dishes"
+          ],
+          "cols_ar": [
+            "كويتي تقليدي أصيل",
+            "السالمية وسوق المباركية",
+            "وجهة كويتية عريقة لأطباق المطبخ الكويتي الشعبي والأسماك"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "100% Alcohol-Free Dining",
+          "text": "Alcohol is strictly prohibited everywhere in Kuwait, including five-star hotels; restaurants focus heavily on artisanal mocktails, fresh juices, and specialty coffee."
+        },
+        {
+          "title": "Kuwait's Culinary Entrepreneurship",
+          "text": "Many regional GCC restaurant and specialty-coffee brands originated in Kuwait before expanding to Dubai, Riyadh, and London."
+        },
+        {
+          "title": "Dining Hours",
+          "text": "Dinner service peaks late in Kuwait—especially Thursday and Friday nights between 8:30 PM and 11:30 PM."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مطاعم خالية تماماً من الكحول",
+          "text": "يُحظر الكحول كلياً في دولة الكويت بما في ذلك الفنادق؛ وتتميز المطاعم بمشروبات الموكتيل والقهوة المختصة."
+        },
+        {
+          "title": "ريادة المطاعم الكويتية",
+          "text": "انطلقت عشرات العلامات الخليجية الناجحة في المطاعم والقهوة المختصة من الكويت قبل توسعها إلى دبي والرياض ولندن."
+        },
+        {
+          "title": "أوقات الذروة",
+          "text": "تنشط المطاعم في الكويت مساءً خصوصاً ليلتي الخميس والجمعة بين 8:30 و11:30 مساءً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Four Seasons Hotel Kuwait — Dining (Sintoho & Dai Forni)",
+          "title_ar": "فندق فورسيزونز الكويت — المطاعم",
+          "url": "https://www.fourseasons.com/kuwait/dining/",
+          "org": "Four Seasons"
+        },
+        {
+          "title_en": "ROKA Kuwait — Waldorf Astoria",
+          "title_ar": "روكا الكويت — والدورف أستوريا",
+          "url": "https://www.rokarestaurant.com/en/roka-kuwait",
+          "org": "ROKA"
+        },
+        {
+          "title_en": "Sheikh Jaber Al-Ahmad Cultural Centre — Dining",
+          "title_ar": "مركز الشيخ جابر الأحمد الثقافي",
+          "url": "https://www.jacc-kw.com/",
+          "org": "JACC Kuwait"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "5 verified setup routes · KDIPA 100% ownership & MOCI",
+      "short_blurb_ar": "5 مسارات تأسيس موثّقة · هيئة تشجيع الاستثمار المباشر KDIPA",
+      "meta_desc_en": "Verified guide to business setup and foreign investment in Kuwait: KDIPA (Law No. 116 of 2013) 100% foreign ownership, MOCI mainland LLCs, CMA financial licensing, and Kuwait tax rules.",
+      "meta_desc_ar": "دليل موثّق لتأسيس الأعمال والاستثمار الأجنبي في الكويت: هيئة تشجيع الاستثمار المباشر (KDIPA) والتملك الأجنبي 100%، ووزارة التجارة والصناعة، وهيئة أسواق المال.",
+      "intro_en": [
+        "Unlike the UAE or Qatar, Kuwait does not operate a large network of commercial free zones—the historical Shuwaikh Free Trade Zone has faced longstanding administrative restrictions on new commercial licensing. Instead, Kuwait's flagship route for 100% foreign ownership is the Kuwait Direct Investment Promotion Authority (KDIPA), established under Law No. 116 of 2013.",
+        "Through KDIPA, qualifying foreign companies can establish a 100% foreign-owned Kuwaiti company, a direct branch, or a representative office, and apply for up to a 10-year corporate income tax exemption and customs duty relief on capital equipment—provided the project demonstrates economic value, technology transfer, or Kuwaiti job creation.",
+        "Outside KDIPA, standard mainland companies (WLL / LLC) are registered through the Ministry of Commerce and Industry (MOCI) Kuwait Business Center, while regulated financial and investment firms are licensed by the Capital Markets Authority (CMA) or Central Bank of Kuwait (CBK)."
+      ],
+      "intro_ar": [
+        "على خلاف الإمارات وقطر، لا تعتمد الكويت على شبكة واسعة من المناطق الحرة التجارية؛ بل يتمثل المسار الرئيسي للتملك الأجنبي بنسبة 100% في هيئة تشجيع الاستثمار المباشر (KDIPA) المنشأة بموجب القانون رقم 116 لسنة 2013.",
+        "يتيح مسار KDIPA للشركات الأجنبية المؤهلة تأسيس شركة كويتية مملوكة للأجانب 100% أو فرع مباشر أو مكتب تمثيلي، مع إمكانية التقدم لإعفاء ضريبي يصل إلى 10 سنوات وإعفاءات جمركية، شريطة تحقيق قيمة مضافة ونقل تقنية وتوظيف وطني.",
+        "وخارج مظلة KDIPA، تُسجَّل الشركات التقليدية عبر مركز الكويت للأعمال بوزارة التجارة والصناعة، فيما تتولى هيئة أسواق المال (CMA) وبنك الكويت المركزي (CBK) ترخيص المؤسسات المالية."
+      ],
+      "columns_en": [
+        "Authority / Route",
+        "Ownership & Focus",
+        "Tax & Regulatory Highlights",
+        "Official Portal"
+      ],
+      "columns_ar": [
+        "الجهة / المسار",
+        "الملكية والقطاعات",
+        "أبرز الضوابط الضريبية والتنظيمية",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "KDIPA — Kuwait Direct Investment Promotion Authority",
+          "name_ar": "هيئة تشجيع الاستثمار المباشر (KDIPA)",
+          "cols_en": [
+            "Up to 100% foreign ownership (Company, Branch or Rep Office)",
+            "Up to 10-year tax holiday & customs exemptions for qualifying value-add projects (Law 116/2013)",
+            "Kuwait City"
+          ],
+          "cols_ar": [
+            "تملك أجنبي حتى 100% (شركة أو فرع أو مكتب تمثيلي)",
+            "إعفاء ضريبي حتى 10 سنوات وإعفاءات جمركية للمشاريع المؤهلة (قانون 116/2013)",
+            "مدينة الكويت"
+          ],
+          "url": "https://www.kdipa.gov.kw/"
+        },
+        {
+          "name_en": "MOCI — Kuwait Business Center (Mainland WLL / LLC)",
+          "name_ar": "وزارة التجارة والصناعة — مركز الكويت للأعمال",
+          "cols_en": [
+            "Mainland LLC (typically 51% Kuwaiti/GCC partner unless exempted)",
+            "15% corporate income tax on non-GCC foreign corporate share; no VAT currently",
+            "Kuwait City / Online"
+          ],
+          "cols_ar": [
+            "شركة ذات مسؤولية محدودة (شريك كويتي/خليجي 51% ما لم يُستثنَ)",
+            "ضريبة دخل 15% على حصة الشركات الأجنبية غير الخليجية؛ لا توجد ضريبة قيمة مضافة حالياً",
+            "مدينة الكويت / إلكتروني"
+          ],
+          "url": "https://kbc.moci.gov.kw/"
+        },
+        {
+          "name_en": "Capital Markets Authority (CMA Kuwait)",
+          "name_ar": "هيئة أسواق المال الكويتية (CMA)",
+          "cols_en": [
+            "Securities, asset management, brokerage & investment advisory",
+            "Regulates Boursa Kuwait & licensed securities activities",
+            "Kuwait City"
+          ],
+          "cols_ar": [
+            "الأوراق المالية وإدارة الأصول والوساطة والاستشارات",
+            "تنظم بورصة الكويت والأنشطة المرخصة للأوراق المالية",
+            "مدينة الكويت"
+          ],
+          "url": "https://www.cma.gov.kw/"
+        },
+        {
+          "name_en": "Central Bank of Kuwait (CBK) — FinTech & Banking",
+          "name_ar": "بنك الكويت المركزي (CBK) — المصارف والتقنية المالية",
+          "cols_en": [
+            "Banks, e-payment providers & Regulatory Sandbox",
+            "Supervises banking, payment services & fintech sandbox licensing",
+            "Kuwait City"
+          ],
+          "cols_ar": [
+            "البنوك وشركات الدفع الإلكتروني والبيئة الرقابية التجريبية",
+            "يشرف على المصارف وخدمات الدفع وترخيص التقنية المالية",
+            "مدينة الكويت"
+          ],
+          "url": "https://www.cbk.gov.kw/"
+        },
+        {
+          "name_en": "Public Authority for Industry (PAI)",
+          "name_ar": "الهيئة العامة للصناعة (PAI)",
+          "cols_en": [
+            "Industrial plots & manufacturing licences (Shuaiba, Subhan, Mina Abdullah)",
+            "Allocates industrial land and manufacturing licences in Kuwait's industrial zones",
+            "South Surra, Kuwait"
+          ],
+          "cols_ar": [
+            "القسائم الصناعية وتراخيص التصنيع (الشعيبة وصبحان وميناء عبدالله)",
+            "تخصص الأراضي الصناعية وتصدر التراخيص الصناعية في الكويت",
+            "جنوب السرة، الكويت"
+          ],
+          "url": "https://www.pai.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Tax Environment",
+          "text": "Kuwait levies 0% personal income tax and currently 0% VAT. Non-GCC foreign corporate entities pay a flat 15% corporate income tax on Kuwait-sourced profits unless granted a KDIPA tax holiday (with Pillar Two 15% DMTT enacted for large multinational groups)."
+        },
+        {
+          "title": "KDIPA One-Stop Shop",
+          "text": "KDIPA (kdipa.gov.kw) operates a streamlined One-Stop Shop for licensing international tech, cloud, energy, and healthcare investors."
+        },
+        {
+          "title": "Shuwaikh Free Trade Zone Note",
+          "text": "Prospective foreign investors should check KDIPA rather than relying on older references to the Shuwaikh Free Trade Zone, which is not an active general free-zone incorporation hub."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "البيئة الضريبية",
+          "text": "لا تفرض الكويت ضريبة دخل شخصي ولا ضريبة قيمة مضافة حالياً، وتُفرض ضريبة دخل شركات 15% على حصة الشركات الأجنبية غير الخليجية ما لم تحصل على إعفاء من KDIPA."
+        },
+        {
+          "title": "النافذة الموحدة في KDIPA",
+          "text": "تقدم هيئة تشجيع الاستثمار المباشر خدمة النافذة الموحدة لترخيص الشركات العالمية الكبرى في التقنية والسحابة والطاقة والصحة."
+        },
+        {
+          "title": "ملاحظة حول المنطقة الحرة بالشويخ",
+          "text": "يُنصح المستثمرون الأجانب بالاعتماد على مسار KDIPA الرسمي بدلاً من الإشارات القديمة للمنطقة الحرة بالشويخ."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait Direct Investment Promotion Authority (KDIPA) — FAQ",
+          "title_ar": "هيئة تشجيع الاستثمار المباشر — الأسئلة الشائعة",
+          "url": "https://www.kdipa.gov.kw/faq/",
+          "org": "KDIPA"
+        },
+        {
+          "title_en": "Central Bank of Kuwait",
+          "title_ar": "بنك الكويت المركزي",
+          "url": "https://www.cbk.gov.kw/",
+          "org": "CBK"
+        },
+        {
+          "title_en": "Capital Markets Authority Kuwait",
+          "title_ar": "هيئة أسواق المال الكويتية",
+          "url": "https://www.cma.gov.kw/",
+          "org": "CMA Kuwait"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "6 MOH-licensed hospital dermatology & aesthetic centres",
+      "short_blurb_ar": "6 مستشفيات ومراكز جلدية وتجميل مرخصة من وزارة الصحة",
+      "meta_desc_en": "Verified guide to MOH-licensed aesthetics, dermatology and plastic surgery hospital departments in Kuwait, including Royale Hayat, Dar Al Shifa, Al-Seef, and Taiba Hospital.",
+      "meta_desc_ar": "دليل موثّق لمراكز وعيادات التجميل والجلدية المرخصة من وزارة الصحة في الكويت، بما في ذلك مستشفى رويال حياة ودار الشفاء والسيف وطيبة.",
+      "intro_en": [
+        "Kuwait has a highly active medical aesthetics and dermatology sector, regulated by the Ministry of Health (MOH) Medical Licensing Department. Every dermatologist, plastic surgeon, and private medical centre must hold an active MOH licence.",
+        "Rather than standalone longevity resorts, Kuwait's aesthetic and anti-aging care is concentrated inside upscale private hospitals and specialist medical centres in Jabriya, Hawalli, Salmiya, and Bneid Al-Qar—most notably Royale Hayat Hospital, Dar Al Shifa Hospital, Al-Seef Hospital, New Mowasat Hospital, and Taiba Hospital.",
+        "Patients seeking injectable, laser, or surgical aesthetic procedures in Kuwait should verify both the hospital or clinic's MOH licence and the individual specialist's board certification before treatment."
+      ],
+      "intro_ar": [
+        "تمتلك الكويت قطاعاً نشطاً في طب التجميل والأمراض الجلدية يخضع لرقابة إدارة التراخيص الطبية بوزارة الصحة الكويتية، حيث يُشترط ترخيص سارٍ لكل طبيب ومركز طبي.",
+        "وتتركز خدمات الجلدية والتجميل الطبي ومكافحة الشيخوخة داخل المستشفيات الخاصة الراقية في الجابرية وحولي والسالمية وبنيد القار، وفي مقدمتها مستشفى رويال حياة ودار الشفاء والسيف والمواساة الجديد ومستشفى طيبة.",
+        "يُنصح المراجعون بالتحقق من ترخيص وزارة الصحة للمنشأة والممارس الصحي قبل إجراء أي تدخل تجميلي أو جراحي."
+      ],
+      "columns_en": [
+        "Hospital / Centre",
+        "Specialty Focus",
+        "Location",
+        "Note"
+      ],
+      "columns_ar": [
+        "المستشفى / المركز",
+        "التخصص",
+        "الموقع",
+        "ملاحظة"
+      ],
+      "entries": [
+        {
+          "name_en": "Royale Hayat Hospital — Cosmetic & Dermatology",
+          "name_ar": "مستشفى رويال حياة — التجميل والجلدية",
+          "cols_en": [
+            "Plastic surgery, medical aesthetics & dermatology",
+            "Jabriya, Kuwait",
+            "Flagship boutique private hospital licensed by MOH"
+          ],
+          "cols_ar": [
+            "جراحة التجميل والتجميل الطبي والأمراض الجلدية",
+            "الجابرية، الكويت",
+            "مستشفى خاص رائد مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.royalehayat.com/"
+        },
+        {
+          "name_en": "Dar Al Shifa Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى دار الشفاء — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Clinical dermatology, laser & aesthetic surgery",
+            "Hawalli, Kuwait",
+            "Established private hospital (founded 1963) with international accreditation"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر وجراحة التجميل",
+            "حولي، الكويت",
+            "مستشفى خاص عريق (تأسس 1963) معتمد دولياً"
+          ],
+          "url": "https://www.daralshifa.com/"
+        },
+        {
+          "name_en": "Al-Seef Hospital — Dermatology & Aesthetics",
+          "name_ar": "مستشفى السيف — الجلدية والتجميل",
+          "cols_en": [
+            "Dermatology, non-surgical aesthetics & plastic surgery",
+            "Salmiya (Seafront)",
+            "Waterfront private hospital licensed by MOH"
+          ],
+          "cols_ar": [
+            "الجلدية والتجميل غير الجراحي وجراحة التجميل",
+            "السالمية (الواجهة البحرية)",
+            "مستشفى خاص ساحلي مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.alseef-hospital.com/"
+        },
+        {
+          "name_en": "New Mowasat Hospital — Dermatology & Laser",
+          "name_ar": "مستشفى المواساة الجديد — الجلدية والليزر",
+          "cols_en": [
+            "Medical dermatology, laser & reconstructive care",
+            "Salmiya, Kuwait",
+            "Internationally accredited private hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر والترميم",
+            "السالمية، الكويت",
+            "مستشفى خاص معتمد دولياً"
+          ],
+          "url": "https://www.newmowasat.com/"
+        },
+        {
+          "name_en": "Taiba Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى طيبة — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Dermatology, cosmetic surgery & wellness diagnostics",
+            "Sabah Al-Salem, Kuwait",
+            "MOH-licensed multi-specialty private hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية وجراحة التجميل والفحوصات الوقائية",
+            "صباح السالم، الكويت",
+            "مستشفى خاص متعدد التخصصات مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.taibahospital.com/"
+        },
+        {
+          "name_en": "Al-Salam International Hospital — Dermatology",
+          "name_ar": "مستشفى السلام الدولي — الجلدية",
+          "cols_en": [
+            "Clinical dermatology & reconstructive plastic surgery",
+            "Bneid Al-Qar, Kuwait",
+            "Established private hospital licensed by MOH"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية السريرية وجراحة التجميل والترميم",
+            "بنيد القار، الكويت",
+            "مستشفى خاص راسخ مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.sih-kw.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MOH Medical Licensing",
+          "text": "All aesthetic clinics, dermatologists, and plastic surgeons in Kuwait are licensed and inspected by the Ministry of Health (moh.gov.kw)."
+        },
+        {
+          "title": "Hospital-Anchored Standards",
+          "text": "For surgical procedures, accredited multi-specialty private hospitals provide full anaesthesia, ICU backup, and regulated operating theatres."
+        },
+        {
+          "title": "Device & Injectable Oversight",
+          "text": "The MOH Drug & Food Control Administration regulates medical devices, dermal fillers, and pharmaceuticals imported into Kuwait."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التراخيص الطبية بوزارة الصحة",
+          "text": "تشرف وزارة الصحة الكويتية (moh.gov.kw) على ترخيص وتفتيش جميع عيادات التجميل وأطباء الجلدية وجراحة التجميل."
+        },
+        {
+          "title": "معايير المستشفيات المعتمدة",
+          "text": "توفر المستشفيات الخاصة المعتمدة غرف عمليات مجهزة وتخدير وعناية مركزة للإجراءات الجراحية."
+        },
+        {
+          "title": "الرقابة على الأجهزة والمستحضرات",
+          "text": "تشرف إدارة الرقابة الدوائية والغذائية بوزارة الصحة على ترخيص الأجهزة التجميلية ومواد الحقن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Health Kuwait",
+          "title_ar": "وزارة الصحة — دولة الكويت",
+          "url": "https://www.moh.gov.kw/",
+          "org": "MOH Kuwait"
+        },
+        {
+          "title_en": "U.S. Embassy in Kuwait — Private Hospitals & Clinics Directory",
+          "title_ar": "سفارة الولايات المتحدة في الكويت — دليل المستشفيات الخاصة",
+          "url": "https://kw.usembassy.gov/private-hospitals-and-clinics/",
+          "org": "U.S. Embassy Kuwait"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "8 major public & private hospitals · Jaber, Dar Al Shifa & Royale Hayat",
+      "short_blurb_ar": "8 مستشفيات حكومية وخاصة كبرى · جابر ودار الشفاء ورويال حياة",
+      "meta_desc_en": "Verified directory of major public and private hospitals in Kuwait: Jaber Al-Ahmad Hospital, Mubarak Al-Kabeer, Dar Al Shifa, Royale Hayat, New Mowasat, Al-Salam, and Taiba.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات الحكومية والخاصة في الكويت: مستشفى جابر الأحمد، مبارك الكبير، دار الشفاء، رويال حياة، المواساة الجديد، السلام الدولي وطيبة.",
+      "intro_en": [
+        "Kuwait operates a comprehensive public healthcare network under the Ministry of Health (MOH) alongside a well-developed private hospital sector concentrated in Kuwait City, Hawalli, Salmiya, and Jabriya.",
+        "In the public sector, Sheikh Jaber Al-Ahmad Al-Sabah Hospital in South Surra—one of the largest single hospital complexes in the Middle East—anchors tertiary and surgical care alongside Mubarak Al-Kabeer Hospital and Al-Amiri Hospital.",
+        "In the private sector, internationally accredited institutions including Dar Al Shifa Hospital, New Mowasat Hospital, Royale Hayat Hospital, Al-Salam International Hospital, Taiba Hospital, and Al-Seef Hospital provide multi-specialty surgery, obstetrics, cardiology, and emergency care."
+      ],
+      "intro_ar": [
+        "تدير دولة الكويت منظومة صحية حكومية شاملة تحت إشراف وزارة الصحة إلى جانب قطاع مستشفيات خاصة متطور يتركز في مدينة الكويت وحولي والسالمية والجابرية.",
+        "في القطاع الحكومي، يتصدر مستشفى الشيخ جابر الأحمد الصباح في جنوب السرة — أحد أكبر المجمعات الاستشفائية في الشرق الأوسط — خدمات الجراحة والرعاية الثلاثية، إلى جانب مستشفى مبارك الكبير والمستشفى الأميري.",
+        "وفي القطاع الخاص، تقدم مستشفيات معتمدة دولياً مثل دار الشفاء والمواساة الجديد ورويال حياة والسلام الدولي وطيبة والسيف خدمات جراحية وطبية متكاملة."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Sector & Specialty",
+        "Location",
+        "Accreditation / Note"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "القطاع والتخصص",
+        "الموقع",
+        "الاعتماد / ملاحظة"
+      ],
+      "entries": [
+        {
+          "name_en": "Sheikh Jaber Al-Ahmad Al-Sabah Hospital",
+          "name_ar": "مستشفى الشيخ جابر الأحمد الصباح",
+          "cols_en": [
+            "Public · Flagship Tertiary & Surgical Complex",
+            "South Surra, Kuwait",
+            "1,168-bed MOH medical complex; one of the largest hospitals in the Middle East"
+          ],
+          "cols_ar": [
+            "حكومي · مجمع رعاية ثلاثية وجراحة رائد",
+            "جنوب السرة، الكويت",
+            "مجمع طبي حكومي يضم 1,168 سريراً؛ من أكبر مستشفيات الشرق الأوسط"
+          ],
+          "url": "https://www.moh.gov.kw/"
+        },
+        {
+          "name_en": "Dar Al Shifa Hospital",
+          "name_ar": "مستشفى دار الشفاء",
+          "cols_en": [
+            "Private · Multi-Specialty & Surgery",
+            "Hawalli, Kuwait",
+            "Founded 1963; Accreditation Canada & internationally recognised private hospital"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة",
+            "حولي، الكويت",
+            "تأسس 1963؛ حاصل على الاعتماد الكندي الدولي"
+          ],
+          "url": "https://www.daralshifa.com/"
+        },
+        {
+          "name_en": "New Mowasat Hospital",
+          "name_ar": "مستشفى المواساة الجديد",
+          "cols_en": [
+            "Private · Multi-Specialty & Surgical",
+            "Salmiya, Kuwait",
+            "JCI & Accreditation Canada accredited private general hospital"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة",
+            "السالمية، الكويت",
+            "مستشفى خاص معتمد من JCI والاعتماد الكندي"
+          ],
+          "url": "https://www.newmowasat.com/"
+        },
+        {
+          "name_en": "Royale Hayat Hospital",
+          "name_ar": "مستشفى رويال حياة",
+          "cols_en": [
+            "Private · Women's Health, Surgery & Multi-Specialty",
+            "Jabriya, Kuwait",
+            "Boutique tertiary private hospital licensed by MOH"
+          ],
+          "cols_ar": [
+            "خاص · صحة المرأة والجراحة والتخصصات المتعددة",
+            "الجابرية، الكويت",
+            "مستشفى خاص حديث مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.royalehayat.com/"
+        },
+        {
+          "name_en": "Al-Salam International Hospital",
+          "name_ar": "مستشفى السلام الدولي",
+          "cols_en": [
+            "Private · General, Cardiac & Surgical",
+            "Bneid Al-Qar, Kuwait",
+            "Established private hospital (founded 1964) with international accreditation"
+          ],
+          "cols_ar": [
+            "خاص · جراحة وقلب وتخصصات عامة",
+            "بنيد القار، الكويت",
+            "مستشفى خاص راسخ (تأسس 1964) معتمد دولياً"
+          ],
+          "url": "https://www.sih-kw.com/"
+        },
+        {
+          "name_en": "Taiba Hospital",
+          "name_ar": "مستشفى طيبة",
+          "cols_en": [
+            "Private · Multi-Specialty & Orthopaedics",
+            "Sabah Al-Salem, Kuwait",
+            "MOH-licensed full-service private hospital"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات وجراحة العظام",
+            "صباح السالم، الكويت",
+            "مستشفى خاص متكامل مرخص من وزارة الصحة"
+          ],
+          "url": "https://www.taibahospital.com/"
+        },
+        {
+          "name_en": "Al-Seef Hospital",
+          "name_ar": "مستشفى السيف",
+          "cols_en": [
+            "Private · Multi-Specialty & Surgery",
+            "Salmiya, Kuwait",
+            "Seafront private hospital serving Salmiya & Hawalli"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات والجراحة",
+            "السالمية، الكويت",
+            "مستشفى خاص على الواجهة البحرية في السالمية"
+          ],
+          "url": "https://www.alseef-hospital.com/"
+        },
+        {
+          "name_en": "Mubarak Al-Kabeer Hospital",
+          "name_ar": "مستشفى مبارك الكبير",
+          "cols_en": [
+            "Public Teaching Hospital (Kuwait University)",
+            "Jabriya, Kuwait",
+            "Primary academic teaching hospital for Kuwait University Faculty of Medicine"
+          ],
+          "cols_ar": [
+            "حكومي تعليمي (جامعة الكويت)",
+            "الجابرية، الكويت",
+            "المستشفى التعليمي الرئيسي لكلية الطب بجامعة الكويت"
+          ],
+          "url": "https://www.moh.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Number 112",
+          "text": "Dial 112 anywhere in Kuwait for unified Police, Ambulance, and Fire emergency response."
+        },
+        {
+          "title": "Expatriate Health Insurance (Dhaman)",
+          "text": "Kuwait's Dhaman (Health Assurance Hospitals Company) operates dedicated primary health centres and hospitals for private-sector expatriate residents alongside MOH facilities."
+        },
+        {
+          "title": "MOH Helpline",
+          "text": "Dial 151 for Ministry of Health medical enquiries and public health information in Kuwait."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "رقم الطوارئ الموحد 112",
+          "text": "اتصل على 112 من أي مكان في الكويت للشرطة والإسعاف والإطفاء على مدار الساعة."
+        },
+        {
+          "title": "مستشفيات الضمان الصحي (ضمان)",
+          "text": "تدير شركة مستشفيات الضمان الصحي (ضمان) مراكز ومستشفيات مخصصة للوافدين في القطاع الخاص بالتوازي مع مرافق وزارة الصحة."
+        },
+        {
+          "title": "خط وزارة الصحة 151",
+          "text": "الرقم 151 مخصص للاستفسارات الصحية والمعلومات الطبية الرسمية في الكويت."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Health Kuwait",
+          "title_ar": "وزارة الصحة — دولة الكويت",
+          "url": "https://www.moh.gov.kw/",
+          "org": "MOH Kuwait"
+        },
+        {
+          "title_en": "U.S. Embassy in Kuwait — Private Hospitals and Clinics",
+          "title_ar": "سفارة الولايات المتحدة في الكويت — دليل المستشفيات الخاصة",
+          "url": "https://kw.usembassy.gov/private-hospitals-and-clinics/",
+          "org": "U.S. Embassy Kuwait"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 heritage style & craft pillars · Diwaniya, dishdasha & Al-Sadu",
+      "short_blurb_ar": "6 ركائز لأناقة التراث الكويتي · الديوانية والدشداشة والسدو",
+      "meta_desc_en": "Independent guide to Kuwait's heritage elegance and quiet luxury: Kuwaiti dishdasha & bisht tailoring, Al-Sadu craft, diwaniya etiquette, Dar al-Athar al-Islamiyyah, and classic Gulf perfumery.",
+      "meta_desc_ar": "دليل مستقل للعراقة وأناقة التراث في الكويت: خياطة الدشداشة والبشت الكويتي، حياكة السدو، آداب الديوانية، دار الآثار الإسلامية والعطور الخليجية.",
+      "intro_en": [
+        "Kuwaiti heritage style is famed across the Gulf for its understated precision: crisp bespoke dishdashas tailored from fine Japanese, Swiss, or English wool and cotton at multi-generational workshops in Al-Blokat (the historic textile souq), classic ceremonial bishts, and deeply rooted cultural patronage.",
+        "Long before modern malls arrived, Kuwaiti merchant families built enduring cultural institutions—from the internationally loaned Al-Sabah Collection at Dar al-Athar al-Islamiyyah to the Tareq Rajab Museum and the Al Sadu Society.",
+        "Quiet luxury in Kuwait lives equally in private diwaniyas, heritage oud and bukhoor houses around Souq Al-Mubarakiya, and bespoke maritime craftsmanship."
+      ],
+      "intro_ar": [
+        "تشتهر أناقة التراث الكويتي على مستوى الخليج بالدقة والرصانة: من خياطة الدشداشة الكويتية من أفخر الأقمشة اليابانية والسويسرية والإنجليزية في سوق البلوكات العريق، إلى البشت الكويتي التقليدي ورعاية الفنون والتراث.",
+        "وقد أسهمت الأسر والمؤسسات الكويتية منذ عقود في بناء صروح ثقافية عريقة مثل مجموعة الصباح في دار الآثار الإسلامية، ومتحف طارق رجب، وجمعية السدو.",
+        "وتتجلى الفخامة الهادئة في الكويت في الديوانيات الخاصة، ودور العود والبخور العريقة في سوق المباركية، والحرف البحرية التقليدية."
+      ],
+      "columns_en": [
+        "Institution / Craft Hub",
+        "Heritage Domain",
+        "Location",
+        "Significance"
+      ],
+      "columns_ar": [
+        "المؤسسة / المركز الحرفي",
+        "مجال التراث",
+        "الموقع",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Souq Al-Blokat (Historic Textile & Tailoring Souq)",
+          "name_ar": "سوق البلوكات (سوق الأقمشة والخياطة)",
+          "cols_en": [
+            "Bespoke Dishdasha & Heritage Textiles",
+            "Al-Qibla, Kuwait City",
+            "Kuwait's premier destination for fine suiting wools, Swiss cottons & master dishdasha tailors"
+          ],
+          "cols_ar": [
+            "أقمشة الدشداشة الفاخرة والخياطة",
+            "القبلة، مدينة الكويت",
+            "الوجهة الأولى في الكويت لأرقى الأقمشة الصوفية والقطنية وخياطي الدشداشة"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        },
+        {
+          "name_en": "Dar al-Athar al-Islamiyyah (Al-Sabah Collection)",
+          "name_ar": "دار الآثار الإسلامية (مجموعة الصباح)",
+          "cols_en": [
+            "Islamic Art & Cultural Patronage",
+            "Kuwait City",
+            "One of the world's most comprehensive private collections of Islamic decorative arts"
+          ],
+          "cols_ar": [
+            "الفن الإسلامي ورعاية الثقافة",
+            "مدينة الكويت",
+            "واحدة من أهم مجموعات الفن الإسلامي الخاصة عالمياً"
+          ],
+          "url": "https://darmuseum.org.kw/"
+        },
+        {
+          "name_en": "Sadu House (Al Sadu Society)",
+          "name_ar": "بيت السدو (جمعية السدو)",
+          "cols_en": [
+            "Bedouin Textile Craft",
+            "Arabian Gulf Street",
+            "Preserves geometric handwoven wool Al-Sadu textiles and trains contemporary weavers"
+          ],
+          "cols_ar": [
+            "حرفة النسيج البدوي",
+            "شارع الخليج العربي",
+            "يحفظ منسوجات السدو الصوفية الهندسية ويدرّب الأجيال الجديدة"
+          ],
+          "url": "https://alsadu.org.kw/"
+        },
+        {
+          "name_en": "Souq Al-Mubarakiya Oud & Perfumery Houses",
+          "name_ar": "دور العود والعطور في سوق المباركية",
+          "cols_en": [
+            "Arabian Perfumery & Aged Oud",
+            "Central Kuwait City",
+            "Multi-generational Gulf fragrance houses specialising in oud oil (dehn al oud) & bukhoor"
+          ],
+          "cols_ar": [
+            "العطور العربية ودهن العود المعتّق",
+            "وسط مدينة الكويت",
+            "دور عطور خليجية عريقة متخصصة في دهن العود والبخور الفاخر"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        },
+        {
+          "name_en": "Kuwaiti Diwaniya Tradition",
+          "name_ar": "تقليد الديوانية الكويتية",
+          "cols_en": [
+            "Civic & Social Hospitality",
+            "Nationwide",
+            "Historic private reception halls embodying Kuwaiti hospitality, Arabic coffee & discourse"
+          ],
+          "cols_ar": [
+            "الضيافة الاجتماعية والمدنية",
+            "كافة أنحاء الكويت",
+            "مجالس استقبال عريقة تجسّد الكرم الكويتي وتقاليد القهوة العربية والحوار"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        },
+        {
+          "name_en": "Hunting & Equestrian Club Kuwait",
+          "name_ar": "نادي الصيد والفروسية الكويتي",
+          "cols_en": [
+            "Equestrian & Heritage Club",
+            "Sabhan / Sixth Ring Road",
+            "Longstanding Kuwaiti equestrian club hosting thoroughbred & Arabian horse racing"
+          ],
+          "cols_ar": [
+            "نادي الفروسية والتراث",
+            "صبحان / الدائري السادس",
+            "نادٍ عريق يستضيف سباقات الخيل الأصيلة والمهجنة في الكويت"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "The Kuwaiti Dishdasha Cut",
+          "text": "The Kuwaiti dishdasha is recognised across the GCC for its structured shirt-style collar, single-button cuff, and fine wool winter tailoring."
+        },
+        {
+          "title": "Al-Sabah Collection Global Loans",
+          "text": "Pieces from Kuwait's Al-Sabah Collection regularly tour major international museums in Europe, Asia, and North America."
+        },
+        {
+          "title": "Cultural Patronage",
+          "text": "Kuwait's merchant and civic patronage model created enduring private museums and literary journals decades before the regional museum boom."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تفصيل الدشداشة الكويتية",
+          "text": "تتميز الدشداشة الكويتية خليجياً بدقة الياقة والأكمام واستخدام أجود الأقمشة الصوفية الشتوية والقطنية الصيفية."
+        },
+        {
+          "title": "المعارض الدولية لمجموعة الصباح",
+          "text": "تشارك مقتنيات مجموعة الصباح في دار الآثار الإسلامية بانتظام في معارض المتاحف العالمية الكبرى."
+        },
+        {
+          "title": "رعاية الثقافة والفنون",
+          "text": "أسهمت المبادرات الأهلية والمؤسسية الكويتية مبكراً في تأسيس متاحف ومجلات ثقافية رائدة على مستوى العالم العربي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Dar al-Athar al-Islamiyyah",
+          "title_ar": "دار الآثار الإسلامية",
+          "url": "https://darmuseum.org.kw/",
+          "org": "DAI Kuwait"
+        },
+        {
+          "title_en": "Al Sadu Society",
+          "title_ar": "جمعية السدو",
+          "url": "https://alsadu.org.kw/",
+          "org": "Al Sadu Society"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "7 verified hotels, private banking & executive aviation",
+      "short_blurb_ar": "7 فنادق ومصارف خاصة وخدمات طيران تنفيذي موثّقة",
+      "meta_desc_en": "Verified guide to luxury and private services in Kuwait: Four Seasons Hotel Kuwait, Waldorf Astoria, The St. Regis Kuwait, NBK Private Banking, KFH Private, and executive FBO terminals.",
+      "meta_desc_ar": "دليل موثّق للخدمات الفاخرة والخاصة في الكويت: فورسيزونز الكويت، والدورف أستوريا، سانت ريجيس، الوطني للمصرفية الخاصة، بيتك الخاصة، والطيران التنفيذي.",
+      "intro_en": [
+        "Kuwait's luxury and private-services sector is compact, discreet, and anchored by some of the Gulf's oldest banking and hospitality institutions. Five-star urban hospitality is led by Four Seasons Hotel Kuwait at Burj Alshaya, Waldorf Astoria Kuwait (connected directly to The Avenues Prestige), and The St. Regis Kuwait.",
+        "Private banking and family-office wealth management are anchored by National Bank of Kuwait (NBK Private Banking — the country's largest bank, with international wealth hubs in London, Geneva, and Paris) and Kuwait Finance House (KFH Private Banking, a global leader in Islamic banking), both regulated by the Central Bank of Kuwait.",
+        "Executive aviation operates through dedicated private-jet FBO facilities at Kuwait International Airport, including Royal Aviation and Kuwait Airways executive handling."
+      ],
+      "intro_ar": [
+        "يتسم قطاع الخدمات الفاخرة والخاصة في الكويت بالرصانة والخصوصية، وتتصدره مؤسسات مصرفية وفندقية عريقة. في الضيافة، تبرز فنادق فورسيزونز الكويت في برج الشايع، ووالدورف أستوريا الكويت المتصل مباشرة ببرستيج الأفنيوز، وسانت ريجيس الكويت.",
+        "وفي المصرفية الخاصة وإدارة الثروات، يتصدر بنك الكويت الوطني (الوطني للمصرفية الخاصة) مع حضور دولي في لندن وجنيف وباريس، وبيت التمويل الكويتي (بيتك — المصرفية الخاصة) الرائد في الصيرفة الإسلامية، تحت رقابة بنك الكويت المركزي.",
+        "أما الطيران الخاص فيعمل عبر صالات الطيران التنفيذي المستقلة في مطار الكويت الدولي."
+      ],
+      "columns_en": [
+        "Provider / Venue",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المزود / الوجهة",
+        "الفئة",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Four Seasons Hotel Kuwait at Burj Alshaya",
+          "name_ar": "فندق فورسيزونز الكويت في برج الشايع",
+          "cols_en": [
+            "Flagship Urban Luxury Hotel",
+            "Al-Mirqab, Kuwait City",
+            "Rooftop fine dining (Sintoho & Dai Forni), spa & executive suites"
+          ],
+          "cols_ar": [
+            "فندق حضري فائق الفخامة",
+            "المرقاب، مدينة الكويت",
+            "مطاعم فاخرة في الطابق العلوي وسبا وأجنحة تنفيذية"
+          ],
+          "url": "https://www.fourseasons.com/kuwait/"
+        },
+        {
+          "name_en": "Waldorf Astoria Kuwait",
+          "name_ar": "والدورف أستوريا الكويت",
+          "cols_en": [
+            "Ultra-Luxury Hotel & Private Shopping Access",
+            "The Avenues, Al-Rai",
+            "Direct private access to The Avenues Prestige, Waldorf Astoria Spa & ROKA"
+          ],
+          "cols_ar": [
+            "فندق فائق الفخامة بمدخل خاص للتسوق",
+            "الأفنيوز، الري",
+            "مدخل خاص مباشر إلى منطقة برستيج الأفنيوز وسبا والدورف ومطعم روكا"
+          ],
+          "url": "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/"
+        },
+        {
+          "name_en": "The St. Regis Kuwait",
+          "name_ar": "فندق سانت ريجيس الكويت",
+          "cols_en": [
+            "Heritage Five-Star Hotel",
+            "Kuwait City",
+            "All-suite luxury wing with St. Regis Butler Service & historic Kuwait City address"
+          ],
+          "cols_ar": [
+            "فندق خمس نجوم عريق",
+            "مدينة الكويت",
+            "جناح فندقي فاخر بخدمة الخادم الشخصي في عنوان تاريخي بالعاصمة"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/"
+        },
+        {
+          "name_en": "Jumeirah Messilah Beach Kuwait",
+          "name_ar": "منتجع جميرا شاطئ المسيلة الكويت",
+          "cols_en": [
+            "Luxury Beachfront Resort & Villas",
+            "Messilah, Kuwait",
+            "Private beach, Talise Spa & standalone private luxury villas"
+          ],
+          "cols_ar": [
+            "منتجع شاطئي فاخر وفلل خاصة",
+            "المسيلة، الكويت",
+            "شاطئ خاص وسبا تاليس وفلل فاخرة مستقلة"
+          ],
+          "url": "https://www.jumeirah.com/en/stay/kuwait/jumeirah-messilah-beach-hotel-and-spa"
+        },
+        {
+          "name_en": "NBK Private Banking (National Bank of Kuwait)",
+          "name_ar": "الوطني للمصرفية الخاصة (بنك الكويت الوطني)",
+          "cols_en": [
+            "Private Banking & Global Wealth",
+            "Kuwait City (plus London, Geneva, Paris)",
+            "Kuwait's largest bank; international wealth management, NBK Wealth & real estate advisory"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة وإدارة الثروات العالمية",
+            "مدينة الكويت (ولندن وجنيف وباريس)",
+            "أكبر بنك في الكويت؛ إدارة ثروات دولية واستشارات عقارية ومالية"
+          ],
+          "url": "https://www.nbk.com/kuwait/private-banking.html"
+        },
+        {
+          "name_en": "KFH Private Banking (Kuwait Finance House)",
+          "name_ar": "بيتك — المصرفية الخاصة (بيت التمويل الكويتي)",
+          "cols_en": [
+            "Islamic Private Banking & Wealth",
+            "Kuwait City",
+            "Sharia-compliant private banking, wealth advisory & international real estate"
+          ],
+          "cols_ar": [
+            "مصرفية خاصة إسلامية وإدارة ثروات",
+            "مدينة الكويت",
+            "خدمات مصرفية خاصة متوافقة مع الشريعة الإسلامية وإدارة أصول"
+          ],
+          "url": "https://www.kfh.com/"
+        },
+        {
+          "name_en": "Royal Aviation (Kuwait International Airport FBO)",
+          "name_ar": "رويال للطيران (صالة الطيران الخاص بمطار الكويت)",
+          "cols_en": [
+            "Private Jet FBO & Executive Handling",
+            "Kuwait International Airport (KWI)",
+            "Dedicated private aviation terminal, customs/immigration clearance & aircraft handling"
+          ],
+          "cols_ar": [
+            "صالة الطيران الخاص والمناولة التنفيذية",
+            "مطار الكويت الدولي (KWI)",
+            "مبنى خاص للطائرات التنفيذية وإنهاء إجراءات السفر والمناولة الأرضية"
+          ],
+          "url": "https://www.royalaviation.com.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "NBK Wealth Global Footprint",
+          "text": "NBK Wealth connects Kuwaiti and Gulf private clients with wealth offices across Geneva, London, Paris, Dubai, and Saudi Arabia."
+        },
+        {
+          "title": "Private Aviation Clearance",
+          "text": "Kuwait International Airport (KWI) offers dedicated private-jet FBO facilities separate from commercial terminals."
+        },
+        {
+          "title": "Yachting & Sea Clubs",
+          "text": "Marina Yacht Club (Salmiya) and Sabah Al-Ahmad Sea City (Al-Khiran) anchor Kuwait's private boating community."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "انتشار الوطني للثروات عالمياً",
+          "text": "تربط الوطني للثروات عملاء المصرفية الخاصة بمكاتب إدارة الثروات في جنيف ولندن وباريس ودبي والسعودية."
+        },
+        {
+          "title": "صالات الطيران الخاص",
+          "text": "يوفر مطار الكويت الدولي صالات مستقلة للطيران الخاص وإجراءات جمركية منفصلة عن مباني الركاب التجارية."
+        },
+        {
+          "title": "نوادي اليخوت والقوارب",
+          "text": "تتركز مراسي القوارب واليخوت الخاصة في مارينا السالمية ومدينة صباح الأحمد البحرية في الخيران."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "National Bank of Kuwait — Private Banking",
+          "title_ar": "بنك الكويت الوطني — المصرفية الخاصة",
+          "url": "https://www.nbk.com/kuwait/private-banking.html",
+          "org": "NBK"
+        },
+        {
+          "title_en": "Four Seasons Hotel Kuwait",
+          "title_ar": "فندق فورسيزونز الكويت",
+          "url": "https://www.fourseasons.com/kuwait/",
+          "org": "Four Seasons"
+        },
+        {
+          "title_en": "Waldorf Astoria Kuwait",
+          "title_ar": "والدورف أستوريا الكويت",
+          "url": "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/",
+          "org": "Hilton / Waldorf Astoria"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "7 governorates & districts · Kuwait City, Salmiya & Al-Ahmadi",
+      "short_blurb_ar": "7 محافظات وأحياء رئيسية · مدينة الكويت والسالمية والأحمدي",
+      "meta_desc_en": "Guide to Kuwait's six governorates and key districts: Kuwait City (Sharq, Mirqab, Qibla), Salmiya, Hawalli, Farwaniya, Al-Ahmadi, Mubarak Al-Kabeer, and Jahra.",
+      "meta_desc_ar": "دليل محافظات الكويت الست وأبرز الأحياء: مدينة الكويت (شرق والمرقاب والقبلة)، السالمية، حولي، الفروانية، الأحمدي، مبارك الكبير، والجهراء.",
+      "intro_en": [
+        "Kuwait is organised into six governorates: Al-Asimah (Capital), Hawalli, Al-Farwaniya, Mubarak Al-Kabeer, Al-Ahmadi, and Al-Jahra. Most commercial, diplomatic, and residential activity clusters within a compact coastal metropolitan belt stretching from Kuwait City through Salmiya down to Fahaheel.",
+        "Al-Asimah (Kuwait City) encompasses the historic quarters of Sharq, Qibla, and Mirqab, where the country's financial skyline, ministries, Kuwait Towers, and Souq Al-Mubarakiya stand. Immediately south, Hawalli Governorate includes Salmiya—Kuwait's vibrant seafront dining and retail hub—as well as Jabriya and Salwa.",
+        "Further south, Al-Ahmadi Governorate anchors Kuwait's oil industry and coastal weekend retreats at Al-Khiran, while Al-Jahra stretches across the western desert and northern agricultural areas."
+      ],
+      "intro_ar": [
+        "تنقسم دولة الكويت إدارياً إلى ست محافظات: العاصمة، حولي، الفروانية، مبارك الكبير، الأحمدي، والجهراء. ويتركز معظم النشاط التجاري والدبلوماسي والسكني ضمن شريط ساحلي حضري متقارب يمتد من مدينة الكويت مروراً بالسالمية حتى الفحيحيل.",
+        "تضم محافظة العاصمة الأحياء التاريخية والتجارية (شرق والقبلة والمرقاب) حيث تتركز الأبراج المالية والوزارات وأبراج الكويت وسوق المباركية. وإلى الجنوب تضم محافظة حولي السالمية والجابرية وسلوى.",
+        "وفي الجنوب تقع محافظة الأحمدي التي تحتضن قطاع النفط ومنتجعات الخيران، بينما تمتد محافظة الجهراء عبر المناطق الغربية والصحراوية."
+      ],
+      "columns_en": [
+        "District / Governorate",
+        "Governorate",
+        "Character",
+        "Key Landmarks"
+      ],
+      "columns_ar": [
+        "المنطقة / المحافظة",
+        "المحافظة",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Kuwait City (Sharq, Mirqab & Qibla)",
+          "name_ar": "مدينة الكويت (شرق والمرقاب والقبلة)",
+          "cols_en": [
+            "Al-Asimah (Capital)",
+            "Financial, governmental & historic downtown",
+            "Kuwait Towers, Al Hamra Tower, Souq Al-Mubarakiya, JACC & Grand Mosque"
+          ],
+          "cols_ar": [
+            "العاصمة",
+            "المركز المالي والحكومي والوسط التاريخي",
+            "أبراج الكويت، برج الحمراء، سوق المباركية، مركز جابر الثقافي والمسجد الكبير"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Salmiya",
+          "name_ar": "السالمية",
+          "cols_en": [
+            "Hawalli",
+            "Cosmopolitan seafront shopping, dining & expat hub",
+            "Marina World, Scientific Center, ASCC & Arabian Gulf Road"
+          ],
+          "cols_ar": [
+            "حولي",
+            "حي ساحلي نابض بالتسوق والمطاعم والمقيمين",
+            "مارينا وورلد، المركز العلمي، مركز عبدالله السالم الثقافي وشارع الخليج"
+          ],
+          "url": "https://www.ascckw.com/"
+        },
+        {
+          "name_en": "Al-Rai & Shuwaikh",
+          "name_ar": "الري والشويخ",
+          "cols_en": [
+            "Al-Farwaniya / Al-Asimah",
+            "Mega-retail, design & industrial-creative district",
+            "The Avenues Mall, Shuwaikh Design District & Kuwait University campuses"
+          ],
+          "cols_ar": [
+            "الفروانية / العاصمة",
+            "التسوق الضخم والتصميم والمناطق الجامعية",
+            "مجمع الأفنيوز، منطقة الشويخ للتصميم وكليات جامعة الكويت"
+          ],
+          "url": "https://www.the-avenues.com/"
+        },
+        {
+          "name_en": "Jabriya & Salwa",
+          "name_ar": "الجابرية وسلوى",
+          "cols_en": [
+            "Hawalli",
+            "Established residential, medical & international-school belt",
+            "Mubarak Al-Kabeer Hospital, Royale Hayat, Tareq Rajab Museum, BSK & KES"
+          ],
+          "cols_ar": [
+            "حولي",
+            "حزام سكني وطبي وتعليمي راسخ",
+            "مستشفى مبارك الكبير، رويال حياة، متحف طارق رجب، والمدارس البريطانية"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Mubarak Al-Kabeer (Sabah Al-Salem & Messilah)",
+          "name_ar": "مبارك الكبير (صباح السالم والمسيلة)",
+          "cols_en": [
+            "Mubarak Al-Kabeer",
+            "Modern residential suburbs & coastal resorts",
+            "Jumeirah Messilah Beach, Taiba Hospital & modern residential towers"
+          ],
+          "cols_ar": [
+            "مبارك الكبير",
+            "ضواحٍ سكنية حديثة ومنتجعات شاطئية",
+            "منتجع جميرا المسيلة ومستشفى طيبة والأبراج السكنية الحديثة"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Al-Ahmadi & Al-Khiran",
+          "name_ar": "الأحمدي والخيران",
+          "cols_en": [
+            "Al-Ahmadi",
+            "Energy heartland (KOC) & southern waterfront retreats",
+            "Kuwait Oil Company Display Center, Al-Kout Mall & Sabah Al-Ahmad Sea City"
+          ],
+          "cols_ar": [
+            "الأحمدي",
+            "قلب قطاع النفط والواجهات البحرية الجنوبية",
+            "مركز عرض شركة نفط الكويت، مجمع الكوت ومدينة صباح الأحمد البحرية"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Al-Jahra & Kabd",
+          "name_ar": "الجهراء وكبد",
+          "cols_en": [
+            "Al-Jahra",
+            "Historic desert oasis, agriculture & heritage racing",
+            "Red Palace (Al-Qasr Al-Ahmar), Mutla Ridge & Kuwait Camel Racing Club (Kabd)"
+          ],
+          "cols_ar": [
+            "الجهراء",
+            "واحة تاريخية ومزارع وميادين الهجن",
+            "القصر الأحمر، مرتفعات المطلاع ونادي الهجن في كبد"
+          ],
+          "url": "https://e.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Six Governorates & PACI Address System",
+          "text": "Every building in Kuwait carries a unique PACI (Public Authority for Civil Information) civil address number usable in Kuwait Finder."
+        },
+        {
+          "title": "Road & Ring-Road Network",
+          "text": "Kuwait's urban layout is structured around numbered Ring Roads (First through Seventh) and coastal highways; private cars and ride-hailing apps are the primary transport."
+        },
+        {
+          "title": "Sheikh Jaber Al-Ahmad Al-Sabah Causeway",
+          "text": "One of the world's longest sea bridges (36 km across Kuwait Bay), connecting Kuwait City directly with Subiya in the north."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الست محافظات ونظام الرقم الآلي للعنوان",
+          "text": "يحمل كل مبنى في الكويت رقماً آلياً موحداً من الهيئة العامة للمعلومات المدنية (PACI) يُستخدم في تطبيق الكويت فايندر."
+        },
+        {
+          "title": "شبكة الطرق الدائرية",
+          "text": "تعتمد الحركة الحضرية في الكويت على الطرق الدائرية (من الأول حتى السابع) والسيارات الخاصة وتطبيقات النقل."
+        },
+        {
+          "title": "جسر الشيخ جابر الأحمد الصباح",
+          "text": "من أطول الجسور البحرية في العالم (36 كم عبر جون الكويت) ويربط مدينة الكويت مباشرة بمنطقة الصبية شمالاً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait Government Online Portal",
+          "title_ar": "البوابة الإلكترونية الرسمية لدولة الكويت",
+          "url": "https://e.gov.kw/",
+          "org": "Government of Kuwait"
+        },
+        {
+          "title_en": "PACI — Public Authority for Civil Information",
+          "title_ar": "الهيئة العامة للمعلومات المدنية",
+          "url": "https://www.paci.gov.kw/",
+          "org": "PACI Kuwait"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "7 luxury malls & souqs · The Avenues Prestige, 360 & Assima",
+      "short_blurb_ar": "7 مجمعات فاخرة وأسواق · برستيج الأفنيوز و360 والعاصمة",
+      "meta_desc_en": "Verified guide to luxury boutiques and shopping in Kuwait: The Avenues (Prestige & Grand Avenue), 360 Mall, Assima Mall, Salhia Complex, Al Hamra, and Souq Al-Mubarakiya.",
+      "meta_desc_ar": "دليل موثّق للبوتيكات والتسوق الفاخر في الكويت: الأفنيوز (برستيج وغراند أفنيو)، مول 360، مجمع العاصمة، مجمع الصالحية، الحمراء وسوق المباركية.",
+      "intro_en": [
+        "Kuwaitis are among the highest per-capita luxury consumers in the Middle East, and Kuwait City's shopping destinations reflect that appetite. Managed by Mabanee Company, The Avenues is one of the largest malls in the world—spanning 12 themed districts, with Prestige dedicated to international haute couture, jewellery, and watch maisons.",
+        "Complementing The Avenues are 360 Kuwait (Tamdeen Group's luxury mall and Rafael Nadal Academy / arena complex), the centrally located Assima Mall in Kuwait City, the longstanding haute-luxury Salhia Complex, and Al Hamra Shopping Center.",
+        "For traditional textiles, gold, oud, and Gulf handicrafts, Souq Al-Mubarakiya and Souq Al-Blokat provide an authentic counterpoint to modern luxury malls."
+      ],
+      "intro_ar": [
+        "يُعد السوق الكويتي من أعلى أسواق الشرق الأوسط إنفاقاً على السلع الفاخرة، وهو ما ينعكس في مستوى مجمعاته التجارية. ويُصنَّف مجمع الأفنيوز (الذي تديره شركة المباني) ضمن أكبر المجمعات التجارية في العالم بـ 12 منطقة متميزة، تتصدرها منطقة «برستيج» لدور الأزياء والمجوهرات والساعات العالمية.",
+        "وإلى جانب الأفنيوز، تبرز وجهات فاخرة مثل مول 360 (مجموعة تمدين)، ومجمع العاصمة في قلب المدينة، ومجمع الصالحية العريق، ومركز الحمراء للتسوق.",
+        "أما للأقمشة التراثية والذهب والعود، فيبقى سوق المباركية وسوق البلوكات الوجهة الأصيلة."
+      ],
+      "columns_en": [
+        "Destination",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "الفئة",
+        "الموقع",
+        "أبرز العلامات والمزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "The Avenues (Prestige & Grand Avenue)",
+          "name_ar": "مجمع الأفنيوز (برستيج وغراند أفنيو)",
+          "cols_en": [
+            "Flagship Mega-Mall & Luxury Wing",
+            "Al-Rai, Kuwait",
+            "12 themed districts (~360,000 m² GLA); Prestige houses flagship luxury fashion & jewellery"
+          ],
+          "cols_ar": [
+            "أضخم مجمع تسوق وجناح فاخر",
+            "الري، الكويت",
+            "12 منطقة متنوعة (~360 ألف م² مساحة تأجيرية)؛ منطقة برستيج لكبرى الدور الفاخرة"
+          ],
+          "url": "https://www.the-avenues.com/"
+        },
+        {
+          "name_en": "360 Kuwait (360 Mall)",
+          "name_ar": "مول 360 الكويت",
+          "cols_en": [
+            "Luxury Mall & Lifestyle Complex",
+            "Al-Zahra (South Surra)",
+            "Tamdeen Group flagship featuring luxury fashion, Grand Hyatt Kuwait & Rafa Nadal Academy"
+          ],
+          "cols_ar": [
+            "مجمع فاخر ومتكامل",
+            "الزهراء (جنوب السرة)",
+            "مجمع مجموعة تمدين يضم أزياء فاخرة وفندق جراند حياة وأكاديمية رافا نادال"
+          ],
+          "url": "https://www.360kuwait.com/"
+        },
+        {
+          "name_en": "Salhia Complex",
+          "name_ar": "مجمع الصالحية التجاري",
+          "cols_en": [
+            "Heritage Ultra-Luxury Mall",
+            "Al-Qibla, Kuwait City",
+            "Kuwait's classic address for haute horlogerie, fine jewellery & European fashion houses"
+          ],
+          "cols_ar": [
+            "مجمع الفخامة الكلاسيكية",
+            "القبلة، مدينة الكويت",
+            "أعرق عنوان في الكويت للساعات السويسرية والمجوهرات ودور الأزياء الأوروبية"
+          ],
+          "url": "https://www.salhia.com/"
+        },
+        {
+          "name_en": "Assima Mall",
+          "name_ar": "مجمع العاصمة (Assima Mall)",
+          "cols_en": [
+            "Modern Downtown Retail & Dining",
+            "Sharq, Kuwait City",
+            "Over 200 contemporary retail, beauty & dining outlets in central Kuwait City"
+          ],
+          "cols_ar": [
+            "مجمع تسوق حديث بقلب العاصمة",
+            "شرق، مدينة الكويت",
+            "أكثر من 200 متجر للأزياء والجمال والمطاعم في قلب مدينة الكويت"
+          ],
+          "url": "https://www.assima.com/"
+        },
+        {
+          "name_en": "Al Hamra Shopping Center",
+          "name_ar": "مركز الحمراء للتسوق",
+          "cols_en": [
+            "Luxury Tower Retail",
+            "Sharq, Kuwait City",
+            "Base of Kuwait's tallest skyscraper (413m); curated boutiques, cinema & dining"
+          ],
+          "cols_ar": [
+            "تسوق فاخر بقاعدة برج الحمراء",
+            "شرق، مدينة الكويت",
+            "في قاعدة أطول ناطحة سحاب بالكويت (413 متراً) مع بوتيكات وسينما ومطاعم"
+          ],
+          "url": "https://www.alhamra.com.kw/"
+        },
+        {
+          "name_en": "Al Kout Mall",
+          "name_ar": "مجمع الكوت (Al Kout)",
+          "cols_en": [
+            "Waterfront Mall & Traditional Souq",
+            "Fahaheel, Al-Ahmadi",
+            "Southern Kuwait's premier waterfront shopping, marina & souq destination"
+          ],
+          "cols_ar": [
+            "مجمع وسوق على الواجهة البحرية",
+            "الفحيحيل، الأحمدي",
+            "أبرز وجهة تسوق ومارينا وسوق تراثي في جنوب الكويت"
+          ],
+          "url": "https://www.alkout.com/"
+        },
+        {
+          "name_en": "Souq Al-Mubarakiya & Gold Souq",
+          "name_ar": "سوق المباركية وسوق الذهب",
+          "cols_en": [
+            "Traditional Market",
+            "Kuwait City",
+            "Gold jewellery, natural pearls, oud, spices, dates & traditional Kuwaiti textiles"
+          ],
+          "cols_ar": [
+            "سوق تقليدي تاريخي",
+            "مدينة الكويت",
+            "الذهب والمجوهرات واللؤلؤ والعود والتوابل والأقمشة الكويتية"
+          ],
+          "url": "https://www.nccal.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "0% VAT Shopping",
+          "text": "Kuwait currently does not levy Value Added Tax (VAT) on retail goods."
+        },
+        {
+          "title": "Strong Currency",
+          "text": "The Kuwaiti dinar (KWD) is the highest-valued currency unit in the world (~USD 3.25 per KWD 1), and KNET/card payments are universal."
+        },
+        {
+          "title": "MOCI Consumer Protection",
+          "text": "Commercial pricing, authenticity, and warranties are overseen by the Ministry of Commerce and Industry (hotline 135)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تسوق بدون ضريبة قيمة مضافة",
+          "text": "لا تطبق الكويت حالياً ضريبة القيمة المضافة على المشتريات."
+        },
+        {
+          "title": "الدينار الكويتي والمدفوعات",
+          "text": "يُعد الدينار الكويتي (KWD) الأعلى قيمة عالمياً، وتُقبل بطاقات كي نت (KNET) والبطاقات الدولية في كل مكان."
+        },
+        {
+          "title": "حماية المستهلك",
+          "text": "تشرف وزارة التجارة والصناعة (الخط الساخن 135) على الرقابة التجارية وحماية المستهلك."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The Avenues Kuwait Official Website",
+          "title_ar": "الموقع الرسمي لمجمع الأفنيوز الكويت",
+          "url": "https://www.the-avenues.com/",
+          "org": "Mabanee Company"
+        },
+        {
+          "title_en": "360 Kuwait Official Website",
+          "title_ar": "الموقع الرسمي لمول 360 الكويت",
+          "url": "https://www.360kuwait.com/",
+          "org": "Tamdeen Group"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "7 essential rules · Alcohol ban, dress, privacy & 112",
+      "short_blurb_ar": "7 قواعد أساسية · حظر الكحول واللباس والخصوصية و112",
+      "meta_desc_en": "Practical visitor and resident guidelines for Kuwait: strict alcohol ban, modest dress code, photography and privacy laws, Ramadan etiquette, and 112 emergency number.",
+      "meta_desc_ar": "دليل عملي لقواعد المدن وآدابها في الكويت: حظر الكحول، قواعد اللباس المحتشم، قوانين التصوير والخصوصية، آداب رمضان، ورقم الطوارئ الموحد 112.",
+      "intro_en": [
+        "Kuwait combines warm Gulf hospitality with clear, conservative public laws. Visitors and new residents should pay particular attention to Kuwait's complete prohibition on alcohol and pork products, modest public dress expectations, and strict legal protections around personal privacy and social-media speech.",
+        "Emergency services are reached nationwide via 112, and official public services are published through the Kuwait Government Online portal (e.gov.kw).",
+        "Below are the seven core rules every visitor and resident in Kuwait should know."
+      ],
+      "intro_ar": [
+        "تجمع دولة الكويت بين الضيافة الخليجية الأصيلة والقوانين العامة الواضحة والمحافظة. ويُنصح الزوار والمقيمون الجدد بالالتزام التام بحظر الكحول ومنتجات الخنزير، ومراعاة اللباس المحتشم، واحترام قوانين الخصوصية والتصوير.",
+        "يتوفر رقم الطوارئ الموحد 112 في جميع أنحاء الكويت، وتُنشر الخدمات الرسمية عبر البوابة الإلكترونية لدولة الكويت (e.gov.kw).",
+        "يُلخّص الجدول أدناه سبع قواعد عملية أساسية للمقيمين والزوار."
+      ],
+      "columns_en": [
+        "Topic",
+        "Rule / Custom in Kuwait",
+        "Key Details",
+        "Reference"
+      ],
+      "columns_ar": [
+        "المحور",
+        "القاعدة / العرف في الكويت",
+        "تفاصيل مهمة",
+        "المرجع"
+      ],
+      "entries": [
+        {
+          "name_en": "Complete Alcohol & Pork Prohibition",
+          "name_ar": "الحظر التام للكحول ومنتجات الخنزير",
+          "cols_en": [
+            "Strictly illegal to import, possess, sell or consume alcohol anywhere in Kuwait (including hotels)",
+            "Zero tolerance for drink-driving or customs importation; severe legal penalties apply",
+            "MOI / Kuwait Customs"
+          ],
+          "cols_ar": [
+            "يُحظر تماماً استيراد أو حيازة أو بيع أو استهلاك الكحول في كل مكان (بما في ذلك الفنادق)",
+            "عقوبات قانونية مشددة على محاولات الإدخال الجمركي أو القيادة تحت التأثير",
+            "الداخلية / الجمارك"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Modest Dress Code",
+          "name_ar": "قواعد اللباس المحتشم",
+          "cols_en": [
+            "Conservative attire covering shoulders and knees in public malls, souqs and government offices",
+            "Swimwear is restricted to private hotel pools and private beaches",
+            "Kuwait Government Portal"
+          ],
+          "cols_ar": [
+            "لباس محتشم يغطي الكتفين والركبتين في المجمعات والأسواق والدوائر الحكومية",
+            "ملابس السباحة مخصصة فقط لمسابح الفنادق والشواطئ الخاصة",
+            "البوابة الإلكترونية للكويت"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Photography & Cybercrime / Privacy Laws",
+          "name_ar": "قوانين التصوير والخصوصية والجرائم الإلكترونية",
+          "cols_en": [
+            "Never photograph people without consent, or government, royal, oil or military installations",
+            "Posting photos or defamatory remarks online carries strict penalties under Kuwait's Cybercrime Law",
+            "MOI Kuwait"
+          ],
+          "cols_ar": [
+            "يُمنع تصوير الأشخاص دون إذنهم أو تصوير المنشآت الحكومية والأميرية والنفطية والعسكرية",
+            "نشر صور أو إساءات عبر الإنترنت يعرض للمساءلة بموجب قانون مكافحة جرائم تقنية المعلومات",
+            "وزارة الداخلية"
+          ],
+          "url": "https://www.moi.gov.kw/"
+        },
+        {
+          "name_en": "Ramadan Public Etiquette",
+          "name_ar": "آداب شهر رمضان",
+          "cols_en": [
+            "Eating, drinking, or smoking in public during daylight hours is prohibited by law during Ramadan",
+            "Violations can carry fines or detention; restaurants open for dining after Maghrib sunset",
+            "MOI Kuwait"
+          ],
+          "cols_ar": [
+            "يُحظر قانوناً الأكل والشرب والتدخين علناً خلال ساعات الصيام النهارية في رمضان",
+            "تفتح المطاعم للزوار بعد أذان المغرب وتستمر حتى ساعات متأخرة ليلاً",
+            "وزارة الداخلية"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Emergency & Official Helplines",
+          "name_ar": "أرقام الطوارئ والخدمات",
+          "cols_en": [
+            "112 (Unified Police, Ambulance & Fire); 151 (MOH Health); 135 (Consumer Protection)",
+            "112 operates 24/7 in Arabic and English nationwide",
+            "MOI / MOH"
+          ],
+          "cols_ar": [
+            "112 (الطوارئ الموحد: شرطة وإسعاف وإطفاء)؛ 151 (وزارة الصحة)؛ 135 (حماية المستهلك)",
+            "الرقم 112 يعمل على مدار الساعة بالعربية والإنجليزية",
+            "الداخلية / الصحة"
+          ],
+          "url": "https://e.gov.kw/"
+        },
+        {
+          "name_en": "Workweek, Weekend & Currency",
+          "name_ar": "أسبوع العمل والعملة",
+          "cols_en": [
+            "Official weekend is Friday–Saturday; workweek is Sunday–Thursday",
+            "Kuwaiti dinar (KWD, divided into 1,000 fils); KNET & international contactless cards widely accepted",
+            "Central Bank of Kuwait"
+          ],
+          "cols_ar": [
+            "العطلة الرسمية الجمعة والسبت، وأسبوع العمل الأحد–الخميس",
+            "الدينار الكويتي (ينقسم إلى 1000 فلس)؛ بطاقات كي نت والبطاقات الدولية مقبولة على نطاق واسع",
+            "بنك الكويت المركزي"
+          ],
+          "url": "https://www.cbk.gov.kw/"
+        },
+        {
+          "name_en": "Electricity & Connectivity",
+          "name_ar": "الكهرباء والاتصالات",
+          "cols_en": [
+            "Type G (UK three-pin) sockets, 240V / 50Hz",
+            "Nationwide 5G coverage provided by Zain, Ooredoo Kuwait, and stc Kuwait",
+            "CITRA"
+          ],
+          "cols_ar": [
+            "مقابس نوع G (الثلاثية البريطانية) بجهد 240 فولت / 50 هرتز",
+            "تغطية 5G شاملة عبر شركات زين وأريدُ وstc الكويت",
+            "هيئة الاتصالات (CITRA)"
+          ],
+          "url": "https://www.citra.gov.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Strict Customs Screening",
+          "text": "Luggage at Kuwait International Airport is thoroughly screened for alcohol, pork, narcotics, and restricted electronics."
+        },
+        {
+          "title": "Hospitality & Diwaniya Etiquette",
+          "text": "If invited to a Kuwaiti diwaniya, greet elders first, accept Arabic coffee with the right hand, and gently shake the cup side-to-side when finished."
+        },
+        {
+          "title": "Driving & Traffic Cameras",
+          "text": "Kuwait enforces strict automated speed and red-light cameras; an international driving permit is required for visitors renting a car."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التفتيش الجمركي الدقيق",
+          "text": "تخضع الأمتعة في مطار الكويت الدولي لفحص دقيق لمنع إدخال الكحول والمواد المحظورة."
+        },
+        {
+          "title": "آداب زيارة الديوانية",
+          "text": "عند دعوتك إلى ديوانية كويتية، ابدأ بالسلام على كبار السن وتناول القهوة العربية باليد اليمنى وهزّ الفنجان برفق عند الاكتفاء."
+        },
+        {
+          "title": "القيادة وكاميرات المرور",
+          "text": "تطبق الكويت رقابة مرورية آلية صارمة على السرعة وتجاوز الإشارة الحمراء."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait Government Online Portal",
+          "title_ar": "البوابة الإلكترونية الرسمية لدولة الكويت",
+          "url": "https://e.gov.kw/",
+          "org": "Government of Kuwait"
+        },
+        {
+          "title_en": "Ministry of Interior Kuwait",
+          "title_ar": "وزارة الداخلية — دولة الكويت",
+          "url": "https://www.moi.gov.kw/",
+          "org": "MOI Kuwait"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "5 verified academic & clinical hubs · KU, KISR & KFAS",
+      "short_blurb_ar": "5 مراكز أكاديمية وبحثية وطبية موثّقة · جامعة الكويت وKISR",
+      "meta_desc_en": "Verified guide to robotics in Kuwait: Kuwait University College of Engineering, KISR (Kuwait Institute for Scientific Research), KFAS STEM programmes, and clinical robotic surgery.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في الكويت: كلية الهندسة بجامعة الكويت، معهد الكويت للأبحاث العلمية (KISR)، مؤسسة الكويت للتقدم العلمي (KFAS)، والجراحة الروبوتية.",
+      "intro_en": [
+        "Robotics in Kuwait is primarily research-, education-, and healthcare-led rather than industrial-manufacturing driven. Academic activity centres on Kuwait University's College of Engineering and Petroleum (mechatronics, control systems, and autonomous robotics labs) and the Kuwait Institute for Scientific Research (KISR).",
+        "National STEM and youth robotics capacity is championed by the Kuwait Foundation for the Advancement of Sciences (KFAS) and the Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC), which train Kuwaiti students for international robotics competitions.",
+        "In healthcare, major public and private hospitals—including Jaber Al-Ahmad Hospital and Sabah Area surgical centres—operate robot-assisted surgical systems across urology and minimally invasive procedures."
+      ],
+      "intro_ar": [
+        "يتركز مجال الروبوتات في الكويت في البحث الأكاديمي والتعليم التكنولوجي والتطبيقات الطبية أكثر من التصنيع الصناعي. وتتصدر الأبحاث كلية الهندسة والبترول بجامعة الكويت (مختبرات الميكاترونكس والتحكم والروبوتات) ومعهد الكويت للأبحاث العلمية (KISR).",
+        "وتدعم مؤسسة الكويت للتقدم العلمي (KFAS) ومركز صباح الأحمد للموهبة والإبداع برامج الروبوتات للناشئة والمشاركات الدولية.",
+        "وعلى الصعيد الطبي، تشغّل مستشفيات كبرى مثل مستشفى جابر الأحمد برامج للجراحة بمساعدة الروبوت في جراحة المسالك البولية والجراحة الدقيقة."
+      ],
+      "columns_en": [
+        "Institution",
+        "Domain",
+        "Location",
+        "Verified Activity"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "المجال",
+        "الموقع",
+        "النشاط الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "Kuwait University — College of Engineering & Petroleum",
+          "name_ar": "جامعة الكويت — كلية الهندسة والبترول",
+          "cols_en": [
+            "Academic Robotics, Mechatronics & AI",
+            "Sabah Al-Salem University City (Shadadiya)",
+            "Robotics, control systems, autonomous vehicles & AI engineering research"
+          ],
+          "cols_ar": [
+            "الروبوتات الأكاديمية والميكاترونكس والذكاء الاصطناعي",
+            "مدينة صباح السالم الجامعية (الشدادية)",
+            "أبحاث الروبوتات وأنظمة التحكم والمركبات الذاتية والذكاء الاصطناعي"
+          ],
+          "url": "https://www.ku.edu.kw/"
+        },
+        {
+          "name_en": "Kuwait Institute for Scientific Research (KISR)",
+          "name_ar": "معهد الكويت للأبحاث العلمية (KISR)",
+          "cols_en": [
+            "National Applied R&D & Automation",
+            "Shuwaikh, Kuwait",
+            "Applied research in energy automation, smart water/solar systems & desert engineering"
+          ],
+          "cols_ar": [
+            "البحث التطبيقي الوطني والأتمتة",
+            "الشويخ، الكويت",
+            "أبحاث تطبيقية في أتمتة الطاقة وأنظمة المياه والطاقة الشمسية"
+          ],
+          "url": "https://www.kisr.edu.kw/"
+        },
+        {
+          "name_en": "KFAS & Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC)",
+          "name_ar": "مؤسسة الكويت للتقدم العلمي ومركز صباح الأحمد للموهبة والإبداع",
+          "cols_en": [
+            "STEM Innovation & Youth Robotics",
+            "Kuwait City",
+            "Fab labs, national robotics competitions, prototyping & youth STEM grants"
+          ],
+          "cols_ar": [
+            "الابتكار العلمي وروبوتات الناشئة",
+            "مدينة الكويت",
+            "مختبرات التصنيع الرقمي ومسابقات الروبوتات والمنح العلمية"
+          ],
+          "url": "https://www.kfas.org/"
+        },
+        {
+          "name_en": "MOH Kuwait — Robotic Surgery Programmes",
+          "name_ar": "وزارة الصحة الكويتية — برامج الجراحة الروبوتية",
+          "cols_en": [
+            "Clinical Surgical Robotics",
+            "Jaber Al-Ahmad & Sabah Medical District",
+            "Robot-assisted urological, gynaecological & general minimally invasive surgery"
+          ],
+          "cols_ar": [
+            "الجراحة الروبوتية السريرية",
+            "مستشفى جابر الأحمد ومنطقة الصباح الطبية",
+            "عمليات جراحية دقيقة بمساعدة الروبوت في المسالك والجراحة العامة"
+          ],
+          "url": "https://www.moh.gov.kw/"
+        },
+        {
+          "name_en": "American University of the Middle East (AUM) — Robotics & AI Center",
+          "name_ar": "الجامعة الأمريكية في الشرق الأوسط (AUM) — مركز الروبوتات",
+          "cols_en": [
+            "Private University Robotics & Engineering",
+            "Egaila, Kuwait",
+            "Undergraduate robotics, AI & engineering labs participating in international competitions"
+          ],
+          "cols_ar": [
+            "روبوتات وهندسة جامعية",
+            "العقيلة، الكويت",
+            "مختبرات هندسة وروبوتات وذكاء اصطناعي ومشاركات دولية"
+          ],
+          "url": "https://www.aum.edu.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Research-Led Ecosystem",
+          "text": "Kuwait's robotics activity is anchored by Kuwait University, KISR, and KFAS rather than local hardware factories."
+        },
+        {
+          "title": "Oil-Sector Automation",
+          "text": "Kuwait Petroleum Corporation (KPC) and KOC deploy automated monitoring and inspection technologies across upstream and refinery assets."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "منظومة بحثية وتعليمية",
+          "text": "يرتكز نشاط الروبوتات في الكويت على جامعة الكويت ومعهد الأبحاث ومؤسسة الكويت للتقدم العلمي."
+        },
+        {
+          "title": "أتمتة قطاع النفط",
+          "text": "تعتمد مؤسسة البترول الكويتية وشركة نفط الكويت تقنيات الأتمتة والفحص الذكي في منشآت النفط والمصافي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait Institute for Scientific Research (KISR)",
+          "title_ar": "معهد الكويت للأبحاث العلمية",
+          "url": "https://www.kisr.edu.kw/",
+          "org": "KISR"
+        },
+        {
+          "title_en": "Kuwait Foundation for the Advancement of Sciences (KFAS)",
+          "title_ar": "مؤسسة الكويت للتقدم العلمي",
+          "url": "https://www.kfas.org/",
+          "org": "KFAS"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Early-stage academic & cloud AI focus",
+      "short_blurb_ar": "دليل سياقي · مرحلة مبكرة تركز على الأبحاث والسحابة",
+      "meta_desc_en": "Honest context guide to embodied AI and humanoid robotics in Kuwait: current focus on cloud AI modernization (Kuwait University & Google Cloud), CITRA, and KISR.",
+      "meta_desc_ar": "دليل سياقي موضوعي حول الذكاء الاصطناعي المجسّد والروبوتات البشرية في الكويت: التركيز الحالي على تحديث البنية السحابية والأبحاث في جامعة الكويت وCITRA وKISR.",
+      "context_note_en": "Editorial note: Kuwait currently has no domestic humanoid-robot manufacturing industry or commercial embodied-AI startups at scale. This guide honestly documents the foundational cloud, academic, and regulatory pillars currently active in Kuwait.",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد حالياً في الكويت صناعة محلية للروبوتات البشرية أو شركات تجارية كبرى للذكاء الاصطناعي المجسّد. توثّق هذه الصفحة الركائز السحابية والأكاديمية والتنظيمية الفعلية القائمة اليوم.",
+      "intro_en": [
+        "Embodied AI and humanoid robotics are not yet commercialised domestically in Kuwait. Unlike Saudi Arabia's QSS humanoid initiatives or the UAE's deep-tech free-zone hubs, Kuwait's immediate technology investments are focused on foundational cloud infrastructure, government digitalisation, and enterprise AI.",
+        "The strongest active foundations are Kuwait University's December 2026 strategic partnership with Google Cloud and Gemini Enterprise to modernise academic and AI research infrastructure, CITRA's national cloud regulatory framework, and applied engineering research at KISR and KFAS.",
+        "As sovereign cloud and enterprise AI capacity matures under Kuwait's Vision 2035 (New Kuwait), embodied AI deployments are most likely to arrive first through imported industrial inspection, healthcare, and port-automation systems."
+      ],
+      "intro_ar": [
+        "لم يدخل الذكاء الاصطناعي المجسّد والروبوتات البشرية بعد مرحلة التسويق التجاري المحلي في الكويت. وتتركز الاستثمارات التقنية الراهنة في البلاد على البنية التحتية السحابية والتحول الرقمي الحكومي والذكاء الاصطناعي المؤسسي.",
+        "وتشمل أبرز الركائز الفعلية اليوم الشراكة الاستراتيجية التي وقّعتها جامعة الكويت في ديسمبر 2026 مع غوغل كلاود وGemini Enterprise لتحديث البنية البحثية، والإطار التنظيمي السحابي لهيئة الاتصالات (CITRA)، وأبحاث معهد الكويت للأبحاث العلمية (KISR).",
+        "ومع نضج البنية السحابية ضمن رؤية كويت جديدة 2035، يُتوقع أن تبدأ تطبيقات الذكاء الفيزيائي عبر أنظمة الفحص الصناعي والطبي وأتمتة الموانئ المستوردة."
+      ],
+      "columns_en": [
+        "Institution",
+        "Current Foundation Role",
+        "Location",
+        "Status"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "الدور التأسيسي الحالي",
+        "الموقع",
+        "الوضع الحالي"
+      ],
+      "entries": [
+        {
+          "name_en": "Kuwait University — Google Cloud & Gemini Enterprise Initiative",
+          "name_ar": "جامعة الكويت — مبادرة غوغل كلاود وGemini Enterprise",
+          "cols_en": [
+            "Academic AI & research cloud modernization",
+            "Sabah Al-Salem University City",
+            "Announced December 2026"
+          ],
+          "cols_ar": [
+            "تحديث البنية البحثية والأكاديمية بالذكاء الاصطناعي والسحابة",
+            "مدينة صباح السالم الجامعية",
+            "أُعلنت في ديسمبر 2026"
+          ],
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise"
+        },
+        {
+          "name_en": "CITRA (Communication & Information Technology Regulatory Authority)",
+          "name_ar": "هيئة تنظيم الاتصالات وتقنية المعلومات (CITRA)",
+          "cols_en": [
+            "National cloud, telecom & data-classification regulator",
+            "Kuwait City",
+            "Active national regulator"
+          ],
+          "cols_ar": [
+            "الجهة التنظيمية للسحابة والاتصالات وتصنيف البيانات",
+            "مدينة الكويت",
+            "جهة تنظيمية وطنية فاعلة"
+          ],
+          "url": "https://www.citra.gov.kw/"
+        },
+        {
+          "name_en": "Kuwait Institute for Scientific Research (KISR)",
+          "name_ar": "معهد الكويت للأبحاث العلمية (KISR)",
+          "cols_en": [
+            "Applied national scientific & engineering R&D",
+            "Shuwaikh, Kuwait",
+            "Active national research institute"
+          ],
+          "cols_ar": [
+            "البحث العلمي والهندسي التطبيقي",
+            "الشويخ، الكويت",
+            "معهد أبحاث وطني فاعل"
+          ],
+          "url": "https://www.kisr.edu.kw/"
+        },
+        {
+          "name_en": "KFAS (Kuwait Foundation for the Advancement of Sciences)",
+          "name_ar": "مؤسسة الكويت للتقدم العلمي (KFAS)",
+          "cols_en": [
+            "Research funding & STEM capacity building",
+            "Kuwait City",
+            "Active funding foundation"
+          ],
+          "cols_ar": [
+            "تمويل الأبحاث وبناء القدرات العلمية",
+            "مدينة الكويت",
+            "مؤسسة تمويل علمي فاعلة"
+          ],
+          "url": "https://www.kfas.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Honest Market Assessment",
+          "text": "No Kuwait-based humanoid robotics manufacturers exist as of late 2026; local tech momentum is focused on cloud migration, cybersecurity, and enterprise AI."
+        },
+        {
+          "title": "Regional Context",
+          "text": "Kuwaiti universities and enterprises draw on GCC regional showcases (such as LEAP Riyadh and GITEX Dubai) for emerging physical-AI hardware."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تقييم واقعي للسوق",
+          "text": "لا توجد شركات كويتية لتصنيع الروبوتات البشرية حتى أواخر 2026؛ ويتركز الزخم المحلي على السحابة والأمن السيبراني والذكاء الاصطناعي المؤسسي."
+        },
+        {
+          "title": "السياق الإقليمي",
+          "text": "تتفاعل الجامعات والمؤسسات الكويتية مع الملتقيات الخليجية مثل ليب وجيتكس لاستكشاف تقنيات الروبوتات الصاعدة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Google Cloud Press Corner — Kuwait University Modernizes Research with Google Cloud (Dec 2026)",
+          "title_ar": "غوغل كلاود — جامعة الكويت تحدث بنيتها البحثية بغوغل كلاود (ديسمبر 2026)",
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+          "org": "Google Cloud"
+        },
+        {
+          "title_en": "CITRA Kuwait",
+          "title_ar": "هيئة تنظيم الاتصالات وتقنية المعلومات الكويتية",
+          "url": "https://www.citra.gov.kw/",
+          "org": "CITRA"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Traditional gold & natural-diamond market",
+      "short_blurb_ar": "دليل سياقي · سوق تقليدي للذهب والألماس الطبيعي",
+      "meta_desc_en": "Honest context guide to lab-grown diamonds in Kuwait: dominance of hallmarked gold and natural diamonds, MOCI Assay Department hallmarking, and consumer disclosure rules.",
+      "meta_desc_ar": "دليل سياقي حول الألماس المزروع مخبرياً في الكويت: هيمنة الذهب المدموغ والألماس الطبيعي، وإدارة المعادن الثمينة بوزارة التجارة والصناعة.",
+      "context_note_en": "Editorial note: Kuwait's fine-jewellery sector remains strongly centred on hallmarked 18K/21K gold and natural diamonds. Dedicated lab-grown diamond boutiques are rare; this page covers the real regulatory authorities and verification standards.",
+      "context_note_ar": "ملاحظة تحريرية: يظل سوق المجوهرات في الكويت متمحوراً بقوة حول الذهب المدموغ عيار 18 و21 والألماس الطبيعي، وتندر المتاجر المخصصة للألماس المخبري. توثّق هذه الصفحة الجهات التنظيمية ومعايير التحقق الفعلية.",
+      "intro_en": [
+        "Kuwait has a wealthy, traditional fine-jewellery market anchored by Al-Mubarakiya Gold Souq, Salhia Complex, and The Avenues Prestige. Kuwaiti consumers overwhelmingly favour natural diamonds, high-karat gold, and fine watches as enduring family gifts and stores of value.",
+        "Lab-grown diamonds remain a minor niche in Kuwait—occasionally available through international fashion-jewellery labels or online orders rather than dedicated domestic retail chains.",
+        "Precious metals and gemstone trade in Kuwait is strictly regulated by the Ministry of Commerce and Industry's (MOCI) Precious Metals Control & Assay Department, which requires official Kuwaiti hallmarking on gold and accurate written disclosure on all gemstone invoices."
+      ],
+      "intro_ar": [
+        "تمتلك الكويت سوق مجوهرات تقليدياً راسخاً يتركز في سوق الذهب بالمباركية ومجمع الصالحية وبرستيج الأفنيوز، حيث يفضّل المستهلك الكويتي الألماس الطبيعي والذهب عالي العيار والساعات الفاخرة.",
+        "ويظل الألماس المزروع مخبرياً شريحة محدودة جداً في الكويت، تتوفر أحياناً عبر بعض العلامات العالمية أو الشراء الإلكتروني دون انتشار واسع لمتاجر متخصصة.",
+        "وتخضع تجارة المعادن الثمينة والأحجار الكريمة في الكويت لرقابة إدارة المعادن الثمينة بوزارة التجارة والصناعة، التي تُلزم بالدمغ الرسمي للذهب والإفصاح الدقيق في فواتير الأحجار الكريمة."
+      ],
+      "columns_en": [
+        "Institution / Hub",
+        "Role in Kuwait's Jewellery Sector",
+        "Location",
+        "Key Note"
+      ],
+      "columns_ar": [
+        "الجهة / المركز",
+        "الدور في قطاع المجوهرات",
+        "الموقع",
+        "ملاحظة أساسية"
+      ],
+      "entries": [
+        {
+          "name_en": "MOCI — Precious Metals Control & Assay Department",
+          "name_ar": "وزارة التجارة والصناعة — إدارة المعادن الثمينة",
+          "cols_en": [
+            "Official Hallmarking, Assay & Gemstone Inspection",
+            "Al-Mubarakiya / Kuwait City",
+            "Tests & hallmarks gold/precious metals and enforces commercial honesty on gemstone sales"
+          ],
+          "cols_ar": [
+            "الفحص والدمغ والرقابة على الأحجار الكريمة",
+            "المباركية / مدينة الكويت",
+            "تتولى فحص ودمغ المعادن الثمينة ومراقبة الإفصاح الصحيح في فواتير المجوهرات"
+          ],
+          "url": "https://www.moci.gov.kw/"
+        },
+        {
+          "name_en": "Kuwait Central Gold Souq (Al-Mubarakiya)",
+          "name_ar": "سوق الذهب المركزي (المباركية)",
+          "cols_en": [
+            "Traditional Gold & Natural Diamond Retail",
+            "Kuwait City",
+            "Historic market for hallmarked 18K/21K/22K gold and natural-diamond bridal sets"
+          ],
+          "cols_ar": [
+            "تجزئة الذهب والألماس الطبيعي التقليدي",
+            "مدينة الكويت",
+            "السوق التاريخي للذهب المدموغ وأطقم الألماس الطبيعي"
+          ],
+          "url": "https://www.moci.gov.kw/"
+        },
+        {
+          "name_en": "GIA & IGI Certification (Consumer Standard)",
+          "name_ar": "شهادات GIA وIGI الدولية",
+          "cols_en": [
+            "Independent Natural vs. Lab-Grown Verification",
+            "Global / Accepted by Kuwaiti jewellers",
+            "Always verify original GIA/IGI reports stating whether a diamond is natural or laboratory-grown"
+          ],
+          "cols_ar": [
+            "التحقق المستقل بين الطبيعي والمخبري",
+            "عالمي / معتمد لدى تجار المجوهرات",
+            "يُنصح بطلب شهادة GIA أو IGI أصلية تحدد نوع الألماس بوضوح"
+          ],
+          "url": "https://www.gia.edu/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Official Kuwaiti Hallmark",
+          "text": "Gold jewellery sold commercially in Kuwait must carry the official assay stamp of MOCI's Precious Metals Department."
+        },
+        {
+          "title": "Invoice Disclosure",
+          "text": "Commercial fraud law prohibits selling laboratory-grown diamonds without explicit written disclosure on the receipt."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الدمغة الكويتية الرسمية",
+          "text": "يجب أن تحمل المصوغات الذهبية المباعة تجارياً في الكويت دمغة إدارة المعادن الثمينة بوزارة التجارة."
+        },
+        {
+          "title": "الإفصاح في الفاتورة",
+          "text": "يحظر قانون مكافحة الغش التجاري بيع الألماس المخبري دون توضيح صريح ومكتوب في الفاتورة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Ministry of Commerce and Industry Kuwait",
+          "title_ar": "وزارة التجارة والصناعة — دولة الكويت",
+          "url": "https://www.moci.gov.kw/",
+          "org": "MOCI Kuwait"
+        },
+        {
+          "title_en": "GIA — Gemological Institute of America",
+          "title_ar": "المعهد الأمريكي للأحجار الكريمة (GIA)",
+          "url": "https://www.gia.edu/",
+          "org": "GIA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 verified pillars · CITRA cloud tiers, Google Cloud & CAIT",
+      "short_blurb_ar": "5 ركائز موثّقة · تراخيص CITRA السحابية وغوغل كلاود",
+      "meta_desc_en": "Verified guide to sovereign AI and cloud governance in Kuwait: CITRA Cloud Licensing Regime (Bronze/Silver/Gold), Google Cloud Kuwait partnership, Kuwait University AI, and CAIT.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي وحوكمة السحابة في الكويت: نظام تراخيص السحابة من CITRA، شراكة غوغل كلاود، جامعة الكويت، والجهاز المركزي لتكنولوجيا المعلومات.",
+      "intro_en": [
+        "Kuwait's sovereign AI strategy is built around strict national cloud and data-classification governance overseen by the Communication and Information Technology Regulatory Authority (CITRA) and the Central Agency for Information Technology (CAIT).",
+        "Under CITRA's Cloud Licensing Regime (structured into Bronze, Silver, and Gold tiers alongside its four-tier Data Classification Policy), Tier 3 and Tier 4 sensitive government and regulated data must remain hosted within Kuwaiti territory. To meet this requirement, Kuwait signed a landmark national strategic framework with Google Cloud to establish an in-country cloud region and digital-transformation programme.",
+        "In December 2026, Kuwait University expanded this momentum by partnering with Google Cloud and Gemini Enterprise to modernise national academic and AI research infrastructure."
+      ],
+      "intro_ar": [
+        "تستند استراتيجية الذكاء الاصطناعي السيادي في الكويت إلى حوكمة صارمة للسحابة وتصنيف البيانات تشرف عليها هيئة تنظيم الاتصالات وتقنية المعلومات (CITRA) والجهاز المركزي لتكنولوجيا المعلومات (CAIT).",
+        "وبموجب نظام تراخيص الحوسبة السحابية من CITRA وسياسة تصنيف البيانات ذات المستويات الأربعة، يُشترط استضافة البيانات الحكومية والحساسة داخل أراضي دولة الكويت. ودعماً لذلك، وقّعت الكويت شراكة استراتيجية وطنية مع غوغل كلاود لإنشاء منطقة سحابية داخلية.",
+        "وفي ديسمبر 2026، عززت جامعة الكويت هذا المسار بشراكة مع غوغل كلاود وGemini Enterprise لتحديث البنية التحتية الأكاديمية والبحثية."
+      ],
+      "columns_en": [
+        "Authority / Initiative",
+        "Layer",
+        "Operator",
+        "Verified Scope"
+      ],
+      "columns_ar": [
+        "الجهة / المبادرة",
+        "الطبقة",
+        "المشغّل",
+        "النطاق الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "CITRA — Cloud Licensing Regime & Data Classification Policy",
+          "name_ar": "هيئة الاتصالات (CITRA) — نظام تراخيص السحابة وتصنيف البيانات",
+          "cols_en": [
+            "National Cloud & Data Sovereignty Regulation",
+            "CITRA Kuwait",
+            "Establishes Bronze/Silver/Gold cloud service provider licences & in-country residency for sensitive data"
+          ],
+          "cols_ar": [
+            "تنظيم السحابة وسيادة البيانات الوطنية",
+            "CITRA الكويت",
+            "يحدد فئات تراخيص مزودي السحابة وتوطين البيانات الحكومية والحساسة داخل الكويت"
+          ],
+          "url": "https://www.citra.gov.kw/"
+        },
+        {
+          "name_en": "Google Cloud Kuwait Strategic Partnership",
+          "name_ar": "الشراكة الاستراتيجية لغوغل كلاود في الكويت",
+          "cols_en": [
+            "In-Country Hyperscale Cloud & AI",
+            "Google Cloud / Government of Kuwait",
+            "National digital transformation, in-country cloud infrastructure & public-sector AI enablement"
+          ],
+          "cols_ar": [
+            "البنية السحابية الكبرى والذكاء الاصطناعي",
+            "غوغل كلاود / حكومة الكويت",
+            "التحول الرقمي الوطني وإنشاء البنية السحابية داخل الدولة وتمكين القطاع العام"
+          ],
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise"
+        },
+        {
+          "name_en": "Central Agency for Information Technology (CAIT)",
+          "name_ar": "الجهاز المركزي لتكنولوجيا المعلومات (CAIT)",
+          "cols_en": [
+            "Government Digitalisation & AI Adoption",
+            "Government of Kuwait",
+            "Coordinates government IT standards, e-government portal & national digital initiatives"
+          ],
+          "cols_ar": [
+            "التحول الرقمي الحكومي وتبني الذكاء الاصطناعي",
+            "حكومة دولة الكويت",
+            "ينسّق معايير تقنية المعلومات الحكومية والبوابة الإلكترونية والمبادرات الرقمية"
+          ],
+          "url": "https://www.cait.gov.kw/"
+        },
+        {
+          "name_en": "National Cyber Security Center (NCSC Kuwait)",
+          "name_ar": "المركز الوطني للأمن السيبراني — الكويت",
+          "cols_en": [
+            "National Cybersecurity & Critical Infrastructure",
+            "NCSC Kuwait",
+            "Oversees national cybersecurity standards, threat response & sovereign digital resilience"
+          ],
+          "cols_ar": [
+            "الأمن السيبراني وحماية البنية التحتية الحساسة",
+            "المركز الوطني للأمن السيبراني",
+            "يشرف على معايير الأمن السيبراني والاستجابة للحوادث وحماية المنظومات الوطنية"
+          ],
+          "url": "https://www.ncsc.gov.kw/"
+        },
+        {
+          "name_en": "Kuwait University — Google Cloud & Gemini Enterprise",
+          "name_ar": "جامعة الكويت — غوغل كلاود وGemini Enterprise",
+          "cols_en": [
+            "Academic Sovereign AI Research",
+            "Kuwait University",
+            "December 2026 agreement modernising university AI research and cloud capabilities"
+          ],
+          "cols_ar": [
+            "أبحاث الذكاء الاصطناعي الأكاديمية",
+            "جامعة الكويت",
+            "اتفاقية ديسمبر 2026 لتحديث البنية البحثية والأكاديمية بالذكاء الاصطناعي"
+          ],
+          "url": "https://www.ku.edu.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Data Residency Enforcement",
+          "text": "CITRA's Cloud Computing Regulatory Framework mandates that Tier 3 and Tier 4 classified government data reside inside Kuwait."
+        },
+        {
+          "title": "No Standalone National LLM Yet",
+          "text": "Unlike the UAE (Falcon/Jais), Qatar (Fanar), or Saudi Arabia (ALLaM), Kuwait has not yet launched a sovereign national foundation model, focusing instead on sovereign cloud infrastructure and enterprise AI adoption."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "توطين البيانات الحكومية",
+          "text": "يُلزم إطار الحوسبة السحابية لهيئة الاتصالات (CITRA) باستضافة البيانات الحكومية الحساسة داخل دولة الكويت."
+        },
+        {
+          "title": "التركيز على البنية السحابية",
+          "text": "تركز الكويت حالياً على استكمال البنية السحابية السيادية وحوكمة البيانات وتبني الذكاء الاصطناعي المؤسسي والجامعي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "CITRA — Communication and Information Technology Regulatory Authority",
+          "title_ar": "هيئة تنظيم الاتصالات وتقنية المعلومات (CITRA)",
+          "url": "https://www.citra.gov.kw/",
+          "org": "CITRA Kuwait"
+        },
+        {
+          "title_en": "GLA & Company — Kuwait's Cloud Licensing Regime (Bronze, Silver, Gold)",
+          "title_ar": "نظام تراخيص السحابة الكويتي (البرونزية والفضية والذهبية)",
+          "url": "https://www.glaco.com/blog/bronze-silver-or-gold-kuwaits-new-cloud-licensing-regime-explained/",
+          "org": "GLA & Company"
+        },
+        {
+          "title_en": "Google Cloud — Kuwait University AI Partnership (Dec 2026)",
+          "title_ar": "غوغل كلاود — شراكة جامعة الكويت (ديسمبر 2026)",
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+          "org": "Google Cloud"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "4 verified venues & heritage events · Kabd Racetrack",
+      "short_blurb_ar": "4 ميادين وفعاليات تراثية موثّقة · ميدان كبد للهجن",
+      "meta_desc_en": "Verified guide to camel racing in Kuwait: Kuwait Camel Racing Club at Kabd Racetrack, winter season schedule, H.H. the Amir Camel Festival, and visitor access.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن والتقاليد في الكويت: النادي الكويتي لسباق الهجن في ميدان كبد، الموسم الشتوي، ومهرجان سمو الأمير السنوي.",
+      "intro_en": [
+        "Camel racing in Kuwait is a lively winter heritage sport organised by the Kuwait Camel Racing Club at its purpose-built desert track in Kabd, southwest of Kuwait City. Races run from roughly October/November through April, taking place primarily on Saturday mornings and afternoons when temperatures are mild.",
+        "The highlight of the Kuwaiti season is the annual His Highness the Amir International Camel Racing Festival, which draws top racing camels and owners from Kuwait, Saudi Arabia, Qatar, the UAE, Bahrain, and Oman.",
+        "Spectator entry to the Kabd grandstand is free, and—as across the rest of the GCC—Kuwaiti camel races use lightweight remote-controlled robotic jockeys with live Arabic race commentary broadcast on 93.1 FM."
+      ],
+      "intro_ar": [
+        "تُعد سباقات الهجن في الكويت رياضة تراثية شتوية نشطة ينظمها النادي الكويتي لسباق الهجن في مضمار الشهيد فهد الأحمد بمنطقة كبد جنوب غرب مدينة الكويت، خلال الموسم الممتد من أكتوبر/نوفمبر حتى أبريل.",
+        "ويُشكّل المهرجان السنوي الكبير لسباق الهجن على كأس سمو الأمير أبرز محطات الموسم الكويتي بمشاركة نخبة ملاك الهجن من الكويت ودول مجلس التعاون الخليجي.",
+        "والدخول إلى المدرجات في كبد مجاني للزوار، وتُستخدم تقنية الراكب الآلي الخفيف كما في سائر دول الخليج مع بث تعليق السباقات عبر إذاعة 93.1 FM."
+      ],
+      "columns_en": [
+        "Venue / Event / Body",
+        "Category",
+        "Location / Timing",
+        "Verified Details"
+      ],
+      "columns_ar": [
+        "الميدان / المهرجان / الجهة",
+        "الفئة",
+        "الموقع / التوقيت",
+        "التفاصيل الموثّقة"
+      ],
+      "entries": [
+        {
+          "name_en": "Kuwait Camel Racing Club — Kabd Racetrack",
+          "name_ar": "النادي الكويتي لسباق الهجن — ميدان كبد",
+          "cols_en": [
+            "National Racetrack & Governing Club",
+            "Kabd (SW of Kuwait City)",
+            "Hosts weekly winter races (Oct–Apr), free public grandstand admission & 93.1 FM commentary"
+          ],
+          "cols_ar": [
+            "الميدان الوطني والنادي المنظم",
+            "منطقة كبد (جنوب غرب مدينة الكويت)",
+            "يستضيف السباقات الشتوية الأسبوعية (أكتوبر–أبريل) بدخول مجاني للجمهور"
+          ],
+          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait"
+        },
+        {
+          "name_en": "H.H. the Amir Annual International Camel Racing Festival",
+          "name_ar": "مهرجان سمو الأمير السنوي الدولي لسباق الهجن",
+          "cols_en": [
+            "Flagship Annual Championship",
+            "Kabd Racetrack · Winter/Spring",
+            "Kuwait's premier annual camel festival attracting GCC owners and championship trophies"
+          ],
+          "cols_ar": [
+            "البطولة السنوية الأبرز",
+            "ميدان كبد · الشتاء/الربيع",
+            "أرفع مهرجان سنوي للهجن في الكويت بمشاركة خليجية واسعة"
+          ],
+          "url": "https://www.kuna.net.kw/"
+        },
+        {
+          "name_en": "Al-Wafra & Kabd Camel Enclosures (Jawakheer)",
+          "name_ar": "جواخير كبد والوفرة لتربية الهجن",
+          "cols_en": [
+            "Heritage Husbandry & Training",
+            "Kabd & Al-Wafra",
+            "Traditional desert ranches where Kuwaiti owners breed, train & winter their racing camels"
+          ],
+          "cols_ar": [
+            "التربية والتدريب والتراث الصحراوي",
+            "كبد والوفرة",
+            "مزارع وجواخير صحراوية لتربية وتدريب الهجن الأصيلة"
+          ],
+          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait"
+        },
+        {
+          "name_en": "Robot Jockey Standard",
+          "name_ar": "معيار الراكب الآلي",
+          "cols_en": [
+            "Modern Safety Standard",
+            "All Sanctioned Kuwait Races",
+            "Lightweight remote-controlled robotic jockeys operated by trainers alongside the track"
+          ],
+          "cols_ar": [
+            "معيار السلامة الحديث",
+            "جميع السباقات المعتمدة",
+            "الراكب الآلي الخفيف الموجه عن بُعد بواسطة المضمرين"
+          ],
+          "url": "https://www.kuna.net.kw/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Free Visitor Access",
+          "text": "Admission to the Kuwait Camel Racing Club grandstand in Kabd is free; Saturday race days typically run in the morning and mid-afternoon during the October–April season."
+        },
+        {
+          "title": "Official Results Coverage",
+          "text": "Kuwait News Agency (KUNA — kuna.net.kw) publishes official results and schedules for the annual Amir Festival and major meets."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "دخول مجاني للزوار",
+          "text": "الدخول إلى مدرجات ميدان كبد مجاني، وتُقام السباقات الأسبوعية عادةً يوم السبت خلال الموسم الممتد من أكتوبر إلى أبريل."
+        },
+        {
+          "title": "تغطية النتائج الرسمية",
+          "text": "تنشر وكالة الأنباء الكويتية (كونا — kuna.net.kw) النتائج الرسمية لمهرجان سمو الأمير والبطولات الكبرى."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Kuwait News Agency (KUNA) — Sports & Heritage",
+          "title_ar": "وكالة الأنباء الكويتية (كونا)",
+          "url": "https://www.kuna.net.kw/",
+          "org": "KUNA"
+        },
+        {
+          "title_en": "Kuwait Local — Camel Racing Kuwait Visitor Guide",
+          "title_ar": "دليل زوار سباقات الهجن في الكويت",
+          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait",
+          "org": "Kuwait Local"
+        }
+      ]
+    }
+  }
+}
