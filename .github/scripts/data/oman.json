@@ -622,7 +622,7 @@
             "ماندارين أورينتال، مسقط (شاطئ القرم)",
             "المطعم الإيطالي الرئيسي في أحدث فنادق ماندارين أورينتال بمسقط"
           ],
-          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm/dine"
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurum/dine/essenza"
         },
         {
           "name_en": "Al Angham",
@@ -652,7 +652,7 @@
             "كورنيش مطرح، مسقط",
             "بيت تراثي مرمم يقدم الشواء العُماني وماء اللبان والأطباق المحلية الأصيلة"
           ],
-          "url": "https://www.baitalluban.com/"
+          "url": "https://baitalluban.com/"
         },
         {
           "name_en": "Al Qalaa",
@@ -721,7 +721,7 @@
         {
           "title_en": "Mandarin Oriental, Muscat — Dining",
           "title_ar": "ماندارين أورينتال، مسقط — المطاعم",
-          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm/dine",
+          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurum/dine/essenza",
           "org": "Mandarin Oriental"
         }
       ]
@@ -797,7 +797,7 @@
             "تملك أجنبي 100%؛ إعفاء ضريبي حتى 30 عاماً؛ مجاورة لميناء صلالة",
             "صلالة، ظفار"
           ],
-          "url": "https://www.sfzco.com/"
+          "url": "https://opaz.gov.om/en/zones/salalah-free-zone"
         },
         {
           "name_en": "Al Mazunah Free Zone",
@@ -1405,7 +1405,7 @@
             "شاطئ القرم، مسقط",
             "افتُتح 2024؛ أجنحة مطلة على البحر وسبا ماندارين أورينتال ومساكن فاخرة"
           ],
-          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm"
+          "url": "https://www.mandarinoriental.com/en/muscat"
         },
         {
           "name_en": "Al Bustan Palace, a Ritz-Carlton Hotel",
@@ -1450,7 +1450,7 @@
             "مسقط",
             "أكبر بنك في سلطنة عُمان؛ خدمات مصرفية خاصة واستشارات ثروات"
           ],
-          "url": "https://www.bankmuscat.com/en/private-banking/Pages/default.aspx"
+          "url": "https://www.bankmuscat.om/en/premier-banking/Pages/bank-muscat-private-banking.aspx"
         },
         {
           "name_en": "Muscat International Airport — Private Aviation / Jetex FBO",
@@ -1498,13 +1498,13 @@
         {
           "title_en": "Bank Muscat Private Banking",
           "title_ar": "بنك مسقط — المصرفية الخاصة",
-          "url": "https://www.bankmuscat.com/en/private-banking/Pages/default.aspx",
+          "url": "https://www.bankmuscat.om/en/premier-banking/Pages/bank-muscat-private-banking.aspx",
           "org": "Bank Muscat"
         },
         {
           "title_en": "Mandarin Oriental, Muscat",
           "title_ar": "ماندارين أورينتال، مسقط",
-          "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurm",
+          "url": "https://www.mandarinoriental.com/en/muscat",
           "org": "Mandarin Oriental"
         }
       ]
@@ -1743,7 +1743,7 @@
             "بوشر، مسقط",
             "أكثر من 350 متجراً عالمياً ومطاعم ومجمع «عُمان للثلج»"
           ],
-          "url": "https://www.mallofoman.com/"
+          "url": "https://www.mallofoman.net/en"
         },
         {
           "name_en": "The Walk — Al Mouj Muscat",
@@ -1830,7 +1830,7 @@
         {
           "title_en": "Mall of Oman",
           "title_ar": "مول عُمان",
-          "url": "https://www.mallofoman.com/",
+          "url": "https://www.mallofoman.net/en",
           "org": "Majid Al Futtaim"
         },
         {
@@ -2338,7 +2338,7 @@
         {
           "title_en": "Consumer Protection Authority Oman",
           "title_ar": "هيئة حماية المستهلك — سلطنة عُمان",
-          "url": "https://www.cpa.gov.om/",
+          "url": "https://cpa.gov.om/en/pages/about.aspx",
           "org": "CPA Oman"
         }
       ]
