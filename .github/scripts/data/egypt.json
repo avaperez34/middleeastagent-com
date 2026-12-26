@@ -1,0 +1,2753 @@
+{
+  "country": "egypt",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "10 heritage sites & museums · 7 UNESCO sites, Grand Egyptian Museum & Bibliotheca Alexandrina",
+      "short_blurb_ar": "10 مواقع تراثية ومتاحف · 7 مواقع لليونسكو، المتحف المصري الكبير ومكتبة الإسكندرية",
+      "meta_desc_en": "Verified guide to Egypt's heritage and museums: all 7 UNESCO World Heritage Sites, the Grand Egyptian Museum (GEM), NMEC, and Bibliotheca Alexandrina.",
+      "meta_desc_ar": "دليل موثّق لتراث مصر ومتاحفها: مواقع التراث العالمي السبعة لليونسكو، المتحف المصري الكبير، المتحف القومي للحضارة المصرية، ومكتبة الإسكندرية.",
+      "intro_en": [
+        "Egypt holds seven properties inscribed on the UNESCO World Heritage List—six cultural sites spanning Pharaonic, Greco-Roman, Coptic, and Islamic eras, plus the natural fossil valley of Wadi Al-Hitan (Whale Valley) in Fayoum.",
+        "National heritage conservation and museum operations are overseen by the Ministry of Tourism and Antiquities and the Supreme Council of Antiquities, anchored by major cultural institutions including the Grand Egyptian Museum (GEM) at Giza, the National Museum of Egyptian Civilization (NMEC) in Fustat, and the Bibliotheca Alexandrina."
+      ],
+      "intro_ar": [
+        "تضم مصر سبعة مواقع مسجلة على قائمة التراث العالمي لليونسكو، منها ستة مواقع ثقافية تمتد عبر العصور الفرعونية واليونانية الرومانية والقبطية والإسلامية، إلى جانب موقع طبيعي واحد هو وادي الحيتان في الفيوم.",
+        "وتتولى وزارة السياحة والآثار والمجلس الأعلى للآثار إدارة وصون المواقع الأثرية والمتاحف الكبرى، وعلى رأسها المتحف المصري الكبير بالجيزة، والمتحف القومي للحضارة المصرية بالفسطاط، ومكتبة الإسكندرية."
+      ],
+      "columns_en": [
+        "Site / Institution",
+        "Designation",
+        "Governorate / City",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المؤسسة",
+        "التصنيف",
+        "المحافظة / المدينة",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+          "name_ar": "ممفيس ومقبرتها — أهرامات الجيزة إلى دهشور",
+          "cols_en": [
+            "UNESCO World Heritage (1979)",
+            "Giza",
+            "Great Pyramids of Giza, Sphinx, Saqqara Step Pyramid, and Dahshur"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1979)",
+            "الجيزة",
+            "أهرامات الجيزة وأبو الهول وهرم سقارة المدرج ودهشور"
+          ],
+          "url": "https://whc.unesco.org/en/list/86/"
+        },
+        {
+          "name_en": "Ancient Thebes with its Necropolis",
+          "name_ar": "طيبة القديمة ومقبرتها",
+          "cols_en": [
+            "UNESCO World Heritage (1979)",
+            "Luxor",
+            "Karnak and Luxor Temples, Valley of the Kings, and Valley of the Queens"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1979)",
+            "الأقصر",
+            "معبدا الكرنك والأقصر ووادي الملوك ووادي الملكات"
+          ],
+          "url": "https://whc.unesco.org/en/list/87/"
+        },
+        {
+          "name_en": "Historic Cairo",
+          "name_ar": "القاهرة التاريخية",
+          "cols_en": [
+            "UNESCO World Heritage (1979)",
+            "Cairo",
+            "Al-Azhar, Citadel of Saladin, Ibn Tulun Mosque, and Fatimid-Mamluk quarters"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1979)",
+            "القاهرة",
+            "الجامع الأزهر وقلعة صلاح الدين ومسجد ابن طولون والأحياء الفاطمية والمملوكية"
+          ],
+          "url": "https://whc.unesco.org/en/list/89/"
+        },
+        {
+          "name_en": "Nubian Monuments from Abu Simbel to Philae",
+          "name_ar": "آثار النوبة من أبو سمبل إلى فيلة",
+          "cols_en": [
+            "UNESCO World Heritage (1979)",
+            "Aswan",
+            "Rock-cut temples of Ramesses II at Abu Simbel and Temple of Isis at Philae"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1979)",
+            "أسوان",
+            "معبدا رمسيس الثاني في أبو سمبل ومعبد إيزيس في فيلة"
+          ],
+          "url": "https://whc.unesco.org/en/list/88/"
+        },
+        {
+          "name_en": "Saint Catherine Area",
+          "name_ar": "منطقة سانت كاترين",
+          "cols_en": [
+            "UNESCO World Heritage (2002)",
+            "South Sinai",
+            "6th-century Greek Orthodox Monastery of Saint Catherine beneath Mount Sinai"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2002)",
+            "جنوب سيناء",
+            "دير سانت كاترين من القرن السادس الميلادي عند سفح جبل موسى"
+          ],
+          "url": "https://whc.unesco.org/en/list/954/"
+        },
+        {
+          "name_en": "Abu Mena",
+          "name_ar": "أبو مينا",
+          "cols_en": [
+            "UNESCO World Heritage (1979)",
+            "Alexandria Governorate",
+            "Early Christian pilgrimage city built over the tomb of Saint Menas"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1979)",
+            "محافظة الإسكندرية",
+            "مدينة حج مسيحية مبكرة شُيدت حول ضريح القديس مينا"
+          ],
+          "url": "https://whc.unesco.org/en/list/90/"
+        },
+        {
+          "name_en": "Wadi Al-Hitan (Whale Valley)",
+          "name_ar": "وادي الحيتان",
+          "cols_en": [
+            "UNESCO Natural Heritage (2005)",
+            "Fayoum",
+            "Open-air paleontological site preserving fossilised Eocene archaeocete whales"
+          ],
+          "cols_ar": [
+            "تراث طبيعي لليونسكو (2005)",
+            "الفيوم",
+            "متحف مفتوح لحفريات الحيتان البدائية من العصر الإيوسيني"
+          ],
+          "url": "https://whc.unesco.org/en/list/1186/"
+        },
+        {
+          "name_en": "Grand Egyptian Museum (GEM)",
+          "name_ar": "المتحف المصري الكبير",
+          "cols_en": [
+            "National Museum",
+            "Giza",
+            "Flagship archaeological museum housing the Tutankhamun collection near the Giza Plateau"
+          ],
+          "cols_ar": [
+            "متحف قومي",
+            "الجيزة",
+            "أكبر متحف أثري مخصص للحضارة المصرية القديمة ومقتنيات توت عنخ آمون"
+          ],
+          "url": "https://gem.eg/"
+        },
+        {
+          "name_en": "National Museum of Egyptian Civilization (NMEC)",
+          "name_ar": "المتحف القومي للحضارة المصرية",
+          "cols_en": [
+            "National Museum",
+            "Fustat, Cairo",
+            "Home to the Royal Mummies Hall and galleries spanning prehistory to modern Egypt"
+          ],
+          "cols_ar": [
+            "متحف قومي",
+            "الفسطاط، القاهرة",
+            "يضم قاعة المومياوات الملكية وقاعات تغطي تاريخ مصر عبر العصور"
+          ],
+          "url": "https://nmec.gov.eg/"
+        },
+        {
+          "name_en": "Bibliotheca Alexandrina",
+          "name_ar": "مكتبة الإسكندرية",
+          "cols_en": [
+            "Cultural & Research Institution",
+            "Alexandria",
+            "Major library, museums, planetarium, and manuscript centre on the Mediterranean Corniche"
+          ],
+          "cols_ar": [
+            "مؤسسة ثقافية وبحثية",
+            "الإسكندرية",
+            "مكتبة كبرى ومتاحف وقبة سماوية ومركز مخطوطات على كورنيش الإسكندرية"
+          ],
+          "url": "https://www.bibalex.org/en/default"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Seven UNESCO World Heritage Sites",
+          "text": "Egypt has 6 cultural properties and 1 natural property (Wadi Al-Hitan) inscribed on the UNESCO World Heritage List."
+        },
+        {
+          "title": "Official Ticketing",
+          "text": "Online admission tickets for major archaeological sites and museums are sold via the Ministry of Tourism and Antiquities portal egymonuments.com and respective museum sites."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "سبعة مواقع للتراث العالمي",
+          "text": "تضم مصر 6 مواقع ثقافية وموقعاً طبيعياً واحداً (وادي الحيتان) على قائمة التراث العالمي لليونسكو."
+        },
+        {
+          "title": "حجز التذاكر الرسمي",
+          "text": "تُطرح تذاكر الدخول الإلكترونية للمواقع الأثرية والمتاحف الكبرى عبر البوابة الرسمية لوزارة السياحة والآثار ومواقع المتاحف المعتمدة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Egypt",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – مصر",
+          "url": "https://whc.unesco.org/en/statesparties/eg/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Ministry of Tourism and Antiquities – Egyptian Monuments",
+          "title_ar": "وزارة السياحة والآثار – آثار مصر",
+          "url": "https://egymonuments.gov.eg/",
+          "org": "MoTA"
+        },
+        {
+          "title_en": "Grand Egyptian Museum (Official Site)",
+          "title_ar": "الموقع الرسمي للمتحف المصري الكبير",
+          "url": "https://gem.eg/",
+          "org": "GEM"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "8 accredited international schools · IB, American, British, French & German tracks",
+      "short_blurb_ar": "8 مدارس دولية معتمدة · مناهج البكالوريا الدولية والأمريكية والبريطانية والفرنسية والألمانية",
+      "meta_desc_en": "Verified guide to accredited international schools in Egypt (Cairo & Alexandria): CAC, BISC, NCBIS, Schutz American School, Malvern College Egypt, DEO, Lycée Français du Caire, and MES.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في مصر (القاهرة والإسكندرية): الكلية الأمريكية بالقاهرة، المدرسة البريطانية الدولية، مالفرن كوليدج، الليسيه الفرنسي والمدرسة الألمانية.",
+      "intro_en": [
+        "Egypt hosts one of the oldest and largest international school networks in the Middle East and North Africa, concentrated across Maadi, New Cairo, Sheikh Zayed, and Alexandria.",
+        "International schools operate under licences from Egypt's Ministry of Education and Technical Education alongside external accreditation bodies such as the International Baccalaureate (IB), Council of International Schools (CIS), MSA, NEASC, AEFE, and BSO."
+      ],
+      "intro_ar": [
+        "تضم مصر واحدة من أعرق وأكبر شبكات المدارس الدولية في الشرق الأوسط وشمال أفريقيا، وتتركز في المعادي والقاهرة الجديدة والشيخ زايد والإسكندرية.",
+        "تعمل المدارس الدولية بترخيص من وزارة التربية والتعليم والتعليم الفني المصرية إلى جانب هيئات اعتماد دولية مثل البكالوريا الدولية (IB) ومجلس المدارس الدولية (CIS) وهيئة AEFE الفرنسية والاعتماد البريطاني والأمريكي."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Location",
+        "Accreditation / Notes"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الموقع",
+        "الاعتماد والملاحظات"
+      ],
+      "entries": [
+        {
+          "name_en": "Cairo American College (CAC)",
+          "name_ar": "الكلية الأمريكية بالقاهرة (CAC)",
+          "cols_en": [
+            "American / IB Diploma",
+            "Maadi, Cairo",
+            "Founded 1945; non-profit K–12 accredited by MSA and CIS"
+          ],
+          "cols_ar": [
+            "أمريكي / البكالوريا الدولية",
+            "المعادي، القاهرة",
+            "تأسست عام 1945؛ مدرسة غير ربحية معتمدة من MSA وCIS"
+          ],
+          "url": "https://www.cacegypt.org/"
+        },
+        {
+          "name_en": "The British International School in Cairo (BISC)",
+          "name_ar": "المدرسة البريطانية الدولية بالقاهرة (BISC)",
+          "cols_en": [
+            "British (IGCSE) / IB Diploma",
+            "Sheikh Zayed, Giza",
+            "Founded 1976; non-profit COBIS and BSO-inspected school"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE) / البكالوريا الدولية",
+            "الشيخ زايد، الجيزة",
+            "تأسست عام 1976؛ مدرسة غير ربحية معتمدة من COBIS وBSO"
+          ],
+          "url": "https://www.bisc.edu.eg/"
+        },
+        {
+          "name_en": "New Cairo British International School (NCBIS)",
+          "name_ar": "المدرسة البريطانية الدولية بالقاهرة الجديدة (NCBIS)",
+          "cols_en": [
+            "British / IB Diploma",
+            "New Cairo",
+            "Non-profit international school established in 1978, CIS accredited"
+          ],
+          "cols_ar": [
+            "بريطاني / البكالوريا الدولية",
+            "القاهرة الجديدة",
+            "مدرسة دولية غير ربحية تأسست عام 1978 ومعتمدة من CIS"
+          ],
+          "url": "https://ncbis.co.uk/"
+        },
+        {
+          "name_en": "Malvern College Egypt (MCE)",
+          "name_ar": "مالفرن كوليدج مصر",
+          "cols_en": [
+            "British (IGCSE) / IB Diploma / A-Levels",
+            "New Cairo",
+            "Sister campus of Malvern College UK; COBIS and BSO accredited"
+          ],
+          "cols_ar": [
+            "بريطاني / البكالوريا الدولية / A-Levels",
+            "القاهرة الجديدة",
+            "فرع شقيق لكلية مالفرن البريطانية ومعتمد من COBIS وBSO"
+          ],
+          "url": "https://malverncollegeinternational.org/malvern-college-egypt/"
+        },
+        {
+          "name_en": "Modern English School Cairo (MES Cairo)",
+          "name_ar": "المدرسة الإنجليزية الحديثة بالقاهرة",
+          "cols_en": [
+            "British / American / IB Diploma",
+            "New Cairo",
+            "Founded 1990; offers three parallel international pathways"
+          ],
+          "cols_ar": [
+            "بريطاني / أمريكي / البكالوريا الدولية",
+            "القاهرة الجديدة",
+            "تأسست عام 1990 وتقدم ثلاثة مسارات دولية متوازية"
+          ],
+          "url": "https://www.mescairo.com/"
+        },
+        {
+          "name_en": "Lycée Français du Caire (LFC)",
+          "name_ar": "الليسيه الفرنسي بالقاهرة",
+          "cols_en": [
+            "French National (Baccalauréat)",
+            "Maadi, Zamalek & New Cairo",
+            "AEFE-affiliated French curriculum school serving K–12 across three campuses"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي (البكالوريا الفرنسية)",
+            "المعادي والزمالك والقاهرة الجديدة",
+            "مدرسة تابعة لشبكة AEFE الفرنسية عبر ثلاثة مقرات في القاهرة"
+          ],
+          "url": "https://lfcaire.org/"
+        },
+        {
+          "name_en": "Deutsche Evangelische Oberschule (DEO)",
+          "name_ar": "المدرسة الألمانية الإنجيلية بالقاهرة (DEO)",
+          "cols_en": [
+            "German Abitur",
+            "Dokki, Giza",
+            "Founded 1873; officially recognised German school abroad (ZfA)"
+          ],
+          "cols_ar": [
+            "الأبيتور الألماني",
+            "الدقي، الجيزة",
+            "تأسست عام 1873؛ مدرسة ألمانية معترف بها رسمياً في الخارج"
+          ],
+          "url": "https://www.deokairo.de/"
+        },
+        {
+          "name_en": "Schutz American School",
+          "name_ar": "مدرسة شوتس الأمريكية",
+          "cols_en": [
+            "American / AP",
+            "Alexandria",
+            "Founded 1924; oldest American international school in Egypt, NEASC accredited"
+          ],
+          "cols_ar": [
+            "أمريكي / AP",
+            "الإسكندرية",
+            "تأسست عام 1924؛ أقدم مدرسة دولية أمريكية في مصر ومعتمدة من NEASC"
+          ],
+          "url": "https://www.schutzschool.org.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Regulatory Oversight",
+          "text": "All international schools in Egypt require licensing from the Ministry of Education and Technical Education; Egyptian nationals must also complete mandatory Arabic, religion, and civics subjects for local equivalency."
+        },
+        {
+          "title": "Admissions Cycle",
+          "text": "Non-profit flagship campuses such as CAC, BISC, and LFC open admissions windows between October and March for the September academic year."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإشراف التنظيمي",
+          "text": "تخضع جميع المدارس الدولية لترخيص وزارة التربية والتعليم والتعليم الفني، ويلتزم الطلاب المصريون بدراسة مواد الهوية الوطنية (اللغة العربية والتربية الدينية والوطنية)."
+        },
+        {
+          "title": "مواعيد القبول",
+          "text": "تفتح المدارس الرائدة غير الربحية مثل CAC وBISC وLFC باب التقديم بين أكتوبر ومارس للعام الدراسي الذي يبدأ في سبتمبر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "International Baccalaureate – Schools in Egypt",
+          "title_ar": "منظمة البكالوريا الدولية – المدارس في مصر",
+          "url": "https://www.ibo.org/programmes/find-an-ib-school/",
+          "org": "IBO"
+        },
+        {
+          "title_en": "Cairo American College (Official Site)",
+          "title_ar": "الكلية الأمريكية بالقاهرة",
+          "url": "https://www.cacegypt.org/",
+          "org": "CAC"
+        },
+        {
+          "title_en": "AEFE – Lycée Français du Caire",
+          "title_ar": "الليسيه الفرنسي بالقاهرة",
+          "url": "https://lfcaire.org/",
+          "org": "LFC"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "8 major urban communities & developers · New Cairo, Sheikh Zayed, New Alamein & El Gouna",
+      "short_blurb_ar": "8 مجتمعات عمرانية ومطورون رئيسيون · القاهرة الجديدة والشيخ زايد والعلمين الجديدة والجونة",
+      "meta_desc_en": "Verified guide to Egypt's residential communities and urban authorities: NUCA new cities, New Cairo, Sheikh Zayed, New Administrative Capital, New Alamein, El Gouna, Madinaty, and major listed developers.",
+      "meta_desc_ar": "دليل موثّق للمجتمعات العمرانية والسكنية في مصر: هيئة المجتمعات العمرانية الجديدة، القاهرة الجديدة، الشيخ زايد، العاصمة الإدارية الجديدة، العلمين الجديدة، الجونة ومدينتي.",
+      "intro_en": [
+        "Egypt's residential and mixed-use property market is anchored by fourth-generation master-planned cities overseen by the New Urban Communities Authority (NUCA), alongside established gated communities in East Cairo (New Cairo, Mostakbal City), West Cairo (Sheikh Zayed, 6th of October), the North Coast (New Alamein), and the Red Sea (El Gouna).",
+        "Foreign individuals may purchase real estate in Egypt under Law No. 230 of 1996 (as amended), subject to registration rules and specific restrictions in Sinai and border zones."
+      ],
+      "intro_ar": [
+        "يرتكز السوق العقاري المصري على مدن الجيل الرابع التي تشرف عليها هيئة المجتمعات العمرانية الجديدة، إلى جانب المجمعات السكنية المتكاملة في شرق القاهرة (القاهرة الجديدة ومدينة المستقبل) وغرب القاهرة (الشيخ زايد والسادس من أكتوبر) والساحل الشمالي (العلمين الجديدة) والبحر الأحمر (الجونة).",
+        "ويُنظم تملك الأجانب للعقارات في مصر القانون رقم 230 لسنة 1996 وتعديلاته، وفق ضوابط التسجيل والقيود الخاصة بشبه جزيرة سيناء والمناطق الحدودية."
+      ],
+      "columns_en": [
+        "Community / Developer",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المجتمع / المطور",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "New Urban Communities Authority (NUCA)",
+          "name_ar": "هيئة المجتمعات العمرانية الجديدة",
+          "cols_en": [
+            "Government Authority",
+            "Nationwide",
+            "Plans and regulates Egypt's new cities including New Cairo, Sheikh Zayed, and New Alamein"
+          ],
+          "cols_ar": [
+            "هيئة حكومية",
+            "على مستوى الجمهورية",
+            "تشرف على تخطيط المدن الجديدة بما فيها القاهرة الجديدة والشيخ زايد والعلمين الجديدة"
+          ],
+          "url": "http://www.newcities.gov.eg/"
+        },
+        {
+          "name_en": "El Gouna (Orascom Development)",
+          "name_ar": "الجونة (أوراسكوم للتنمية)",
+          "cols_en": [
+            "Integrated Coastal Town",
+            "Red Sea (near Hurghada)",
+            "Year-round lagoon town with marinas, international schools, hospital, and golf courses"
+          ],
+          "cols_ar": [
+            "مدينة ساحلية متكاملة",
+            "البحر الأحمر (قرب الغردقة)",
+            "مدينة متكاملة تضم مراسي بحرية ومدارس دولية ومستشفى وملاعب جولف"
+          ],
+          "url": "https://www.elgouna.com/"
+        },
+        {
+          "name_en": "Madinaty (Talaat Moustafa Group)",
+          "name_ar": "مدينتي (مجموعة طلعت مصطفى)",
+          "cols_en": [
+            "Master-Planned City",
+            "East Cairo",
+            "33.6 million sq m integrated residential city developed by EGX-listed TMG Holding"
+          ],
+          "cols_ar": [
+            "مدينة متكاملة",
+            "شرق القاهرة",
+            "مدينة سكنية متكاملة على مساحة 33.6 مليون متر مربع من تطوير مجموعة طلعت مصطفى المدرجة بالبورصة"
+          ],
+          "url": "https://www.madinaty.com/"
+        },
+        {
+          "name_en": "SODIC West & Villette",
+          "name_ar": "سوديك ويست وفيليت",
+          "cols_en": [
+            "Gated Communities",
+            "Sheikh Zayed & New Cairo",
+            "Flagship residential compounds by EGX-listed developer SODIC"
+          ],
+          "cols_ar": [
+            "مجمعات سكنية",
+            "الشيخ زايد والقاهرة الجديدة",
+            "مجمعات سكنية كبرى من تطوير شركة سوديك المدرجة في البورصة المصرية"
+          ],
+          "url": "https://www.sodic.com/"
+        },
+        {
+          "name_en": "Palm Hills Developments",
+          "name_ar": "بالم هيلز للتعمير",
+          "cols_en": [
+            "Listed Developer",
+            "West Cairo, East Cairo & North Coast",
+            "EGX-listed developer behind Palm Hills October, Badya, and Hacienda communities"
+          ],
+          "cols_ar": [
+            "مطور عقاري مدرج",
+            "غرب وشرق القاهرة والساحل الشمالي",
+            "شركة مدرجة بالبورصة المصرية مطوّرة لمشاريع بالم هيلز أكتوبر وباديا وهاسيندا"
+          ],
+          "url": "https://www.palmhillsdevelopments.com/"
+        },
+        {
+          "name_en": "Emaar Misr (Mivida, Uptown Cairo, Marassi)",
+          "name_ar": "إعمار مصر (ميفيدا، أب تاون كايرو، مراسي)",
+          "cols_en": [
+            "Listed Developer",
+            "New Cairo, Mokattam & North Coast",
+            "EGX-listed subsidiary of Emaar Properties operating residential and coastal resorts"
+          ],
+          "cols_ar": [
+            "مطور عقاري مدرج",
+            "القاهرة الجديدة والمقطم والساحل الشمالي",
+            "شركة تابعة لإعمار العقارية ومدرجة بالبورصة المصرية"
+          ],
+          "url": "https://www.emaarmisr.com/"
+        },
+        {
+          "name_en": "Administrative Capital for Urban Development (ACUD)",
+          "name_ar": "شركة العاصمة الإدارية للتنمية العمرانية",
+          "cols_en": [
+            "Master Developer",
+            "East of Cairo",
+            "Oversees Egypt's New Administrative Capital government, business, and residential districts"
+          ],
+          "cols_ar": [
+            "المطور الرئيسي",
+            "شرق القاهرة",
+            "تتولى تطوير وإدارة الحي الحكومي وحي المال والأعمال والأحياء السكنية بالعاصمة الإدارية"
+          ],
+          "url": "https://en.wikipedia.org/wiki/New_Administrative_Capital"
+        },
+        {
+          "name_en": "Mountain View Egypt",
+          "name_ar": "ماونتن فيو مصر",
+          "cols_en": [
+            "Private Developer",
+            "New Cairo, 6th of October & North Coast",
+            "Major residential developer known for iCity New Cairo, iCity October, and Ras El Hekma projects"
+          ],
+          "cols_ar": [
+            "مطور عقاري خاص",
+            "القاهرة الجديدة وأكتوبر والساحل الشمالي",
+            "مطور عقاري بارز لمشاريع آي سيتي القاهرة الجديدة وأكتوبر ورأس الحكمة"
+          ],
+          "url": "https://www.mountainviewegypt.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Foreign Ownership Framework",
+          "text": "Under Law No. 230 of 1996 and subsequent amendments, foreign individuals may acquire residential property in Egypt subject to notary registration (Shahr El Aqari); in Sinai, non-Egyptians are restricted to long-term usufruct rights rather than freehold land."
+        },
+        {
+          "title": "Residency by Property Investment",
+          "text": "Egyptian ministerial decrees provide renewable residency tiers linked to verified real estate purchases transferred in foreign currency through Egyptian banks."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "إطار تملك الأجانب",
+          "text": "يسمح القانون رقم 230 لسنة 1996 وتعديلاته للأجانب بتملك العقارات السكنية وفق ضوابط الشهر العقاري، بينما يقتصر الأمر في سيناء على حق الانتفاع طويل الأجل لغير المصريين."
+        },
+        {
+          "title": "الإقامة مقابل الاستثمار العقاري",
+          "text": "تتيح القرارات الوزارية في مصر مسارات إقامة قابلة للتجديد مرتبطة بشراء عقار بقيمة محوّلة بالعملة الأجنبية عبر البنوك المصرية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "New Urban Communities Authority (NUCA)",
+          "title_ar": "هيئة المجتمعات العمرانية الجديدة",
+          "url": "http://www.newcities.gov.eg/",
+          "org": "NUCA"
+        },
+        {
+          "title_en": "El Gouna Official Portal",
+          "title_ar": "البوابة الرسمية للجونة",
+          "url": "https://www.elgouna.com/",
+          "org": "Orascom Development"
+        },
+        {
+          "title_en": "SODIC Official Site",
+          "title_ar": "الموقع الرسمي لشركة سوديك",
+          "url": "https://www.sodic.com/",
+          "org": "SODIC"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "7 acclaimed restaurants · Khufu's (#1 MENA's 50 Best 2026) plus 4 more 2026 winners",
+      "short_blurb_ar": "7 مطاعم بارزة · مطعم خفرع/خوفو (الأول في قائمة 50 أفضل مطعم بالشرق الأوسط 2026)",
+      "meta_desc_en": "Verified guide to fine dining in Egypt: Khufu's (No. 1 on MENA's 50 Best Restaurants 2026), Reif Kushiyaki Cairo, Kazoku, Zooba Zamalek, Sachi Cairo, and Cairo's landmark hotel dining rooms.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الراقية في مصر: خوفو (المرتبة الأولى في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026)، ريف كوشياكي، كازوكو، زوبا الزمالك وساتشي القاهرة.",
+      "intro_en": [
+        "Egypt's contemporary dining scene achieved a milestone in February 2026 when Khufu's—set directly on the Giza Pyramids plateau and led by Chef Mostafa Seif—was named No. 1 on Middle East & North Africa's 50 Best Restaurants 2026, the first Egyptian restaurant to top the regional ranking.",
+        "Five Egyptian restaurants placed on the 2026 MENA's 50 Best list (Khufu's #1, Reif Kushiyaki Cairo #20, Kazoku #25, Zooba Zamalek #32, and Sachi Cairo #37), alongside long-standing Cairo culinary institutions and Nile-view hotel dining rooms."
+      ],
+      "intro_ar": [
+        "حقق مشهد المطاعم الراقية في مصر محطة تاريخية في فبراير 2026 بتصدّر مطعم خوفو (Khufu's) المطل مباشرة على هضبة أهرامات الجيزة بقيادة الشيف مصطفى سيف المرتبة الأولى في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026.",
+        "وضمت القائمة لعام 2026 خمسة مطاعم مصرية (خوفو #1، ريف كوشياكي القاهرة #20، كازوكو #25، زوبا الزمالك #32، وساتشي القاهرة #37)، إلى جانب مطاعم القاهرة العريقة والفنادق المطلة على النيل."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "Location",
+        "Recognition / Notes"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "الموقع",
+        "التصنيف والملاحظات"
+      ],
+      "entries": [
+        {
+          "name_en": "Khufu's",
+          "name_ar": "خوفو (Khufu's)",
+          "cols_en": [
+            "Modern Egyptian",
+            "Giza Pyramids Plateau",
+            "No. 1 on MENA's 50 Best Restaurants 2026 & Best Restaurant in Egypt; led by Chef Mostafa Seif"
+          ],
+          "cols_ar": [
+            "مصري معاصر",
+            "هضبة أهرامات الجيزة",
+            "المرتبة الأولى في قائمة أفضل 50 مطعماً في الشرق الأوسط 2026 بقيادة الشيف مصطفى سيف"
+          ],
+          "url": "https://khufus.com/"
+        },
+        {
+          "name_en": "Reif Kushiyaki Cairo",
+          "name_ar": "ريف كوشياكي القاهرة",
+          "cols_en": [
+            "Japanese Izakaya / Kushiyaki",
+            "New Cairo (5A by The Waterway)",
+            "No. 20 on MENA's 50 Best Restaurants 2026 & Highest Climber Award 2026"
+          ],
+          "cols_ar": [
+            "ياباني معاصر",
+            "القاهرة الجديدة",
+            "المرتبة 20 في قائمة أفضل 50 مطعماً 2026 وجائزة أعلى صعود"
+          ],
+          "url": "https://reifkushiyaki.com/"
+        },
+        {
+          "name_en": "Kazoku",
+          "name_ar": "كازوكو (Kazoku)",
+          "cols_en": [
+            "Contemporary Japanese",
+            "New Cairo (SwanLake)",
+            "No. 25 on MENA's 50 Best Restaurants 2026"
+          ],
+          "cols_ar": [
+            "ياباني معاصر",
+            "القاهرة الجديدة",
+            "المرتبة 25 في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026"
+          ],
+          "url": "https://www.kazokuegypt.com/"
+        },
+        {
+          "name_en": "Zooba (Zamalek)",
+          "name_ar": "زوبا (الزمالك)",
+          "cols_en": [
+            "Elevated Egyptian Street Food",
+            "Zamalek, Cairo",
+            "No. 32 on MENA's 50 Best Restaurants 2026"
+          ],
+          "cols_ar": [
+            "أطباق مصرية شعبية بأسلوب معاصر",
+            "الزمالك، القاهرة",
+            "المرتبة 32 في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026"
+          ],
+          "url": "https://www.zoobaeats.com/"
+        },
+        {
+          "name_en": "Sachi Cairo",
+          "name_ar": "ساتشي القاهرة",
+          "cols_en": [
+            "Mediterranean-Asian",
+            "Heliopolis & Sheikh Zayed",
+            "No. 37 on MENA's 50 Best Restaurants 2026"
+          ],
+          "cols_ar": [
+            "متوسطي آسيوي",
+            "مصر الجديدة والشيخ زايد",
+            "المرتبة 37 في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026"
+          ],
+          "url": "https://www.sachirestaurant.com/"
+        },
+        {
+          "name_en": "139 Pavilion at Marriott Mena House",
+          "name_ar": "139 بافيليون في ماريوت مينا هاوس",
+          "cols_en": [
+            "International & Egyptian",
+            "Giza",
+            "Historic terrace restaurant directly facing the Great Pyramid of Giza"
+          ],
+          "cols_ar": [
+            "عالمي ومصري",
+            "الجيزة",
+            "مطعم تاريخي بإطلالة مباشرة على هرم خوفو الأكبر"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/dining/"
+        },
+        {
+          "name_en": "1902 Restaurant at Sofitel Legend Old Cataract",
+          "name_ar": "مطعم 1902 في سوفيتيل ليجند أولد كتراكت",
+          "cols_en": [
+            "French Fine Dining",
+            "Aswan",
+            "Heritage domed dining room overlooking Elephantine Island and the Nile"
+          ],
+          "cols_ar": [
+            "مطبخ فرنسي راقٍ",
+            "أسوان",
+            "قاعة طعام تاريخية ذات قبة تطل على جزيرة إلفنتين والنيل"
+          ],
+          "url": "https://sofitel.accor.com/en/hotels/1666.html"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's 50 Best 2026 Milestone",
+          "text": "Five Egyptian restaurants appeared on the 2026 MENA's 50 Best Restaurants list, led by Khufu's at No. 1."
+        },
+        {
+          "title": "MICHELIN Status",
+          "text": "The MICHELIN Guide does not currently publish an Egypt edition; MENA's 50 Best is the primary international benchmark."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "إنجاز 2026 في قائمة 50 أفضل مطعم",
+          "text": "دخلت خمسة مطاعم مصرية قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا لعام 2026، وتصدّرها مطعم خوفو في المركز الأول."
+        },
+        {
+          "title": "دليل ميشلان",
+          "text": "لا يصدر دليل ميشلان حالياً نسخة خاصة بمصر، وتُعد قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا المرجع الدولي الأبرز."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Middle East & North Africa's 50 Best Restaurants 2026",
+          "title_ar": "قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026",
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50",
+          "org": "50 Best"
+        },
+        {
+          "title_en": "Condé Nast Traveller ME – MENA's 50 Best 2026 Full List",
+          "title_ar": "كوندي ناست ترافلر – القائمة الكاملة لعام 2026",
+          "url": "https://www.cntravellerme.com/story/these-are-the-middle-east-and-north-africas-50-best-restaurants-for-2026",
+          "org": "Condé Nast Traveller"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "7 economic & public free zones · GAFI, Suez Canal Economic Zone (SCZONE) & major hubs",
+      "short_blurb_ar": "7 مناطق اقتصادية وحرة عامة · هيئة الاستثمار والمنطقة الاقتصادية لقناة السويس",
+      "meta_desc_en": "Verified guide to Egypt's free zones and business setup: GAFI Public Free Zones (Alexandria, Nasr City, Port Said, Suez, Media Production City) and the Suez Canal Economic Zone (SCZONE).",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة وتأسيس الأعمال في مصر: المناطق الحرة العامة التابعة لهيئة الاستثمار (الإسكندرية، مدينة نصر، بورسعيد، السويس، مدينة الإنتاج الإعلامي) والمنطقة الاقتصادية لقناة السويس.",
+      "intro_en": [
+        "Egypt operates two primary special-regime business frameworks: Public and Private Free Zones regulated by the General Authority for Investment and Free Zones (GAFI) under Investment Law No. 72 of 2017, and the independent Suez Canal Economic Zone (SCZONE), which manages six Red Sea and Mediterranean ports plus four industrial zones.",
+        "Free zone projects benefit from customs and VAT exemptions on capital equipment and production inputs for export-oriented operations, with a 1%–2% GAFI fee structure depending on project type."
+      ],
+      "intro_ar": [
+        "تعتمد مصر إطارين رئيسيين للمناطق ذات الحوافز الخاصة: المناطق الحرة العامة والخاصة الخاضعة للهيئة العامة للاستثمار والمناطق الحرة (GAFI) وفق قانون الاستثمار رقم 72 لسنة 2017، والهيئة العامة للمنطقة الاقتصادية لقناة السويس (SCZONE) التي تدير ستة موانئ وأربع مناطق صناعية كبرى.",
+        "وتتمتع مشروعات المناطق الحرة بإعفاءات جمركية وضريبية على المعدات الرأسمالية ومستلزمات الإنتاج الموجهة للتصدير، مقابل رسوم تشغيل محددة وفق نوع النشاط."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Regulator",
+        "Location",
+        "Focus & Incentives"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "الجهة المنظمة",
+        "الموقع",
+        "التخصص والحوافز"
+      ],
+      "entries": [
+        {
+          "name_en": "General Authority for Investment and Free Zones (GAFI)",
+          "name_ar": "الهيئة العامة للاستثمار والمناطق الحرة (GAFI)",
+          "cols_en": [
+            "National Regulator",
+            "Cairo (Nationwide)",
+            "Investor Service Centers (one-stop shop) and regulator of Egypt's Public & Private Free Zones"
+          ],
+          "cols_ar": [
+            "الهيئة التنظيمية الوطنية",
+            "القاهرة (على مستوى الجمهورية)",
+            "مراكز خدمات المستثمرين والجهة المشرفة على المناطق الحرة العامة والخاصة"
+          ],
+          "url": "https://www.gafi.gov.eg/"
+        },
+        {
+          "name_en": "Suez Canal Economic Zone (SCZONE)",
+          "name_ar": "المنطقة الاقتصادية لقناة السويس (SCZONE)",
+          "cols_en": [
+            "Independent Authority",
+            "Ain Sokhna, East/West Port Said, Qantara & Al-Arish",
+            "455 sq km industrial and logistics hub across 6 ports and 4 industrial zones; green hydrogen and manufacturing hub"
+          ],
+          "cols_ar": [
+            "هيئة اقتصادية مستقلة",
+            "العين السخنة وبورسعيد والقنطرة والعريش",
+            "455 كم² تضم 6 موانئ و4 مناطق صناعية مع حوافز للهيدروجين الأخضر والصناعة واللوجستيات"
+          ],
+          "url": "https://sczone.eg/"
+        },
+        {
+          "name_en": "Alexandria Public Free Zone",
+          "name_ar": "المنطقة الحرة العامة بالإسكندرية",
+          "cols_en": [
+            "GAFI",
+            "Amreya, Alexandria",
+            "Egypt's largest public free zone; textiles, petrochemicals, engineering, and export warehousing"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار",
+            "العامرية، الإسكندرية",
+            "أكبر منطقة حرة عامة في مصر للصناعات النسيجية والبتروكيماويات والهندسية والتخزين التصديري"
+          ],
+          "url": "https://www.gafi.gov.eg/"
+        },
+        {
+          "name_en": "Nasr City Public Free Zone",
+          "name_ar": "المنطقة الحرة العامة بمدينة نصر",
+          "cols_en": [
+            "GAFI",
+            "Cairo",
+            "Services, light manufacturing, IT, and export-oriented logistics near Cairo International Airport"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار",
+            "القاهرة",
+            "الخدمات والصناعات الخفيفة وتكنولوجيا المعلومات واللوجستيات قرب مطار القاهرة الدولي"
+          ],
+          "url": "https://www.gafi.gov.eg/"
+        },
+        {
+          "name_en": "Port Said Public Free Zone",
+          "name_ar": "المنطقة الحرة العامة ببورسعيد",
+          "cols_en": [
+            "GAFI",
+            "Port Said",
+            "Maritime logistics, apparel manufacturing, and export distribution at the Suez Canal entrance"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار",
+            "بورسعيد",
+            "اللوجستيات البحرية وصناعة الملابس الجاهزة والتصدير عند مدخل قناة السويس"
+          ],
+          "url": "https://www.gafi.gov.eg/"
+        },
+        {
+          "name_en": "Egyptian Media Production City (EMPC) Free Zone",
+          "name_ar": "المنطقة الحرة بمدينة الإنتاج الإعلامي",
+          "cols_en": [
+            "GAFI",
+            "6th of October City, Giza",
+            "Dedicated broadcasting, film production, satellite, and media technology free zone"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار",
+            "مدينة 6 أكتوبر، الجيزة",
+            "منطقة حرة متخصصة في البث التلفزيوني والإنتاج السينمائي وتقنيات الإعلام"
+          ],
+          "url": "https://www.empc.com.eg/"
+        },
+        {
+          "name_en": "Smart Village Cairo",
+          "name_ar": "القرية الذكية بالقاهرة",
+          "cols_en": [
+            "Technology & Business Park",
+            "Abu Rawash, Giza",
+            "Flagship ICT, telecom, and financial-services business park hosting MCIT, NTRA, and global tech offices"
+          ],
+          "cols_ar": [
+            "مجمع تكنولوجي وأعمال",
+            "أبو رواش، الجيزة",
+            "أبرز مجمع لتكنولوجيا المعلومات والاتصالات والخدمات المالية يضم وزارة الاتصالات وشركات عالمية"
+          ],
+          "url": "https://www.smart-villages.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Investment Law No. 72 of 2017",
+          "text": "Guarantees 100% foreign ownership across most sectors, profit repatriation, and Golden License fast-track approvals for strategic industrial and infrastructure projects."
+        },
+        {
+          "title": "Public Free Zone Expansion",
+          "text": "Egypt operates 9 established public free zones under GAFI, with additional public free zones in New Alamein, 10th of Ramadan, New October, and Borg El Arab under development."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون الاستثمار رقم 72 لسنة 2017",
+          "text": "يكفل التملك الأجنبي بنسبة 100% في معظم القطاعات وتحويل الأرباح، مع نظام الرخصة الذهبية للمشروعات الاستراتيجية."
+        },
+        {
+          "title": "توسع المناطق الحرة العامة",
+          "text": "تضم مصر 9 مناطق حرة عامة قائمة تحت إشراف هيئة الاستثمار، مع خطط لتشغيل مناطق جديدة في العلمين الجديدة والعاشر من رمضان وأكتوبر الجديدة وبرج العرب."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "General Authority for Investment and Free Zones (GAFI)",
+          "title_ar": "الهيئة العامة للاستثمار والمناطق الحرة",
+          "url": "https://www.gafi.gov.eg/",
+          "org": "GAFI"
+        },
+        {
+          "title_en": "Suez Canal Economic Zone (SCZONE)",
+          "title_ar": "المنطقة الاقتصادية لقناة السويس",
+          "url": "https://sczone.eg/",
+          "org": "SCZONE"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "5 hospital-grade dermatology & aesthetic centres · Ministry of Health & EMS licensed",
+      "short_blurb_ar": "5 مراكز جلدية وتجميل طبية معتمدة · تحت إشراف وزارة الصحة ونقابة الأطباء",
+      "meta_desc_en": "Verified guide to hospital-based dermatology, laser, and aesthetic medicine in Egypt: licensed hospital departments and regulatory verification under the Ministry of Health and Egyptian Medical Syndicate.",
+      "meta_desc_ar": "دليل موثّق لطب الجلدية والليزر والتجميل الطبي في مصر: الأقسام المعتمدة في المستشفيات الكبرى والضوابط التنظيمية لوزارة الصحة ونقابة الأطباء.",
+      "intro_en": [
+        "Aesthetic dermatology, reconstructive surgery, and laser medicine in Egypt are regulated by the Ministry of Health and Population (Central Administration for Non-Governmental Curative Institutions and Licensing) and the Egyptian Medical Syndicate (EMS).",
+        "Patients seeking verified standards typically prioritise dermatology and plastic surgery departments inside JCI-accredited hospitals or established multi-specialty centres in Cairo and Alexandria rather than unverified standalone salons."
+      ],
+      "intro_ar": [
+        "يخضع طب الجلدية التجميلي والليزر وجراحات التجميل في مصر لإشراف وزارة الصحة والسكان (الإدارة المركزية للمؤسسات العلاجية غير الحكومية والتراخيص) ونقابة أطباء مصر.",
+        "ويُوصى بالتحقق من ترخيص الطبيب والمنشأة، وتفضيل أقسام الجلدية والتجميل داخل المستشفيات الكبرى المعتمدة في القاهرة والإسكندرية."
+      ],
+      "columns_en": [
+        "Institution / Department",
+        "Specialty",
+        "Location",
+        "Verification / Notes"
+      ],
+      "columns_ar": [
+        "المؤسسة / القسم",
+        "التخصص",
+        "الموقع",
+        "الاعتماد والملاحظات"
+      ],
+      "entries": [
+        {
+          "name_en": "As-Salam International Hospital – Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى السلام الدولي — قسم الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Hospital Dermatology & Plastic Surgery",
+            "Maadi & New Cairo",
+            "JCI-accredited hospital group (Alameda Health Care)"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل بمستشفى معتمد",
+            "المعادي والقاهرة الجديدة",
+            "مستشفى معتمد من اللجنة الدولية المشتركة JCI ضمن مجموعة ألاميدا"
+          ],
+          "url": "https://www.assih.com/"
+        },
+        {
+          "name_en": "Dar Al Fouad Hospital – Dermatology & Aesthetic Surgery",
+          "name_ar": "مستشفى دار الفؤاد — قسم الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Hospital Dermatology & Reconstructive Surgery",
+            "6th of October & Nasr City",
+            "JCI-accredited tertiary hospital (Alameda Health Care)"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل وترميم",
+            "6 أكتوبر ومدينة نصر",
+            "مستشفى تخصصي معتمد من JCI ضمن مجموعة ألاميدا"
+          ],
+          "url": "https://www.daralfouad.org/"
+        },
+        {
+          "name_en": "Cleopatra Hospitals Group – Dermatology Departments",
+          "name_ar": "مجموعة مستشفيات كليوباترا — أقسام الجلدية",
+          "cols_en": [
+            "Multi-Hospital Dermatology & Laser",
+            "Heliopolis, Mohandessin, Maadi & New Cairo",
+            "EGX-listed hospital group operating licensed specialist outpatient clinics"
+          ],
+          "cols_ar": [
+            "جلدية وليزر عبر عدة فروع",
+            "مصر الجديدة والمهندسين والمعادي والقاهرة الجديدة",
+            "مجموعة مستشفيات مدرجة بالبورصة المصرية وتدير عيادات تخصصية مرخصة"
+          ],
+          "url": "https://www.cleopatrahospitals.com/"
+        },
+        {
+          "name_en": "Saudi German Hospital Cairo – Dermatology & Aesthetics",
+          "name_ar": "المستشفى السعودي الألماني القاهرة — الجلدية والتجميل",
+          "cols_en": [
+            "Hospital Dermatology & Aesthetics",
+            "Nozha, Cairo",
+            "JCI-accredited private hospital offering dermatology and reconstructive procedures"
+          ],
+          "cols_ar": [
+            "جلدية وتجميل طبي",
+            "النزهة، القاهرة",
+            "مستشفى خاص معتمد من JCI يقدم خدمات الجلدية والتجميل"
+          ],
+          "url": "https://sghcairo.com/"
+        },
+        {
+          "name_en": "Andalusia Hospitals Egypt – Dermatology & Aesthetic Clinics",
+          "name_ar": "مستشفيات أندلسية مصر — عيادات الجلدية والتجميل",
+          "cols_en": [
+            "Dermatology, Laser & Dental Aesthetics",
+            "Maadi (Cairo) & Smouha (Alexandria)",
+            "Licensed private hospital network operating across Cairo and Alexandria"
+          ],
+          "cols_ar": [
+            "جلدية وليزر وتجميل",
+            "المعادي (القاهرة) وسموحة (الإسكندرية)",
+            "شبكة مستشفيات خاصة مرخصة تعمل في القاهرة والإسكندرية"
+          ],
+          "url": "https://www.andalusiaegypt.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Licensing Verification",
+          "text": "In Egypt, injectables, medical lasers, and surgical aesthetics may only be performed by licensed physicians registered with the Egyptian Medical Syndicate in facilities licensed by the Ministry of Health and Population."
+        },
+        {
+          "title": "Pharmaceutical Oversight",
+          "text": "Dermal fillers, botulinum toxins, and prescription dermatology products are regulated by the Egyptian Drug Authority (EDA)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من الترخيص",
+          "text": "يقتصر إجراء الحقن التجميلي والليزر الطبي وجراحات التجميل في مصر على الأطباء المرخصين المسجلين بنقابة الأطباء داخل منشآت مرخصة من وزارة الصحة."
+        },
+        {
+          "title": "الرقابة الدوائية",
+          "text": "تخضع مستحضرات الفيلر والبوتوكس والأدوية الجلدية لرقابة وترخيص هيئة الدواء المصرية (EDA)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Egyptian Drug Authority (EDA)",
+          "title_ar": "هيئة الدواء المصرية",
+          "url": "https://www.edaegypt.gov.eg/",
+          "org": "EDA"
+        },
+        {
+          "title_en": "Cleopatra Hospitals Group",
+          "title_ar": "مجموعة مستشفيات كليوباترا",
+          "url": "https://www.cleopatrahospitals.com/",
+          "org": "CHG"
+        },
+        {
+          "title_en": "As-Salam International Hospital",
+          "title_ar": "مستشفى السلام الدولي",
+          "url": "https://www.assih.com/",
+          "org": "Alameda"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "7 flagship & JCI-accredited hospitals · Dar Al Fouad, As-Salam, Aswan Heart Centre & 57357",
+      "short_blurb_ar": "7 مستشفيات رائدة ومعتمدة دولياً · دار الفؤاد، السلام الدولي، مركز أسوان للقلب و57357",
+      "meta_desc_en": "Verified guide to leading hospitals and surgical centres in Egypt: Dar Al Fouad, As-Salam International, Cleopatra Hospitals Group, Saudi German Cairo, Magdi Yacoub Aswan Heart Centre, and 57357.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات والمراكز الجراحية في مصر: دار الفؤاد، السلام الدولي، مجموعة كليوباترا، السعودي الألماني، مركز مجدي يعقوب للقلب بأسوان ومستشفى 57357.",
+      "intro_en": [
+        "Egypt is a major medical hub for North Africa and the Arab world, combining JCI-accredited private tertiary hospitals in Greater Cairo with internationally recognised non-profit specialist centres such as the Magdi Yacoub Aswan Heart Centre and Children's Cancer Hospital Egypt 57357.",
+        "Healthcare quality standards are overseen by the Ministry of Health and Population and the General Authority for Healthcare Accreditation and Regulation (GAHAR), alongside international Joint Commission International (JCI) accreditation."
+      ],
+      "intro_ar": [
+        "تُعد مصر مركزاً طبياً رئيسياً في شمال أفريقيا والعالم العربي، حيث تجمع بين المستشفيات الخاصة المعتمدة دولياً من اللجنة الدولية المشتركة (JCI) في القاهرة الكبرى والمراكز التخصصية غير الربحية ذات الصيت العالمي مثل مركز مجدي يعقوب للقلب بأسوان ومستشفى سرطان الأطفال 57357.",
+        "وتشرف وزارة الصحة والسكان والهيئة العامة للاعتماد والرقابة الصحية (GAHAR) على معايير الجودة والاعتماد الصحي."
+      ],
+      "columns_en": [
+        "Hospital / Centre",
+        "Type & Accreditation",
+        "Location",
+        "Key Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى / المركز",
+        "النوع والاعتماد",
+        "الموقع",
+        "أبرز التخصصات"
+      ],
+      "entries": [
+        {
+          "name_en": "Dar Al Fouad Hospital",
+          "name_ar": "مستشفى دار الفؤاد",
+          "cols_en": [
+            "Private Tertiary · JCI Accredited",
+            "6th of October City & Nasr City",
+            "Cardiothoracic surgery, liver/organ transplantation, oncology, and orthopaedics"
+          ],
+          "cols_ar": [
+            "خاص تخصصي · معتمد JCI",
+            "6 أكتوبر ومدينة نصر",
+            "جراحة القلب والصدر، زراعة الأعضاء، الأورام وجراحة العظام"
+          ],
+          "url": "https://www.daralfouad.org/"
+        },
+        {
+          "name_en": "As-Salam International Hospital",
+          "name_ar": "مستشفى السلام الدولي",
+          "cols_en": [
+            "Private Tertiary · JCI Accredited",
+            "Maadi & New Cairo",
+            "Multi-specialty acute care, cardiology, neurosurgery, and trauma"
+          ],
+          "cols_ar": [
+            "خاص تخصصي · معتمد JCI",
+            "المعادي والقاهرة الجديدة",
+            "الرعاية الحرجة، القلب، جراحة المخ والأعصاب والطوارئ"
+          ],
+          "url": "https://www.assih.com/"
+        },
+        {
+          "name_en": "Cleopatra Hospitals Group",
+          "name_ar": "مجموعة مستشفيات كليوباترا",
+          "cols_en": [
+            "EGX-Listed Hospital Network",
+            "Greater Cairo (Multiple Campuses)",
+            "Egypt's largest private hospital group covering surgery, cardiology, and obstetrics"
+          ],
+          "cols_ar": [
+            "شبكة مستشفيات مدرجة بالبورصة",
+            "القاهرة الكبرى (عدة فروع)",
+            "أكبر مجموعة مستشفيات خاصة في مصر للجراحة والقلب والتخصصات الدقيقة"
+          ],
+          "url": "https://www.cleopatrahospitals.com/"
+        },
+        {
+          "name_en": "Saudi German Hospital Cairo",
+          "name_ar": "المستشفى السعودي الألماني القاهرة",
+          "cols_en": [
+            "Private Tertiary · JCI Accredited",
+            "Nozha, Cairo",
+            "300+ bed multi-specialty hospital with surgical, ICU, and international patient services"
+          ],
+          "cols_ar": [
+            "خاص تخصصي · معتمد JCI",
+            "النزهة، القاهرة",
+            "مستشفى متعدد التخصصات يضم أكثر من 300 سرير ووحدات رعاية مركزة وجراحة"
+          ],
+          "url": "https://sghcairo.com/"
+        },
+        {
+          "name_en": "Magdi Yacoub Heart Foundation – Aswan Heart Centre",
+          "name_ar": "مؤسسة مجدي يعقوب — مركز أسوان للقلب",
+          "cols_en": [
+            "Non-Profit Specialist Centre",
+            "Aswan",
+            "Internationally renowned free cardiac surgery, cardiology, and cardiovascular research centre"
+          ],
+          "cols_ar": [
+            "مركز تخصصي غير ربحي",
+            "أسوان",
+            "مركز عالمي مجاني لجراحة وأمراض القلب والبحوث القلبية"
+          ],
+          "url": "https://myf-egypt.org/"
+        },
+        {
+          "name_en": "Children's Cancer Hospital Egypt 57357",
+          "name_ar": "مستشفى سرطان الأطفال مصر 57357",
+          "cols_en": [
+            "Non-Profit Paediatric Oncology",
+            "Sayeda Zeinab, Cairo",
+            "Major free paediatric oncology treatment and clinical research hospital"
+          ],
+          "cols_ar": [
+            "غير ربحي لأورام الأطفال",
+            "السيدة زينب، القاهرة",
+            "أكبر مستشفى مجاني لعلاج وأبحاث سرطان الأطفال في المنطقة"
+          ],
+          "url": "https://www.57357.org/"
+        },
+        {
+          "name_en": "Andalusia Hospitals Egypt",
+          "name_ar": "مستشفيات أندلسية مصر",
+          "cols_en": [
+            "Private Hospital Group",
+            "Cairo & Alexandria",
+            "Multi-specialty surgical and outpatient hospitals serving Cairo and Alexandria"
+          ],
+          "cols_ar": [
+            "مجموعة مستشفيات خاصة",
+            "القاهرة والإسكندرية",
+            "مستشفيات جراحية ومتعددة التخصصات تخدم القاهرة والإسكندرية"
+          ],
+          "url": "https://www.andalusiaegypt.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "National Accreditation (GAHAR)",
+          "text": "The General Authority for Healthcare Accreditation and Regulation (GAHAR) sets ISQua-accredited national hospital safety standards across Egypt's Universal Health Insurance rollout."
+        },
+        {
+          "title": "Emergency Numbers",
+          "text": "Public ambulance dispatch across Egypt is reachable on 123; private hospital emergency rooms in Cairo operate 24/7."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الاعتماد الوطني (GAHAR)",
+          "text": "تتولى الهيئة العامة للاعتماد والرقابة الصحية (GAHAR) وضع معايير الجودة والسلامة المعتمدة دولياً من ISQua في إطار منظومة التأمين الصحي الشامل."
+        },
+        {
+          "title": "أرقام الطوارئ",
+          "text": "رقم الإسعاف في مصر هو 123، وتعمل أقسام الطوارئ في المستشفيات الكبرى على مدار الساعة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "GAHAR – General Authority for Healthcare Accreditation and Regulation",
+          "title_ar": "الهيئة العامة للاعتماد والرقابة الصحية",
+          "url": "https://www.gahar.gov.eg/",
+          "org": "GAHAR"
+        },
+        {
+          "title_en": "Magdi Yacoub Heart Foundation",
+          "title_ar": "مؤسسة مجدي يعقوب لأمراض وأبحاث القلب",
+          "url": "https://myf-egypt.org/",
+          "org": "MYF"
+        },
+        {
+          "title_en": "Children's Cancer Hospital Egypt 57357",
+          "title_ar": "مستشفى 57357",
+          "url": "https://www.57357.org/",
+          "org": "57357"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "7 historic clubs, palaces & grand hotels · Gezira Club (1882), Mena House (1869) & Old Cataract (1899)",
+      "short_blurb_ar": "7 أندية وقصور وفنادق تاريخية · نادي الجزيرة (1882)، مينا هاوس (1869) وأولد كتراكت (1899)",
+      "meta_desc_en": "Verified guide to Egypt's historic social institutions, Belle Époque grand hotels, and heritage culture: Gezira Sporting Club, Cairo Opera House, Marriott Mena House, Sofitel Legend Old Cataract, and Winter Palace.",
+      "meta_desc_ar": "دليل موثّق للمؤسسات الاجتماعية العريقة والفنادق التاريخية في مصر: نادي الجزيرة الرياضي، دار الأوبرا المصرية، ماريوت مينا هاوس، أولد كتراكت أسوان وقصر وينتر بالاس بالأقصر.",
+      "intro_en": [
+        "Egypt's 19th- and early-20th-century social and architectural heritage—spanning Khedivial palaces, Belle Époque grand hotels along the Nile, and private sporting clubs—remains among the most storied in the Middle East.",
+        "Landmarks such as Marriott Mena House (originally a royal hunting lodge built in 1869), Sofitel Legend Old Cataract Aswan (1899), Sofitel Winter Palace Luxor (1886), and Cairo Opera House preserve centuries of cosmopolitan patronage, classical arts, and equestrian tradition."
+      ],
+      "intro_ar": [
+        "يُعد الموروث الاجتماعي والمعماري المصري منذ القرن التاسع عشر وأوائل القرن العشرين — من القصور الخديوية والفنادق التاريخية على ضفاف النيل والأندية الرياضية العريقة — من أعرق التقاليد في الشرق الأوسط.",
+        "ولا تزال معالم مثل ماريوت مينا هاوس (1869) وسوفيتيل ليجند أولد كتراكت بأسوان (1899) ووينتر بالاس بالأقصر (1886) ودار الأوبرا المصرية تحفظ هذا الإرث الثقافي والمعماري."
+      ],
+      "columns_en": [
+        "Institution / Landmark",
+        "Founded",
+        "Location",
+        "Heritage Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة / المعلم",
+        "التأسيس",
+        "الموقع",
+        "الطابع التراثي"
+      ],
+      "entries": [
+        {
+          "name_en": "Marriott Mena House, Cairo",
+          "name_ar": "ماريوت مينا هاوس، القاهرة",
+          "cols_en": [
+            "1869",
+            "Giza",
+            "Former Khedivial hunting lodge set in 40 acres of gardens facing the Great Pyramid"
+          ],
+          "cols_ar": [
+            "1869",
+            "الجيزة",
+            "استراحة ملكية خديوية سابقة وسط حدائق واسعة مطلة على الهرم الأكبر"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/overview/"
+        },
+        {
+          "name_en": "Sofitel Winter Palace Luxor",
+          "name_ar": "سوفيتيل وينتر بالاس الأقصر",
+          "cols_en": [
+            "1886",
+            "Luxor",
+            "Victorian Nile-front palace hotel famous as Howard Carter's base during the Tutankhamun discovery"
+          ],
+          "cols_ar": [
+            "1886",
+            "الأقصر",
+            "قصر فندقي فيكتوري مطل على النيل اشتهر بارتباطه باكتشاف مقبرة توت عنخ آمون"
+          ],
+          "url": "https://sofitel.accor.com/en/hotels/1661.html"
+        },
+        {
+          "name_en": "Sofitel Legend Old Cataract Aswan",
+          "name_ar": "سوفيتيل ليجند أولد كتراكت أسوان",
+          "cols_en": [
+            "1899",
+            "Aswan",
+            "19th-century Victorian palace overlooking the First Cataract of the Nile and Elephantine Island"
+          ],
+          "cols_ar": [
+            "1899",
+            "أسوان",
+            "قصر تاريخي من القرن التاسع عشر يطل على النيل وجزيرة إلفنتين"
+          ],
+          "url": "https://sofitel.accor.com/en/hotels/1666.html"
+        },
+        {
+          "name_en": "Cairo Opera House",
+          "name_ar": "دار الأوبرا المصرية",
+          "cols_en": [
+            "1869 (original) / 1988 (Gezira)",
+            "Zamalek, Cairo",
+            "National centre for symphony, ballet, opera, and classical Arabic music on Gezira Island"
+          ],
+          "cols_ar": [
+            "1869 (الأصلية) / 1988 (الجزيرة)",
+            "الزمالك، القاهرة",
+            "المركز القومي للموسيقى السيمفونية والباليه والأوبرا والموسيقى العربية الكلاسيكية"
+          ],
+          "url": "https://www.cairoopera.org/"
+        },
+        {
+          "name_en": "Gezira Sporting Club",
+          "name_ar": "نادي الجزيرة الرياضي",
+          "cols_en": [
+            "1882",
+            "Zamalek, Cairo",
+            "Egypt's oldest multi-sport members' club featuring historic golf, polo, equestrian, and tennis grounds"
+          ],
+          "cols_ar": [
+            "1882",
+            "الزمالك، القاهرة",
+            "أقدم نادٍ رياضي واجتماعي في مصر يضم ملاعب الجولف والبولو والفروسية والتنس"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Gezira_Sporting_Club"
+        },
+        {
+          "name_en": "Royal Jewelry Museum",
+          "name_ar": "متحف المجوهرات الملكية",
+          "cols_en": [
+            "1919 palace / 1986 museum",
+            "Zizenia, Alexandria",
+            "Former palace of Princess Fatma Al-Zahra displaying Muhammad Ali dynasty jewels and royal art"
+          ],
+          "cols_ar": [
+            "قصر 1919 / متحف 1986",
+            "زيزينيا، الإسكندرية",
+            "قصر الأميرة فاطمة الزهراء الذي يعرض مقتنيات ومجوهرات أسرة محمد علي"
+          ],
+          "url": "https://egymonuments.gov.eg/museums/royal-jewelry-museum/"
+        },
+        {
+          "name_en": "Azza Fahmy Jewellery",
+          "name_ar": "مجوهرات عزة فهمي",
+          "cols_en": [
+            "1969",
+            "Cairo",
+            "Egypt's foremost heritage jewellery house blending Pharaonic, Islamic, and calligraphic craftsmanship"
+          ],
+          "cols_ar": [
+            "1969",
+            "القاهرة",
+            "أبرز دار مجوهرات مصرية تراثية تمزج الحرفية الفرعونية والإسلامية والخط العربي"
+          ],
+          "url": "https://www.azzafahmy.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Khedivial Cairo Preservation",
+          "text": "Downtown Cairo (Wust El Balad), Garden City, and Zamalek preserve one of the largest ensembles of 19th- and early-20th-century European-Ottoman architecture outside Europe."
+        },
+        {
+          "title": "Private Club Membership",
+          "text": "Historic Egyptian sporting clubs such as Gezira Sporting Club and Alexandria Sporting Club operate as multi-generational member institutions."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "القاهرة الخديوية",
+          "text": "تحفظ منطقة وسط البلد وجاردن سيتي والزمالك واحدة من أكبر مجموعات العمارة الكلاسيكية من القرن التاسع عشر وأوائل العشرين في المنطقة."
+        },
+        {
+          "title": "الأندية الاجتماعية العريقة",
+          "text": "تعمل الأندية التاريخية مثل نادي الجزيرة ونادي سبورتنج بالإسكندرية كمؤسسات عضوية عائلية متوارثة عبر الأجيال."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Cairo Opera House (Official Site)",
+          "title_ar": "دار الأوبرا المصرية",
+          "url": "https://www.cairoopera.org/",
+          "org": "Cairo Opera House"
+        },
+        {
+          "title_en": "Ministry of Tourism and Antiquities – Royal Jewelry Museum",
+          "title_ar": "وزارة السياحة والآثار – متحف المجوهرات الملكية",
+          "url": "https://egymonuments.gov.eg/museums/royal-jewelry-museum/",
+          "org": "MoTA"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "7 luxury hotels, private aviation & yachting hubs · Four Seasons, St. Regis, El Gouna & CIB Private",
+      "short_blurb_ar": "7 فنادق فاخرة وطيران خاص ومراسٍ · فورسيزونز، سانت ريجيس، الجونة والبنك التجاري الدولي",
+      "meta_desc_en": "Verified guide to luxury hospitality, private aviation, marinas, and private banking in Egypt: Four Seasons Cairo & Sharm, The St. Regis Cairo, Abu Tig Marina El Gouna, and CIB Private.",
+      "meta_desc_ar": "دليل موثّق للضيافة الفاخرة والطيران الخاص والمراسي والخدمات المصرفية الخاصة في مصر: فورسيزونز القاهرة وشرم الشيخ، سانت ريجيس القاهرة، مارينا أبو تيج بالجونة والخدمات المصرفية الخاصة.",
+      "intro_en": [
+        "Egypt's luxury hospitality and private services span Nile-front urban flagships in Cairo, Red Sea resort estates in Sharm El Sheikh and El Gouna, Mediterranean summer marinas on the North Coast, and private-wealth banking regulated by the Central Bank of Egypt.",
+        "Private aviation movements operate through Cairo International Airport (CAI), Sphinx International Airport (SPX, near Giza), Sharm El Sheikh (SSH), Hurghada (HRG), and El Alamein (DBB)."
+      ],
+      "intro_ar": [
+        "تمتد خدمات الضيافة الفاخرة والخدمات الخاصة في مصر بين الفنادق المطلة على النيل في القاهرة ومنتجعات البحر الأحمر في شرم الشيخ والجونة ومراسي الساحل الشمالي، إلى جانب الخدمات المصرفية الخاصة الخاضعة لرقابة البنك المركزي المصري.",
+        "وتعمل رحلات الطيران الخاص عبر مطار القاهرة الدولي ومطار سفنكس الدولي (قرب الجيزة) ومطارات شرم الشيخ والغردقة والعلمين."
+      ],
+      "columns_en": [
+        "Provider / Property",
+        "Category",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المزود / المنشأة",
+        "الفئة",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "Four Seasons Hotel Cairo at Nile Plaza",
+          "name_ar": "فندق فورسيزونز القاهرة نايل بلازا",
+          "cols_en": [
+            "Ultra-Luxury Hotel",
+            "Garden City, Cairo",
+            "Flagship Nile-front hotel with residential suites, spa, and fine dining"
+          ],
+          "cols_ar": [
+            "فندق فاخر",
+            "جاردن سيتي، القاهرة",
+            "فندق رائد مطل على النيل يضم أجنحة فندقية وسبا ومطاعم راقية"
+          ],
+          "url": "https://www.fourseasons.com/caironp/"
+        },
+        {
+          "name_en": "The St. Regis Cairo",
+          "name_ar": "فندق سانت ريجيس القاهرة",
+          "cols_en": [
+            "Ultra-Luxury Hotel",
+            "Corniche El Nil, Cairo",
+            "Michael Graves-designed landmark offering St. Regis Butler Service and residences"
+          ],
+          "cols_ar": [
+            "فندق فاخر",
+            "كورنيش النيل، القاهرة",
+            "فندق فاخر بتصميم مايكل جريفز يقدم خدمة الباتلر والأجنحة الفندقية"
+          ],
+          "url": "https://www.marriott.com/en-us/hotels/caixr-the-st-regis-cairo/overview/"
+        },
+        {
+          "name_en": "Four Seasons Resort Sharm El Sheikh",
+          "name_ar": "منتجع فورسيزونز شرم الشيخ",
+          "cols_en": [
+            "Luxury Red Sea Resort",
+            "Sharm El Sheikh, South Sinai",
+            "Private beachfront resort with dive centre, yachts, and hillside villas"
+          ],
+          "cols_ar": [
+            "منتجع فاخر على البحر الأحمر",
+            "شرم الشيخ، جنوب سيناء",
+            "منتجع شاطئي خاص يضم مركز غوص ويخوت وفيلات مطلة على البحر"
+          ],
+          "url": "https://www.fourseasons.com/sharmelsheikh/"
+        },
+        {
+          "name_en": "The Oberoi Beach Resort, Sahl Hasheesh",
+          "name_ar": "منتجع أوبروي سهل حشيش",
+          "cols_en": [
+            "All-Suite Luxury Resort",
+            "Sahl Hasheesh, Red Sea",
+            "Low-density all-suite Red Sea sanctuary on an 850-metre private beach"
+          ],
+          "cols_ar": [
+            "منتجع أجنحة فاخر",
+            "سهل حشيش، البحر الأحمر",
+            "منتجع هادئ من الأجنحة والفيلات الخاصة على شاطئ يمتد 850 متراً"
+          ],
+          "url": "https://www.oberoihotels.com/hotels-in-sahl-hasheesh/"
+        },
+        {
+          "name_en": "Abu Tig Marina (El Gouna)",
+          "name_ar": "مارينا أبو تيج (الجونة)",
+          "cols_en": [
+            "Superyacht Marina",
+            "El Gouna, Red Sea",
+            "Blue Flag deep-water Red Sea marina accommodating yachts up to 50–60 metres"
+          ],
+          "cols_ar": [
+            "مرسى يخوت",
+            "الجونة، البحر الأحمر",
+            "مرسى بحري معتمد على البحر الأحمر يستقبل اليخوت الفاخرة"
+          ],
+          "url": "https://www.elgouna.com/marinas/"
+        },
+        {
+          "name_en": "CIB Private Banking",
+          "name_ar": "الخدمات المصرفية الخاصة — البنك التجاري الدولي (CIB)",
+          "cols_en": [
+            "Private Banking",
+            "Cairo & Nationwide",
+            "Wealth management and private banking division of Egypt's largest private-sector bank"
+          ],
+          "cols_ar": [
+            "مصرفية خاصة",
+            "القاهرة وعلى مستوى الجمهورية",
+            "إدارة الثروات والخدمات المصرفية الخاصة لدى أكبر بنك قطاع خاص في مصر"
+          ],
+          "url": "https://www.cibeg.com/en/personal/segments/private"
+        },
+        {
+          "name_en": "Cairo Airport Company (VIP & Executive Terminals)",
+          "name_ar": "شركة ميناء القاهرة الجوي (صالات كبار الزوار والطيران الخاص)",
+          "cols_en": [
+            "Aviation / FBO",
+            "Cairo International Airport (CAI)",
+            "Dedicated Private Aviation Terminal (Terminal 4) for executive jets and VIP clearances"
+          ],
+          "cols_ar": [
+            "طيران خاص وصالات VIP",
+            "مطار القاهرة الدولي",
+            "مبنى الطيران الخاص (مبنى 4) المخصص للطائرات الخاصة وإنهاء إجراءات كبار الزوار"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Cairo_International_Airport"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Yacht Tourism Portal",
+          "text": "Egypt's Maritime Transport Sector operates an official single-window digital platform for foreign leisure yachts entering Egyptian Red Sea and Mediterranean marinas."
+        },
+        {
+          "title": "Banking Regulation",
+          "text": "All private banks and wealth managers operate under the supervision of the Central Bank of Egypt (CBE) and the Financial Regulatory Authority (FRA)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "النافذة الرقمية لسياحة اليخوت",
+          "text": "تتيح منصة سياحة اليخوت المصرية إنهاء إجراءات دخول اليخوت الأجنبية إلى موانئ البحر الأحمر والمتوسط عبر نافذة رقمية موحدة."
+        },
+        {
+          "title": "الرقابة المصرفية",
+          "text": "تخضع البنوك الخاصة وإدارة الثروات لرقابة البنك المركزي المصري والهيئة العامة للرقابة المالية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Four Seasons Hotel Cairo at Nile Plaza",
+          "title_ar": "فندق فورسيزونز القاهرة نايل بلازا",
+          "url": "https://www.fourseasons.com/caironp/",
+          "org": "Four Seasons"
+        },
+        {
+          "title_en": "CIB Egypt – Private Banking",
+          "title_ar": "البنك التجاري الدولي – الخدمات المصرفية الخاصة",
+          "url": "https://www.cibeg.com/en/personal/segments/private",
+          "org": "CIB"
+        },
+        {
+          "title_en": "Central Bank of Egypt",
+          "title_ar": "البنك المركزي المصري",
+          "url": "https://www.cbe.org.eg/",
+          "org": "CBE"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "8 major cities & Cairo districts · Zamalek, Maadi, New Cairo, Alexandria, Luxor, Aswan & Red Sea",
+      "short_blurb_ar": "8 مدن وأحياء رئيسية · الزمالك، المعادي، القاهرة الجديدة، الإسكندرية، الأقصر، أسوان والبحر الأحمر",
+      "meta_desc_en": "Verified guide to Egypt's main cities and Cairo districts: Zamalek, Maadi, New Cairo, Sheikh Zayed, Alexandria, Luxor, Aswan, and Sharm El Sheikh.",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن المصرية وأحياء القاهرة: الزمالك، المعادي، القاهرة الجديدة، الشيخ زايد، الإسكندرية، الأقصر، أسوان وشرم الشيخ.",
+      "intro_en": [
+        "Egypt's population of over 110 million is concentrated along the Nile Valley, the Nile Delta, and the Mediterranean and Red Sea coasts. Greater Cairo is the Arab world's largest metropolitan area, combining historic island and garden quarters (Zamalek, Maadi, Heliopolis) with vast new urban extensions to the east (New Cairo, New Administrative Capital) and west (Sheikh Zayed, 6th of October).",
+        "Outside Cairo, Alexandria serves as the Mediterranean commercial and cultural capital, Luxor and Aswan anchor Upper Egypt's archaeological heritage, and Sharm El Sheikh and Hurghada/El Gouna lead Red Sea tourism."
+      ],
+      "intro_ar": [
+        "يتركز سكان مصر البالغ عددهم أكثر من 110 ملايين نسمة على ضفاف وادي النيل والدلتا وساحلي المتوسط والبحر الأحمر. وتُعد القاهرة الكبرى أكبر تجمع حضري في العالم العربي، حيث تجمع بين الأحياء التاريخية مثل الزمالك والمعادي ومصر الجديدة والامتدادات العمرانية الحديثة شرقاً وغرباً.",
+        "وخارج القاهرة، تمثل الإسكندرية العاصمة التجارية والثقافية على المتوسط، فيما تتصدر الأقصر وأسوان التراث الأثري في صعيد مصر، وشرم الشيخ والغردقة والجونة سياحة البحر الأحمر."
+      ],
+      "columns_en": [
+        "City / District",
+        "Region",
+        "Character",
+        "Key Anchors"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "الإقليم",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Zamalek (Gezira Island)",
+          "name_ar": "الزمالك (جزيرة الجزيرة)",
+          "cols_en": [
+            "Central Cairo",
+            "Leafy Nile island diplomatic & cultural district",
+            "Embassies, Cairo Opera House, Gezira Sporting Club, art galleries, and cafés"
+          ],
+          "cols_ar": [
+            "وسط القاهرة",
+            "جزيرة نيلية دبلوماسية وثقافية",
+            "السفارات ودار الأوبرا المصرية ونادي الجزيرة والمعارض الفنية"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/cairo"
+        },
+        {
+          "name_en": "Maadi",
+          "name_ar": "المعادي",
+          "cols_en": [
+            "South Cairo",
+            "Tree-lined residential & expatriate quarter",
+            "Cairo American College, Lycée Français du Caire, Wadi Degla Protectorate"
+          ],
+          "cols_ar": [
+            "جنوب القاهرة",
+            "حي سكني هادئ ومشجّر",
+            "الكلية الأمريكية والليسيه الفرنسي ومحمية وادي دجلة"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/cairo"
+        },
+        {
+          "name_en": "New Cairo (Fifth Settlement)",
+          "name_ar": "القاهرة الجديدة (التجمع الخامس)",
+          "cols_en": [
+            "East Cairo",
+            "Modern business, university & gated-community hub",
+            "AUC New Cairo campus, Cairo Festival City, major corporate headquarters"
+          ],
+          "cols_ar": [
+            "شرق القاهرة",
+            "مركز حديث للأعمال والجامعات والمجمعات السكنية",
+            "الجامعة الأمريكية بالقاهرة وكايرو فيستيفال سيتي ومقار الشركات"
+          ],
+          "url": "http://www.newcities.gov.eg/"
+        },
+        {
+          "name_en": "Sheikh Zayed City",
+          "name_ar": "مدينة الشيخ زايد",
+          "cols_en": [
+            "West Cairo (Giza)",
+            "Upscale western suburban hub",
+            "BISC, Arkan Plaza, Zed Park, proximity to Grand Egyptian Museum and Sphinx Airport"
+          ],
+          "cols_ar": [
+            "غرب القاهرة (الجيزة)",
+            "امتداد عمراني راقٍ غرب القاهرة",
+            "المدرسة البريطانية وأركان بلازا وقربها من المتحف المصري الكبير ومطار سفنكس"
+          ],
+          "url": "http://www.newcities.gov.eg/"
+        },
+        {
+          "name_en": "Alexandria",
+          "name_ar": "الإسكندرية",
+          "cols_en": [
+            "Mediterranean Coast",
+            "Historic port & second-largest city",
+            "Bibliotheca Alexandrina, Citadel of Qaitbay, Corniche, and Alexandria Port"
+          ],
+          "cols_ar": [
+            "ساحل المتوسط",
+            "ميناء تاريخي وثاني أكبر مدن مصر",
+            "مكتبة الإسكندرية وقلعة قايتباي والكورنيش وميناء الإسكندرية"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/alexandria"
+        },
+        {
+          "name_en": "Luxor",
+          "name_ar": "الأقصر",
+          "cols_en": [
+            "Upper Egypt",
+            "Open-air Pharaonic heritage capital",
+            "Karnak, Luxor Temple, Valley of the Kings, West Bank, and Nile cruise embarkation"
+          ],
+          "cols_ar": [
+            "صعيد مصر",
+            "أكبر متحف أثري مفتوح في العالم",
+            "الكرنك ومعبد الأقصر ووادي الملوك ومرفأ الرحلات النيلية"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/luxor"
+        },
+        {
+          "name_en": "Aswan",
+          "name_ar": "أسوان",
+          "cols_en": [
+            "Upper Egypt",
+            "Nubian cultural & Nile cataract city",
+            "Philae Temple, Abu Simbel gateway, Old Cataract, and Aswan High Dam"
+          ],
+          "cols_ar": [
+            "صعيد مصر",
+            "مدينة التراث النوبي والشلال الأول",
+            "معبد فيلة وبوابة أبو سمبل وأولد كتراكت والسد العالي"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/aswan"
+        },
+        {
+          "name_en": "Sharm El Sheikh",
+          "name_ar": "شرم الشيخ",
+          "cols_en": [
+            "South Sinai (Red Sea)",
+            "Premier diving, resort & conference city",
+            "Ras Mohammed National Park, Naama Bay, international conference centre"
+          ],
+          "cols_ar": [
+            "جنوب سيناء (البحر الأحمر)",
+            "مدينة منتجعات وغوص ومؤتمرات دولية",
+            "محمية رأس محمد وخليج نعمة ومركز المؤتمرات الدولي"
+          ],
+          "url": "https://www.experienceegypt.eg/en/destinations/sharm-el-sheikh"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Administrative Structure",
+          "text": "Egypt is divided into 27 governorates; Greater Cairo spans Cairo, Giza, and Qalyubia governorates."
+        },
+        {
+          "title": "Urban Transit Links",
+          "text": "Cairo Metro (Lines 1–3), the Light Rail Transit (LRT) to the New Administrative Capital, and regional highways connect central Cairo with eastern and western new cities."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التقسيم الإداري",
+          "text": "تنقسم مصر إلى 27 محافظة، وتمتد القاهرة الكبرى عبر محافظات القاهرة والجيزة والقليوبية."
+        },
+        {
+          "title": "شبكة الربط الحضري",
+          "text": "يربط مترو القاهرة والقطار الكهربائي الخفيف (LRT) قلب القاهرة بالعاصمة الإدارية الجديدة والمدن الجديدة شرقاً وغرباً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Experience Egypt – Official Tourism Portal",
+          "title_ar": "البوابة الرسمية للسياحة المصرية",
+          "url": "https://www.experienceegypt.eg/",
+          "org": "Egyptian Tourism Authority"
+        },
+        {
+          "title_en": "CAPMAS – Central Agency for Public Mobilization and Statistics",
+          "title_ar": "الجهاز المركزي للتعبئة العامة والإحصاء",
+          "url": "https://www.capmas.gov.eg/",
+          "org": "CAPMAS"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "7 malls, lifestyle plazas & historic souks · Cairo Festival City, Mall of Egypt, First Mall & Khan el-Khalili",
+      "short_blurb_ar": "7 مراكز تسوق وأسواق تاريخية · كايرو فيستيفال سيتي، مول مصر، فيرست مول وخان الخليلي",
+      "meta_desc_en": "Verified guide to shopping malls, luxury boutiques, and historic bazaars in Egypt: Cairo Festival City Mall, Mall of Egypt, First Mall Giza, Citystars, Arkan Plaza, and Khan el-Khalili.",
+      "meta_desc_ar": "دليل موثّق لمراكز التسوق والبوتيكات الفاخرة والأسواق التراثية في مصر: كايرو فيستيفال سيتي، مول مصر، فيرست مول الجيزة، سيتي ستارز، أركان بلازا وخان الخليلي.",
+      "intro_en": [
+        "Retail in Greater Cairo spans flagship regional shopping malls developed by Majid Al Futtaim and Al-Futtaim Group, luxury hotel galleries such as First Mall in Giza, open-air lifestyle destinations in Sheikh Zayed and New Cairo, and centuries-old artisan markets led by Khan el-Khalili in Historic Cairo."
+      ],
+      "intro_ar": [
+        "يتنوع مشهد التسوق في القاهرة الكبرى بين المراكز التجارية الإقليمية الكبرى التي تديرها مجموعات مثل ماجد الفطيم والفطيم، وممرات التسوق الفاخرة مثل فيرست مول بالجيزة، والوجهات المفتوحة في الشيخ زايد والقاهرة الجديدة، والأسواق التراثية العريقة وعلى رأسها خان الخليلي."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Cairo Festival City Mall",
+          "name_ar": "كايرو فيستيفال سيتي مول",
+          "cols_en": [
+            "Regional Mall",
+            "New Cairo",
+            "Al-Futtaim flagship mall with 300+ international stores, IKEA, and outdoor dancing fountain village"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "القاهرة الجديدة",
+            "أكثر من 300 متجر عالمي وإيكيا ومنطقة مطاعم ونافورة خارجية"
+          ],
+          "url": "https://www.festivalcitymallcairo.com/home/"
+        },
+        {
+          "name_en": "Mall of Egypt",
+          "name_ar": "مول مصر",
+          "cols_en": [
+            "Regional Mall",
+            "6th of October City, Giza",
+            "Majid Al Futtaim mall housing international fashion brands, Ski Egypt, and VOX Cinemas"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "مدينة 6 أكتوبر، الجيزة",
+            "يضم علامات أزياء عالمية وسكي مصر وسينما فوكس"
+          ],
+          "url": "https://www.mallofegypt.com/"
+        },
+        {
+          "name_en": "City Centre Almaza",
+          "name_ar": "سيتي سنتر ألماظة",
+          "cols_en": [
+            "Regional Mall",
+            "Heliopolis / Sheraton, Cairo",
+            "Majid Al Futtaim retail and dining destination serving East Cairo"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "مصر الجديدة / شيراتون، القاهرة",
+            "وجهة تسوق ومطاعم تابعة لمجموعة ماجد الفطيم في شرق القاهرة"
+          ],
+          "url": "https://www.citycentrealmaza.com/"
+        },
+        {
+          "name_en": "First Mall (Four Seasons First Residence)",
+          "name_ar": "فيرست مول (فورسيزونز فيرست ريزيدنس)",
+          "cols_en": [
+            "Luxury Boutique Gallery",
+            "Giza",
+            "Curated luxury watches, high jewellery, and designer boutiques facing Cairo University gardens"
+          ],
+          "cols_ar": [
+            "معرض بوتيكات فاخرة",
+            "الجيزة",
+            "ساعات فاخرة ومجوهرات وبوتيكات عالمية في فندق فورسيزونز فيرست ريزيدنس"
+          ],
+          "url": "https://www.firstmallcairo.com/"
+        },
+        {
+          "name_en": "Citystars Heliopolis",
+          "name_ar": "سيتي ستارز هليوبوليس",
+          "cols_en": [
+            "Mixed-Use Mall",
+            "Nasr City / Heliopolis",
+            "One of Cairo's largest shopping complexes with 650+ outlets and attached InterContinental hotels"
+          ],
+          "cols_ar": [
+            "مجمع تسوق وفنادق",
+            "مدينة نصر / مصر الجديدة",
+            "أكثر من 650 متجراً متصلة بفنادق إنتركونتيننتال"
+          ],
+          "url": "https://www.citystars-heliopolis.com.eg/"
+        },
+        {
+          "name_en": "Arkan Plaza",
+          "name_ar": "أركان بلازا",
+          "cols_en": [
+            "Open-Air Lifestyle Plaza",
+            "Sheikh Zayed, Giza",
+            "West Cairo's premier dining, local designer boutiques, and contemporary lifestyle promenade"
+          ],
+          "cols_ar": [
+            "وجهة تسوق ومطاعم مفتوحة",
+            "الشيخ زايد، الجيزة",
+            "أبرز وجهة مفتوحة للمطاعم والبوتيكات المحلية والعصرية في غرب القاهرة"
+          ],
+          "url": "https://www.arkanplaza.com/"
+        },
+        {
+          "name_en": "Khan el-Khalili",
+          "name_ar": "خان الخليلي",
+          "cols_en": [
+            "Historic Bazaar (14th Century)",
+            "Historic Cairo",
+            "Iconic Mamluk-era souk for brasswork, textiles, spices, silver, and Egyptian handicrafts"
+          ],
+          "cols_ar": [
+            "سوق تاريخي (القرن الرابع عشر)",
+            "القاهرة التاريخية",
+            "سوق مملوكي عريق للمشغولات النحاسية والفضة والمنسوجات والتوابل والحرف اليدوية"
+          ],
+          "url": "https://egymonuments.gov.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT & Tourist Refund",
+          "text": "Egypt applies a standard 14% Value Added Tax (VAT); foreign visitors may claim VAT refunds on eligible purchases over EGP 1,500 at participating retailers upon departure at major airports."
+        },
+        {
+          "title": "Trading Hours",
+          "text": "Major Cairo malls typically open from 10:00 AM to 10:00 PM or midnight, with extended evening hours on Thursdays, Fridays, and during Ramadan."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضريبة القيمة المضافة والاسترداد السياحي",
+          "text": "تبلغ ضريبة القيمة المضافة القياسية في مصر 14%، ويمكن للزوار الأجانب استرداد الضريبة على المشتريات المؤهلة من المتاجر المشاركة عند المغادرة من المطارات الرئيسية."
+        },
+        {
+          "title": "ساعات العمل",
+          "text": "تعمل المراكز التجارية الكبرى عادة من 10 صباحاً حتى 10 مساءً أو منتصف الليل، مع ساعات ممتدة في عطلة نهاية الأسبوع وشهر رمضان."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Mall of Egypt (Majid Al Futtaim)",
+          "title_ar": "مول مصر (ماجد الفطيم)",
+          "url": "https://www.mallofegypt.com/",
+          "org": "Majid Al Futtaim"
+        },
+        {
+          "title_en": "Cairo Festival City Mall",
+          "title_ar": "كايرو فيستيفال سيتي مول",
+          "url": "https://www.festivalcitymallcairo.com/home/",
+          "org": "Al-Futtaim"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "6 official visitor & resident portals · e-Visa, Central Bank, Cairo Metro, NTRA & EgyptAir",
+      "short_blurb_ar": "6 بوابات رسمية للزوار والمقيمين · التأشيرة الإلكترونية، البنك المركزي، مترو القاهرة وتنظيم الاتصالات",
+      "meta_desc_en": "Verified practical guide to visiting and living in Egypt: official e-Visa portal (visa2egypt.gov.eg), Egyptian Pound currency rules, Cairo Metro, telecoms (NTRA), and local etiquette.",
+      "meta_desc_ar": "دليل عملي موثّق للزيارة والإقامة في مصر: بوابة التأشيرة الإلكترونية الرسمية، قواعد العملة والجنيه المصري، مترو القاهرة، تنظيم الاتصالات والآداب المحلية.",
+      "intro_en": [
+        "Visitors and expatriates arriving in Egypt should rely on official portals for visas, transport, and telecoms. Eligible nationalities can apply online through Egypt's official e-Visa portal (visa2egypt.gov.eg) at least seven days before travel, or obtain a visa on arrival at major international airports where permitted.",
+        "The official currency is the Egyptian Pound (EGP), regulated by the Central Bank of Egypt. Major hotels, malls, and ride-hailing apps accept international cards, while cash remains essential for historic souks, tipping, and small venues."
+      ],
+      "intro_ar": [
+        "يُنصح الزوار والمقيمون في مصر بالاعتماد على البوابات الرسمية للتأشيرات والمواصلات والاتصالات. ويمكن لمواطني الدول المؤهلة التقديم عبر بوابة التأشيرة الإلكترونية الرسمية (visa2egypt.gov.eg) قبل السفر بسبعة أيام على الأقل، أو الحصول على تأشيرة عند الوصول في المطارات الدولية وفق الجنسية.",
+        "العملة الرسمية هي الجنيه المصري (EGP) تحت إشراف البنك المركزي المصري، وتُقبل البطاقات الدولية في الفنادق والمراكز التجارية الكبرى بينما يبقى الدفع النقدي ضرورياً في الأسواق التراثية."
+      ],
+      "columns_en": [
+        "Service / Authority",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الخدمة / الجهة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "entries": [
+        {
+          "name_en": "Egypt e-Visa Official Portal",
+          "name_ar": "البوابة الرسمية للتأشيرة الإلكترونية لمصر",
+          "cols_en": [
+            "Immigration & Visas",
+            "Nationwide",
+            "Official Ministry of Interior portal for single- and multiple-entry tourist e-Visas"
+          ],
+          "cols_ar": [
+            "الهجرة والتأشيرات",
+            "على مستوى الجمهورية",
+            "البوابة الرسمية لوزارة الداخلية لإصدار التأشيرة السياحية الإلكترونية"
+          ],
+          "url": "https://www.visa2egypt.gov.eg/"
+        },
+        {
+          "name_en": "Central Bank of Egypt (CBE)",
+          "name_ar": "البنك المركزي المصري",
+          "cols_en": [
+            "Currency & Banking",
+            "Nationwide",
+            "Official EGP exchange rates, banking regulations, and customs currency declaration limits"
+          ],
+          "cols_ar": [
+            "العملة والبنوك",
+            "على مستوى الجمهورية",
+            "أسعار الصرف الرسمية واللوائح المصرفية وحدود الإفصاح النقدي"
+          ],
+          "url": "https://www.cbe.org.eg/"
+        },
+        {
+          "name_en": "Cairo Metro (ECM)",
+          "name_ar": "مترو أنفاق القاهرة",
+          "cols_en": [
+            "Public Transit",
+            "Greater Cairo",
+            "Three operational metro lines connecting Giza, Downtown, Heliopolis, and suburbs; women-only cars available"
+          ],
+          "cols_ar": [
+            "النقل العام",
+            "القاهرة الكبرى",
+            "ثلاثة خطوط عاملة تربط الجيزة ووسط البلد ومصر الجديدة مع عربات مخصصة للسيدات"
+          ],
+          "url": "https://cairometro.gov.eg/"
+        },
+        {
+          "name_en": "National Telecom Regulatory Authority (NTRA)",
+          "name_ar": "الجهاز القومي لتنظيم الاتصالات (NTRA)",
+          "cols_en": [
+            "Telecoms & SIM Cards",
+            "Nationwide",
+            "Regulator for Egypt's mobile operators (Vodafone, Orange, e& Egypt, WE) and tourist SIM registration"
+          ],
+          "cols_ar": [
+            "الاتصالات وشرائح الهاتف",
+            "على مستوى الجمهورية",
+            "الجهة المنظمة لشركات المحمول (فودافون، أورنج، إي آند، وي) وتسجيل الشرائح"
+          ],
+          "url": "https://www.tra.gov.eg/"
+        },
+        {
+          "name_en": "Egyptian Tourism Authority (Experience Egypt)",
+          "name_ar": "الهيئة المصرية العامة للتنشيط السياحي",
+          "cols_en": [
+            "Tourism Information",
+            "Nationwide",
+            "Official destination guide, cultural calendar, and licensed tourism advisories"
+          ],
+          "cols_ar": [
+            "معلومات سياحية",
+            "على مستوى الجمهورية",
+            "الدليل الرسمي للوجهات والفعاليات والإرشادات السياحية"
+          ],
+          "url": "https://www.experienceegypt.eg/"
+        },
+        {
+          "name_en": "EgyptAir",
+          "name_ar": "مصر للطيران",
+          "cols_en": [
+            "National Flag Carrier",
+            "Cairo Hub & Domestic Network",
+            "Star Alliance carrier linking Cairo (CAI) with Luxor, Aswan, Sharm El Sheikh, Hurghada, and global hubs"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "مطار القاهرة والرحلات الداخلية",
+            "عضو تحالف ستار يربط القاهرة بالأقصر وأسوان وشرم الشيخ والغردقة والوجهات العالمية"
+          ],
+          "url": "https://www.egyptair.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Working Week & Language",
+          "text": "Government offices and banks operate Sunday to Thursday; Friday and Saturday are the weekend. Arabic is the official language, and English is widely spoken in business, hospitality, and tourism."
+        },
+        {
+          "title": "Drone & Photography Rules",
+          "text": "Importing or operating civilian drones without prior Ministry of Defence and Civil Aviation authorisation is strictly prohibited under Egyptian law. Personal smartphone photography in public streets is permitted free of charge under 2022 Ministry of Tourism guidelines, except near military, police, or restricted sites."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أيام العمل واللغة",
+          "text": "تعمل المصالح الحكومية والبنوك من الأحد إلى الخميس، والجمعة والسبت هما عطلة نهاية الأسبوع. اللغة الرسمية هي العربية، وتُستخدم الإنجليزية على نطاق واسع في الأعمال والسياحة."
+        },
+        {
+          "title": "قواعد الطائرات المسيّرة والتصوير",
+          "text": "يُحظر استيراد أو تشغيل الطائرات المسيّرة (الدرونز) دون تصريح مسبق من الجهات المختصة. ويُسمح بالتصوير الشخصي بالهاتف في الشوارع العامة مجاناً باستثناء المواقع العسكرية والأمنية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Egypt e-Visa Official Portal",
+          "title_ar": "بوابة التأشيرة الإلكترونية المصرية",
+          "url": "https://www.visa2egypt.gov.eg/",
+          "org": "Ministry of Interior"
+        },
+        {
+          "title_en": "National Telecom Regulatory Authority (NTRA)",
+          "title_ar": "الجهاز القومي لتنظيم الاتصالات",
+          "url": "https://www.tra.gov.eg/",
+          "org": "NTRA"
+        },
+        {
+          "title_en": "Central Bank of Egypt",
+          "title_ar": "البنك المركزي المصري",
+          "url": "https://www.cbe.org.eg/",
+          "org": "CBE"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "6 university labs & engineering hubs · E-JUST, Nile University, Zewail City, AUC & AASTMT",
+      "short_blurb_ar": "6 مختبرات جامعية ومراكز هندسية · الجامعة المصرية اليابانية، جامعة النيل، مدينة زويل والأمريكية",
+      "meta_desc_en": "Verified guide to robotics research, engineering universities, and competitions in Egypt: E-JUST Mechatronics & Robotics, Nile University Soft Robotics, Zewail City, AUC, and AASTMT.",
+      "meta_desc_ar": "دليل موثّق لأبحاث الروبوتات والجامعات الهندسية في مصر: الجامعة المصرية اليابانية، جامعة النيل، مدينة زويل، الجامعة الأمريكية بالقاهرة والأكاديمية العربية للعلوم والتكنولوجيا.",
+      "intro_en": [
+        "Egypt has built one of the most active academic robotics and mechatronics ecosystems in Africa and the Middle East, anchored by engineering faculties in Cairo and Alexandria and strong student participation in international underwater ROV (MATE) and autonomous-vehicle competitions.",
+        "Flagship research centres include the Egypt-Japan University of Science and Technology (E-JUST) in Borg El Arab, Nile University's Bio-hybrid Soft Robotics Laboratory, Zewail City of Science and Technology, the American University in Cairo (AUC), and the Arab Academy for Science, Technology and Maritime Transport (AASTMT)."
+      ],
+      "intro_ar": [
+        "تمتلك مصر واحدة من أنشط المنظومات الأكاديمية للروبوتات والميكاترونكس في أفريقيا والشرق الأوسط، مدعومة بكليات الهندسة في القاهرة والإسكندرية ومشاركات طلابية بارزة في المسابقات الدولية للغواصات الروبوتية (MATE ROV) والمركبات ذاتية القيادة.",
+        "وتشمل أبرز المراكز البحثية الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST) ومختبر الروبوتات اللينة بجامعة النيل ومدينة زويل والجامعة الأمريكية بالقاهرة والأكاديمية العربية للعلوم والتكنولوجيا."
+      ],
+      "columns_en": [
+        "Institution / Lab",
+        "Type",
+        "Location",
+        "Robotics Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة / المختبر",
+        "النوع",
+        "الموقع",
+        "مجال الروبوتات"
+      ],
+      "entries": [
+        {
+          "name_en": "Egypt-Japan University of Science and Technology (E-JUST)",
+          "name_ar": "الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST)",
+          "cols_en": [
+            "Research University",
+            "New Borg El Arab, Alexandria",
+            "Dedicated Department of Mechatronics and Robotics Engineering with Japanese academic partnerships"
+          ],
+          "cols_ar": [
+            "جامعة بحثية",
+            "برج العرب الجديدة، الإسكندرية",
+            "قسم متخصص لهندسة الميكاترونكس والروبوتات بشراكات أكاديمية يابانية"
+          ],
+          "url": "https://www.ejust.edu.eg/"
+        },
+        {
+          "name_en": "Nile University – Robotics & Smart Systems",
+          "name_ar": "جامعة النيل — الروبوتات والأنظمة الذكية",
+          "cols_en": [
+            "Research University",
+            "Sheikh Zayed, Giza",
+            "Hosts the Bio-hybrid Soft Robotics Laboratory and Smart Engineering Systems Research Center"
+          ],
+          "cols_ar": [
+            "جامعة بحثية",
+            "الشيخ زايد، الجيزة",
+            "تضم مختبر الروبوتات اللينة الحيوية الهجينة ومركز أبحاث الأنظمة الهندسية الذكية"
+          ],
+          "url": "https://nu.edu.eg/"
+        },
+        {
+          "name_en": "Zewail City of Science, Technology and Innovation",
+          "name_ar": "مدينة زويل للعلوم والتكنولوجيا والابتكار",
+          "cols_en": [
+            "National Research Complex",
+            "6th of October City, Giza",
+            "Aerospace, communications, and autonomous systems engineering labs"
+          ],
+          "cols_ar": [
+            "مجمع بحثي قومي",
+            "مدينة 6 أكتوبر، الجيزة",
+            "مختبرات هندسة الفضاء والاتصالات والأنظمة ذاتية التحكم"
+          ],
+          "url": "https://www.zewailcity.edu.eg/"
+        },
+        {
+          "name_en": "The American University in Cairo (AUC)",
+          "name_ar": "الجامعة الأمريكية بالقاهرة",
+          "cols_en": [
+            "Private Research University",
+            "New Cairo",
+            "Mechanical and computer engineering robotics research and student autonomous robotics teams"
+          ],
+          "cols_ar": [
+            "جامعة بحثية خاصة",
+            "القاهرة الجديدة",
+            "أبحاث الروبوتات في الهندسة الميكانيكية والحاسوب وفرق الروبوتات الطلابية"
+          ],
+          "url": "https://www.aucegypt.edu/"
+        },
+        {
+          "name_en": "Arab Academy for Science, Technology & Maritime Transport (AASTMT)",
+          "name_ar": "الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري",
+          "cols_en": [
+            "Regional University",
+            "Alexandria & Cairo",
+            "Leading host and competitor in Egypt's regional MATE Underwater Robotics (ROV) and RoboCup events"
+          ],
+          "cols_ar": [
+            "جامعة إقليمية",
+            "الإسكندرية والقاهرة",
+            "مركز رائد لاستضافة والمنافسة في بطولات الغواصات الروبوتية MATE ROV"
+          ],
+          "url": "https://aast.edu/"
+        },
+        {
+          "name_en": "Cairo University – Faculty of Engineering",
+          "name_ar": "جامعة القاهرة — كلية الهندسة",
+          "cols_en": [
+            "Public Research University",
+            "Giza",
+            "Historic engineering faculty producing industrial automation, control, and mechatronics research"
+          ],
+          "cols_ar": [
+            "جامعة بحثية حكومية",
+            "الجيزة",
+            "كلية هندسة عريقة في أبحاث الأتمتة الصناعية والتحكم والميكاترونكس"
+          ],
+          "url": "https://cu.edu.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "STEM Talent Pool",
+          "text": "Egypt graduates tens of thousands of engineering and computer science students annually, supplying both local industrial automation and global R&D centres."
+        },
+        {
+          "title": "Industrial Adoption",
+          "text": "Robotics deployment in Egypt is concentrated in automotive assembly, pharmaceuticals, food processing, and Suez Canal port logistics."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قاعدة الكفاءات الهندسية",
+          "text": "تخرّج الجامعات المصرية عشرات الآلاف من مهندسي الميكاترونكس وعلوم الحاسوب سنوياً، ما يرفد مراكز البحث والتطوير المحلية والعالمية."
+        },
+        {
+          "title": "التبني الصناعي",
+          "text": "يتركز استخدام الروبوتات الصناعية في مصر في تجميع السيارات والأدوية والصناعات الغذائية ولوجستيات الموانئ."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "E-JUST Official Website",
+          "title_ar": "الموقع الرسمي للجامعة المصرية اليابانية",
+          "url": "https://www.ejust.edu.eg/",
+          "org": "E-JUST"
+        },
+        {
+          "title_en": "Nile University – Bio-hybrid Soft Robotics Lab",
+          "title_ar": "جامعة النيل – مختبر الروبوتات اللينة",
+          "url": "https://nu.edu.eg/",
+          "org": "Nile University"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Emerging sector · Automotive ADAS R&D (Valeo Egypt) & university embodied-intelligence labs",
+      "short_blurb_ar": "قطاع ناشئ · مراكز أبحاث القيادة الذاتية (فاليو مصر) ومختبرات الجامعات البحثية",
+      "meta_desc_en": "Honest overview of embodied AI in Egypt: automotive ADAS and perception software R&D centres in Cairo alongside academic robotics and computer-vision labs.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي المجسّد في مصر: مراكز أبحاث أنظمة القيادة الذاتية والبرمجيات المدمجة في القاهرة ومختبرات الرؤية الحاسوبية بالجامعات.",
+      "context_note_en": "Editorial note: Commercial humanoid and general-purpose embodied AI hardware manufacturing does not yet exist at scale in Egypt. However, Egypt is an established Middle East hub for automotive embedded software, computer vision, and ADAS/autonomous-driving R&D centres serving global OEMs.",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد حالياً صناعة تجارية للروبوتات البشرية أو الذكاء الاصطناعي المجسّد على نطاق واسع في مصر، غير أن القاهرة تُعد مركزاً إقليمياً راسخاً لأبحاث البرمجيات المدمجة للسيارات وأنظمة مساعدة السائق المتقدمة (ADAS) والرؤية الحاسوبية.",
+      "intro_en": [
+        "Rather than domestic humanoid-robot manufacturing, Egypt's practical contribution to embodied AI sits in physical-world perception software, embedded automotive systems, and university control-theory research.",
+        "Global automotive Tier-1 suppliers and semiconductor companies operate large R&D centres in Cairo's Smart Village and Maadi Technology Park, developing sensor-fusion, radar/camera perception, and autonomous-parking algorithms deployed in vehicles worldwide."
+      ],
+      "intro_ar": [
+        "تتركز مساهمة مصر الفعلية في مجال الذكاء الاصطناعي المجسّد في برمجيات الإدراك الحسي للأنظمة الفيزيائية والبرمجيات المدمجة للسيارات وأبحاث التحكم الذكي بالجامعات، وليس في تصنيع الروبوتات البشرية التجارية.",
+        "وتدير شركات عالمية كبرى في مجال السيارات وأشباه الموصلات مراكز بحث وتطوير ضخمة في القرية الذكية والمنطقة التكنولوجية بالمعادي لتطوير خوارزميات دمج المستشعرات والقيادة الذاتية."
+      ],
+      "columns_en": [
+        "Institution / R&D Hub",
+        "Role",
+        "Location",
+        "Embodied AI Relevance"
+      ],
+      "columns_ar": [
+        "المؤسسة / مركز الأبحاث",
+        "الدور",
+        "الموقع",
+        "الصلة بالذكاء الاصطناعي المجسّد"
+      ],
+      "entries": [
+        {
+          "name_en": "Valeo Egypt (Smart Village R&D Centre)",
+          "name_ar": "فاليو مصر (مركز الأبحاث بالقرية الذكية)",
+          "cols_en": [
+            "Global Automotive R&D",
+            "Smart Village, Giza",
+            "One of Valeo's largest global software centres for ADAS, autonomous driving perception, and embedded systems"
+          ],
+          "cols_ar": [
+            "مركز أبحاث سيارات عالمي",
+            "القرية الذكية، الجيزة",
+            "أحد أكبر مراكز فاليو العالمية لبرمجيات أنظمة مساعدة السائق والقيادة الذاتية"
+          ],
+          "url": "https://www.valeo.com/en/egypt/"
+        },
+        {
+          "name_en": "ITIDA – Information Technology Industry Development Agency",
+          "name_ar": "هيئة تنمية صناعة تكنولوجيا المعلومات (إيتيدا)",
+          "cols_en": [
+            "Government Agency",
+            "Smart Village, Giza",
+            "Supports Egypt's embedded-systems, electronics-design, and automotive R&D export ecosystem"
+          ],
+          "cols_ar": [
+            "هيئة حكومية",
+            "القرية الذكية، الجيزة",
+            "تدعم منظومة تصدير البرمجيات المدمجة وتصميم الإلكترونيات وأبحاث السيارات"
+          ],
+          "url": "https://digitalpolicyalert.org/digest/dpa-digital-digest-egypt"
+        },
+        {
+          "name_en": "E-JUST Mechatronics & Robotics Research",
+          "name_ar": "أبحاث الميكاترونكس والروبوتات بالجامعة المصرية اليابانية",
+          "cols_en": [
+            "Academic Research",
+            "Alexandria",
+            "Research in autonomous mobile robots, computer vision, and intelligent control"
+          ],
+          "cols_ar": [
+            "بحث أكاديمي",
+            "الإسكندرية",
+            "أبحاث الروبوتات المتحركة ذاتية القيادة والرؤية الحاسوبية والتحكم الذكي"
+          ],
+          "url": "https://www.ejust.edu.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Automotive Embedded Software Hub",
+          "text": "Under ITIDA's Digital Egypt strategy, Egypt exports automotive embedded software and ADAS engineering services to European, Japanese, and North American automakers."
+        },
+        {
+          "title": "No Commercial Humanoid Makers",
+          "text": "As of December 2026, no Egyptian company manufactures commercial humanoid robots; hardware prototypes remain primarily academic."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مركز إقليمي لبرمجيات السيارات المدمجة",
+          "text": "تُصدّر مصر خدمات هندسة البرمجيات المدمجة وأنظمة القيادة الذاتية لكبرى شركات السيارات العالمية بدعم من هيئة إيتيدا."
+        },
+        {
+          "title": "عدم وجود تصنيع تجاري للروبوتات البشرية",
+          "text": "حتى ديسمبر 2026 لا توجد شركات مصرية تصنّع روبوتات بشرية تجارية، وتبقى النماذج في الإطار الأكاديمي والبحثي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Valeo in Egypt",
+          "title_ar": "فاليو في مصر",
+          "url": "https://www.valeo.com/en/egypt/",
+          "org": "Valeo"
+        },
+        {
+          "title_en": "ITIDA – Information Technology Industry Development Agency",
+          "title_ar": "هيئة تنمية صناعة تكنولوجيا المعلومات (إيتيدا)",
+          "url": "https://digitalpolicyalert.org/digest/dpa-digital-digest-egypt",
+          "org": "ITIDA"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Nascent niche · Gold & natural diamonds dominate; regulated by Egypt's Assay Authority",
+      "short_blurb_ar": "سوق ناشئ محدود · هيمنة الذهب والألماس الطبيعي تحت رقابة مصلحة الدمغة والموازين",
+      "meta_desc_en": "Honest overview of lab-grown diamonds in Egypt: market status, dominance of 21k/18k gold and natural diamonds, and hallmarking oversight by the Egyptian Assay and Weights Authority.",
+      "meta_desc_ar": "نظرة موثّقة على الألماس المصنّع مخبرياً في مصر: واقع السوق، هيمنة الذهب والألماس الطبيعي، ودور مصلحة دمغ المصوغات والموازين.",
+      "context_note_en": "Editorial note: Egypt's fine-jewellery market remains overwhelmingly focused on 21k/18k gold bullion and natural diamonds. Lab-grown diamonds are an early-stage niche with limited retail penetration and no domestic industrial CVD/HPHT diamond manufacturing at scale.",
+      "context_note_ar": "ملاحظة تحريرية: يهيمن الذهب (عيار 21 و18) والألماس الطبيعي بشكل شبه كامل على سوق المجوهرات في مصر، بينما يبقى الألماس المصنّع مخبرياً قطاعاً ناشئاً محدود الانتشار دون مصانع إنتاج صناعي محلية واسعة النطاق.",
+      "intro_en": [
+        "In Egypt, jewellery purchasing is historically tied to gold as a household store of value alongside natural-diamond bridal pieces sold in Cairo's Sagha district, Zamalek, Heliopolis, and major shopping malls.",
+        "Precious metals and gemstone hallmarking fall under the Assay and Weights Authority (affiliated with the Ministry of Supply and Internal Trade), while international certification from GIA or IGI is standard for higher-value diamonds—whether natural or lab-grown."
+      ],
+      "intro_ar": [
+        "يرتبط شراء المجوهرات في مصر تاريخياً بالذهب كوسيلة ادخار، إلى جانب الألماس الطبيعي في مجوهرات الزفاف داخل منطقة الصاغة والزمالك ومصر الجديدة والمراكز التجارية الكبرى.",
+        "وتخضع دمغ المعادن الثمينة وفحص الأحجار لإشراف مصلحة دمغ المصوغات والموازين (التابعة لوزارة التموين)، مع الاعتماد على الشهادات الدولية مثل GIA وIGI للأحجار ذات القيمة العالية."
+      ],
+      "columns_en": [
+        "Institution / Reference",
+        "Role",
+        "Scope",
+        "Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / المرجع",
+        "الدور",
+        "النطاق",
+        "التوجيه"
+      ],
+      "entries": [
+        {
+          "name_en": "GIA (Gemological Institute of America)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "cols_en": [
+            "International Grading Lab",
+            "Global Standard",
+            "Primary independent grading standard used by Egyptian jewellers to distinguish natural vs. laboratory-grown diamonds"
+          ],
+          "cols_ar": [
+            "مختبر تصنيف دولي",
+            "معيار عالمي",
+            "المرجع الدولي الأبرز للتمييز بين الألماس الطبيعي والمصنّع مخبرياً"
+          ],
+          "url": "https://www.gia.edu/"
+        },
+        {
+          "name_en": "IGI (International Gemological Institute)",
+          "name_ar": "المعهد الدولي للأحجار الكريمة (IGI)",
+          "cols_en": [
+            "International Grading Lab",
+            "Global Standard",
+            "Widely used certification body for laboratory-grown diamonds globally and across MENA"
+          ],
+          "cols_ar": [
+            "مختبر تصنيف دولي",
+            "معيار عالمي",
+            "جهة الاعتماد الأكثر انتشاراً عالمياً لتصنيف الألماس المصنّع مخبرياً"
+          ],
+          "url": "https://see.news/marsad-al-dahab-lab-grown-diamonds-open-a-new-industrial-opportunity-for-egypt"
+        },
+        {
+          "name_en": "Ministry of Supply and Internal Trade (Assay Oversight)",
+          "name_ar": "وزارة التموين والتجارة الداخلية (الرقابة على الدمغة)",
+          "cols_en": [
+            "National Ministry",
+            "Egypt",
+            "Parent ministry overseeing Egypt's Assay and Weights Authority for precious-metal hallmarking"
+          ],
+          "cols_ar": [
+            "وزارة وطنية",
+            "مصر",
+            "الوزارة المشرفة على مصلحة دمغ المصوغات والموازين في مصر"
+          ],
+          "url": "http://www.msit.gov.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Disclosure & Certification",
+          "text": "Buyers considering lab-grown diamonds in Egypt should always request an independent GIA or IGI report confirming growth method and laser-inscribed girdle number."
+        },
+        {
+          "title": "Resale Culture",
+          "text": "Because Egyptian jewellery buyers heavily favour resale liquidity—especially in 21k gold—lab-grown diamonds currently represent a very small share of domestic sales."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإفصاح والشهادات",
+          "text": "يُوصى دائماً بطلب شهادة مستقلة من GIA أو IGI توثّق نوع الألماس وطريقة إنتاجه والرقم المحفور بالليزر."
+        },
+        {
+          "title": "ثقافة إعادة البيع",
+          "text": "نظراً لتركيز المستهلك المصري على القيمة الادخارية وسهولة إعادة البيع خاصة في الذهب، لا تزال حصة الألماس المخبري محدودة للغاية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Gemological Institute of America (GIA) – Lab-Grown Diamonds",
+          "title_ar": "معهد GIA – الألماس المصنّع مخبرياً",
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "org": "GIA"
+        },
+        {
+          "title_en": "International Gemological Institute (IGI)",
+          "title_ar": "المعهد الدولي للأحجار الكريمة (IGI)",
+          "url": "https://see.news/marsad-al-dahab-lab-grown-diamonds-open-a-new-industrial-opportunity-for-egypt",
+          "org": "IGI"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "6 national AI bodies & infrastructure pillars · National AI Strategy 2025–2030, NCAI, MCIT & AIC",
+      "short_blurb_ar": "6 جهات وطنية وركائز بنية تحتية · استراتيجية الذكاء الاصطناعي 2025–2030 ووزارة الاتصالات",
+      "meta_desc_en": "Verified guide to sovereign AI and digital infrastructure in Egypt: National AI Strategy (2nd Edition 2025–2030), NCAI, MCIT, Applied Innovation Center, Data Protection Law 151/2020, and Telecom Egypt subsea cables.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي والبنية التحتية الرقمية في مصر: الاستراتيجية الوطنية للذكاء الاصطناعي 2025–2030، المجلس الوطني، وزارة الاتصالات، مركز الابتكار التطبيقي وقانون حماية البيانات.",
+      "intro_en": [
+        "Egypt launched the second edition of its National Artificial Intelligence Strategy (2025–2030) in January 2025 under the National Council for Artificial Intelligence (NCAI) and the Ministry of Communications and Information Technology (MCIT), focusing on six pillars: governance, technology, data, infrastructure, ecosystem, and talent.",
+        "Geographically, Egypt is also one of the world's most critical subsea-cable corridors—linking Europe, Africa, the Middle East, and Asia via the Suez corridor—supported by Telecom Egypt's subsea infrastructure and commercial carrier-neutral data centres in Cairo."
+      ],
+      "intro_ar": [
+        "أطلقت مصر النسخة الثانية من الاستراتيجية الوطنية للذكاء الاصطناعي (2025–2030) في يناير 2025 تحت إشراف المجلس الوطني للذكاء الاصطناعي ووزارة الاتصالات وتكنولوجيا المعلومات، مرتكزة على ستة محاور: الحوكمة، التكنولوجيا، البيانات، البنية التحتية، النظام البيئي، وبناء القدرات.",
+        "كما تمثل مصر ممراً استراتيجياً عالمياً للكابلات البحرية الدولية التي تربط أوروبا وأفريقيا والشرق الأوسط وآسيا، مدعومة ببنية المصرية للاتصالات ومراكز البيانات المحايدة في القاهرة."
+      ],
+      "columns_en": [
+        "Institution / Initiative",
+        "Role",
+        "Location",
+        "Key Scope"
+      ],
+      "columns_ar": [
+        "الجهة / المبادرة",
+        "الدور",
+        "الموقع",
+        "النطاق الرئيسي"
+      ],
+      "entries": [
+        {
+          "name_en": "Ministry of Communications and Information Technology (MCIT)",
+          "name_ar": "وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)",
+          "cols_en": [
+            "Lead Ministry",
+            "New Administrative Capital / Smart Village",
+            "Leads Digital Egypt and Egypt's National AI Strategy 2025–2030"
+          ],
+          "cols_ar": [
+            "الوزارة المسؤولة",
+            "العاصمة الإدارية / القرية الذكية",
+            "تقود مبادرة مصر الرقمية والاستراتيجية الوطنية للذكاء الاصطناعي 2025–2030"
+          ],
+          "url": "https://dig.watch/resource/egypts-national-ai-strategy-second-edition-2025-2030"
+        },
+        {
+          "name_en": "National Council for Artificial Intelligence (NCAI)",
+          "name_ar": "المجلس الوطني للذكاء الاصطناعي",
+          "cols_en": [
+            "National Governance Body",
+            "Cairo",
+            "Inter-ministerial body overseeing AI governance, Egyptian Charter for Responsible AI, and strategy execution"
+          ],
+          "cols_ar": [
+            "هيئة حوكمة وطنية",
+            "القاهرة",
+            "يشرف على حوكمة الذكاء الاصطناعي والميثاق المصري للذكاء الاصطناعي المسؤول وتنفيذ الاستراتيجية"
+          ],
+          "url": "https://dig.watch/resource/egypts-national-ai-strategy-second-edition-2025-2030"
+        },
+        {
+          "name_en": "Applied Innovation Center (AIC)",
+          "name_ar": "مركز الابتكار التطبيقي (AIC)",
+          "cols_en": [
+            "National AI R&D Lab",
+            "Smart Village, Giza",
+            "MCIT research hub building Arabic NLP, healthcare, and agriculture AI applications"
+          ],
+          "cols_ar": [
+            "مختبر أبحاث ذكاء اصطناعي وطني",
+            "القرية الذكية، الجيزة",
+            "ذراع بحثي تابع لوزارة الاتصالات لتطوير تطبيقات معالجة اللغة العربية والصحة والزراعة"
+          ],
+          "url": "https://digitalpolicyalert.org/digest/dpa-digital-digest-egypt"
+        },
+        {
+          "name_en": "Telecom Egypt (Subsea Cables & Regional Data Hub)",
+          "name_ar": "المصرية للاتصالات (الكابلات البحرية ومركز البيانات الإقليمي)",
+          "cols_en": [
+            "National Telecom & Data Infrastructure",
+            "Cairo & Coastal Landing Stations",
+            "Operates Egypt's international subsea cable crossings and Regional Data Hub (RDH) in Smart Village"
+          ],
+          "cols_ar": [
+            "بنية اتصالات ومراكز بيانات",
+            "القاهرة ومحطات الإنزال الساحلية",
+            "تدير عبور الكابلات البحرية الدولية ومركز البيانات الإقليمي (RDH) بالقرية الذكية"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Telecom_Egypt"
+        },
+        {
+          "name_en": "Raya Data Center",
+          "name_ar": "مركز بيانات راية",
+          "cols_en": [
+            "Tier III Commercial Data Centre",
+            "6th of October City, Giza",
+            "Uptime Institute Tier III certified commercial colocation and cloud-hosting facility"
+          ],
+          "cols_ar": [
+            "مركز بيانات تجاري Tier III",
+            "مدينة 6 أكتوبر، الجيزة",
+            "مركز بيانات معتمد من معهد Uptime فئة Tier III للاستضافة والحوسبة السحابية"
+          ],
+          "url": "https://rayacorp.com/"
+        },
+        {
+          "name_en": "Digital Egypt (Egypt's National e-Government Platform)",
+          "name_ar": "منصة مصر الرقمية",
+          "cols_en": [
+            "National Digital Services",
+            "Nationwide",
+            "Unified digital identity and public-service portal supporting Egypt's data-driven governance"
+          ],
+          "cols_ar": [
+            "خدمات حكومية رقمية",
+            "على مستوى الجمهورية",
+            "البوابة الموحدة للخدمات الحكومية الرقمية في مصر"
+          ],
+          "url": "https://digital.gov.eg/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Personal Data Protection Law No. 151 of 2020",
+          "text": "Establishes statutory rules for personal-data processing, cross-border data transfers, and the creation of Egypt's Personal Data Protection Center."
+        },
+        {
+          "title": "Egyptian Charter for Responsible AI",
+          "text": "Published by NCAI in 2023 as ethical and operational guidelines for human-centric, transparent AI systems in public and private sectors."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون حماية البيانات الشخصية رقم 151 لسنة 2020",
+          "text": "يضع الإطار القانوني لمعالجة البيانات الشخصية ونقلها عبر الحدود وإنشاء مركز حماية البيانات الشخصية."
+        },
+        {
+          "title": "الميثاق المصري للذكاء الاصطناعي المسؤول",
+          "text": "أصدره المجلس الوطني للذكاء الاصطناعي عام 2023 كإطار إرشادي للشفافية والحوكمة الأخلاقية في القطاعين العام والخاص."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MCIT – Artificial Intelligence Portal",
+          "title_ar": "وزارة الاتصالات – بوابة الذكاء الاصطناعي",
+          "url": "https://dig.watch/resource/egypts-national-ai-strategy-second-edition-2025-2030",
+          "org": "MCIT"
+        },
+        {
+          "title_en": "Egypt's National AI Strategy 2025–2030 (MCIT)",
+          "title_ar": "الاستراتيجية الوطنية للذكاء الاصطناعي 2025–2030",
+          "url": "https://digitalpolicyalert.org/change/12530-the-second-version-of-the-national-artificial-intelligence-strategy",
+          "org": "MCIT / NCAI"
+        },
+        {
+          "title_en": "National Council for Artificial Intelligence (ai.gov.eg)",
+          "title_ar": "المجلس الوطني للذكاء الاصطناعي",
+          "url": "https://dig.watch/resource/egypts-national-ai-strategy-second-edition-2025-2030",
+          "org": "NCAI"
+        }
+      ]
+    },
+    "camel-racing": {
+      "short_blurb_en": "4 verified tracks & governing bodies · Sharm El Sheikh International Track & Sinai heritage festivals",
+      "short_blurb_ar": "4 مضامير وهيئات منظمة · مضمار شرم الشيخ الدولي ومهرجانات الهجن في سيناء ومطروح",
+      "meta_desc_en": "Verified guide to camel racing in Egypt: the Sharm El Sheikh International Camel Racing Track, Egyptian Camel Racing Federation, South Sinai festivals, and Arab Camel Racing Federation participation.",
+      "meta_desc_ar": "دليل موثّق لسباقات الهجن في مصر: مضمار شرم الشيخ الدولي لسباقات الهجن، الاتحاد المصري للهجن، ومهرجانات سيناء ومطروح تحت إشراف وزارة الشباب والرياضة.",
+      "intro_en": [
+        "Camel racing (سِباق الهُجن) is an active Bedouin heritage sport in Egypt, concentrated in South Sinai, North Sinai, Ismailia, Marsa Matrouh, and the New Valley. The flagship venue is the Sharm El Sheikh International Camel Racing Track, developed with UAE support and capable of hosting pan-Arab championships.",
+        "Races are organised by the Egyptian Camel Racing Federation under the umbrella of the Ministry of Youth and Sports and the Arab Camel Racing Federation, with robot jockeys used in formal competitive events."
+      ],
+      "intro_ar": [
+        "تُعد سباقات الهجن رياضة تراثية بدوية نشطة في مصر، وتتركز في جنوب وشمال سيناء والإسماعيلية ومرسى مطروح والوادي الجديد، ويتصدرها مضمار شرم الشيخ الدولي لسباقات الهجن الذي يستضيف بطولات عربية ودولية.",
+        "وتُنظم السباقات تحت إشراف الاتحاد المصري للهجن ووزارة الشباب والرياضة والاتحاد العربي لسباقات الهجن، مع استخدام الراكب الآلي في المنافسات الرسمية."
+      ],
+      "columns_en": [
+        "Venue / Authority",
+        "Role",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المضمار / الجهة",
+        "الدور",
+        "الموقع",
+        "النبذة"
+      ],
+      "entries": [
+        {
+          "name_en": "Sharm El Sheikh International Camel Racing Track",
+          "name_ar": "مضمار شرم الشيخ الدولي لسباقات الهجن",
+          "cols_en": [
+            "Flagship Racing Track",
+            "Sharm El Sheikh, South Sinai",
+            "6-kilometre international-standard track with grandstands, veterinary clinic, and Bedouin heritage village hosting annual Arab championships"
+          ],
+          "cols_ar": [
+            "مضمار دولي رئيسي",
+            "شرم الشيخ، جنوب سيناء",
+            "مضمار دولي بطول 6 كم يضم منصة رئيسية ومستشفى بيطرياً وقرية تراثية ويستضيف البطولات العربية"
+          ],
+          "url": "https://www.egyptindependent.com/camel-racing-track-in-sharm-best-in-africa/"
+        },
+        {
+          "name_en": "Ministry of Youth and Sports (Egypt)",
+          "name_ar": "وزارة الشباب والرياضة المصرية",
+          "cols_en": [
+            "Government Oversight",
+            "Cairo / Nationwide",
+            "National sports ministry overseeing the Egyptian Camel Racing Federation and regional heritage festivals"
+          ],
+          "cols_ar": [
+            "إشراف حكومي",
+            "القاهرة / على مستوى الجمهورية",
+            "الوزارة المشرفة على الاتحاد المصري للهجن والمهرجانات الإقليمية"
+          ],
+          "url": "https://www.emys.gov.eg/"
+        },
+        {
+          "name_en": "South Sinai Governorate – Annual Camel Racing Festival",
+          "name_ar": "محافظة جنوب سيناء — مهرجان شرم الشيخ الدولي للهجن",
+          "cols_en": [
+            "Regional Host",
+            "South Sinai",
+            "Co-organises the flagship winter Sharm El Sheikh International Camel Racing & Heritage Festival with delegations from across the Arab world"
+          ],
+          "cols_ar": [
+            "الجهة المستضيفة",
+            "جنوب سيناء",
+            "تشارك في تنظيم مهرجان شرم الشيخ الدولي السنوي للهجن والتراث بمشاركة وفود عربية"
+          ],
+          "url": "https://www.southsinai.gov.eg/"
+        },
+        {
+          "name_en": "Arab Camel Racing Federation (Egypt Member)",
+          "name_ar": "الاتحاد العربي لسباقات الهجن (عضوية مصر)",
+          "cols_en": [
+            "Regional Federation",
+            "Pan-Arab (active in Egypt)",
+            "Coordinates cross-border Arab camel-racing circuits including Egyptian-UAE joint festivals in Sharm El Sheikh and Alamein"
+          ],
+          "cols_ar": [
+            "اتحاد إقليمي",
+            "عربي (نشط في مصر)",
+            "ينسق البطولات العربية المشتركة ومنها مهرجانات شرم الشيخ والعلمين"
+          ],
+          "url": "https://www.wam.ae/en/article/blahsn8-egypt-hosts-first-preliminary-camel-race"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Season & Climate",
+          "text": "Major Egyptian camel racing festivals run during the cooler months from October through April, particularly in South Sinai (Sharm El Sheikh) and along the North Coast (Alamein / Matrouh)."
+        },
+        {
+          "title": "UAE–Egypt Partnership",
+          "text": "Joint festivals with the UAE Camel Racing Federation have upgraded Sharm El Sheikh's track facilities, veterinary support, and international prize pools."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "موسم السباقات",
+          "text": "تُقام أبرز مهرجانات سباقات الهجن في مصر خلال الأشهر المعتدلة من أكتوبر إلى أبريل، لا سيما في شرم الشيخ والعلمين ومطروح."
+        },
+        {
+          "title": "التعاون المصري الإماراتي",
+          "text": "أسهمت المهرجانات المشتركة مع اتحاد الإمارات لسباقات الهجن في تطوير مضمار شرم الشيخ والخدمات البيطرية ورفع مستوى المنافسات الدولية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Emirates News Agency (WAM) – Egypt Hosts Preliminary Camel Race",
+          "title_ar": "وكالة أنباء الإمارات (وام) – استضافة مصر لسباقات الهجن",
+          "url": "https://www.wam.ae/en/article/blahsn8-egypt-hosts-first-preliminary-camel-race",
+          "org": "WAM"
+        },
+        {
+          "title_en": "Egypt Independent – Sharm El Sheikh Camel Racing Track",
+          "title_ar": "إيجيبت إندبندنت – مضمار شرم الشيخ لسباقات الهجن",
+          "url": "https://www.egyptindependent.com/camel-racing-track-in-sharm-best-in-africa/",
+          "org": "Egypt Independent"
+        },
+        {
+          "title_en": "Ministry of Youth and Sports (Egypt)",
+          "title_ar": "وزارة الشباب والرياضة المصرية",
+          "url": "https://www.emys.gov.eg/",
+          "org": "MoYS"
+        }
+      ]
+    }
+  }
+}
