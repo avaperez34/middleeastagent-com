@@ -43,7 +43,22 @@
             "السالمية، الكويت",
             "22 قاعة تشمل التاريخ الطبيعي والعلوم والفضاء والعلوم العربية الإسلامية والفنون"
           ],
-          "url": "https://www.ascckw.com/"
+          "url": "https://www.ascckw.com/",
+          "cols_fr": [
+            "Le complexe du musée national",
+            "Salmiya, Koweït",
+            "22 galeries dans l'histoire naturelle, la science, l'espace, la science arabe-islamique et les beaux-arts"
+          ],
+          "cols_tr": [
+            "Ulusal Müzeler Kompleksu",
+            "Salmiya, Kuveyt",
+            "Doğal Tarih, Bilim, Uzay, Arap-İslam Bilim ve Güzel Sanatlar boyunca 22 galeri"
+          ],
+          "cols_ckb": [
+            "کۆلێکسێکی مۆزەخانەی نیشتمانی",
+            "سلێمانی، کوێت",
+            "22 گالری لە مێژوی سروشتی، زانست، فەزا، زانست و هونەری جوان"
+          ]
         },
         {
           "name_en": "Souq Al-Mubarakiya",
@@ -58,7 +73,22 @@
             "مدينة الكويت (العاصمة)",
             "سوق عريق منذ أكثر من 200 عام للتوابل والتمور والعود والذهب والمأكولات الكويتية"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Marché traditionnel historique",
+            "La ville du Koweït (Al-Asimah)",
+            "Souq du patrimoine de 200 ans pour les épices, les dattes, l'oud, l'or, les antiquités et la cuisine traditionnelle koweïtienne"
+          ],
+          "cols_tr": [
+            "Tarihi Geleneksel Pazar",
+            "Kuveyt Şehri (Al-Asimah)",
+            "200 yıllık baharatlar, tarihler, oud, altın, antik şeyler ve geleneksel Kuveyt yemekleri için miras souq"
+          ],
+          "cols_ckb": [
+            "بازاڕی مێژوویی و ڕەوشتی",
+            "شاری کوێت (عەسیمە)",
+            "200 ساڵەی میرات بۆ میوە، خورما، oud، زێڕ، کۆنە و خواردنە نەریتیە کوەیتییەکان"
+          ]
         },
         {
           "name_en": "Kuwait Towers",
@@ -73,7 +103,22 @@
             "شارع الخليج العربي، شرق",
             "افتُتحت عام 1979؛ أيقونة معمارية كويتية مدرجة في القائمة التمهيدية لليونسكو"
           ],
-          "url": "https://www.tec.com.kw/"
+          "url": "https://www.tec.com.kw/",
+          "cols_fr": [
+            "Icon de l'architecture nationale",
+            "rue du golfe arabe, Sharq",
+            "Inauguré en 1979; Liste tentative de l'UNESCO monument du patrimoine moderne avec sphère d'observation"
+          ],
+          "cols_tr": [
+            "Ulusal Mimarlık İkonu",
+            "Arabian Gulf Street, Sharq",
+            "1979 yılında açıldı; UNESCO'nun Modern Miras Listesinde gözlem alanı ile modern miras simgesi"
+          ],
+          "cols_ckb": [
+            "ئایکۆنی نیشتمانی ئەندازیاری",
+            "شەقامی عەرەبی کەنداو، شارق",
+            "1979; دەستپێکردن؛ لیستی کاتیی یونیسکۆ شوێنەواری مۆدێرن لەگەڵ کایەی چاودێری"
+          ]
         },
         {
           "name_en": "Sadu House (Al Sadu Society)",
@@ -88,7 +133,22 @@
             "شارع الخليج العربي، مدينة الكويت",
             "يصون حرفة حياكة السدو التقليدية المسجلة في اليونسكو للتراث غير المادي"
           ],
-          "url": "https://alsadu.org.kw/"
+          "url": "https://alsadu.org.kw/",
+          "cols_fr": [
+            "Musée du patrimoine immatériel et du tissage",
+            "rue du golfe arabe, ville du Koweït",
+            "Préserve la tradition du tisserand bédouin Al-Sadu (Patrimonie culturel immatériel de l'UNESCO)"
+          ],
+          "cols_tr": [
+            "Maddi Miras ve Ağlama Müzesi",
+            "Arabian Gulf Street, Kuveyt Şehri",
+            "Geleneksel Bedouin Al-Sadu dokusunu koruyor (UNESCO Maddi Olmayan Kültür Mirası)"
+          ],
+          "cols_ckb": [
+            "مۆزەخانەی خەسڵەت و دەزگای خەسڵەت",
+            "شەقامی عەرەبی کەنداو، شاری کوێت",
+            "پارێزگاری لە پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکان"
+          ]
         },
         {
           "name_en": "Sheikh Jaber Al-Ahmad Cultural Centre (JACC)",
@@ -103,7 +163,22 @@
             "مدينة الكويت",
             "دار الأوبرا الوطنية وقاعات الموسيقى والمسرح في قلب العاصمة"
           ],
-          "url": "https://www.jacc-kw.com/"
+          "url": "https://www.jacc-kw.com/",
+          "cols_fr": [
+            "Centre des arts du spectacle et de la culture",
+            "La ville du Koweït",
+            "Opéra national, salles de concert, centre de musique et monument architectural"
+          ],
+          "cols_tr": [
+            "Performing Arts & Cultural Centre",
+            "Kuveyt Şehri",
+            "Ulusal Opera evi, konser salonları, müzik merkezi ve mimari bir simge"
+          ],
+          "cols_ckb": [
+            "سەنتەری هونەری و کولتووری",
+            "شاری کوێت",
+            "ئۆپەرە نیشتمانییەكان، هۆڵەكانی كۆنسێرت، سەنتەری مۆسیقا و شوێنەوارێكی بینایی"
+          ]
         },
         {
           "name_en": "Tareq Rajab Museum",
@@ -118,7 +193,22 @@
             "الجابرية، الكويت",
             "تأسس عام 1980؛ يضم مخطوطات نادرة وخطاً عربياً وخزفاً ومجوهرات وأزياء خليجية"
           ],
-          "url": "https://trmkt.org/"
+          "url": "https://trmkt.org/",
+          "cols_fr": [
+            "Musée privé d'art et d'ethnographie islamique",
+            "Jabriya, Koweït",
+            "Fondée en 1980; manuscrits islamiques rares, calligraphie, céramique, bijoux et costumes du Golfe"
+          ],
+          "cols_tr": [
+            "Özel İslam Sanatı & Etnoğrafya Müzesi",
+            "Jabriya, Kuveyt",
+            "1980 yılında kurulmuştur; nadir İslam elyazmaları, kaligrafi, seramik, mücevher ve Körfez kostümleri"
+          ],
+          "cols_ckb": [
+            "مۆزەخانەی تایبەتی هونەری ئیسلامی و نەتەوایەتی",
+            "جەبریا، کوێت",
+            "دامەزراوە ١٩٨٠؛ دەستنوسییە نایابەکانی ئیسلامی، خەتەنووس، سیرامیک، زیو و جلوبەرگەکانی کەنداو"
+          ]
         },
         {
           "name_en": "Dar al-Athar al-Islamiyyah (Amricani Cultural Centre)",
@@ -133,7 +223,22 @@
             "مدينة الكويت",
             "تشرف على مجموعة الصباح للفن الإسلامي في مبنى المستشفى الأمريكاني التاريخي"
           ],
-          "url": "https://darmuseum.org.kw/"
+          "url": "https://darmuseum.org.kw/",
+          "cols_fr": [
+            "Institut d'art islamique",
+            "La ville du Koweït",
+            "Gardien de la collection d'art islamique Al-Sabah, située dans l'hôpital historique de 1914"
+          ],
+          "cols_tr": [
+            "İslam Sanat Kurumu",
+            "Kuveyt Şehri",
+            "Tarihi 1914 hastane binasında yer alan İslam sanatı koleksiyonunun muhafızı"
+          ],
+          "cols_ckb": [
+            "پەیمانگای هونەری ئیسلامی",
+            "شاری کوێت",
+            "پارێزەری کۆلێکسیۆنی ئەلبەح لە هونەری ئیسلامی لە بینای نەخۆشخانەی مێژوویی ساڵی ١٩١٤ دا"
+          ]
         },
         {
           "name_en": "Failaka Island Archaeological Sites",
@@ -148,7 +253,22 @@
             "20 كم قبالة مدينة الكويت",
             "مستوطنات حضارة دلمون وآثار قلعة هلنستية وقرية كويتية تاريخية"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Île du patrimoine archéologique",
+            "20 km au large de la ville du Koweït (Golfe arabe)",
+            "Les colonies de l'âge du bronze de Dilmun, les vestiges de la forteresse hellénistique et le village historique du Koweït"
+          ],
+          "cols_tr": [
+            "Arkeolojik Miras Adası",
+            "Kuveyt Şehri'nin (Arap Körfezi) 20 km uzaklığında",
+            "Dilmun Bronz Çağı yerleşimleri, Yunanlı kale kalıntıları ve tarihi Kuveyt köyü"
+          ],
+          "cols_ckb": [
+            "دوورگەی شوێنەواری",
+            "20 کیلۆمەتر لە شاری کوەیت (خەڵکی عەرەبی)",
+            "نیشتەجێبوونەکانی سەردەمی کانزەی دیلمون، پاشماوەی قەڵای یۆنانی و گوندێکی مێژوویی کوەیت"
+          ]
         }
       ],
       "facts_en": [
@@ -184,19 +304,94 @@
           "title_en": "National Council for Culture, Arts and Letters (NCCAL)",
           "title_ar": "المجلس الوطني للثقافة والفنون والآداب",
           "url": "https://www.nccal.gov.kw/",
-          "org": "NCCAL Kuwait"
+          "org": "NCCAL Kuwait",
+          "title_fr": "Conseil national pour la culture, les arts et les lettres (CCNA)",
+          "title_tr": "Ulusal Kültür, Sanatlar ve Edebiyat Konseyi (NCCAL)",
+          "title_ckb": "ئەنجومەنی نیشتمانیی رۆشنبیری و هونەری و ئەدەبیات (NCCAL)"
         },
         {
           "title_en": "Sheikh Abdullah Al Salem Cultural Centre",
           "title_ar": "مركز الشيخ عبدالله السالم الثقافي",
           "url": "https://www.ascckw.com/",
-          "org": "ASCC Kuwait"
+          "org": "ASCC Kuwait",
+          "title_fr": "Centre culturel Sheikh Abdullah Al Salem",
+          "title_tr": "Şeyh Abdullah Al Salem Kültür Merkezi",
+          "title_ckb": "سەنتەری رۆشنبیری شێخ عەبدوڵڵا ئەل سالم"
         },
         {
           "title_en": "Al Sadu Society (Sadu House)",
           "title_ar": "جمعية السدو (بيت السدو)",
           "url": "https://alsadu.org.kw/",
-          "org": "Al Sadu Society"
+          "org": "Al Sadu Society",
+          "title_fr": "Société Al Sadu (Maison du Sadu)",
+          "title_tr": "Al Sadu Society (Sadu Evi)",
+          "title_ckb": "کۆمەڵەی ئەلسەدو (ماڵەی سەدو)"
+        }
+      ],
+      "short_blurb_fr": "8 sites culturels et du patrimoine · Sadu House, Souq Al-Mubarakiya et Failaka",
+      "meta_desc_fr": "Guide vérifié du patrimoine et de l'identité culturelle du Koweït: Tours du Koweït, Souq Al-Mubarakiya, Sadu House, Centre culturel Sheikh Abdullah Al Salem, JACC et île Failaka.",
+      "columns_fr": [
+        "Marque de référence / établissement",
+        "Catégorie",
+        "Localisation",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Patrimoine immatériel de l'UNESCO - Al-Sadu",
+          "text": "Le tissu traditionnel bédouin Al-Sadu a été inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO, défendue au Koweït par Sadu House."
+        },
+        {
+          "title": "L'institution Diwaniya",
+          "text": "La culture du Koweït, la diwaniya, est une tradition sociale protégée où les familles et les dirigeants civiques organisent des réunions hebdomadaires ouvertes."
+        },
+        {
+          "title": "Surveillance du NCCAL",
+          "text": "Le Conseil national pour la culture, les arts et les lettres (nccal.gov.kw) gère les musées, les sites archéologiques et les festivals du patrimoine du Koweït."
+        }
+      ],
+      "short_blurb_tr": "8 kültürel ve miras simgesi · Sadu House, Souq Al-Mubarakiya & Failaka",
+      "meta_desc_tr": "Kuveyt'in mirası ve kültürel kimliği için doğrulanmış rehber: Kuveyt Kulesi, Souq Al-Mubarakiya, Sadu House, Şeyh Abdullah Al Salem Kültür Merkezi, JACC ve Failaka Adası.",
+      "columns_tr": [
+        "Önemli Nokta / Kurum",
+        "Kategori",
+        "Yerleşim",
+        "Önemli Noktalar"
+      ],
+      "facts_tr": [
+        {
+          "title": "UNESCO Maddi Olmayan Mirası - Al-Sadu",
+          "text": "Geleneksel Bedüin El-Sadu dokusu, Kuveyt'te Sadu House tarafından savunduğu UNESCO'nun Maddi Olmayan Kültürel Mirasları Temsilci Listesi'ne kaydedildi."
+        },
+        {
+          "title": "Diwaniya Kurumu",
+          "text": "Kuveyt'in diwaniya kültürü, ailelerin ve halk liderlerinin açık haftalık toplantılar düzenlediği korunan bir sosyal geleneğidir."
+        },
+        {
+          "title": "NCCAL Denetim",
+          "text": "Küveyt'in müzelerini, arkeolojik alanlarını ve miras festivallerini Ulusal Kültür, Sanatlar ve Edebiyat Konseyi (nccal.gov.kw) yönetir."
+        }
+      ],
+      "short_blurb_ckb": "8 شوێنەوار و شوێنەوارەکانی رۆشنبیری · ماڵی سادو، سوق المبارکیا و فایلایکا",
+      "meta_desc_ckb": "ڕێبەرێکی پشتڕاستکراو بۆ میراتی کوەیت و ناسنامەی کولتووری: کۆیە کواێتەکان، سوق ئەلمباراکیا، ماڵی سادو، ناوەندی کولتووری شێخ عەبدوڵڵا ئەل سالم، جاکس و دوورگەی فایلاکا.",
+      "columns_ckb": [
+        "شوێنەوار / دامەزراو",
+        "پۆل",
+        "شوێنی",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "میراتی نامەردیی یونیسکۆ - ئەلسەدو",
+          "text": "پێنووسکردنی نەریتیە بەدوینییەکانی ئەلسادوو لە لیستی نوێنەرایەتیی یونیسکۆ بۆ میراتی نامەردیی کولتووری مرۆڤایەتی تۆمارکرا، کە لە کوێت لەلایەن ماڵی سادووەوە پاڵپشتی کراوە."
+        },
+        {
+          "title": "دامەزراوەی دیوانیا",
+          "text": "کولتووری دیوانیای کوێت نەریتێکی کۆمەڵایەتی پارێزراوە کە خێزان و سەرکردە شارستانییەکان کۆبوونەوەی هەفتانەیان بەڕێوە دەبەن."
+        },
+        {
+          "title": "چاودێریی NCCAL",
+          "text": "ئەنجومەنی نیشتمانی بۆ کولتوور و هونەر و ئەدەب (nccal.gov.kw) مۆزەخانەکان، شوێنەوارەکان و فێستیڤاڵەکانی میراتی کوەیت بەڕێوەدەبات."
         }
       ]
     },
@@ -241,7 +436,22 @@
             "BSO، COBIS، CIS",
             "سلوى، الكويت"
           ],
-          "url": "https://www.bsk.edu.kw/"
+          "url": "https://www.bsk.edu.kw/",
+          "cols_fr": [
+            "Britannique (EYFS à niveau A · Nord Anglia)",
+            "BSO, COBIS, CIS",
+            "Salwa, Koweït"
+          ],
+          "cols_tr": [
+            "Britanya (EYFS A-Level · Nord Anglia)",
+            "BSO, COBIS, CIS",
+            "Salwa, Kuveyt"
+          ],
+          "cols_ckb": [
+            "بەریتانی (EYFS بۆ ئاستی A · Nord Anglia)",
+            "BSO، COBIS، CIS",
+            "سالوا، کوێت"
+          ]
         },
         {
           "name_en": "The American School of Kuwait (ASK)",
@@ -256,7 +466,22 @@
             "MSA، CIS · تأسست 1964",
             "حولي، الكويت"
           ],
-          "url": "https://www.ask.edu.kw/"
+          "url": "https://www.ask.edu.kw/",
+          "cols_fr": [
+            "États-Unis (AP)",
+            "MSA, CIS · Fondée en 1964",
+            "Hawalli, Koweït"
+          ],
+          "cols_tr": [
+            "Amerikan (AP)",
+            "MSA, CIS · 1964 yılında kurulmuştur",
+            "Hawalli, Kuveyt"
+          ],
+          "cols_ckb": [
+            "ئەمریکی (AP)",
+            "MSA، CIS · دامەزراوە لە ساڵی 1964",
+            "هاوللی، کوێت"
+          ]
         },
         {
           "name_en": "American International School of Kuwait (AIS)",
@@ -271,7 +496,22 @@
             "IBO، MSA، CIS",
             "ميدان حولي، الكويت"
           ],
-          "url": "https://www.ais.edu.kw/"
+          "url": "https://www.ais.edu.kw/",
+          "cols_fr": [
+            "Continuum IB (PYP, MYP, DP) et diplôme américain",
+            "IBO, MSA, CIS",
+            "Maidan Hawalli, Koweït"
+          ],
+          "cols_tr": [
+            "IB Kontinyuum (PYP, MYP, DP) ve ABD Diplomu",
+            "İBO, MSA, CIS",
+            "Maidan Hawalli, Kuveyt"
+          ],
+          "cols_ckb": [
+            "درێژەی (PYP، MYP، DP) و دیپلۆمی ئەمریکا",
+            "IBO، MSA، CIS",
+            "مەیدان هەوللی، کوێت"
+          ]
         },
         {
           "name_en": "The New English School (NES)",
@@ -286,7 +526,22 @@
             "BSO، COBIS · تأسست 1969",
             "الجابرية، الكويت"
           ],
-          "url": "https://www.neskt.com/"
+          "url": "https://www.neskt.com/",
+          "cols_fr": [
+            "Britannique (EYFS à niveau A)",
+            "BSO, COBIS · Fondée en 1969",
+            "Jabriya, Koweït"
+          ],
+          "cols_tr": [
+            "İngiliz (EYFS A seviyesine)",
+            "BSO, COBIS · 1969 yılında kurulmuştur",
+            "Jabriya, Kuveyt"
+          ],
+          "cols_ckb": [
+            "بەریتانی (EYFS بۆ ئاستی A)",
+            "BSO، COBIS · دامەزراوە لە ساڵی ١٩٦٩",
+            "جەبریا، کوێت"
+          ]
         },
         {
           "name_en": "Kuwait English School (KES)",
@@ -301,7 +556,22 @@
             "BSO، COBIS، CIS · تأسست 1978",
             "سلوى، الكويت"
           ],
-          "url": "https://www.kes.edu.kw/"
+          "url": "https://www.kes.edu.kw/",
+          "cols_fr": [
+            "Britannique (EYFS à niveau A)",
+            "BSO, COBIS, CIS · Fondée en 1978",
+            "Salwa, Koweït"
+          ],
+          "cols_tr": [
+            "İngiliz (EYFS A seviyesine)",
+            "BSO, COBIS, CIS · 1978 yılında kurulmuştur",
+            "Salwa, Kuveyt"
+          ],
+          "cols_ckb": [
+            "بەریتانی (EYFS بۆ ئاستی A)",
+            "BSO، COBIS، CIS · دامەزراوە لە ساڵی 1978",
+            "سالوا، کوێت"
+          ]
         },
         {
           "name_en": "Universal American School (UAS)",
@@ -316,7 +586,22 @@
             "NEASC، CIS، IBO",
             "حولي، الكويت"
           ],
-          "url": "https://www.uas.edu.kw/"
+          "url": "https://www.uas.edu.kw/",
+          "cols_fr": [
+            "Diplôme américain (AP) et IB",
+            "NEASC, CIS, IBO",
+            "Hawalli, Koweït"
+          ],
+          "cols_tr": [
+            "Amerikan (AP) ve IB Diplomu",
+            "NEASC, CIS, IBO",
+            "Hawalli, Kuveyt"
+          ],
+          "cols_ckb": [
+            "دیبلۆمی ئەمریکی (AP) و IB",
+            "NEASC، CIS، IBO",
+            "هاوللی، کوێت"
+          ]
         },
         {
           "name_en": "Kuwait National English School (KNES)",
@@ -331,7 +616,22 @@
             "BSO، COBIS، CIS",
             "حولي، الكويت"
           ],
-          "url": "https://www.knes.edu.kw/"
+          "url": "https://www.knes.edu.kw/",
+          "cols_fr": [
+            "Britannique (IGCSE à niveau A)",
+            "BSO, COBIS, CIS",
+            "Hawalli, Koweït"
+          ],
+          "cols_tr": [
+            "İngiliz (IGCSE'den A seviyesine)",
+            "BSO, COBIS, CIS",
+            "Hawalli, Kuveyt"
+          ],
+          "cols_ckb": [
+            "بەریتانی (IGCSE بۆ ئاستی A)",
+            "BSO، COBIS، CIS",
+            "هاوللی، کوێت"
+          ]
         },
         {
           "name_en": "Lycée Français de Koweït (LFK)",
@@ -346,7 +646,22 @@
             "شريك وكالة AEFE",
             "السالمية، الكويت"
           ],
-          "url": "https://www.lfkoweit.edu.kw/"
+          "url": "https://www.lfkoweit.edu.kw/",
+          "cols_fr": [
+            "Programme national français (Baccalauréat)",
+            "École partenaire de l'AEFE",
+            "Salmiya, Koweït"
+          ],
+          "cols_tr": [
+            "Fransız Milli Eğitim Kursu (Baccalauréat)",
+            "AEFE Ortak Okulu",
+            "Salmiya, Kuveyt"
+          ],
+          "cols_ckb": [
+            "پرۆگرامی نیشتمانی فەرەنسی (باکالۆری)",
+            "قوتابخانەی هاوبەشی AEFE",
+            "سلێمانی، کوێت"
+          ]
         }
       ],
       "facts_en": [
@@ -382,19 +697,94 @@
           "title_en": "Kuwait English School — Accreditations & Affiliations",
           "title_ar": "مدرسة الكويت الإنجليزية — الاعتمادات",
           "url": "https://www.kes.edu.kw/welcome-to-kes/accreditations-and-affiliations/",
-          "org": "KES Kuwait"
+          "org": "KES Kuwait",
+          "title_fr": "École d'anglais du Koweït - Accréditations et affiliations",
+          "title_tr": "Kuveyt İngilizce Okulu - Akreditasyonlar ve İlişkiler",
+          "title_ckb": "قوتابخانەی ئینگلیزی کوێت - مۆڵەت و پەیوەندی"
         },
         {
           "title_en": "American International School of Kuwait — School Profile",
           "title_ar": "المدرسة الأمريكية الدولية في الكويت — ملف المدرسة",
           "url": "https://ais.edu.kw/about/school-profile/",
-          "org": "AIS Kuwait"
+          "org": "AIS Kuwait",
+          "title_fr": "École internationale américaine du Koweït - Profil scolaire",
+          "title_tr": "Kuveyt Amerikan Uluslararası Okulu - Okul Profili",
+          "title_ckb": "قوتابخانەی نێودەوڵەتی ئەمریکی کوێت - پێناسەی قوتابخانە"
         },
         {
           "title_en": "The British School of Kuwait",
           "title_ar": "المدرسة البريطانية في الكويت",
           "url": "https://www.bsk.edu.kw/",
-          "org": "BSK"
+          "org": "BSK",
+          "title_fr": "L'École britannique du Koweït",
+          "title_tr": "Kuveyt'in İngiliz Okulu",
+          "title_ckb": "قوتابخانەی بەریتانی کوێت"
+        }
+      ],
+      "short_blurb_fr": "8 écoles accréditées · BSK, ASK, AIS, NES et KES",
+      "meta_desc_fr": "Liste vérifiée des écoles internationales accréditées au Koweït: British School of Kuwait, American School of Kuwait, AIS Kuwait, New English School, KES et Lycée Français.",
+      "columns_fr": [
+        "École",
+        "Programme de formation",
+        "Accréditation",
+        "Surfaces"
+      ],
+      "facts_fr": [
+        {
+          "title": "Surveillance de l'éducation privée du ministère",
+          "text": "Toutes les écoles étrangères et internationales du Koweït sont agréées par le ministère de l'Éducation (moe.edu.kw) et sont soumises à des limites réglementées des frais de scolarité."
+        },
+        {
+          "title": "Études arabes et islamiques",
+          "text": "Les écoles privées du Koweït sont tenues de fournir des cours de langue arabe et des études islamiques (pour les étudiants musulmans) conformément aux règles du ministère de l'Éducation et de la Culture."
+        },
+        {
+          "title": "Transparence de l'inspection du BSO",
+          "text": "Les principales écoles britanniques du Koweït (telles que NES, BSK, KES et KNES) publient des rapports d'inspection indépendants des écoles britanniques à l'étranger (BSO)."
+        }
+      ],
+      "short_blurb_tr": "8 akredite okul · BSK, ASK, AIS, NES & KES",
+      "meta_desc_tr": "Kuveyt'teki akredite uluslararası okulların doğrulanmış dizin: British School of Kuwait, American School of Kuwait, AIS Kuwait, New English School, KES ve Lycée Français.",
+      "columns_tr": [
+        "Okul",
+        "Eğitim programı",
+        "Akreditasyon",
+        "Bölge"
+      ],
+      "facts_tr": [
+        {
+          "title": "MOE Özel Eğitim Denetim",
+          "text": "Kuveyt'teki tüm yabancı ve uluslararası okullar Eğitim Bakanlığı tarafından lisanslanmıştır (moe.edu.kw) ve düzenlenmiş eğitim sınırlarına tabi."
+        },
+        {
+          "title": "Arapça & İslam Çalışmaları",
+          "text": "Kuveyt'teki özel okullar, MOE kurallarına uygun olarak Arap dilinin öğretimi ve İslam Çalışmaları ( Müslüman öğrenciler için) sunmak zorunda."
+        },
+        {
+          "title": "BSO Denetim Şeffaflığı",
+          "text": "Kuveyt'teki önde gelen İngiliz okulları (örneğin NES, BSK, KES ve KNES) bağımsız British Schools Overseas (BSO) denetim raporlarını yayınlar."
+        }
+      ],
+      "short_blurb_ckb": "8 قوتابخانەی مۆڵەتی دانراوە · BSK، ASK، AIS، NES & KES",
+      "meta_desc_ckb": "فه رهه نگی سه رڕاستکراو بۆ قوتابخانه نێونه ته وه یییه کان له کوێت: British School of Kuwait، American School of Kuwait، AIS Kuwait، New English School، KES، و Lycée Français.",
+      "columns_ckb": [
+        "قوتابخانە",
+        "پرۆگرامی خوێندن",
+        "ڕەسەندن",
+        "ڕووبەری"
+      ],
+      "facts_ckb": [
+        {
+          "title": "چاودێری پەروەردەی تایبەت",
+          "text": "هەموو قوتابخانەکانی بیانی و نێودەوڵەتی لە کوێت لەلایەن وەزارەتی پەروەردە (moe.edu.kw) مۆڵەت پێدراوە و پابەندن بە سنووری خوێندن."
+        },
+        {
+          "title": "عەرەبی و ئیسلامی",
+          "text": "قوتابخانەکانی تایبەت لە کوێت پێویستە خوێندن لە زمانی عەرەبی و خوێندنی ئیسلامی (بۆ خوێندکارانی موسڵمان) پێشکەش بکەن بەپێی یاساکانی وەزارەتی پەروەردە."
+        },
+        {
+          "title": "ڕاشكاوێتی پشكنینی BSO",
+          "text": "قوتابخانەکانی پێشەنگی بەریتانی لە کوێت (وەک NES، BSK، KES، و KNES) ڕاپۆرتی پشکنینی سەربەخۆی قوتابخانەکانی بەریتانی لە دەرەوەی وڵات (BSO) بڵاو دەکەنەوە."
         }
       ]
     },
@@ -439,7 +829,22 @@
             "سكن استثماري (إيجار)",
             "حي ساحلي يضم أبراجاً مطلة على البحر ومارينا كريسنت ومقاهي وعيادات"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Hawalli",
+            "Appartements à zones d'investissement (location)",
+            "Centre côtier avec tours de vue sur la mer, Marina Crescent, cafés et cliniques internationales"
+          ],
+          "cols_tr": [
+            "Hawalli",
+            "Yatırım bölgesi daireleri (kirayesi)",
+            "Deniz manzarası kuleleri, Marina Crescent, kafe ve uluslararası klinikler ile kıyı merkez"
+          ],
+          "cols_ckb": [
+            "هاوالی",
+            "شوقە تایبەت بە سەرمایەگوزاری (کرێ)",
+            "ناوەندی کەناراوەکان لەگەڵ تاوەرەکانی دەریا، مارینا کرێسێنت، کافێ و کلینیکەکانی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "Sharq & Bneid Al-Qar",
@@ -454,7 +859,22 @@
             "تجاري وسكن استثماري عالٍ",
             "قلب الأبراج التجارية وقرب أبراج الكويت وأبراج التنفيذيين والمستشفيات"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Al-Asimah (capitale)",
+            "Investissement résidentiel commercial et de grande hauteur",
+            "L'horizon des affaires centrale, la proximité des tours du Koweït, les tours exécutives et les hôpitaux"
+          ],
+          "cols_tr": [
+            "Al-Asimah (Büyük şehir)",
+            "Ticari ve yüksek bina yatırımı konut",
+            "Merkez iş gökyüzü, Kuveyt Kulesi yakınlığı, yönetim kuleleri ve hastaneler"
+          ],
+          "cols_ckb": [
+            "ئەعسیما (سەرمایە)",
+            "نیشتەجێبوون وەبەرهێنانەکانی بازرگانی و باڵا",
+            "ئاسۆی کاری ناوەندی، نزیکبوونەوە لە تاوەرەکانی کوێت، تاوەرەکانی بەڕێوەبەری و نەخۆشخانە"
+          ]
         },
         {
           "name_en": "Shaab Al-Bahri & Salwa",
@@ -469,7 +889,22 @@
             "شقق بحرية ومجمعات فلل عائلية",
             "مفضلة للعائلات المقيمة لقربها من المدارس البريطانية وشارع الخليج"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Hawalli",
+            "Appartements au bord de la mer et complexes de villas familiales",
+            "Populaire auprès des familles expatriées près de BSK, KES et Arabian Gulf Road"
+          ],
+          "cols_tr": [
+            "Hawalli",
+            "Deniz kenarındaki apartmanlar ve aile villaları",
+            "BSK, KES ve Arabian Gulf Road yakınlarında göçmen aileler arasında popüler"
+          ],
+          "cols_ckb": [
+            "هاوالی",
+            "شوقە دەریاکان و کۆمەڵی ڤیلای خێزان",
+            "ناوبانگ لە نێوان خێزانەکانی کۆچبەران لە نزیک BSK، KES و Arabian Gulf Road"
+          ]
         },
         {
           "name_en": "Sabah Al-Salem & Messila",
@@ -484,7 +919,22 @@
             "أبراج سكنية حديثة ومجمعات شاطئية",
             "أبراج حديثة ومجمعات عائلية على الشريط الساحلي"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Moubarak Al-Kabeer",
+            "Appartements résidentiels modernes et complexes au bord de la plage",
+            "Des tours résidentielles plus récentes et des complexes familiaux côtiers"
+          ],
+          "cols_tr": [
+            "Mubarak Al-Kabeer",
+            "Modern konut daireleri ve plaj kenarındaki binalar",
+            "Yeni yüksek binalı konut kuleleri ve kıyı aile binası"
+          ],
+          "cols_ckb": [
+            "موبارەک ئەلقابیر",
+            "شوقە نیشتەجێیە مۆدێرنەکان و کۆمەڵی کەناراو",
+            "کۆشکە نوێکانی باڵا و کۆمەڵی خێزانی کەناراو"
+          ]
         },
         {
           "name_en": "Abdullah Al-Salem, Mishref & Bayan",
@@ -499,7 +949,22 @@
             "سكن خاص (تملك كويتي وخليجي)",
             "أرقى ضواحي الفلل السكنية الهادئة ومقار السكن الدبلوماسي"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Al-Asimah / Hawalli",
+            "Residence privée (Kuwaïti et propriété privée admissible du CCG)",
+            "Premières banlieues de villas koweïtiennes à faible densité avec résidences diplomatiques"
+          ],
+          "cols_tr": [
+            "Al-Asimah / Hawalli",
+            "Özel konut (Kuwait ve uygun GCC mülkiyeti)",
+            "Diplomatik konutları olan düşük yoğunluklu Kuveyt villaları"
+          ],
+          "cols_ckb": [
+            "ئەعسیما / هاوالی",
+            "نیشتەجێبوونی تایبەت (کووەیت و خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن",
+            "شارۆچکەی ویلایەتی کوەیت کە کەمی چڕی هەیە و شوێنی نیشتەجێبوونی دیپلۆماسی هەیە"
+          ]
         },
         {
           "name_en": "Al-Khiran (Sabah Al-Ahmad Sea City)",
@@ -514,7 +979,22 @@
             "مجمع شاليهات ومراسي مائية",
             "قنوات بحرية صناعية ومراسي وشاليهات ساحلية في جنوب الكويت"
           ],
-          "url": "https://www.moj.gov.kw/"
+          "url": "https://www.moj.gov.kw/",
+          "cols_fr": [
+            "Al-Ahmadi",
+            "Chalets et communautés de marina au bord de l'eau",
+            "Des canaux privés et des chalets côtiers de fin de semaine dans le sud du Koweït"
+          ],
+          "cols_tr": [
+            "Al-Ahmadi",
+            "Waterfront Cottage & Marina toplumu",
+            "Güney Kuveyt'te özel yapılmış kanal su yolları ve hafta sonu kıyı şalları"
+          ],
+          "cols_ckb": [
+            "ئەحمەدی",
+            "کۆمەڵی شاڵت و مارینا",
+            "رێگای ئاوی قەڵای تایبەت و کەناڵە دەستکردەکان و کازێنەکانی کەنارەکانی هەفتەی کۆتایی هەفتە لە باشووری کوێت"
+          ]
         }
       ],
       "facts_en": [
@@ -550,13 +1030,85 @@
           "title_en": "Lexis Middle East — Kuwait Decree-Law No. 74/1979",
           "title_ar": "ليكسيس الشرق الأوسط — المرسوم بقانون 74 لسنة 1979",
           "url": "https://www.lexismiddleeast.com/law/Kuwait/DecreeLaw_74_1979/en",
-          "org": "Lexis Middle East"
+          "org": "Lexis Middle East",
+          "title_fr": "Lexis Moyen-Orient - Décret-loi du Koweït n° 74/1979",
+          "title_tr": "Lexis Ortadoğu - Kuveyt 74/1979 sayılı yasa kararı",
+          "title_ckb": "لیکس ڕۆژهەڵاتی ناوەڕاست - فەرمانی یاسای کوێت ژمارە 74/1979"
         },
         {
           "title_en": "Ministry of Justice Kuwait — Real Estate Registration",
           "title_ar": "وزارة العدل الكويتية — التسجيل العقاري",
           "url": "https://www.moj.gov.kw/",
-          "org": "MOJ Kuwait"
+          "org": "MOJ Kuwait",
+          "title_fr": "Ministère de la Justice Koweït - Registre immobilier",
+          "title_tr": "Adalet Bakanlığı Kuveyt - Emlak Kayıtları",
+          "title_ckb": "وەزارەتی داد کۆوەیت - تۆمارکردنی موڵک و خاوەندارێتی"
+        }
+      ],
+      "short_blurb_fr": "6 zones résidentielles et cadre juridique · Loi 74/1979 et 7/2025",
+      "meta_desc_fr": "Guide vérifié des collectivités immobilières et résidentielles au Koweït: Décret-loi no 74 de 1979 et des modifications de 2025 concernant la propriété non-koweïtienne, les droits du CCG et les principaux districts résidentiels pour les expatriés.",
+      "columns_fr": [
+        "Région / région",
+        "Gouvernement",
+        "Zone de l'entreprise",
+        "Profil résidentiel"
+      ],
+      "facts_fr": [
+        {
+          "title": "Décret-loi no 74/1979 et loi no 7/2025",
+          "text": "Réglementation de la propriété immobilière non koweïtienne; amendements de 2025 ont mis à jour les règles relatives à la propriété des sociétés/fonds et à certaines entités immobilières tout en conservant des limites strictes à la propriété individuelle de terres étrangères."
+        },
+        {
+          "title": "Droits des citoyens du CCG",
+          "text": "Les citoyens des États membres du CCG bénéficient de droits réciproques de propriété résidentielle au Koweït, sous réserve des limites légales."
+        },
+        {
+          "title": "Normes de location pour les expatriés",
+          "text": "Les contrats de location de logements standard au Koweït durent 1 an, généralement payés mensuellement avec un dépôt de garantie remboursable d'un mois."
+        }
+      ],
+      "short_blurb_tr": "6 yasayla ilgili alan ve yasal çerçeve · Kanun 74/1979 & 7/2025",
+      "meta_desc_tr": "Kuveyt'teki emlak ve konut toplulukları için doğrulanmış rehber: Kuveyt dışı mülkiyet, GCC hakları ve önemli göçmen ve konut bölgelerinde 1979 ve 2025 tarihli 74 nömrəli yasa yasa değişiklikleri.",
+      "columns_tr": [
+        "Bölge / Bölge",
+        "Bölge",
+        "Bölümleşme / Konaklama Notu",
+        "Konut Profili"
+      ],
+      "facts_tr": [
+        {
+          "title": "74/1979 sayılı yasa kararı ve 7/2025 sayılı yasa",
+          "text": "Kuveyt dışındaki emlak mülkiyetini yönetir; 2025 değişiklikleri, şirket/fond mülkiyeti ve bazı emlak kuruluşları ile ilgili kuralları güncelledi ve bireysel yabancı toprak mülkiyetine karşı sıkı sınırlar korundu."
+        },
+        {
+          "title": "GCC Vatandaşlarının Hakları",
+          "text": "GCC üye ülkelerinin vatandaşları, Kveyt'te yasalı sınırlara tabi olarak konut mülkiyetine karşılıklı haklardan yararlanmaktadır."
+        },
+        {
+          "title": "Göçmenler için Kiralama Standartları",
+          "text": "Kuveyt'te standart konut kiralamaları 1 yıl sürer, genellikle 1 aylık geri ödenebilir güvenlik depozitosu ile aylık ödenir."
+        }
+      ],
+      "short_blurb_ckb": "6 ناوچەی نیشتەجێبوون & چوارچێوەی یاسایی · یاسای 74/1979 & 7/2025",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ خانوو و کۆمەڵی نیشتەجێبوون لە کوێت: بڕیارنامەی یاسای ژمارە 74 لە ساڵی 1979 و 2025 هەموارکردن لەسەر خاوەندارێتی دەرەوەی کوێت، مافەکانی کۆمەڵەی کەنداو و ناوچەکانی سەرەکیی کۆچبەران و نیشتەجێبوون.",
+      "columns_ckb": [
+        "ناوچەی / ناوچەی",
+        "پارێزگا",
+        "ناوچەیی / تێبینیی نیشتەجێبوون",
+        "پێناسەی نیشتەجێبوون"
+      ],
+      "facts_ckb": [
+        {
+          "title": "فەرمانی یاسای ژمارە 74/1979 و یاسای ژمارە 7/2025",
+          "text": "یاسای خاوەندارێتی خانوو و سامانی بێسەروشوێنیی کوەیت بەڕێوەدەبات؛ هەموارکردنەوەی ساڵی 2025 یاسای تایبەت بە خاوەندارێتی کۆمپانیاکان/ سندوقەکان و چەند دامەزراوەیەکی خانوو و سامانیی نوێ دەکاتەوە و هاوکات سنوورێکی توند بۆ خاوەندارێتی زەویی بیانیی تاکەکان پاراستووە."
+        },
+        {
+          "title": "مافەکانی هاوڵاتیانی کۆمەڵەی کەنداو",
+          "text": "هاوڵاتیانی وڵاتانی ئەندام لە کۆمەڵەی کەنداو لە مافی یەکتری لە خاوەندارێتی موڵکەکانی نیشتەجێبوون لە کوێت بە گوێرەی سنووری یاسایی، دەستکەوت دەکەن."
+        },
+        {
+          "title": "ستانداردی کرێدانی کۆچبەران",
+          "text": "کرێدانی نیشتەجێبوونە ستانداردەکان لە کوێت بۆ ماوەی یەک ساڵ بەردەوامە، بە شێوەیەکی ئاسایی بە شێوەی مانگانە لەگەڵ دانانی یەک مانگ کە دەدرێت بە پاشەکشە."
         }
       ]
     },
@@ -601,7 +1153,22 @@
             "فندق فورسيزونز الكويت، برج الشايع",
             "مطعم فاخر في الطابق 21 بإطلالة على أفق المدينة"
           ],
-          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/sintoho/"
+          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/sintoho/",
+          "cols_fr": [
+            "Le monde panasiatique contemporain (Singapour, Tokyo, Hong Kong)",
+            "Four Seasons Hotel Koweït, Burj Alshaya",
+            "21e étage skyline fine restaurant avec bar de sushi et gril de robata"
+          ],
+          "cols_tr": [
+            "Güncel Pan-Asya (Singapore, Tokyo, Hong Kong)",
+            "Four Seasons Hotel Kuwait, Burj Alshaya",
+            "21. katlı skyline süşi barı ve robata grilliyle güzel yemek"
+          ],
+          "cols_ckb": [
+            "هاوچەرخی پان ئاسیا (سینگاپور، تۆکیۆ، هۆنگ کۆنگ)",
+            "هۆتێل فۆر سیزۆنس کوێت، بورج ئەلشایا",
+            "ئاسۆی سەروازەی 21 خەوێکی جوان لەگەڵ شۆرای سۆشی و گریلی ڕۆباتا"
+          ]
         },
         {
           "name_en": "Dai Forni",
@@ -616,7 +1183,22 @@
             "فندق فورسيزونز الكويت، برج الشايع",
             "مطبخ إيطالي راقٍ بأفران الحطب وإطلالات بانورامية على الكويت"
           ],
-          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/dai_forni/"
+          "url": "https://www.fourseasons.com/kuwait/dining/restaurants/dai_forni/",
+          "cols_fr": [
+            "Une bonne italienne",
+            "Four Seasons Hotel Koweït, Burj Alshaya",
+            "Une cuisine italienne de haut en haut avec des fours au bois et une vue panoramique sur la ville"
+          ],
+          "cols_tr": [
+            "Güzel İtalyanca",
+            "Four Seasons Hotel Kuwait, Burj Alshaya",
+            "Ağaçta yanan fırınlar ve şehir manzarası olan çatı üstü İtalyan güzel yemekhane"
+          ],
+          "cols_ckb": [
+            "ئیتالیایی جوان",
+            "هۆتێل فۆر سیزۆنس کوێت، بورج ئەلشایا",
+            "نانخۆرانی ئیتاڵی لە سەربانە و بە کورە و باخچەیەکی دارەوە و دیمەنێکی پانۆرامی شار"
+          ]
         },
         {
           "name_en": "ROKA Kuwait",
@@ -631,7 +1213,22 @@
             "والدورف أستوريا الكويت، الأفنيوز",
             "فرع العلامة العالمية للمشويات اليابانية على الفحم"
           ],
-          "url": "https://www.rokarestaurant.com/en/roka-kuwait"
+          "url": "https://www.rokarestaurant.com/en/roka-kuwait",
+          "cols_fr": [
+            "Robatayaki japonais contemporain",
+            "Waldorf Astoria Koweït, les Avenues",
+            "Le navire phare international robatayaki propose des fruits de mer au gril au charbon de bois et du wagyu"
+          ],
+          "cols_tr": [
+            "Çağdaş Japon Robatayaki",
+            "Waldorf Astoria Kuveyt, The Avenues",
+            "Uluslararası robatayaki bayrak gemisi, odun kömürü ile kızarmış deniz ürünleri ve wagyu sunuyor"
+          ],
+          "cols_ckb": [
+            "روباتایکی ژاپۆنی هاوچەرخ",
+            "واڵدۆرف ئه ستۆریا کوێت، ڕێگا",
+            "ڕوباتایکی نێودەوڵەتی کە پێشکەش بە دەریایی گڕکراو بە گڕ و وگیو دەکات"
+          ]
         },
         {
           "name_en": "Dar Hamad",
@@ -646,7 +1243,22 @@
             "شارع الخليج العربي، السالمية",
             "مطبخ كويتي أصيل يقدم المجبوس ومطبق الزبيدي في أجواء تراثية"
           ],
-          "url": "https://www.orderdarhamad.com/en"
+          "url": "https://www.orderdarhamad.com/en",
+          "cols_fr": [
+            "Le Koweït traditionnel élevé",
+            "Route du golfe arabe, Salmiya",
+            "Héritage Kuwaiti restaurant à la maison servant des machboos, mutabbaq zubaidi et des classiques côtiers"
+          ],
+          "cols_tr": [
+            "Yüksek Geleneksel Kuveytliler",
+            "Arabian Gulf Road, Salmiya",
+            "Heritage Kuwait ev tarzında yemek yemekleri, machboos, mutabbaq zubaidi & kıyı klasikleri sunuyor"
+          ],
+          "cols_ckb": [
+            "کۆچی باو و باو",
+            "جادەی کەنداوى عەرەبى، سلێمانی",
+            "ئاوەدانکردنی ماڵەوە لە شیوازی میرات کۆیتیدا کە خزمەتگوزاری ماچبو، موتاباک ژەنزایدی و کلاسیکەکانی کەناراوەیە"
+          ]
         },
         {
           "name_en": "White Robata",
@@ -661,7 +1273,22 @@
             "مركز الشيخ جابر الأحمد الثقافي",
             "مفهوم كويتي رائد للمطبخ الياباني الحديث بإطلالة على نوافير المركز"
           ],
-          "url": "https://www.jacc-kw.com/"
+          "url": "https://www.jacc-kw.com/",
+          "cols_fr": [
+            "Fusion japonaise moderne",
+            "Centre culturel Sheikh Jaber Al-Ahmad (CACJ)",
+            "Salle de cuisine japonaise contemporaine acclamée fondée au Koweït, avec vue sur les fontaines du JACC"
+          ],
+          "cols_tr": [
+            "Modern Japon Füzyonu",
+            "Şeyh Jaber Al-Ahmad Kültür Merkezi (JACC)",
+            "Kuveyt'ten kurulan tanınmış çağdaş Japon yemek odası, JACC çeşmelerine bakan"
+          ],
+          "cols_ckb": [
+            "فیژنی ژاپۆنی مۆدێرن",
+            "سەنتەری رۆشنبیری شێخ جابر ئەحمەد (JACC)",
+            "ژووری خواردنەوەی هاوچەرخی ژاپۆنی بە سەرچاوەی کانیاوەکانی جاکس"
+          ]
         },
         {
           "name_en": "Al Boom Steak & Seafood Restaurant",
@@ -676,7 +1303,22 @@
             "فندق راديسون بلو الكويت، سلوى",
             "تجربة طعام تاريخية داخل سفينة بوم خشبية كويتية تقليدية"
           ],
-          "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kuwait"
+          "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kuwait",
+          "cols_fr": [
+            "Produits de mer et steaks primaires",
+            "Radisson Blu Hotel Koweït, Salwa",
+            "Un restaurant emblématique à l'intérieur d'un dhow (boom) de bois traditionnel du Koweït construit à la main."
+          ],
+          "cols_tr": [
+            "Deniz ürünleri ve Prime Steaks",
+            "Radisson Blu Hotel Kuveyt, Salwa",
+            "El yapımı geleneksel ahşap Kuveyt dhow'sında ikonik yemek yerleri (boom)"
+          ],
+          "cols_ckb": [
+            "دەریایی و گۆشتی ساتیک",
+            "هۆتێل ڕادیسۆن بلۆ کوێت، سالوا",
+            "نانخواردنی نموونەیی لەناو دەرگایەکی تەقلیدی لە دار دروستکراوی دەستی کوەیتیدا"
+          ]
         },
         {
           "name_en": "Riccardo",
@@ -691,7 +1333,22 @@
             "فندق سانت ريجيس الكويت",
             "أحد أعرق المطاعم الإيطالية الراقية في مدينة الكويت"
           ],
-          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/"
+          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/",
+          "cols_fr": [
+            "Classique italien",
+            "Le complexe de Saint-Régis au Koweït (Sheraton)",
+            "Institution de longue date de la ville du Koweït pour le service italien en toile blanche"
+          ],
+          "cols_tr": [
+            "Klasik Güzel İtalyanca",
+            "St. Regis Kuwait (Sheraton Kompleks)",
+            "Uzun süredir Kuveyt Şehri'nde beyaz masa örtüsü İtalyan hizmetleri için kurulu"
+          ],
+          "cols_ckb": [
+            "کلاسیک ئیتالیایی جوان",
+            "کۆلکەی سانت رژیس کوێت (کۆلێکسەی شێراتۆن)",
+            "دامەزراوەیەکی درێژی شاری کوێت بۆ خزمەتگوزاری ئیتاڵی بە ستۆڵی سپی"
+          ]
         },
         {
           "name_en": "Freej Swaeleh",
@@ -706,7 +1363,22 @@
             "السالمية وسوق المباركية",
             "وجهة كويتية عريقة لأطباق المطبخ الكويتي الشعبي والأسماك"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Patrimoine classique du Koweït",
+            "Salmiya et Souq Al-Mubarakiya",
+            "L'institution gastronomique traditionnelle koweïtienne bien-aimée, connue pour ses plats de fruits de mer et de riz du Golfe"
+          ],
+          "cols_tr": [
+            "Klasik Kuveyt Mirası",
+            "Salmiya & Souq Al-Mubarakiya",
+            "Körfez deniz ürünleri ve pirinç yemekleri için bilinen sevgili geleneksel Kuveyt yemek kurumu"
+          ],
+          "cols_ckb": [
+            "میراتی کلاسیک کوەیت",
+            "سالمیا و سوق ئەلمباراکیا",
+            "دەزگایەكی خۆشترینی كوایتیە ناسراو بە خواردنی دەریای خولی دەریا و برنج"
+          ]
         }
       ],
       "facts_en": [
@@ -742,19 +1414,94 @@
           "title_en": "Four Seasons Hotel Kuwait — Dining (Sintoho & Dai Forni)",
           "title_ar": "فندق فورسيزونز الكويت — المطاعم",
           "url": "https://www.fourseasons.com/kuwait/dining/",
-          "org": "Four Seasons"
+          "org": "Four Seasons",
+          "title_fr": "Four Seasons Hotel Koweït - Dining (Sintoho & Dai Forni)",
+          "title_tr": "Four Seasons Hotel Kuwait - Yemek (Sintoho & Dai Forni)",
+          "title_ckb": "فۆر سيزۆنز هۆتێل کوێت - نانخواردن (سینتۆهۆ و دای فۆرنی)"
         },
         {
           "title_en": "ROKA Kuwait — Waldorf Astoria",
           "title_ar": "روكا الكويت — والدورف أستوريا",
           "url": "https://www.rokarestaurant.com/en/roka-kuwait",
-          "org": "ROKA"
+          "org": "ROKA",
+          "title_fr": "Roca Koweït - Waldorf Astoria",
+          "title_tr": "ROKA Kuveyt - Waldorf Astoria",
+          "title_ckb": "ROKA کوێت - واڵدۆرف ئه ستۆریا"
         },
         {
           "title_en": "Sheikh Jaber Al-Ahmad Cultural Centre — Dining",
           "title_ar": "مركز الشيخ جابر الأحمد الثقافي",
           "url": "https://www.jacc-kw.com/",
-          "org": "JACC Kuwait"
+          "org": "JACC Kuwait",
+          "title_fr": "Centre culturel Sheikh Jaber Al-Ahmad - Dining",
+          "title_tr": "Şeyh Jaber Al-Ahmad Kültür Merkezi - Yemek",
+          "title_ckb": "سەنتەری کولتووری شێخ جابر ئەحمەد - خواردن"
+        }
+      ],
+      "short_blurb_fr": "8 restaurants reconnus · Four Seasons, Waldorf et icônes locales",
+      "meta_desc_fr": "Guide vérifié de la gastronomie au Koweït: Sintoho & Dai Forni au Four Seasons Koweït, ROKA au Waldorf Astoria, White Robata, Dar Hamad et Murouj / Prestige.",
+      "columns_fr": [
+        "Réservoir",
+        "Cuisine",
+        "Localisation",
+        "Profil"
+      ],
+      "facts_fr": [
+        {
+          "title": "Des repas sans alcool à 100%",
+          "text": "L'alcool est strictement interdit partout au Koweït, y compris dans les hôtels cinq étoiles; les restaurants se concentrent fortement sur les mocktails artisanaux, les jus frais et le café spécialisé."
+        },
+        {
+          "title": "L'entrepreneuriat culinaire du Koweït",
+          "text": "De nombreuses marques régionales de restaurants et de cafés spécialisés du CCG ont vu le jour au Koweït avant de s'étendre à Dubaï, Riyad et Londres."
+        },
+        {
+          "title": "Les heures de repas",
+          "text": "Le service de dîner atteint son apogée tard au Koweït - en particulier les jeudi et vendredis entre 20h30 et 23h30."
+        }
+      ],
+      "short_blurb_tr": "8 tanınmış restoran · Four Seasons, Waldorf & local icons",
+      "meta_desc_tr": "Kuveyt'te güzel yemek yemekleri için doğrulanmış rehber: Sintoho & Dai Forni Four Seasons Kuveyt'te, ROKA Waldorf Astoria'da, White Robata, Dar Hamad ve Murouj / Prestige yemeklerinde.",
+      "columns_tr": [
+        "Restoran",
+        "Mutfak",
+        "Yerleşim",
+        "Profil"
+      ],
+      "facts_tr": [
+        {
+          "title": "%100 Alkolsiz Yemek",
+          "text": "Küveyt'te beş yıldızlı oteller de dahil olmak üzere her yerde alkol kesinlikle yasaktır; restoranlar, zanaatlı mocktails, taze meyveler ve özel kahveye yoğunlaşmaktadır."
+        },
+        {
+          "title": "Kuveyt'in Kulineri Girişimciliği",
+          "text": "GCC bölgesel restoran ve özel kahve markalarının çoğu, Dubai, Riyad ve Londra'ya yayılmadan önce Kuveyt'ten çıktı."
+        },
+        {
+          "title": "Yemek saatleri",
+          "text": "Kuveyt'te akşam yemeği servisi özellikle Perşembe ve Cuma geceleri akşam 8:30 ile 11:30 arasında en yüksek seviyede."
+        }
+      ],
+      "short_blurb_ckb": "8 چێشتخانەیەکی بەناوبانگ · چوار وەرز، واڵدۆرف و ئایکۆنە ناوخۆییەکان",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ نانخواردنی باش لە کوێت: سینتۆهۆ و دای فۆرنی لە فۆر سیۆنز کوێت، ڕۆکا لە واڵدۆرف ئەستۆریا، ڕوباتا سپی، دار حەمەد، و نانخواردنی موروج / پرستیج.",
+      "columns_ckb": [
+        "ڕیستۆرانت",
+        "چێشتخانە",
+        "شوێنی",
+        "پێناسە"
+      ],
+      "facts_ckb": [
+        {
+          "title": "خواردنەوە بێ ئەلکۆهۆڵەکان",
+          "text": "خواردنەوەی کحول لە هەموو شوێنێک قەدەغەیە لە کوێت، لەوانە هۆتێلەکانی پێنج ئەستێرە؛ ڕێستۆرانتەکان گرنگی بە مۆکتایلی دەستکاری، شەربەتی تازە و قاوە تایبەتمەندەکان دەدەن."
+        },
+        {
+          "title": "بازرگانێتی چێشتلێنان لە کوێت",
+          "text": "زۆرێک لە مارکەکانی ریستۆرانت و قاوە تایبەتەکانی ناوچەی کۆمەڵەی کەنداو لە کوێتەوە دروستکراوە پێش ئەوەی بگاتە دوبەی و ڕیاض و لەندەن."
+        },
+        {
+          "title": "کاتی نانخواردن",
+          "text": "خزمەتگوزاری ئێوارە لە کوێت زۆر بەرزە - بەتایبەتیش لە شەوانی پێنجشەممە و هەینی لە نێوان کاتژمێر 8:30 و 11:30ی ئێوارە."
         }
       ]
     },
@@ -799,7 +1546,22 @@
             "إعفاء ضريبي حتى 10 سنوات وإعفاءات جمركية للمشاريع المؤهلة (قانون 116/2013)",
             "مدينة الكويت"
           ],
-          "url": "https://www.kdipa.gov.kw/"
+          "url": "https://www.kdipa.gov.kw/",
+          "cols_fr": [
+            "Jusqu'à 100% de propriété étrangère (entreprise, succursale ou bureau de représentation)",
+            "Les exemptions de droit et de douane pour les projets adjoints admissibles (loi 116/2013)",
+            "La ville du Koweït"
+          ],
+          "cols_tr": [
+            "%100'e kadar yabancı mülkiyet (Şirket, Şubesi veya temsilcilik)",
+            "10 yıla kadar vergi izni ve uygun değer katkı projeleri için gümrükten çıkarılma (Yasa 116/2013)",
+            "Kuveyt Şehri"
+          ],
+          "cols_ckb": [
+            "تا 100% خاوەندارێتی بیانی (کۆمپانیە، لقی یان نوسینگەی نوێنەر)",
+            "تا 10 ساڵ مۆڵەتی باج و دەربازکردنی گومرگی بۆ پڕۆژە پاڵێوراوەکانی زیادکردنی بەهای (قانون 116/2013)",
+            "شاری کوێت"
+          ]
         },
         {
           "name_en": "MOCI — Kuwait Business Center (Mainland WLL / LLC)",
@@ -814,7 +1576,22 @@
             "ضريبة دخل 15% على حصة الشركات الأجنبية غير الخليجية؛ لا توجد ضريبة قيمة مضافة حالياً",
             "مدينة الكويت / إلكتروني"
           ],
-          "url": "https://kbc.moci.gov.kw/"
+          "url": "https://kbc.moci.gov.kw/",
+          "cols_fr": [
+            "LLC continentale (généralement 51% partenaire koweïtien/CCG, sauf exemption)",
+            "15% d'impôt sur le revenu des sociétés sur les actions d'entreprises étrangères non membres du CCG; aucune TVA actuellement",
+            "La ville du Koweït / En ligne"
+          ],
+          "cols_tr": [
+            "Kıta Yolu LLC (genellikle %51 Kuveyt/GCC ortağı, istisna edilmedikçe)",
+            "Ülkeye ait olmayan yabancı şirket payına 15% kurumsal gelir vergisi; şu anda KDV yok",
+            "Kuveyt Şehri / Online"
+          ],
+          "cols_ckb": [
+            "کۆمپانیای کۆنترۆڵ (بە گشتی 51% هاوبەشی کوێت/GCC مەگەر بەدەر بێت)",
+            "15% باج لەسەر داهاتی کۆمپانیاکان لەسەر پشکی کۆمپانیاکانی بیانی لە دەرەوەی وڵاتانی وڵاتانی کەڵک وەرگرن؛ هیچ باجێکی زیاتر لە باج نییە",
+            "شاری کوێت / ئۆنلاین"
+          ]
         },
         {
           "name_en": "Capital Markets Authority (CMA Kuwait)",
@@ -829,7 +1606,22 @@
             "تنظم بورصة الكويت والأنشطة المرخصة للأوراق المالية",
             "مدينة الكويت"
           ],
-          "url": "https://www.cma.gov.kw/"
+          "url": "https://www.cma.gov.kw/",
+          "cols_fr": [
+            "Titres, gestion des actifs, courtage et conseil en investissement",
+            "Réglementer les activités de Boursa Koweït et de titres agréés",
+            "La ville du Koweït"
+          ],
+          "cols_tr": [
+            "Değerler, varlık yönetimi, brokerlik ve yatırım danışmanlığı",
+            "Boursa Kuveyt ve lisanslı değerli değerler faaliyetlerini düzenler",
+            "Kuveyt Şehri"
+          ],
+          "cols_ckb": [
+            "بەربەستەکان، بەڕێوەبردنی داراییەکان، کاربەدەستان و ڕاوێژکاریی وەبەرهێنان",
+            "ڕێكخراوی بورسا كوێت و چالاكیەكانی سندوقە دراوەكان",
+            "شاری کوێت"
+          ]
         },
         {
           "name_en": "Central Bank of Kuwait (CBK) — FinTech & Banking",
@@ -844,7 +1636,22 @@
             "يشرف على المصارف وخدمات الدفع وترخيص التقنية المالية",
             "مدينة الكويت"
           ],
-          "url": "https://www.cbk.gov.kw/"
+          "url": "https://www.cbk.gov.kw/",
+          "cols_fr": [
+            "Banques, fournisseurs de paiements électroniques et réglementation",
+            "Supervise la banque, les services de paiement et la licence de la boîte à sable fintech",
+            "La ville du Koweït"
+          ],
+          "cols_tr": [
+            "Bankalar, E-Ödeme sağlayıcıları & Yönetim Sandbox",
+            "Bankacılık, ödeme hizmetleri ve fintech sandbox lisanslamaları denetimi",
+            "Kuveyt Şehri"
+          ],
+          "cols_ckb": [
+            "بانکە، دابینکەری پارەدانە ئەلیکترۆنیەکان و سندوقی یاسایی",
+            "چاودێریکردنی بانکداری و خزمەتگوزارییەکانی پارەدان و مۆڵەتی دانانی سندوکسی فینتەک",
+            "شاری کوێت"
+          ]
         },
         {
           "name_en": "Public Authority for Industry (PAI)",
@@ -859,7 +1666,22 @@
             "تخصص الأراضي الصناعية وتصدر التراخيص الصناعية في الكويت",
             "جنوب السرة، الكويت"
           ],
-          "url": "https://www.pai.gov.kw/"
+          "url": "https://www.pai.gov.kw/",
+          "cols_fr": [
+            "Parts industriels et licences de fabrication (Shuaiba, Subhan, Mina Abdullah)",
+            "Allocation des terres industrielles et des licences de fabrication dans les zones industrielles du Koweït",
+            "Surra du Sud, Koweït"
+          ],
+          "cols_tr": [
+            "Sanayi arazi ve üretim lisansları (Shuaiba, Subhan, Mina Abdullah)",
+            "Küveyt'in sanayi bölgelerinde sanayi arazi ve üretim lisansları dağıtılıyor",
+            "Güney Surra, Kuveyt"
+          ],
+          "cols_ckb": [
+            "زەوییە پیشەسازیەکان و مۆڵەتی بەرهەمهێنان (شەیبا، سوبهان، مینا عەبدوڵڵا)",
+            "دابەشکردنی زەوییە پیشەسازییەکان و مۆڵەتی بەرهەمهێنان لە ناوچە پیشەسازییەکانی کوێت",
+            "باشووری سورە، کوێت"
+          ]
         }
       ],
       "facts_en": [
@@ -895,19 +1717,94 @@
           "title_en": "Kuwait Direct Investment Promotion Authority (KDIPA) — FAQ",
           "title_ar": "هيئة تشجيع الاستثمار المباشر — الأسئلة الشائعة",
           "url": "https://www.kdipa.gov.kw/faq/",
-          "org": "KDIPA"
+          "org": "KDIPA",
+          "title_fr": "L'Autorité pour la promotion des investissements directs au Koweït (KDIPA) - FAQ",
+          "title_tr": "Kuveyt Doğrudan Yatırımları Teşvik Etme Kurulu (KDIPA) - Sık Sorular",
+          "title_ckb": "ئاژانسی هاندانی وەبەرهێنان ڕاستەوخۆی کوێت (KDIPA) - FAQ"
         },
         {
           "title_en": "Central Bank of Kuwait",
           "title_ar": "بنك الكويت المركزي",
           "url": "https://www.cbk.gov.kw/",
-          "org": "CBK"
+          "org": "CBK",
+          "title_fr": "Banque centrale du Koweït",
+          "title_tr": "Kuveyt Merkez Bankası",
+          "title_ckb": "بانکی ناوەندی کوێت"
         },
         {
           "title_en": "Capital Markets Authority Kuwait",
           "title_ar": "هيئة أسواق المال الكويتية",
           "url": "https://www.cma.gov.kw/",
-          "org": "CMA Kuwait"
+          "org": "CMA Kuwait",
+          "title_fr": "Autorité des marchés des capitaux Koweït",
+          "title_tr": "Sermaye Piyasaları Yönetimi Kuveyt",
+          "title_ckb": "دەستەی بازاڕەکانی سەرمایە کوێت"
+        }
+      ],
+      "short_blurb_fr": "5 routes de configuration vérifiées · KDIPA 100% propriété & MOCI",
+      "meta_desc_fr": "Guide vérifié de la création d'entreprise et des investissements étrangers au Koweït: KDIPA (loi no 116 de 2013) 100% de propriété étrangère, LLC MOCI continentale, licence financière CMA et règles fiscales du Koweït.",
+      "columns_fr": [
+        "Autorités / itinéraire",
+        "Propriété et concentration",
+        "Les principaux points forts de la fiscalité et de la réglementation",
+        "Portail officiel"
+      ],
+      "facts_fr": [
+        {
+          "title": "Environnement fiscal",
+          "text": "Le Koweït impose 0% d'impôt sur le revenu des particuliers et actuellement 0% de TVA. Les entités d'entreprise étrangères non membres du CCG paient une taxe sur le revenu des sociétés de 15% sur les bénéfices provenant du Koweït, à moins d'être accordées un congé fiscal KDIPA (avec le deuxième pilier 15% DMTT adopté pour les grands groupes multinationaux)."
+        },
+        {
+          "title": "KDIPA boutique unique",
+          "text": "KDIPA (kdipa.gov.kw) exploite un One-Stop Shop simplifié pour licencier les investisseurs internationaux en technologie, en nuage, en énergie et en soins de santé."
+        },
+        {
+          "title": "Zone de libre-échange de Shuwaikh Note",
+          "text": "Les investisseurs étrangers potentiels devraient vérifier la KDIPA plutôt que de s'appuyer sur des références plus anciennes à la zone de libre-échange de Shuwaikh, qui n'est pas un centre d'incorporation général actif de la zone libre."
+        }
+      ],
+      "short_blurb_tr": "5 doğrulanmış kurulum yolu · KDIPA % 100 mülkiyet ve MOCI",
+      "meta_desc_tr": "Kuveyt'te iş kurulması ve yabancı yatırım için doğrulanmış rehber: KDIPA (2013'deki 116 sayılı yasa) %100 yabancı mülkiyet, MOCI kıta LLC'leri, CMA finansal lisanslama ve Kuveyt vergi kuralları.",
+      "columns_tr": [
+        "Yetki / Yol",
+        "Sahiplik ve odaklanma",
+        "Vergi ve Yönetim Önemlilikleri",
+        "Resmi Portal"
+      ],
+      "facts_tr": [
+        {
+          "title": "Vergi Çevre",
+          "text": "Kuveyt, 0% kişisel gelir vergisi ve şu anda 0% GCC dışı şirketler tarafından KDIPA vergi izni verilmedikçe Kuveyt kaynaklı kazançlardan %15 birimlik kurumsal gelir vergisi ödenir (iki sütun büyük çokuluslu gruplar için 15% DMTT uygulanırken)."
+        },
+        {
+          "title": "KDIPA Tek Durum Dükkanı",
+          "text": "KDIPA (kdipa.gov.kw) uluslararası teknoloji, bulut, enerji ve sağlık yatırımcılarını lisanslamak için hassas bir tek durak dükkanı işletmektedir."
+        },
+        {
+          "title": "Shuwaikh serbest ticaret bölgesi Not",
+          "text": "Gelecekteki yabancı yatırımcılar, aktif genel serbest bölge kuruluş merkezi olmayan Shuwaikh serbest ticaret bölgesiyle ilgili eski referanslara güvenmek yerine KDIPA'yı kontrol etmeliler."
+        }
+      ],
+      "short_blurb_ckb": "5 ڕێڕەوی دامەزراندنی پشتڕاستکراو · KDIPA 100% خاوەندارێتی & MOCI",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ دامەزراندنی بازرگانی و وەبەرهێنانی بیانی لە کوێت: KDIPA ( یاسای ژمارە 116 ی ساڵی 2013) 100% خاوەندارێتی بیانی، مۆسیۆمی ناوخۆیی، مۆڵەتی دارایی CMA، و یاساکانی باج لە کوێت.",
+      "columns_ckb": [
+        "دەسەڵات / ڕێڕەو",
+        "خاوەندارێتی و گرنگی دان",
+        "گرنگترین خاڵەکانی باج و یاسا",
+        "پۆرتالی فەرمی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "ژینگەی باج",
+          "text": "کوێت باجێکی داهاتی کەسی 0% و لە ئێستادا 0% باج لە سەر داهاتی کەسی وەردەگرێت. دامەزراوەکانی کۆمپانیاکانی دەرەوەی وڵاتانی کە وڵاتانی وڵاتانی کە وڵاتانی وڵاتانی کە وڵاتانی وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە وڵاتانی کە"
+        },
+        {
+          "title": "کدیپا دوکانێکی یەکتا",
+          "text": "KDIPA (kdipa.gov.kw) كۆمپانیایەكی یەكتا كار دەكات بۆ مۆڵەتدان بە وەبەرهێنەرانی بواری تەکنەلۆژی، هەور و وزە و تەندروستی نێودەوڵەتی."
+        },
+        {
+          "title": "ناوچەی بازرگانی ئازاد شوواخ تێبینی",
+          "text": "پێویستە سەرمایەدارانی بیانی داهاتووی کۆکنەوەی KDIPA بکەن نەک پشتبەستن بە ئاماژەکانی کۆنتر بۆ ناوچەی بازرگانی ئازاد شوعەیخ کە ناوەندێکی کارپێکراوی گشتیی بۆ دامەزراندنی ناوچەی ئازاد نییە."
         }
       ]
     },
@@ -952,7 +1849,22 @@
             "الجابرية، الكويت",
             "مستشفى خاص رائد مرخص من وزارة الصحة"
           ],
-          "url": "https://www.royalehayat.com/"
+          "url": "https://www.royalehayat.com/",
+          "cols_fr": [
+            "Chirurgie plastique, esthétique médicale et dermatologie",
+            "Jabriya, Koweït",
+            "Hôpital privé boutique phare agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Plastik cerrahi, tıbbi estetik ve dermatoloji",
+            "Jabriya, Kuveyt",
+            "Baş gemisi butik özel hastane, HH Bakanlığı tarafından lisanslanmıştır."
+          ],
+          "cols_ckb": [
+            "نەشتەرگەری پلاستیکی، جوانکاری پزیشکی & پێستگۆری",
+            "جەبریا، کوێت",
+            "نەخۆشخانەی تایبەت بە کەشتییە باڵادەستەکان مۆڵەتی وەزارەتی تەندروستی"
+          ]
         },
         {
           "name_en": "Dar Al Shifa Hospital — Dermatology & Plastic Surgery",
@@ -967,7 +1879,22 @@
             "حولي، الكويت",
             "مستشفى خاص عريق (تأسس 1963) معتمد دولياً"
           ],
-          "url": "https://www.daralshifa.com/"
+          "url": "https://www.daralshifa.com/",
+          "cols_fr": [
+            "Dermatologie clinique, chirurgie au laser et chirurgie esthétique",
+            "Hawalli, Koweït",
+            "Hôpital privé établi (fondé en 1963) accrédité internationalement"
+          ],
+          "cols_tr": [
+            "Klinik dermatoloji, lazer ve estetik cerrahi",
+            "Hawalli, Kuveyt",
+            "Uluslararası akreditasyonla kurulan özel hastane (şirket kuruldu 1963)"
+          ],
+          "cols_ckb": [
+            "دەرگی دەرمانی، لیزەر و نەشتەرگەری جوانکاری",
+            "هاوللی، کوێت",
+            "نەخۆشخانەی تایبەتی دامەزراو ( دامەزراو لە ساڵی ١٩٦٣) لەگەڵ مۆڵەتی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "Al-Seef Hospital — Dermatology & Aesthetics",
@@ -982,7 +1909,22 @@
             "السالمية (الواجهة البحرية)",
             "مستشفى خاص ساحلي مرخص من وزارة الصحة"
           ],
-          "url": "https://www.alseef-hospital.com/"
+          "url": "https://www.alseef-hospital.com/",
+          "cols_fr": [
+            "Dermatologie, esthétique non chirurgicale et chirurgie plastique",
+            "Salmiya (maréale)",
+            "Hôpital privé au bord de l'eau agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Dermatoloji, cerrahi olmayan estetik ve plastik cerrahi",
+            "Salmiya (Deniz Önü)",
+            "Waterfront özel hastanesi, HH Bakanlığı tarafından lisanslanmıştır."
+          ],
+          "cols_ckb": [
+            "دەرما، جوانکاری نەشتەرگەری و نەشتەرگەری پلاستیکی",
+            "سالمیا (سەری دەریا)",
+            "نەخۆشخانەی تایبەتی کەناری ئاو مۆڵەتی وەزارەتی تەندروستی"
+          ]
         },
         {
           "name_en": "New Mowasat Hospital — Dermatology & Laser",
@@ -997,7 +1939,22 @@
             "السالمية، الكويت",
             "مستشفى خاص معتمد دولياً"
           ],
-          "url": "https://www.newmowasat.com/"
+          "url": "https://www.newmowasat.com/",
+          "cols_fr": [
+            "Dermatologie médicale, laser et soins reconstructifs",
+            "Salmiya, Koweït",
+            "Hôpital privé accrédité à l'échelle internationale"
+          ],
+          "cols_tr": [
+            "Tıbbi dermatoloji, lazer ve rekonstrüksiyon bakımı",
+            "Salmiya, Kuveyt",
+            "Uluslararası akredite özel hastane"
+          ],
+          "cols_ckb": [
+            "دەرمی دەرمانی، لیزەر و چاودێریی بنیاتنانی",
+            "سلێمانی، کوێت",
+            "نەخۆشخانەی تایبەتی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "Taiba Hospital — Dermatology & Plastic Surgery",
@@ -1012,7 +1969,22 @@
             "صباح السالم، الكويت",
             "مستشفى خاص متعدد التخصصات مرخص من وزارة الصحة"
           ],
-          "url": "https://www.taibahospital.com/"
+          "url": "https://www.taibahospital.com/",
+          "cols_fr": [
+            "Dermatologie, chirurgie esthétique et diagnostic de bien-être",
+            "Sabah Al-Salem, Koweït",
+            "Hôpital privé spécialisé en plusieurs domaines agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Dermatoloji, kozmetik cerrahi ve sağlık teşhisleri",
+            "Sabah Al-Salem, Kuveyt",
+            "MOH lisanslı çok özel özel hastane"
+          ],
+          "cols_ckb": [
+            "دەرما، نەشتەرگەری جوانکاری و دیگنۆستەکانی تەندروستی",
+            "ساباح ئەلسەڵەم، کوێت",
+            "نەخۆشخانەی تایبەتە تایبەتە تایبەتە و خاوەن مۆڵەتی وەزارەتی تەندروستی"
+          ]
         },
         {
           "name_en": "Al-Salam International Hospital — Dermatology",
@@ -1027,7 +1999,22 @@
             "بنيد القار، الكويت",
             "مستشفى خاص راسخ مرخص من وزارة الصحة"
           ],
-          "url": "https://www.sih-kw.com/"
+          "url": "https://www.sih-kw.com/",
+          "cols_fr": [
+            "Dermatologie clinique et chirurgie plastique reconstructive",
+            "Bneid Al-Qar, Koweït",
+            "Hôpital privé établi agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Klinik Dermatoloji & Rekonstruktif Plastik Cerrahi",
+            "Bneid Al-Qar, Kuveyt",
+            "MOH tarafından lisanslı özel hastane kurulmuştur"
+          ],
+          "cols_ckb": [
+            "دەرگی دەرمانی و نەشتەرگەری پلاستیکیی بنیاتنەر",
+            "بنەید ئەلقار، کوێت",
+            "نەخۆشخانەی تایبەتی دامەزراو بە مۆڵەتی وەزارەتی تەندروستی"
+          ]
         }
       ],
       "facts_en": [
@@ -1063,13 +2050,85 @@
           "title_en": "Ministry of Health Kuwait",
           "title_ar": "وزارة الصحة — دولة الكويت",
           "url": "https://www.moh.gov.kw/",
-          "org": "MOH Kuwait"
+          "org": "MOH Kuwait",
+          "title_fr": "Ministère de la Santé Koweït",
+          "title_tr": "Sağlık Bakanlığı Kuveyt",
+          "title_ckb": "وەزارەتی تەندروستی کوێت"
         },
         {
           "title_en": "U.S. Embassy in Kuwait — Private Hospitals & Clinics Directory",
           "title_ar": "سفارة الولايات المتحدة في الكويت — دليل المستشفيات الخاصة",
           "url": "https://kw.usembassy.gov/private-hospitals-and-clinics/",
-          "org": "U.S. Embassy Kuwait"
+          "org": "U.S. Embassy Kuwait",
+          "title_fr": "Ambassade des États-Unis au Koweït - Directory des hôpitaux et des cliniques privés",
+          "title_tr": "ABD Büyükelçiliği Kuveyt'te - Özel Hastaneler ve Klinikler Dizini",
+          "title_ckb": "باڵیۆزخانەی ئەمریکا لە کوێت - فەرمی نەخۆشخانە و کلینیکەکانی تایبەت"
+        }
+      ],
+      "short_blurb_fr": "6 centres hospitaliers de dermatologie et d'esthétique agréés par le ministère de la Santé",
+      "meta_desc_fr": "Guide vérifié des départements d'hôpitaux d'esthétique, de dermatologie et de chirurgie plastique agréés par le ministère du Travail, au Koweït, y compris l'hôpital Royale Hayat, Dar Al Shifa, Al-Seef et Taiba.",
+      "columns_fr": [
+        "Hôpital / centre",
+        "Concentration spéciale",
+        "Localisation",
+        "Note"
+      ],
+      "facts_fr": [
+        {
+          "title": "Licence médicale du ministère de la Santé",
+          "text": "Toutes les cliniques esthétiques, les dermatologues et les chirurgiens plasticiens du Koweït sont autorisés et inspectés par le ministère de la Santé (moh.gov.kw)."
+        },
+        {
+          "title": "Normes établies par les hôpitaux",
+          "text": "Pour les procédures chirurgicales, les hôpitaux privés accrédités de plusieurs spécialités fournissent une anesthésie complète, des soins intensifs de secours et des salles d'opération réglementées."
+        },
+        {
+          "title": "Appareil et surveillance injectable",
+          "text": "L'Administration du contrôle des drogues et des aliments du ministère du Travail réglemente les dispositifs médicaux, les remplissages cutanés et les produits pharmaceutiques importés au Koweït."
+        }
+      ],
+      "short_blurb_tr": "6 MOH lisanslı hastane dermatoloji ve estetik merkezleri",
+      "meta_desc_tr": "Kuveyt'teki Royale Hayat, Dar Al Shifa, Al-Seef ve Taiba Hastanesi de dahil olmak üzere MOH lisanslı estetik, dermatoloji ve plastik cerrahi hastane bölümlerinin doğrulanmış rehberliği.",
+      "columns_tr": [
+        "Hastane / Merkez",
+        "Özellik odaklı",
+        "Yerleşim",
+        "Not"
+      ],
+      "facts_tr": [
+        {
+          "title": "MOH Tıp Lisansı",
+          "text": "Kuveyt'teki tüm estetik klinikler, dermatologlar ve plastik cerrahlar Sağlık Bakanlığı tarafından lisanslanmış ve denetlenmiştir (moh.gov.kw)."
+        },
+        {
+          "title": "Hastane Dönemi Standartları",
+          "text": "Ameliyat prosedürleri için akredite özel çok uzmanlık hastaneler tam anestezi, yoğun bakım bölgesi yedekliği ve düzenli ameliyat salonları sağlar."
+        },
+        {
+          "title": "Cihaz ve Enjeksiyon Gerekli Gözetim",
+          "text": "MOH İlaç ve Gıda Kontrol İdaresi, Kuveyt'e ithal edilen tıbbi cihazları, dermal dolguları ve ilaçları düzenler."
+        }
+      ],
+      "short_blurb_ckb": "6 سەنتەری دەرگی و جوانکاری نەخۆشخانە مۆڵەتی وەزارەتی تەندروستی",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ بەشی پزیشکی جوانکاری و پزیشکی پێست و نەشتەرگەری پلاستیکی مۆڵەتی وەزارەتی تەندروستی لە کوێت، لەوانە نەخۆشخانەی ڕۆیاڵ حیات، دار ئەل شیفا، ئەلسیف و تایبا.",
+      "columns_ckb": [
+        "نەخۆشخانە / سەنتەری",
+        "گرنگی تایبەتمەندی",
+        "شوێنی",
+        "تێبینی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "مۆڵەتی پزیشکی (MOH)",
+          "text": "هەموو کلینیکی جوانکاری، پزیشکانی پێست و جراحانی پلاستیکی لە کوێت لەلایەن وەزارەتی تەندروستیەوە مۆڵەت و پشکنین دەکرێت (moh.gov.kw)."
+        },
+        {
+          "title": "ستانداردی نەخۆشخانە",
+          "text": "بۆ نەشتەرگەرییە جراحیە، نەخۆشخانەکانی تایبەت بە چەندین تایبەتمەندی مۆڵەتدراو، نەستێنی تەواو، پشتیوانکردنی ژووری چاودێریی چڕکەرەوەو، و ئۆپەراسیۆنە ڕێكخراوەکان دابین دەکەن."
+        },
+        {
+          "title": "ئامراز و چاودێریی بۆ دانان",
+          "text": "بەڕێوەبەرایەتی چاودێری دەرمان و خۆراک لە وەزارەتی تەندروستیی کوردستان، ئامێرە پزیشکییەکان، پڕکەرەوەی پێست و دەرمانەکانی کە بۆ کوێت هاوردەکران، ڕێکدەخات."
         }
       ]
     },
@@ -1114,7 +2173,22 @@
             "جنوب السرة، الكويت",
             "مجمع طبي حكومي يضم 1,168 سريراً؛ من أكبر مستشفيات الشرق الأوسط"
           ],
-          "url": "https://www.moh.gov.kw/"
+          "url": "https://www.moh.gov.kw/",
+          "cols_fr": [
+            "Public · Complexe tertiaire et chirurgicale phare",
+            "Surra du Sud, Koweït",
+            "Complexe médical du HMO de 1 168 lits; l'un des plus grands hôpitaux du Moyen-Orient"
+          ],
+          "cols_tr": [
+            "Halk · Bayraklı Terciyel ve Cerrahi Kompleks",
+            "Güney Surra, Kuveyt",
+            "1.168 yataklı bir MOH tıbbi kompleksi; Ortadoğu'nun en büyük hastanelerinden biri"
+          ],
+          "cols_ckb": [
+            "گشتی · کۆلێکسی تیۆری و جراحانی باڵا",
+            "باشووری سورە، کوێت",
+            "کۆلێکسی پزیشکیی ١١٦٨ جێگا لە مۆح؛ یەکێک لە گەورەترین نەخۆشخانەکانی ڕۆژهەڵاتی ناوەڕاست"
+          ]
         },
         {
           "name_en": "Dar Al Shifa Hospital",
@@ -1129,7 +2203,22 @@
             "حولي، الكويت",
             "تأسس 1963؛ حاصل على الاعتماد الكندي الدولي"
           ],
-          "url": "https://www.daralshifa.com/"
+          "url": "https://www.daralshifa.com/",
+          "cols_fr": [
+            "• Médecine spécialisée et chirurgie",
+            "Hawalli, Koweït",
+            "Fondé en 1963; Accreditation Canada & hôpital privé reconnu internationalement"
+          ],
+          "cols_tr": [
+            "Özel · Çok Uzmanlıklı ve Cerrahi",
+            "Hawalli, Kuveyt",
+            "1963 yılında kurulmuştur; Akreditasyon Kanada & Uluslararası olarak tanınan özel hastane"
+          ],
+          "cols_ckb": [
+            "تایبەت · زۆر پسپۆڕی و نەشتەرگەری",
+            "هاوللی، کوێت",
+            "دامەزراوە لە ساڵی ١٩٦٣، ئەکدیدیتێنسیۆن کەنەدا و نەخۆشخانەی تایبەت ناسراو لە ئاستی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "New Mowasat Hospital",
@@ -1144,7 +2233,22 @@
             "السالمية، الكويت",
             "مستشفى خاص معتمد من JCI والاعتماد الكندي"
           ],
-          "url": "https://www.newmowasat.com/"
+          "url": "https://www.newmowasat.com/",
+          "cols_fr": [
+            "• Propriété · Multi-Specialisation et chirurgie",
+            "Salmiya, Koweït",
+            "Hôpital général privé accrédité par JCI & Accreditation Canada"
+          ],
+          "cols_tr": [
+            "Özel · Çok Özellik & Cerrahi",
+            "Salmiya, Kuveyt",
+            "JCI & Accreditation Canada akredite özel genel hastane"
+          ],
+          "cols_ckb": [
+            "تایبەت · زۆر پسپۆڕی & جراح",
+            "سلێمانی، کوێت",
+            "نەخۆشخانەی گشتی تایبەتی دامەزراوەی (JCI & Accreditation Canada)"
+          ]
         },
         {
           "name_en": "Royale Hayat Hospital",
@@ -1159,7 +2263,22 @@
             "الجابرية، الكويت",
             "مستشفى خاص حديث مرخص من وزارة الصحة"
           ],
-          "url": "https://www.royalehayat.com/"
+          "url": "https://www.royalehayat.com/",
+          "cols_fr": [
+            "• La santé des femmes, la chirurgie et les spécialisations multiples",
+            "Jabriya, Koweït",
+            "Hôpital privé tertiaire de boutique agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Özel · Kadın Sağlığı, Cerrahi & Çok Özellik",
+            "Jabriya, Kuveyt",
+            "MOH tarafından lisanslanan özel özel özel hastane"
+          ],
+          "cols_ckb": [
+            "تایبەت · تەندروستی ژنان، نەشتەرگەری و چەندین پسپۆڕی",
+            "جەبریا، کوێت",
+            "نەخۆشخانەی تایبەتی و باڵادەست کە مۆڵەتی وەزارەتی تەندروستی هەیە"
+          ]
         },
         {
           "name_en": "Al-Salam International Hospital",
@@ -1174,7 +2293,22 @@
             "بنيد القار، الكويت",
             "مستشفى خاص راسخ (تأسس 1964) معتمد دولياً"
           ],
-          "url": "https://www.sih-kw.com/"
+          "url": "https://www.sih-kw.com/",
+          "cols_fr": [
+            "• Général, cardiaque et chirurgique",
+            "Bneid Al-Qar, Koweït",
+            "Hôpital privé établi (fondé en 1964) accrédité internationalement"
+          ],
+          "cols_tr": [
+            "Özel · Genel, Kalp & Cerrahi",
+            "Bneid Al-Qar, Kuveyt",
+            "Uluslararası akreditasyonla kurulan özel hastane (şirketine 1964)"
+          ],
+          "cols_ckb": [
+            "تایبەت · گشتی، دڵ و نەشتەرگەری",
+            "بنەید ئەلقار، کوێت",
+            "نەخۆشخانەی تایبەتی دامەزراو ( دامەزراوە لە ساڵی ١٩٦٤) لەگەڵ مۆڵەتی نێودەوڵەتی"
+          ]
         },
         {
           "name_en": "Taiba Hospital",
@@ -1189,7 +2323,22 @@
             "صباح السالم، الكويت",
             "مستشفى خاص متكامل مرخص من وزارة الصحة"
           ],
-          "url": "https://www.taibahospital.com/"
+          "url": "https://www.taibahospital.com/",
+          "cols_fr": [
+            "• Médecine spécialisée et orthopédie",
+            "Sabah Al-Salem, Koweït",
+            "Hôpital privé à service complet agréé par le ministère de la Santé"
+          ],
+          "cols_tr": [
+            "Özel · Çok Uzmanlık & Orthopedi",
+            "Sabah Al-Salem, Kuveyt",
+            "MOH lisanslı tam hizmetli özel hastane"
+          ],
+          "cols_ckb": [
+            "تایبەت · زۆر پسپۆڕی & پزیشکی ئاسی",
+            "ساباح ئەلسەڵەم، کوێت",
+            "نەخۆشخانەی تایبەت بە خزمەتگوزاری تەواو بە مۆڵەتی وەزارەتی تەندروستی"
+          ]
         },
         {
           "name_en": "Al-Seef Hospital",
@@ -1204,7 +2353,22 @@
             "السالمية، الكويت",
             "مستشفى خاص على الواجهة البحرية في السالمية"
           ],
-          "url": "https://www.alseef-hospital.com/"
+          "url": "https://www.alseef-hospital.com/",
+          "cols_fr": [
+            "• Médecine spécialisée et chirurgie",
+            "Salmiya, Koweït",
+            "Hôpital privé de bord de mer desservant Salmiya & Hawalli"
+          ],
+          "cols_tr": [
+            "Özel · Çok Uzmanlıklı ve Cerrahi",
+            "Salmiya, Kuveyt",
+            "Salmiya & Hawalli'yi hizmet veren deniz kenarındaki özel hastane"
+          ],
+          "cols_ckb": [
+            "تایبەت · زۆر پسپۆڕی و نەشتەرگەری",
+            "سلێمانی، کوێت",
+            "نەخۆشخانەی تایبەتی دەریا کە خزمەتگوزاری سلێمانی و هاوالی دەکات"
+          ]
         },
         {
           "name_en": "Mubarak Al-Kabeer Hospital",
@@ -1219,7 +2383,22 @@
             "الجابرية، الكويت",
             "المستشفى التعليمي الرئيسي لكلية الطب بجامعة الكويت"
           ],
-          "url": "https://www.moh.gov.kw/"
+          "url": "https://www.moh.gov.kw/",
+          "cols_fr": [
+            "Hôpital public d'enseignement (université du Koweït)",
+            "Jabriya, Koweït",
+            "Hôpital d'enseignement académique primaire pour la faculté de médecine de l'Université du Koweït"
+          ],
+          "cols_tr": [
+            "Kamu Öğretim Hastanesi (Küveyt Üniversitesi)",
+            "Jabriya, Kuveyt",
+            "Kuveyt Üniversitesi Tıp Fakültesi için ana akademik öğretim hastanesi"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانەی گشتیی فێرکردن (زانکۆی کوەیت)",
+            "جەبریا، کوێت",
+            "نەخۆشخانەی سەرەتایی خوێندن بۆ زانکۆی کوەیت"
+          ]
         }
       ],
       "facts_en": [
@@ -1255,13 +2434,85 @@
           "title_en": "Ministry of Health Kuwait",
           "title_ar": "وزارة الصحة — دولة الكويت",
           "url": "https://www.moh.gov.kw/",
-          "org": "MOH Kuwait"
+          "org": "MOH Kuwait",
+          "title_fr": "Ministère de la Santé Koweït",
+          "title_tr": "Sağlık Bakanlığı Kuveyt",
+          "title_ckb": "وەزارەتی تەندروستی کوێت"
         },
         {
           "title_en": "U.S. Embassy in Kuwait — Private Hospitals and Clinics",
           "title_ar": "سفارة الولايات المتحدة في الكويت — دليل المستشفيات الخاصة",
           "url": "https://kw.usembassy.gov/private-hospitals-and-clinics/",
-          "org": "U.S. Embassy Kuwait"
+          "org": "U.S. Embassy Kuwait",
+          "title_fr": "Ambassade des États-Unis au Koweït: hôpitaux et cliniques privés",
+          "title_tr": "ABD Büyükelçiliği Kuveyt'te - Özel Hastaneler ve Klinikler",
+          "title_ckb": "باڵیۆزخانەی ئەمریکا لە کوێت - نەخۆشخانە و کلینیکەکانی تایبەت"
+        }
+      ],
+      "short_blurb_fr": "8 grands hôpitaux publics et privés · Jaber, Dar Al Shifa & Royale Hayat",
+      "meta_desc_fr": "Liste vérifiée des principaux hôpitaux publics et privés du Koweït: l'hôpital Jaber Al-Ahmad, Moubarak Al-Kabeer, Dar Al Shifa, Royale Hayat, New Mowasat, Al-Salam et Taiba.",
+      "columns_fr": [
+        "Hôpital",
+        "Secteur et spécialité",
+        "Localisation",
+        "Accréditation / note"
+      ],
+      "facts_fr": [
+        {
+          "title": "Numéro d'urgence 112",
+          "text": "Appelez 112 n'importe où au Koweït pour une police unifiée, une ambulance et une pompière."
+        },
+        {
+          "title": "Assurance maladie pour les expatriés (Dhaman)",
+          "text": "La société d'assurance santé (Dhaman) du Koweït exploite des centres de santé primaires dédiés et des hôpitaux pour les résidents expatriés du secteur privé, en plus des installations du ministère de la Santé."
+        },
+        {
+          "title": "Ligne d'aide du ministère de la Santé",
+          "text": "Appel 151 pour les demandes médicales et les informations sur la santé publique au Koweït."
+        }
+      ],
+      "short_blurb_tr": "8 büyük kamu ve özel hastane · Jaber, Dar Al Shifa & Royale Hayat",
+      "meta_desc_tr": "Kuveyt'teki büyük kamu ve özel hastanelerin doğrulanmış dizin: Jaber Al-Ahmad Hastanesi, Mubarak Al-Kabeer, Dar Al Shifa, Royale Hayat, New Mowasat, Al-Salam ve Taiba.",
+      "columns_tr": [
+        "Hastane",
+        "Sektör ve Özellik",
+        "Yerleşim",
+        "Akreditasyon / Not"
+      ],
+      "facts_tr": [
+        {
+          "title": "Acil durum numarası 112",
+          "text": "Kuveyt'teki herhangi bir yere 112'e arayın. Polis, ambulans ve itfaiye acil durumları için."
+        },
+        {
+          "title": "Geçici Sağlık Sigortası (Dhaman)",
+          "text": "Kuveyt'in Dhaman (Health Assurance Hospitals Company) özel sektörde yurtdışında yaşayanlar için özel başvuru merkezleri ve hastaneleri, sağlık hizmetleri tesislerinin yanı sıra yürütmektedir."
+        },
+        {
+          "title": "HİM Yardım Linesini",
+          "text": "Kuveyt'teki sağlık bakanlığı için tıbbi sorular ve kamu sağlığı hakkında bilgi için 151 numaralı arama."
+        }
+      ],
+      "short_blurb_ckb": "8 نەخۆشخانەی گشتی و تایبەتی گەورە · جابر، دار ئەل شیفا و ڕۆیاڵ ژیان",
+      "meta_desc_ckb": "فه رهه نگی سه ركه وتووی نه خۆشخانه گه وره كانی گشتی و تایبه تی له كوێت: نه خۆشخانه ی جابر ئه لئه حمه د، موباراك ئه لقه یبه ر، دار ئه لشیفه، ڕۆیاڵ حه یات، نوێ مووسات، سه لام و تایبا.",
+      "columns_ckb": [
+        "نەخۆشخانە",
+        "کەرت و تایبەتمەندی",
+        "شوێنی",
+        "ڕەسەندن / تێبینی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "ژمارە فریاکەوتن ١١٢",
+          "text": "تەلەفۆن بۆ 112 لە هەر شوێنێکی کوێت بۆ یەکگرتووی پۆلیس، فریاکەوتن و ئاگرکوژێنەوە."
+        },
+        {
+          "title": "دڵنیایی تەندروستی بۆ کۆچبەران (دامان)",
+          "text": "کۆمپانیای \"دامان\"ی کوێت (کۆمپانیای نەخۆشخانەکانی دڵنیایی تەندروستی) لە پاڵ دامەزراوە تەندروستییەکانی وەزارەتی تەندروستی، ناوەندە تەندروستییە سەرەتاییەکان و نەخۆشخانەکانی تایبەت بە دانیشتوانی دەرەوەی کەرتی تایبەت بەڕێوە دەبات."
+        },
+        {
+          "title": "هێڵی هاوکاریی وەزارەتی تەندروستی",
+          "text": "پەیوەندی بکە بە ژمارە 151 بۆ داواکاری پزیشکی و زانیاری تەندروستی گشتی لە کوێت."
         }
       ]
     },
@@ -1306,7 +2557,22 @@
             "القبلة، مدينة الكويت",
             "الوجهة الأولى في الكويت لأرقى الأقمشة الصوفية والقطنية وخياطي الدشداشة"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Dishdasha et textiles du patrimoine",
+            "Al-Qibla, ville du Koweït",
+            "Le Koweït est la première destination pour les laine de costume fine, coton suisse et maîtres tailleurs de dishdasha"
+          ],
+          "cols_tr": [
+            "Bespoke Dishdasha & Heritage Tekstiller",
+            "Al-Qibla, Kuveyt Şehri",
+            "Kuveyt'in güzel kıyafetler, İsviçre pamukları ve usta dishdasha terzi için en iyi yeridir"
+          ],
+          "cols_ckb": [
+            "بەرگی دیشدەشا و پێستەکانی میراتی",
+            "ئەلقیبالە، شاری کوێت",
+            "شوێنی سەرەکی کوەیت بۆ پڵاوی جوان و پڵاوی سوئیسی و خشتەرانی دەستە"
+          ]
         },
         {
           "name_en": "Dar al-Athar al-Islamiyyah (Al-Sabah Collection)",
@@ -1321,7 +2587,22 @@
             "مدينة الكويت",
             "واحدة من أهم مجموعات الفن الإسلامي الخاصة عالمياً"
           ],
-          "url": "https://darmuseum.org.kw/"
+          "url": "https://darmuseum.org.kw/",
+          "cols_fr": [
+            "Patrony de l'art et de la culture islamiques",
+            "La ville du Koweït",
+            "Une des collections privées les plus complètes de l'art islamique décoratif au monde"
+          ],
+          "cols_tr": [
+            "İslam Sanatı & Kültür Patronluğu",
+            "Kuveyt Şehri",
+            "Dünyanın en kapsamlı özel koleksiyonlarından biri İslam dekoratif sanatları"
+          ],
+          "cols_ckb": [
+            "پاراستنی هونەری ئیسلامی و کولتووری",
+            "شاری کوێت",
+            "یەکێک لە گشتگیرترین کۆلێکسیۆنە تایبەتەکانی هونەری ڕازاندنەوەی ئیسلامی لە جیهاندا"
+          ]
         },
         {
           "name_en": "Sadu House (Al Sadu Society)",
@@ -1336,7 +2617,22 @@
             "شارع الخليج العربي",
             "يحفظ منسوجات السدو الصوفية الهندسية ويدرّب الأجيال الجديدة"
           ],
-          "url": "https://alsadu.org.kw/"
+          "url": "https://alsadu.org.kw/",
+          "cols_fr": [
+            "Artisanat du tissu bédouin",
+            "rue du golfe arabe",
+            "Préserve la laine géométrique tissée à la main, les textiles Al-Sadu et forme des tisserands contemporains"
+          ],
+          "cols_tr": [
+            "Bedouin Tekstil Sanatı",
+            "Arabian Gulf Street",
+            "Geometriği el örgülü yün Al-Sadu tekstillerini korur ve çağdaş dokucuları yetiştirir"
+          ],
+          "cols_ckb": [
+            "دەستکاریی دەزگای دەزگای دەزگای",
+            "شەقامی عەرەبی کەنداو",
+            "پارێزگاری لە پڵاوی دەستی جەومەتی و دەزگای ئەلسەدو دەکات و ڕاهێنەرانی دەزگای نوێکەرانی سەردەمی پێوە دەکات"
+          ]
         },
         {
           "name_en": "Souq Al-Mubarakiya Oud & Perfumery Houses",
@@ -1351,7 +2647,22 @@
             "وسط مدينة الكويت",
             "دور عطور خليجية عريقة متخصصة في دهن العود والبخور الفاخر"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Parfumeurs arabes et bois ancien",
+            "Centre de la ville du Koweït",
+            "Des maisons de parfumeries de plusieurs générations spécialisées dans l'huile de oud (dehn al oud) et le bukhoor"
+          ],
+          "cols_tr": [
+            "Arap Parfümleri ve Yaşlı Od",
+            "Orta Kuveyt Şehri",
+            "Öd yağında (dehn al oud) ve bukhoor'da uzmanlaşmış çok nesil Körfez kokulu evleri"
+          ],
+          "cols_ckb": [
+            "عەماسی عەرەبی و عەماسی پیر",
+            "ناوەندی شاری کوێت",
+            "خانووەکانی بۆنەکانی گەلەک نەوەی کەنداو تایبەت بە نەوت و بوخۆر"
+          ]
         },
         {
           "name_en": "Kuwaiti Diwaniya Tradition",
@@ -1366,7 +2677,22 @@
             "كافة أنحاء الكويت",
             "مجالس استقبال عريقة تجسّد الكرم الكويتي وتقاليد القهوة العربية والحوار"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "L'hospitalité civique et sociale",
+            "Dans tout le pays",
+            "Salles de réception privées historiques qui incarnent l'hospitalité koweïtienne, le café arabe et le discours"
+          ],
+          "cols_tr": [
+            "Vatandaşlık ve Sosyal Konukseverlik",
+            "Ülke çapında",
+            "Kuveyt'teki konukseverliği, Arap kahve ve konuşmayı yansıtan tarihi özel resepsiyon salonları"
+          ],
+          "cols_ckb": [
+            "میوانداری شارستانی و کۆمەڵایەتی",
+            "لە سەرانسەری وڵاتدا",
+            "هۆڵەکانی پێشوازی تایبەتی مێژوویی کە میوانداری کوەیتیان، قاوە عەرەبی و گوتارەکانیان بەرجەستە دەکەن"
+          ]
         },
         {
           "name_en": "Hunting & Equestrian Club Kuwait",
@@ -1381,7 +2707,22 @@
             "صبحان / الدائري السادس",
             "نادٍ عريق يستضيف سباقات الخيل الأصيلة والمهجنة في الكويت"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Club équestre et héritage",
+            "Sabhan / Sixth Ring Road",
+            "Club équestre koweïtien de longue date organisant des courses de chevaux de race pure et arabe"
+          ],
+          "cols_tr": [
+            "Atlı ve Miras Kulübü",
+            "Sabhan / Altıncı Çember Yolları",
+            "Uzun süredir Kuveyt atçı kulübü , tam ırklı ve Arap at yarışlarını düzenliyor"
+          ],
+          "cols_ckb": [
+            "یانەی Equestrian & Heritage",
+            "سابان / شەقامی شەشەم",
+            "یانەیەكی دوورودرێژ و كوەیتیی سواریداری پێشوازی لە ڕەسەنەكانی ڕەسەن و عەرەبی دەكات"
+          ]
         }
       ],
       "facts_en": [
@@ -1417,13 +2758,85 @@
           "title_en": "Dar al-Athar al-Islamiyyah",
           "title_ar": "دار الآثار الإسلامية",
           "url": "https://darmuseum.org.kw/",
-          "org": "DAI Kuwait"
+          "org": "DAI Kuwait",
+          "title_fr": "Le débat sur la défense des droits de l'homme",
+          "title_tr": "Dar al-Athar al-Islamiyyah",
+          "title_ckb": "دار ئەلتار ئەلسلامییە"
         },
         {
           "title_en": "Al Sadu Society",
           "title_ar": "جمعية السدو",
           "url": "https://alsadu.org.kw/",
-          "org": "Al Sadu Society"
+          "org": "Al Sadu Society",
+          "title_fr": "Société Al Sadu",
+          "title_tr": "Al Sadu Topluluğu",
+          "title_ckb": "کۆمەڵەی ئەلسەدو"
+        }
+      ],
+      "short_blurb_fr": "6 piliers du style et de l'artisanat du patrimoine · Diwaniya, dishdasha et Al-Sadu",
+      "meta_desc_fr": "Guide indépendant de l'élégance du patrimoine du Koweït et du luxe calme: la taillerie de plats et de bisht du Koweït, l'artisanat d'Al-Sadu, l'étiquette diwaniya, Dar al-Athar al-Islamiyyah et la parfumeurie classique du Golfe.",
+      "columns_fr": [
+        "Institution / centre d'ingénierie",
+        "Domaine du patrimoine",
+        "Localisation",
+        "La signification"
+      ],
+      "facts_fr": [
+        {
+          "title": "La coupe de la Dishdasha koweïtienne",
+          "text": "Le dishdasha koweïtien est reconnu dans tout le CCG pour son collier structuré en style de chemise, son manchette à boutons simples et sa taille d'hiver en laine fine."
+        },
+        {
+          "title": "Crédit mondial de collecte d'Al-Sabah",
+          "text": "Des pièces de la collection Al-Sabah du Koweït parcourent régulièrement les principaux musées internationaux d'Europe, d'Asie et d'Amérique du Nord."
+        },
+        {
+          "title": "Le patronage culturel",
+          "text": "Le modèle de patronagie commerciale et civique du Koweït a créé des musées privés et des revues littéraires durables des décennies avant le boom des musées régionaux."
+        }
+      ],
+      "short_blurb_tr": "6 miras stil & zanaat sütunu · Diwaniya, dishdasha & Al-Sadu",
+      "meta_desc_tr": "Kuveyt'in tarihi zarifliği ve sessiz lüksüne bağımsız rehber: Kuveyt yemekleri ve bisht terziliği, Al-Sadu zanaatleri, diwaniya etiketleri, Dar al-Athar al-Islamiyyah ve klasik Körfez parfümleri.",
+      "columns_tr": [
+        "Kurum / Sanat merkezi",
+        "Miras Alanı",
+        "Yerleşim",
+        "Önemli"
+      ],
+      "facts_tr": [
+        {
+          "title": "Kuveyt Dishdasha'sı",
+          "text": "Kuveyt dishdasha, yapılandırılmış gömlek tarzında kuşak, tek düğme eldiven ve ince yün kış boyamalarıyla Körfez Konseyi'nde tanınmaktadır."
+        },
+        {
+          "title": "Al-Sabah Toplama Küresel Krediler",
+          "text": "Kuveyt'in Al-Sabah Koleksiyonundan parçalar düzenli olarak Avrupa, Asya ve Kuzey Amerika'daki büyük uluslararası müzelerde geziyor."
+        },
+        {
+          "title": "Kültürel Patronluk",
+          "text": "Kuveyt'in ticari ve vatandaş patronluğu modeli, bölgesel müzeler artışından on yıl önce kalıcı özel müzeler ve edebi dergiler oluşturdu."
+        }
+      ],
+      "short_blurb_ckb": "6 کۆڵەکەی مۆڵەتی و دەستکاری · دیوانیا، دیشدەشا و ئەلسەدو",
+      "meta_desc_ckb": "ڕێبەرێکی سەربەخۆ بۆ جوانی و خەو و خەوێکی هێمن لە کوێت: داشتی کوێت و خشتکاری بشت، کاری دەستی ئەلسەدو، ڕەفتاری دیوانیا، دار ئەلئەثر الاسلامییا، و خوشگاکانی کلاسیک خولی کەنداو.",
+      "columns_ckb": [
+        "دامەزراوەی / ناوەندی پیشەسازی",
+        "دۆمینەی میراتی",
+        "شوێنی",
+        "گرنگی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "بڕینی ديشداشای کوێت",
+          "text": "دیش داشا کوەیت لە هەموو وڵاتانی کەنداو بە هۆی گرێبەستێکی پێکهاتووی لە شێوەی قەمچە، دەستگی یەک دوگم و خشتکاری زستانەی رەقە ناسراوە."
+        },
+        {
+          "title": "قەرزی جیهانی کۆکردنەوەی ئەلبەح",
+          "text": "پارچە کان لە کۆلێکسیۆنی ئەل سەباحی کوێت بە شێوەیەکی ئاسایی سەردانی مۆزێومە نێودەوڵەتییە گەورەکانی ئەوروپا، ئاسیا و ئەمریکای باکوور دەکەن."
+        },
+        {
+          "title": "پاراستنی کولتووری",
+          "text": "مۆدێلی بازرگان و هاوكاریی شارستانی كوێت چەندین دەیەی پێش گەشەی میوزیمەكانی ناوچەكە، مۆدێلی تایبەتی و گۆڤاری ئەدەبی دروستكرد."
         }
       ]
     },
@@ -1468,7 +2881,22 @@
             "المرقاب، مدينة الكويت",
             "مطاعم فاخرة في الطابق العلوي وسبا وأجنحة تنفيذية"
           ],
-          "url": "https://www.fourseasons.com/kuwait/"
+          "url": "https://www.fourseasons.com/kuwait/",
+          "cols_fr": [
+            "Hôtel de luxe urbain phare",
+            "Al-Mirqab, ville du Koweït",
+            "Restaurants de luxe sur le toit (Sintoho & Dai Forni), spa et suites de direction"
+          ],
+          "cols_tr": [
+            "Bayrak Gemi Urban Lüks Otel",
+            "Al-Mirqab, Kuveyt Şehri",
+            "Çatı üstü güzel yemek yerleri (Sintoho & Dai Forni), spa & executive suitleri"
+          ],
+          "cols_ckb": [
+            "هۆتێلێکی نایاب و ئاڵۆز",
+            "ئەلمیرباق، شاری کوێت",
+            "نانخستنێکی جوان لە سەربان (سینتۆهو و دای فۆرنی) ، سپا و سویتی کارگێڕی"
+          ]
         },
         {
           "name_en": "Waldorf Astoria Kuwait",
@@ -1483,7 +2911,22 @@
             "الأفنيوز، الري",
             "مدخل خاص مباشر إلى منطقة برستيج الأفنيوز وسبا والدورف ومطعم روكا"
           ],
-          "url": "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/"
+          "url": "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/",
+          "cols_fr": [
+            "Hôtel ultra-luxury et accès privé aux magasins",
+            "Les Avenues, Al-Rai",
+            "Accès privé direct aux Avenues Prestige, Waldorf Astoria Spa et ROKA"
+          ],
+          "cols_tr": [
+            "Ultra-Luxury Hotel & Private Shopping Erişim",
+            "Al-Rai'nin Caddeleri",
+            "The Avenues Prestige, Waldorf Astoria Spa & ROKA'ya doğrudan özel erişim"
+          ],
+          "cols_ckb": [
+            "هۆتێلێکی زۆر نایاب و کڕینی تایبەت",
+            "شەقامەکان، ئەلرائی",
+            "دەستڕاگەیشتنێکی تایبەتی ڕاستەوخۆ بۆ دەروازەکانی پرستیج، وۆڵدۆرف ئەستۆریا سپا و ڕۆکا"
+          ]
         },
         {
           "name_en": "The St. Regis Kuwait",
@@ -1498,7 +2941,22 @@
             "مدينة الكويت",
             "جناح فندقي فاخر بخدمة الخادم الشخصي في عنوان تاريخي بالعاصمة"
           ],
-          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/"
+          "url": "https://www.marriott.com/en-us/hotels/kwixr-the-st-regis-kuwait/overview/",
+          "cols_fr": [
+            "Hôtel cinq étoiles Heritage",
+            "La ville du Koweït",
+            "Aile de luxe entièrement conçue avec service de butler St. Regis et adresse historique de la ville du Koweït"
+          ],
+          "cols_tr": [
+            "Heritage Beş Yıldızlı Otel",
+            "Kuveyt Şehri",
+            "St. Regis Butler Servisi ve tarihi Kuveyt Şehri adresine sahip tüm oda lüks kanadı"
+          ],
+          "cols_ckb": [
+            "هۆتێل پێنج ئەستێرەی هێرتیج",
+            "شاری کوێت",
+            "باڵەی نایاب و سەرجەم ژوورەکان بە خزمەتگوزاری سینت رێجیس و ناونیشانی مێژوویی شاری کوێت"
+          ]
         },
         {
           "name_en": "Jumeirah Messilah Beach Kuwait",
@@ -1513,7 +2971,22 @@
             "المسيلة، الكويت",
             "شاطئ خاص وسبا تاليس وفلل فاخرة مستقلة"
           ],
-          "url": "https://www.jumeirah.com/en/stay/kuwait/jumeirah-messilah-beach-hotel-and-spa"
+          "url": "https://www.jumeirah.com/en/stay/kuwait/jumeirah-messilah-beach-hotel-and-spa",
+          "cols_fr": [
+            "Luxe Beachfront Resort & Villas",
+            "Messilah, Koweït",
+            "Plage privée, spa de Talise et villas privées de luxe indépendantes"
+          ],
+          "cols_tr": [
+            "Lüks Beachfront Resort & Villas",
+            "Messilah, Kuveyt",
+            "Özel plaj, Talise Spa ve bağımsız özel lüks villalar"
+          ],
+          "cols_ckb": [
+            "Luxury Beachfront Resort & Villas",
+            "میسیلا، کوێت",
+            "کەنارێکی تایبەت، تالیز سپا و ڤیلە نایابەکانی تایبەت"
+          ]
         },
         {
           "name_en": "NBK Private Banking (National Bank of Kuwait)",
@@ -1528,7 +3001,22 @@
             "مدينة الكويت (ولندن وجنيف وباريس)",
             "أكبر بنك في الكويت؛ إدارة ثروات دولية واستشارات عقارية ومالية"
           ],
-          "url": "https://www.nbk.com/kuwait/private-banking.html"
+          "url": "https://www.nbk.com/kuwait/private-banking.html",
+          "cols_fr": [
+            "Banque privée et richesse mondiale",
+            "La ville du Koweït (plus Londres, Genève, Paris)",
+            "La plus grande banque du Koweït; gestion de patrimoine internationale, conseil en fortune et immobilier de la NBK"
+          ],
+          "cols_tr": [
+            "Özel Bankacılık ve Küresel Zenginlik",
+            "Kuveyt Şehri (daha Londra, Cenevre, Paris)",
+            "Kuveyt'in en büyük bankası; uluslararası servet yönetimi, NBK Wealth & real estate advisory"
+          ],
+          "cols_ckb": [
+            "بانکی تایبەت و سامان و سامانێکی جیهانی",
+            "شاری کوەیت (لە پاڵ لەندەن، جنیڤ، پاریس)",
+            "گەورەترین بانکی کوێت؛ بەڕێوەبردنی سامانی نێودەوڵەتی، NBK Wealth & Real Estate advisory"
+          ]
         },
         {
           "name_en": "KFH Private Banking (Kuwait Finance House)",
@@ -1543,7 +3031,22 @@
             "مدينة الكويت",
             "خدمات مصرفية خاصة متوافقة مع الشريعة الإسلامية وإدارة أصول"
           ],
-          "url": "https://www.kfh.com/"
+          "url": "https://www.kfh.com/",
+          "cols_fr": [
+            "Banque privée islamique et richesse",
+            "La ville du Koweït",
+            "Banque privée conforme à la charia, conseil en richesse et immobilier international"
+          ],
+          "cols_tr": [
+            "İslam Özel Bankacılığı & Zenginlik",
+            "Kuveyt Şehri",
+            "Şeriat'a uygun özel bankacılık, servet danışmanlığı ve uluslararası emlak"
+          ],
+          "cols_ckb": [
+            "بانکی تایبەتی ئیسلامی و سامانی",
+            "شاری کوێت",
+            "بانکی تایبەت و ڕاوێژکاری دارایی و بینای نێودەوڵەتی کە پابەندن بە شەرعیەتی ئیسلامی"
+          ]
         },
         {
           "name_en": "Royal Aviation (Kuwait International Airport FBO)",
@@ -1558,7 +3061,22 @@
             "مطار الكويت الدولي (KWI)",
             "مبنى خاص للطائرات التنفيذية وإنهاء إجراءات السفر والمناولة الأرضية"
           ],
-          "url": "https://www.royalaviation.com.kw/"
+          "url": "https://www.royalaviation.com.kw/",
+          "cols_fr": [
+            "Jet privé FBO et gestion exécutive",
+            "Aéroport international du Koweït (KWI)",
+            "Terminal d'aviation privée dédié, dédouanement/immigration et manutention d'aéronefs"
+          ],
+          "cols_tr": [
+            "Özel Jet FBO & Yönetimsel Yönetim",
+            "Kuveyt Uluslararası Havaalanı (KWI)",
+            "Özel havacılık terminalleri, gümrük/ göçmenlik izni ve uçak kullanımları"
+          ],
+          "cols_ckb": [
+            "فڕۆکە تایبەتەکانی FBO & بەڕێوەبردنی جێبەجێکاری",
+            "فڕۆکەخانەی نێودەوڵەتی کوێت (KWI)",
+            "مەرگێکی تایبەت بۆ فڕۆکەخانەی تایبەت، دەرکردنی گومرگی/ کۆچکردن و مامەڵەکردن لەگەڵ فڕۆکەکان"
+          ]
         }
       ],
       "facts_en": [
@@ -1594,19 +3112,94 @@
           "title_en": "National Bank of Kuwait — Private Banking",
           "title_ar": "بنك الكويت الوطني — المصرفية الخاصة",
           "url": "https://www.nbk.com/kuwait/private-banking.html",
-          "org": "NBK"
+          "org": "NBK",
+          "title_fr": "Banque nationale du Koweït - Banque privée",
+          "title_tr": "Kuveyt Ulusal Bankası - Özel Bankacılık",
+          "title_ckb": "بانکی نیشتمانی کوێت - بانکی تایبەت"
         },
         {
           "title_en": "Four Seasons Hotel Kuwait",
           "title_ar": "فندق فورسيزونز الكويت",
           "url": "https://www.fourseasons.com/kuwait/",
-          "org": "Four Seasons"
+          "org": "Four Seasons",
+          "title_fr": "Four Seasons Hotel Koweït",
+          "title_tr": "Four Seasons Hotel Kuveyt",
+          "title_ckb": "هۆتێلی چوار وەرز کوێت"
         },
         {
           "title_en": "Waldorf Astoria Kuwait",
           "title_ar": "والدورف أستوريا الكويت",
           "url": "https://www.hilton.com/en/hotels/kwiwawa-waldorf-astoria-kuwait/",
-          "org": "Hilton / Waldorf Astoria"
+          "org": "Hilton / Waldorf Astoria",
+          "title_fr": "Waldorf Astoria Koweït",
+          "title_tr": "Waldorf Astoria Kuveyt",
+          "title_ckb": "واڵدۆرف ئەستۆریا کوێت"
+        }
+      ],
+      "short_blurb_fr": "7 hôtels vérifiés, banque privée et aéronautique exécutive",
+      "meta_desc_fr": "Guide vérifié des services de luxe et privés au Koweït: Four Seasons Hotel Kuwait, Waldorf Astoria, The St. Regis Kuwait, NBK Private Banking, KFH Private et les terminaux FBO exécutifs.",
+      "columns_fr": [
+        "Proveur / lieu de vente",
+        "Catégorie",
+        "Localisation",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "NBK Riches empreinte mondiale",
+          "text": "NBK Wealth relie les clients privés du Koweït et du Golfe avec des bureaux de richesse à travers Genève, Londres, Paris, Dubaï et l'Arabie saoudite."
+        },
+        {
+          "title": "Délivrance de l'aviation privée",
+          "text": "L'aéroport international du Koweït (KWI) offre des installations FBO dédiées à des avions privés séparés des terminaux commerciaux."
+        },
+        {
+          "title": "Clubs de yachting et de mer",
+          "text": "Le Marina Yacht Club (Salmiya) et Sabah Al-Ahmad Sea City (Al-Khiran) sont les ancres de la communauté de voiliers privés du Koweït."
+        }
+      ],
+      "short_blurb_tr": "7 doğrulanmış otel, özel bankacılık ve yönetimsel havacılık",
+      "meta_desc_tr": "Kuveyt'teki lüks ve özel hizmetlere doğrulanmış rehber: Four Seasons Hotel Kuwait, Waldorf Astoria, The St. Regis Kuwait, NBK Private Banking, KFH Private ve Executive FBO terminalleri.",
+      "columns_tr": [
+        "Sağlayıcı / Yer",
+        "Kategori",
+        "Yerleşim",
+        "Önemli Noktalar"
+      ],
+      "facts_tr": [
+        {
+          "title": "NBK Wealth Küresel ayak izi",
+          "text": "NBK Wealth, Kuveyt ve Körfez'teki özel müşterileri Cenevre, Londra, Paris, Dubai ve Suudi Arabistan'da zenginlik ofisleriyle birleştirir."
+        },
+        {
+          "title": "Özel Havacılık Servisleri",
+          "text": "Kuveyt Uluslararası Havaalanı (KWI), ticari terminallerden ayrı özel özel jet FBO tesislerini sunmaktadır."
+        },
+        {
+          "title": "Yatçlık ve Deniz Kulüpleri",
+          "text": "Marina Yacht Club (Salmiya) ve Sabah Al-Ahmad Deniz Şehri (Al-Khiran) Kuveyt'in özel tekne topluluğuna demir atıyor."
+        }
+      ],
+      "short_blurb_ckb": "7 هۆتێل، بانکی تایبەت و فڕۆکەخانەی کارگێڕی",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ خزمەتگوزارییەکانی لوکس و تایبەت لە کوێت: فۆر سيزۆنز هۆتێل کوێت، واڵدۆرف ئه ستۆریا، سانت رێجیس کوێت، بانکدێری تایبەت NBK، KFH تایبەت و terminales FBO جێبەجێکاری.",
+      "columns_ckb": [
+        "دابینکەر/ شوێنی کارکردن",
+        "پۆل",
+        "شوێنی",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "جێگریی جیھانی NBK Wealth",
+          "text": "NBK Wealth موکلانی تایبەتی کوێت و کەنداو بە ئۆفیسی سامانی لە ژنێڤ، لەندەن، پاریس، دوبەی و عەرەبستانەوە دەبەستێتەوە."
+        },
+        {
+          "title": "مۆڵەتی فڕۆکەوانی تایبەت",
+          "text": "فڕۆکەخانەی نێودەوڵەتی کوەیت (KWI) دامەزراوە تایبەتەکانی فڕۆکە تایبەتەکانی FBO پێشکەش دەکات کە جیا لە مەرکەزی بازرگانی."
+        },
+        {
+          "title": "یانەکانی بەلەم سواری و دەریایی",
+          "text": "یانەی مارینا یات (سالمیا) و شاری دەریای سابه (الخیران) کۆمەڵگای بەلەمەکانی کوێتیان بەستووە."
         }
       ]
     },
@@ -1651,7 +3244,22 @@
             "المركز المالي والحكومي والوسط التاريخي",
             "أبراج الكويت، برج الحمراء، سوق المباركية، مركز جابر الثقافي والمسجد الكبير"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Al-Asimah (capitale)",
+            "Centre financier, gouvernemental et historique",
+            "Tour du Koweït, Tour d'Al Hamra, Souq Al-Mubarakiya, JACC et la Grande Mosquée"
+          ],
+          "cols_tr": [
+            "Al-Asimah (Büyük şehir)",
+            "Finansal, hükümet ve tarihi şehir merkezi",
+            "Kuveyt Kulesi, Al Hamra Kulesi, Souq Al-Mubarakiya, JACC ve Büyük Cami"
+          ],
+          "cols_ckb": [
+            "ئەعسیما (سەرمایە)",
+            "ناوەندی دارایی و حکومی و مێژوویی",
+            "کۆچی کوەیت، کۆچی ئەلحەمرە، سوق ئەلمبارکیا، جاکس و مزگەوتی گەورە"
+          ]
         },
         {
           "name_en": "Salmiya",
@@ -1666,7 +3274,22 @@
             "حي ساحلي نابض بالتسوق والمطاعم والمقيمين",
             "مارينا وورلد، المركز العلمي، مركز عبدالله السالم الثقافي وشارع الخليج"
           ],
-          "url": "https://www.ascckw.com/"
+          "url": "https://www.ascckw.com/",
+          "cols_fr": [
+            "Hawalli",
+            "Centre cosmopolite de shopping, de restauration et d'expatriés",
+            "Marina World, Centre scientifique, ASCC et Arabian Gulf Road"
+          ],
+          "cols_tr": [
+            "Hawalli",
+            "Kosmopolitan deniz kenarında alışveriş, yemek ve göçmen merkezleri",
+            "Marina World, Bilimsel Merkez, ASCC & Arabian Gulf Road"
+          ],
+          "cols_ckb": [
+            "هاوالی",
+            "ناوەندی کڕینی، خواردن و خواردن و کۆچبەرانی کەناری دەریا",
+            "مارینا وۆرد، سەنتەری زانستی، ئاسکسی و جادەی کەنداوى عەرەبی"
+          ]
         },
         {
           "name_en": "Al-Rai & Shuwaikh",
@@ -1681,7 +3304,22 @@
             "التسوق الضخم والتصميم والمناطق الجامعية",
             "مجمع الأفنيوز، منطقة الشويخ للتصميم وكليات جامعة الكويت"
           ],
-          "url": "https://www.the-avenues.com/"
+          "url": "https://www.the-avenues.com/",
+          "cols_fr": [
+            "Al-Farwaniya / Al-Asimah",
+            "MEGA-Retail, design & district industriel créatif",
+            "Le centre commercial Avenues, le quartier de design Shuwaikh et les campus de l'université du Koweït"
+          ],
+          "cols_tr": [
+            "Al-Farwaniya / Al-Asimah",
+            "Mega perakende, tasarım ve sanayi yaratıcı bölge",
+            "Avenues Mall, Shuwaikh Design District ve Kuveyt Üniversitesi kampüsleri"
+          ],
+          "cols_ckb": [
+            "ئەلفەروانیە / ئەلعەسیمە",
+            "مەگاپڕینی، دیزاین و ناوچەی داهێنانی پیشەسازی",
+            "مۆڵەکەی ئەڤینۆس، ناوچەی دیزاین شووایخ و زانکۆی کوێت"
+          ]
         },
         {
           "name_en": "Jabriya & Salwa",
@@ -1696,7 +3334,22 @@
             "حزام سكني وطبي وتعليمي راسخ",
             "مستشفى مبارك الكبير، رويال حياة، متحف طارق رجب، والمدارس البريطانية"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Hawalli",
+            "Ceinture résidentielle, médicale et scolaire internationale établie",
+            "L'hôpital Mubarak Al-Kabeer, le Royal Hayat, le musée Tareq Rajab, BSK & KES"
+          ],
+          "cols_tr": [
+            "Hawalli",
+            "Konut, tıbbi ve uluslararası okul kemeri kurulmuştur.",
+            "Mübarek El-Kabeer Hastanesi, Royale Hayat, Tareq Rajab Müzesi, BSK & KES"
+          ],
+          "cols_ckb": [
+            "هاوالی",
+            "پڵتەی نیشتەجێبوون، پزیشکی و قوتابخانەی نێودەوڵەتی دامەزراوە",
+            "نەخۆشخانەی موبارەک ئەلکابیر، ڕۆیاڵ حیات، مۆزەخانەی تارق ڕەجەب، BSK & KES"
+          ]
         },
         {
           "name_en": "Mubarak Al-Kabeer (Sabah Al-Salem & Messilah)",
@@ -1711,7 +3364,22 @@
             "ضواحٍ سكنية حديثة ومنتجعات شاطئية",
             "منتجع جميرا المسيلة ومستشفى طيبة والأبراج السكنية الحديثة"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Moubarak Al-Kabeer",
+            "Suburbs résidentiels modernes et stations balnéaires",
+            "Jumeirah Messilah Beach, hôpital de Taiba et tours résidentielles modernes"
+          ],
+          "cols_tr": [
+            "Mubarak Al-Kabeer",
+            "Modern konut banliyöleri ve kıyı kurortları",
+            "Jumeirah Messilah Beach, Taiba Hastanesi ve modern konut kuleleri"
+          ],
+          "cols_ckb": [
+            "موبارەک ئەلقابیر",
+            "شارۆچکەی نیشتەجێبوونی مۆدێرن و شوێنی ئارامکردنی کەناراوەکان",
+            "جومێرا مێسیلا شاری، نەخۆشخانەی تایبا و تاوەرە نیشتەجێیە مۆدێرنەکان"
+          ]
         },
         {
           "name_en": "Al-Ahmadi & Al-Khiran",
@@ -1726,7 +3394,22 @@
             "قلب قطاع النفط والواجهات البحرية الجنوبية",
             "مركز عرض شركة نفط الكويت، مجمع الكوت ومدينة صباح الأحمد البحرية"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Al-Ahmadi",
+            "Centre énergétique (CER) et retraites au bord de l'eau du sud",
+            "Centre d'affichage de la compagnie pétrolière du Koweït, Al-Kout Mall et Sabah Al-Ahmad Sea City"
+          ],
+          "cols_tr": [
+            "Al-Ahmadi",
+            "Enerji Kalbi (KOC) ve Güney Deniz Kenarlığı Geri çekilmeler",
+            "Kuveyt Neft Şirketi Sergi Merkezi, Al-Kout Mall & Sabah Al-Ahmad Deniz Şehri"
+          ],
+          "cols_ckb": [
+            "ئەحمەدی",
+            "ناوەندی وزە (KOC) و پەنابەرانی دەریاکانی باشوور",
+            "سەنتەری نمایشکردنی کۆمپانیای نەوتی کوێت، مۆڵ ئەلکۆت و شاری دەریای ساباح ئەل ئەحمەد"
+          ]
         },
         {
           "name_en": "Al-Jahra & Kabd",
@@ -1741,7 +3424,22 @@
             "واحة تاريخية ومزارع وميادين الهجن",
             "القصر الأحمر، مرتفعات المطلاع ونادي الهجن في كبد"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Al-Jahra",
+            "Oasis du désert historique, agriculture et courses du patrimoine",
+            "Palais rouge (Al-Qasr Al-Ahmar), Mutla Ridge et le club de course de chameaux du Koweït (Kabd)"
+          ],
+          "cols_tr": [
+            "Al-Jahra",
+            "Tarihi çöl oası, tarım ve miras yarışları",
+            "Kızıl Saray (Al-Qasr Al-Ahmar), Mutla Ridge & Kuwait Camel Racing Club (Kabd)"
+          ],
+          "cols_ckb": [
+            "ئەلجەھرا",
+            "ئۆایسی بیابانی مێژوویی، کشتوکاڵ و پێشبڕکێی میراتی",
+            "کۆشکی سوور (القلقصر الاحمر) ، مووتلا ریج و یانەی ڕەسانی کملەکانی کوێت (کابد)"
+          ]
         }
       ],
       "facts_en": [
@@ -1777,13 +3475,85 @@
           "title_en": "Kuwait Government Online Portal",
           "title_ar": "البوابة الإلكترونية الرسمية لدولة الكويت",
           "url": "https://e.gov.kw/",
-          "org": "Government of Kuwait"
+          "org": "Government of Kuwait",
+          "title_fr": "Portail en ligne du gouvernement du Koweït",
+          "title_tr": "Kuveyt Hükümeti Çevrimiçi Portalı",
+          "title_ckb": "پۆرتالی ئۆنلاین حکومەتی کوێت"
         },
         {
           "title_en": "PACI — Public Authority for Civil Information",
           "title_ar": "الهيئة العامة للمعلومات المدنية",
           "url": "https://www.paci.gov.kw/",
-          "org": "PACI Kuwait"
+          "org": "PACI Kuwait",
+          "title_fr": "PACI - Autorité publique de l'information civile",
+          "title_tr": "PACI - Sivil Bilgi İdaresi",
+          "title_ckb": "PACI - ده سه ڵاتی گشتی بۆ زانیاری مه ده نی"
+        }
+      ],
+      "short_blurb_fr": "7 gouvernorats et districts · Cité du Koweït, Salmiya et Al-Ahmadi",
+      "meta_desc_fr": "Guide des six gouvernorats et des principaux districts du Koweït: la ville du Koweït (Sharq, Mirqab, Qibla), Salmiya, Hawalli, Farwaniya, Al-Ahmadi, Mubarak Al-Kabeer et Jahra.",
+      "columns_fr": [
+        "Districts / gouvernorats",
+        "Gouvernement",
+        "Caractère",
+        "Des points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "Six gouvernorats et système d'adresses PACI",
+          "text": "Chaque bâtiment au Koweït porte un numéro d'adresse civile unique PACI (Autorité publique pour l'information civile) utilisable dans Kuwait Finder."
+        },
+        {
+          "title": "Réseau routier et circulaire",
+          "text": "La disposition urbaine du Koweït est structurée autour de routes à cercle numérotées (de la première à la septième) et des autoroutes côtières; les voitures privées et les applications de transport sont les principaux moyens de transport."
+        },
+        {
+          "title": "Chaussée de la rue Sheikh Jaber Al-Ahmad Al-Sabah",
+          "text": "L'un des plus longs ponts maritimes du monde (36 km à travers la baie du Koweït), reliant directement la ville du Koweït à Subiya au nord."
+        }
+      ],
+      "short_blurb_tr": "7 il ve il · Kuveyt Şehri, Salmiya & Al-Ahmadi",
+      "meta_desc_tr": "Kuveyt'in altı yönetimi ve ana bölgelerinin rehberi: Kuveyt Şehri (Şark, Mirqab, Qibla), Salmiya, Hawalli, Farwaniya, Al-Ahmadi, Mubarak Al-Kabeer ve Jahra.",
+      "columns_tr": [
+        "Bölge / Valilik",
+        "Bölge",
+        "Karakter",
+        "Ana Meraklar"
+      ],
+      "facts_tr": [
+        {
+          "title": "Altı Valilik ve PACI Adres Sistemi",
+          "text": "Kuveyt'teki her bina, Kuveyt Arayıcı'da kullanılabilir olan eşsiz bir PACI (Civil Bilgi Kamu Kurumu) sivil adres numarasını taşıyor."
+        },
+        {
+          "title": "Yol ve Çember Yolları Ağı",
+          "text": "Kuveyt'in kent planı numaralı Ring Yolları (Birinci ile Yedinci) ve kıyı otobanları etrafında yapılandırılmıştır; özel arabalar ve araba kullanımı uygulamaları ana ulaşımdır."
+        },
+        {
+          "title": "Şeyh Jaber Al-Ahmad Al-Sabah Kaynak",
+          "text": "Dünyanın en uzun deniz köprülerinden biri (36 km'lik Kuveyt Körfezi boyunca), Kuveyt Şehri'ni doğrudan kuzeyde Subiya ile birleştirir."
+        }
+      ],
+      "short_blurb_ckb": "7 پارێزگا و ناوچەکان · شاری کوێت، سلێمانی و ئەحمەدی",
+      "meta_desc_ckb": "ڕێبەر بۆ شەش پارێزگا و ناوچەی سەرەکی کوەیت: شاری کوەیت (شارق، میرقاب، قیبلە) ، سلێمانی، هاوالی، فەروانیە، ئەحمەدی، موبارەک ئەلبیر و جەحرا.",
+      "columns_ckb": [
+        "ناوچەکە / پارێزگا",
+        "پارێزگا",
+        "کەسایەتی",
+        "پێشه نگە سەرەکییەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "شەش پارێزگا و سیستەمی ناونیشانی PACI",
+          "text": "هەموو بینایەک لە کوێت ژمارەیەکی تایبەتی PACI (ئیدارەی گشتی بۆ زانیاری مەدەنی) ی هەیە کە دەکرێت لە کوێت فیندر بەکاربهێنرێت."
+        },
+        {
+          "title": "تۆڕی رێگاو رێگاو رێگاو رێگاو",
+          "text": "نەخشەڕێگای شارەکانی کوێت لە چوارچێوەی شەقامە بازنەییەکان (سەرهەم تا حەوتەم) و ڕێگای کەناراوەکان پێکهاتووە؛ ئۆتۆمبێلی تایبەت و ئەپەکانی هاتوچۆ گواستنەوەی سەرەکیین."
+        },
+        {
+          "title": "رێگای شێخ جابر ئەحمەد ئەحمەد ئەحمەد سەباح",
+          "text": "یەکێک لە درێژترین پردەکانی دەریایی جیهان (36 کیلۆمەتر لە کەنداوی کوێتدا) ، کە شاری کوێت ڕاستەوخۆ بە سوبیە لە باکوورەوە دەبەستێتەوە."
         }
       ]
     },
@@ -1828,7 +3598,22 @@
             "الري، الكويت",
             "12 منطقة متنوعة (~360 ألف م² مساحة تأجيرية)؛ منطقة برستيج لكبرى الدور الفاخرة"
           ],
-          "url": "https://www.the-avenues.com/"
+          "url": "https://www.the-avenues.com/",
+          "cols_fr": [
+            "Grand centre commercial et aile de luxe",
+            "Al-Rai, Koweït",
+            "12 quartiers à thème (~ 360.000 m2 GLA); les maisons prestigieuses de luxe et de bijoux"
+          ],
+          "cols_tr": [
+            "Bayraklı Mega-Mall & Luxury Wing",
+            "Al-Rai, Kuveyt",
+            "12 temalı bölge (~ 360.000 m2 GLA); Prestige evleri en büyük lüks moda ve mücevher"
+          ],
+          "cols_ckb": [
+            "میگا مال و باڵە فلیگسی",
+            "ئەلرائی، کوێت",
+            "12 ناوچەی تەوەر (~ 360,000 m2 GLA) ، خانووی پێشەنگ مۆدی لوکس و جوتیار"
+          ]
         },
         {
           "name_en": "360 Kuwait (360 Mall)",
@@ -1843,7 +3628,22 @@
             "الزهراء (جنوب السرة)",
             "مجمع مجموعة تمدين يضم أزياء فاخرة وفندق جراند حياة وأكاديمية رافا نادال"
           ],
-          "url": "https://www.tamdeen.com/portfolio/360-mall"
+          "url": "https://www.tamdeen.com/portfolio/360-mall",
+          "cols_fr": [
+            "Le complexe de luxe et de style de vie",
+            "Al-Zahra (sur le sud)",
+            "Le groupe Tamdeen, qui présente la mode de luxe, le Grand Hyatt Kuwait et l'Académie Rafa Nadal"
+          ],
+          "cols_tr": [
+            "Lüks Malek & Yaşam Tarzı Kompleksu",
+            "Al-Zahra (Güney Surra)",
+            "Tamdeen Grubu'nun lüks moda, Grand Hyatt Kuwait & Rafa Nadal Akademisi ile başlıca gemisi"
+          ],
+          "cols_ckb": [
+            "مۆڵ و کۆلێکسی ژیان",
+            "ئەلزه ھرا (سوورای باشوور)",
+            "کەشتییە سەرەکییەکانی کۆمەڵەی تامدین کە تایبەتە بە مۆدی لوکس، گراند هایات کوێت و ئەکادیمیای ڕافا نادال"
+          ]
         },
         {
           "name_en": "Salhia Complex",
@@ -1858,7 +3658,22 @@
             "القبلة، مدينة الكويت",
             "أعرق عنوان في الكويت للساعات السويسرية والمجوهرات ودور الأزياء الأوروبية"
           ],
-          "url": "https://www.salhia.com/"
+          "url": "https://www.salhia.com/",
+          "cols_fr": [
+            "Le centre commercial de luxe",
+            "Al-Qibla, ville du Koweït",
+            "L'adresse classique du Koweït pour la haute horlogerie, les bijoux de luxe et les maisons de mode européennes"
+          ],
+          "cols_tr": [
+            "Heritage Ultra-Luxury Mall",
+            "Al-Qibla, Kuveyt Şehri",
+            "Küveyt'in klasik saatlik, güzel mücevher ve Avrupa moda evleri adresidir"
+          ],
+          "cols_ckb": [
+            "مۆڵتی \"هیریتج\"",
+            "ئەلقیبالە، شاری کوێت",
+            "ناونیشانی کلاسیکەکەی کوەیت بۆ کاتژمێرە بەرزەکان، زیوەری جوان و خانەکانی مۆدی ئەوروپی"
+          ]
         },
         {
           "name_en": "Assima Mall",
@@ -1873,7 +3688,22 @@
             "شرق، مدينة الكويت",
             "أكثر من 200 متجر للأزياء والجمال والمطاعم في قلب مدينة الكويت"
           ],
-          "url": "https://www.assima.com/"
+          "url": "https://www.assima.com/",
+          "cols_fr": [
+            "Réservation et restauration moderne",
+            "Sharq, ville du Koweït",
+            "Plus de 200 magasins de vente au détail, de beauté et de restauration contemporains dans le centre de la ville du Koweït"
+          ],
+          "cols_tr": [
+            "Modern Downtown Alışveriş ve Yemek",
+            "Sharq, Kuveyt Şehri",
+            "Küveyt Şehri'nin merkezinde 200'den fazla çağdaş perakende, güzellik ve yemek mağazası"
+          ],
+          "cols_ckb": [
+            "بازاڕ و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن",
+            "شارق، شاری کوێت",
+            "زیاتر لە ٢٠٠ فرۆشیاری بچوک و جوانی و خواردنەوە هاوچەرخەکان لە ناوەندی شاری کوێت"
+          ]
         },
         {
           "name_en": "Al Hamra Shopping Center",
@@ -1888,7 +3718,22 @@
             "شرق، مدينة الكويت",
             "في قاعدة أطول ناطحة سحاب بالكويت (413 متراً) مع بوتيكات وسينما ومطاعم"
           ],
-          "url": "https://www.alhamra.com.kw/"
+          "url": "https://www.alhamra.com.kw/",
+          "cols_fr": [
+            "Vente au détail de la tour de luxe",
+            "Sharq, ville du Koweït",
+            "Base du plus haut gratte-ciel du Koweït (413 m); boutiques, cinéma et restauration"
+          ],
+          "cols_tr": [
+            "Lüks Kulesi perakendeciliği",
+            "Sharq, Kuveyt Şehri",
+            "Kuveyt'in en yüksek gökdeleninin tabanı (413m); kuratif butikler, sinema ve yemek yerleri"
+          ],
+          "cols_ckb": [
+            "فرۆشتنی بچوک لە تاوەر",
+            "شارق، شاری کوێت",
+            "بنکەی بەرزترین ئاسمانزاری کوێت (413m) ، بوتیک و سینەما و خواردنەوە"
+          ]
         },
         {
           "name_en": "Al Kout Mall",
@@ -1903,7 +3748,22 @@
             "الفحيحيل، الأحمدي",
             "أبرز وجهة تسوق ومارينا وسوق تراثي في جنوب الكويت"
           ],
-          "url": "https://www.alkout.com/"
+          "url": "https://www.alkout.com/",
+          "cols_fr": [
+            "Le centre commercial et le Souq traditionnel",
+            "Fahaheel, Al-Ahmadi",
+            "Le premier centre commercial, de marina et de souq au sud du Koweït"
+          ],
+          "cols_tr": [
+            "Waterfront Mall & Traditional Souq",
+            "Fahaheel, Al-Ahmadi",
+            "Güney Kuveyt'in en iyi deniz kenarı alışveriş, marina & souq hedefi"
+          ],
+          "cols_ckb": [
+            "مۆڵ و سۆقە دێرینییەکان",
+            "فاخهیل، ئه لئه حمه دی",
+            "یەکەمین شوێنی کڕینی بازاڕ و دەروازە و سوک لە باشووری کوێت"
+          ]
         },
         {
           "name_en": "Souq Al-Mubarakiya & Gold Souq",
@@ -1918,7 +3778,22 @@
             "مدينة الكويت",
             "الذهب والمجوهرات واللؤلؤ والعود والتوابل والأقمشة الكويتية"
           ],
-          "url": "https://www.nccal.gov.kw/"
+          "url": "https://www.nccal.gov.kw/",
+          "cols_fr": [
+            "Marché traditionnel",
+            "La ville du Koweït",
+            "Jeux d'or, perles naturelles, oud, épices, dattes et textiles traditionnels koweïtiens"
+          ],
+          "cols_tr": [
+            "Geleneksel Pazar",
+            "Kuveyt Şehri",
+            "Altın mücevherler, doğal inciler, oud, baharatlar, tarihleri ve geleneksel Kuveyt tekstilleri"
+          ],
+          "cols_ckb": [
+            "بازاڕی ئەنجوومەنی",
+            "شاری کوێت",
+            "زێڕ، مرواری سروشتی، ئووود، زەردەخەن، خورما و دەقەکانی نەریتوی کوەیت"
+          ]
         }
       ],
       "facts_en": [
@@ -1954,13 +3829,85 @@
           "title_en": "The Avenues Kuwait Official Website",
           "title_ar": "الموقع الرسمي لمجمع الأفنيوز الكويت",
           "url": "https://www.the-avenues.com/",
-          "org": "Mabanee Company"
+          "org": "Mabanee Company",
+          "title_fr": "Le site officiel des Avenues du Koweït",
+          "title_tr": "Avenues Kuveyt Resmi Web Sitesi",
+          "title_ckb": "ماڵپەڕی فەرمی رێگەکان کوێت"
         },
         {
           "title_en": "360 Kuwait Official Website",
           "title_ar": "الموقع الرسمي لمول 360 الكويت",
           "url": "https://www.tamdeen.com/portfolio/360-mall",
-          "org": "Tamdeen Group"
+          "org": "Tamdeen Group",
+          "title_fr": "360 Site officiel du Koweït",
+          "title_tr": "360 Kuveyt Ofisyel Web Sitesi",
+          "title_ckb": "360 ماڵپەڕی فەرمی کوێت"
+        }
+      ],
+      "short_blurb_fr": "7 centres commerciaux de luxe et des soucs · The Avenues Prestige, 360 & Assima",
+      "meta_desc_fr": "Guide vérifié des boutiques de luxe et des magasins au Koweït: The Avenues (Prestige & Grand Avenue), 360 Mall, Assima Mall, Salhia Complex, Al Hamra et Souq Al-Mubarakiya.",
+      "columns_fr": [
+        "Destination",
+        "Catégorie",
+        "Localisation",
+        "Les points forts"
+      ],
+      "facts_fr": [
+        {
+          "title": "0% Achats à la TVA",
+          "text": "Le Koweït ne perçoit actuellement pas d'impôt sur la valeur ajoutée (TVA) sur les biens de détail."
+        },
+        {
+          "title": "Une monnaie forte",
+          "text": "Le dinar koweïtien (KWD) est la monnaie la plus valorisée au monde (~ 3,25 USD par KWD 1), et les paiements par carte KNET sont universels."
+        },
+        {
+          "title": "MOCI Protection des consommateurs",
+          "text": "Les prix commerciaux, l'authenticité et les garanties sont supervisés par le ministère du Commerce et de l'Industrie (ligne directe 135)."
+        }
+      ],
+      "short_blurb_tr": "7 lüks alışveriş merkezi ve suck · The Avenues Prestige, 360 & Assima",
+      "meta_desc_tr": "Kuveyt'teki lüks butikler ve alışveriş için doğrulanmış rehber: The Avenues (Prestige & Grand Avenue), 360 Mall, Assima Mall, Salhia Complex, Al Hamra ve Souq Al-Mubarakiya.",
+      "columns_tr": [
+        "Destinasyon",
+        "Kategori",
+        "Yerleşim",
+        "Önemli Noktalar"
+      ],
+      "facts_tr": [
+        {
+          "title": "% 0 Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Eksi Ek",
+          "text": "Kuveyt şu anda perakende mallar üzerinde Ek Değer Vergi (KDV) talep etmiyor."
+        },
+        {
+          "title": "Güçlü Para",
+          "text": "Kuveyt dinarı (KWD) dünyanın en yüksek değerli para birimidir (~ KWD 1'e 3,25 USD), ve KNET/kart ödemeleri evrenseldir."
+        },
+        {
+          "title": "MOCI Tüketicilerin Korunması",
+          "text": "Ticari fiyatlandırma, gerçeklik ve garantiler Ticaret ve Sanayi Bakanlığı tarafından denetlenir (Hotline 135)."
+        }
+      ],
+      "short_blurb_ckb": "٧ مۆڵ و سوکێکی لوکس · ئەڤینۆز پرستیج، ٣٦٠ و ئاسیما",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ بوتیک و کڕینی لوکس لە کوێت: ئەڤینۆ (Prestige & Grand Avenue) ، 360 Mall، Assima Mall، کۆلێکسی سالحیە، ئەل حەمرە، و سوق ئەلمباراکیا.",
+      "columns_ckb": [
+        "مەبەست",
+        "پۆل",
+        "شوێنی",
+        "گرنگترین خاڵەکان"
+      ],
+      "facts_ckb": [
+        {
+          "title": "0% کڕینی باج لە سەر باج",
+          "text": "کوێت لە ئێستادا باج لەسەر نرخی زیادکراو (بەهای زیادکراو) لە کەرەستەکانی خەسڵەت وەرناگرێت."
+        },
+        {
+          "title": "دراوێکی بەهێز",
+          "text": "دیناری کوەیت (KWD) بەرزترین یەکەی دراو لە جیهاندا (~ USD 3.25 لە هەر KWD 1) ، و پارەدانەکانی KNET / کارتیش گشتگیرن."
+        },
+        {
+          "title": "مۆسیۆمی پاراستنی بەکاربەران",
+          "text": "نرخی بازرگانی، راستەقایی و گەرەنتییەکان لەلایەن وەزارەتی بازرگانی و پیشەسازییەوە چاودێری دەکرێت (هێڵی گەرم 135)."
         }
       ]
     },
@@ -2005,7 +3952,22 @@
             "عقوبات قانونية مشددة على محاولات الإدخال الجمركي أو القيادة تحت التأثير",
             "الداخلية / الجمارك"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Il est strictement illégal d'importer, de posséder, de vendre ou de consommer de l'alcool n'importe où au Koweït (y compris dans les hôtels)",
+            "Tolérance zéro pour les conducteurs sous l'alcool ou les importations douanières; des sanctions légales sévères s'appliquent",
+            "Ministère de l'Intérieur / Douane du Koweït"
+          ],
+          "cols_tr": [
+            "Kuveyt'te herhangi bir yerde (oteller dahil) alkol ithalatı, mülkiyeti, satışı veya tüketimi kesinlikle yasadışı",
+            "İçki içen araba kullanmak veya gümrük ithalatı için sıfır tolerans; şiddetli yasal cezalar uygulanır",
+            "MOI / Kuveyt Gümrükleri"
+          ],
+          "cols_ckb": [
+            "هاوردەکردنی، خاوەندارێتیکردن، فرۆشتن یان خواردنی خواردنەوەی کحول لە هەر شوێنێکی کوێتدا بە شێوەیەکی تەواو نایاسایی (بە هۆتێلەکانیشەوە)",
+            "لێبوردنی سفر بۆ شۆفێری خواردنەوە یان هاوردەکردنی گومرگی؛ سزای یاسایی قورس دەگیرێت",
+            "وەزارەتی هاتووچۆ / گومرگی کوەیت"
+          ]
         },
         {
           "name_en": "Modest Dress Code",
@@ -2020,7 +3982,22 @@
             "ملابس السباحة مخصصة فقط لمسابح الفنادق والشواطئ الخاصة",
             "البوابة الإلكترونية للكويت"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Des vêtements conservateurs couvrant les épaules et les genoux dans les centres commerciaux, les soucs et les bureaux publics",
+            "Les maillots de bain sont réservés aux piscines privées et aux plages privées de l'hôtel.",
+            "Portail du gouvernement du Koweït"
+          ],
+          "cols_tr": [
+            "Toplu alışveriş merkezlerinde, soukslarda ve hükümet ofislerinde omuzları ve dizlerini kaplayan muhafazakar kıyafetler",
+            "Yüzme giysileri özel otel havuzları ve özel plajlar için sınırlıdır.",
+            "Kuveyt Hükümet Portalı"
+          ],
+          "cols_ckb": [
+            "جلوبەرگی کۆنەپەرست کە شان و زانو لە مۆڵەکانی گشتی و سوکان و فەرمانگەکانی حکومەت دەگرێتەوە",
+            "جلوبەرگی مەلەوانێتی بۆ مەلەوانگە و کەنارەکانی هۆتێل سنووردارە",
+            "پۆرتالی حکومەتی کوێت"
+          ]
         },
         {
           "name_en": "Photography & Cybercrime / Privacy Laws",
@@ -2035,7 +4012,22 @@
             "نشر صور أو إساءات عبر الإنترنت يعرض للمساءلة بموجب قانون مكافحة جرائم تقنية المعلومات",
             "وزارة الداخلية"
           ],
-          "url": "https://www.moi.gov.kw/"
+          "url": "https://www.moi.gov.kw/",
+          "cols_fr": [
+            "Ne jamais photographier des personnes sans leur consentement, ni des installations gouvernementales, royales, pétrolières ou militaires",
+            "La publication de photos ou de remarques diffamatoires en ligne est sanctionnée strictement en vertu de la loi du Koweït sur la cybercriminalité",
+            "MOI Koweït"
+          ],
+          "cols_tr": [
+            "İzinsiz insanları ya da hükümet, kraliyet, petrol ya da askeri tesisleri asla fotoğraflamayın.",
+            "İnternette fotoğraflar veya iftiracı yorumlar yayınlamak Kuveyt'in Siber Suç Kanunu altında ciddi cezalar içerir",
+            "MOI Kuveyt"
+          ],
+          "cols_ckb": [
+            "هەرگیز بەبێ ڕەزامەندی کەسەکان و دامەزراوە حکومەتییەکان و شاڵەکان و نەوتییەکان و سەربازییەکان وێنە مەگرن",
+            "بڵاوکردنەوەی وێنەکان یان لێدوانی ناوزێدەر لە ئینتەرنێت سزای توند لەژێر یاسای تاوانەکانی سایبری کوێتدا هەیە",
+            "وەزارەتی تەندروستی کوێت"
+          ]
         },
         {
           "name_en": "Ramadan Public Etiquette",
@@ -2050,7 +4042,22 @@
             "تفتح المطاعم للزوار بعد أذان المغرب وتستمر حتى ساعات متأخرة ليلاً",
             "وزارة الداخلية"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "Manger, boire ou fumer en public pendant la journée est interdit par la loi pendant le Ramadan.",
+            "Les infractions peuvent entraîner des amendes ou la détention; les restaurants ouverts à manger après le coucher du soleil du Maghrib",
+            "MOI Koweït"
+          ],
+          "cols_tr": [
+            "Kanunlar, Ramazan ayında gündüz saatlerinde halka açık yerlerde yemek, içmek veya sigara içmek yasaktır",
+            "Yalanlar para cezası veya hapis cezası alabilir; Maghrib Güneş batmasından sonra yemek için restoranlar açılır",
+            "MOI Kuveyt"
+          ],
+          "cols_ckb": [
+            "لە کاتی ڕەمەزاندا خواردنەوە و خواردنەوە و جگەرە کێشان لە کاتی ڕۆژدا قەدەغەیە",
+            "پێشێلکاریەکان لەوانەیە سزا یان دەستبەسەرکردن هەبێت؛ دوای خۆرئاوابوونی مەغریب، چێشتخانەکان بۆ نان خواردن دەکرێتەوە",
+            "وەزارەتی تەندروستی کوێت"
+          ]
         },
         {
           "name_en": "Emergency & Official Helplines",
@@ -2065,7 +4072,22 @@
             "الرقم 112 يعمل على مدار الساعة بالعربية والإنجليزية",
             "الداخلية / الصحة"
           ],
-          "url": "https://e.gov.kw/"
+          "url": "https://e.gov.kw/",
+          "cols_fr": [
+            "112 (Police unifiée, ambulance et incendie); 151 (ministère de la Santé); 135 (protection des consommateurs)",
+            "112 opère 24h/24 et 7j/7 en arabe et en anglais à l'échelle nationale",
+            "MOI / MOH"
+          ],
+          "cols_tr": [
+            "112 (Tekerlekli Polis, Ambulans ve Yangın); 151 (Hiş Sağlığı Bakanlığı); 135 (Tüketiciler Koruma)",
+            "112 24 saat boyunca Arapça ve İngilizce'de çalışmaktadır.",
+            "MOI / MOH"
+          ],
+          "cols_ckb": [
+            "112 (پۆلسی یەکگرتووی، فریاکەوتن و ئاگرکوژێنەوە) ؛ 151 (وزاره ی ته ندروستی) ؛ 135 (پاراستنی به كارهێنه ر)",
+            "112 24 / 7 بە زمانی عەرەبی و ئینگلیزی لە سەرتاسەری وڵاتدا کاردەکات",
+            "MOI / MOH"
+          ]
         },
         {
           "name_en": "Workweek, Weekend & Currency",
@@ -2080,7 +4102,22 @@
             "الدينار الكويتي (ينقسم إلى 1000 فلس)؛ بطاقات كي نت والبطاقات الدولية مقبولة على نطاق واسع",
             "بنك الكويت المركزي"
           ],
-          "url": "https://www.cbk.gov.kw/"
+          "url": "https://www.cbk.gov.kw/",
+          "cols_fr": [
+            "Le week-end officiel est du vendredi au samedi; la semaine de travail est du dimanche au jeudi",
+            "Dinar koweïtien (KWD, divisé en 1000 fils); cartes KNET et sans contact internationales largement acceptées",
+            "Banque centrale du Koweït"
+          ],
+          "cols_tr": [
+            "Resmi hafta sonu Cuma-Yedinci günlerdir; iş haftası Pazar-Cüşem günlerdir",
+            "Kuveyt dinarı (KWD, 1000 fil'e bölünmüştür); KNET ve uluslararası kontaktsiz kartlar yaygın olarak kabul edilir",
+            "Kuveyt Merkez Bankası"
+          ],
+          "cols_ckb": [
+            "هەفتەی فەرمی هەینی-شەممە و هەفتەی کار لە یەکشەممە- پێنجشەممە",
+            "دیناری کوەیت (KWD، دابەشکراوە بەسەر 1000 filsدا) ؛ کارتی KNET و نێودەوڵەتی بێ پەیوەندی بە شێوەیەکی بەربڵاو قبوڵکرا",
+            "بانکی ناوەندی کوێت"
+          ]
         },
         {
           "name_en": "Electricity & Connectivity",
@@ -2095,7 +4132,22 @@
             "تغطية 5G شاملة عبر شركات زين وأريدُ وstc الكويت",
             "هيئة الاتصالات (CITRA)"
           ],
-          "url": "https://www.citra.gov.kw/"
+          "url": "https://www.citra.gov.kw/",
+          "cols_fr": [
+            "Sockets de type G (trépine du Royaume-Uni), 240V / 50Hz",
+            "Couverture 5G nationale fournie par Zain, Ooredoo Kuwait et stc Kuwait",
+            "CITRA"
+          ],
+          "cols_tr": [
+            "G tipi (UK üç penli) soketleri, 240V / 50Hz",
+            "Zain, Ooredoo Kuwait ve stc Kuwait tarafından sağlanan ulusal 5G kapsamı",
+            "CITRA"
+          ],
+          "cols_ckb": [
+            "گەڵاڵەی جۆری G (یەکیەتی یەکگرتوو) سێ پێن، 240V / 50Hz",
+            "پووری 5G لە ئاستی وڵاتدا لەلایەن زەین، Ooredoo Kuwait و stc Kuwait دابین دەکرێت",
+            "CITRA"
+          ]
         }
       ],
       "facts_en": [
@@ -2131,13 +4183,85 @@
           "title_en": "Kuwait Government Online Portal",
           "title_ar": "البوابة الإلكترونية الرسمية لدولة الكويت",
           "url": "https://e.gov.kw/",
-          "org": "Government of Kuwait"
+          "org": "Government of Kuwait",
+          "title_fr": "Portail en ligne du gouvernement du Koweït",
+          "title_tr": "Kuveyt Hükümeti Çevrimiçi Portalı",
+          "title_ckb": "پۆرتالی ئۆنلاین حکومەتی کوێت"
         },
         {
           "title_en": "Ministry of Interior Kuwait",
           "title_ar": "وزارة الداخلية — دولة الكويت",
           "url": "https://www.moi.gov.kw/",
-          "org": "MOI Kuwait"
+          "org": "MOI Kuwait",
+          "title_fr": "Ministère de l'Intérieur Koweït",
+          "title_tr": "İçişleri Bakanlığı Kuveyt",
+          "title_ckb": "وەزارەتی ناوخۆ کوەیت"
+        }
+      ],
+      "short_blurb_fr": "7 règles essentielles · Interdiction de l'alcool, habits, vie privée",
+      "meta_desc_fr": "Directives pratiques pour les visiteurs et les résidents du Koweït: interdiction stricte de l'alcool, code vestimentaire modeste, lois sur la photographie et la vie privée, étiquette du Ramadan et numéro d'urgence 112.",
+      "columns_fr": [
+        "Sujet de discussion",
+        "Règle / coutume au Koweït",
+        "Les détails clés",
+        "Références"
+      ],
+      "facts_fr": [
+        {
+          "title": "Régulation stricte des douanes",
+          "text": "Les bagages à l'aéroport international du Koweït sont soigneusement contrôlés pour détecter l'alcool, le porc, les stupéfiants et les produits électroniques restreints."
+        },
+        {
+          "title": "Hospitalité et étiquette Diwaniya",
+          "text": "Si vous êtes invité à une diwaniya koweïtienne, saluez d'abord les anciens, acceptez le café arabe avec la main droite et secouez doucement la tasse de côté à côté."
+        },
+        {
+          "title": "Caméras de conduite et de circulation",
+          "text": "Le Koweït impose des caméras de vitesse automatique et de lumière rouge strictes; un permis de conduire international est requis pour les visiteurs qui louent une voiture."
+        }
+      ],
+      "short_blurb_tr": "7 temel kural · Alkol yasak, giyim, gizlilik",
+      "meta_desc_tr": "Kuveyt'e gelen ziyaretçiler ve sakinler için pratik rehberlikler: katı alkol yasası, haddini bilir giyim kuralları, fotoğraf ve gizlilik yasaları, Ramazan etiketleri ve acil durum numarası 112.",
+      "columns_tr": [
+        "Konu",
+        "Kuveyt'teki Kural / Gelenek",
+        "Anahtar Detaylar",
+        "İpuç"
+      ],
+      "facts_tr": [
+        {
+          "title": "Sıkı Gümrük Sınavları",
+          "text": "Kuveyt Uluslararası Havaalanı'nda bagaj alkol, domuz eti, uyuşturucu ve sınırlı elektronik ürünleri için dikkatle kontrol edilir."
+        },
+        {
+          "title": "Konukseverlik & Diwaniya Etiketi",
+          "text": "Eğer Kuveytli bir diwaniya'ya davet edilirse, önce ihtiyarları selamlayın, sağ elinizle Arap kahvesini alın ve fincanı bitirdiğinde hafifçe yan yana sallayın."
+        },
+        {
+          "title": "Araba Sürüşü ve Trafik Kameraları",
+          "text": "Kuveyt, sıkı otomatik hız ve kırmızı ışık kameralarını uyguluyor; bir araba kiralayan ziyaretçiler için uluslararası bir sürüş izni gerekmektedir."
+        }
+      ],
+      "short_blurb_ckb": "7 یاسا سەرەکیەکان · قەدەغەی خواردنەوەی کحول، جلوبەرگ، تایبەتمەندی & 112",
+      "meta_desc_ckb": "ڕێنماییە کردەییەکان بۆ سەردانیکەران و دانیشتوان بۆ کوێت: قەدەغەی توند لە خواردنەوەی کحول، یاسای جلوبەرگێکی بێبەری، یاسای وێنەگرتن و تایبەتمەندی، ڕەفتاری ڕەمەزان، و ژمارە فریاکەوتنی ١١٢.",
+      "columns_ckb": [
+        "بابەت",
+        "یاسا / داب و نەریت لە کوێت",
+        "وردەکاری سەرەکی",
+        "ئاماژە"
+      ],
+      "facts_ckb": [
+        {
+          "title": "پشکنینی توند بۆ گومرگی",
+          "text": "کەلوپەل لە فڕۆکەخانەی نێودەوڵەتی کوێت بە وردی پشکنین دەکرێت بۆ ئەوەی بزانرێت ئایا خواردنەوەی ئەلکۆل، گۆشتی خوک، ماددەی هۆشبەر و ئامێرە ئەلیکترۆنییەکان سنووردارن."
+        },
+        {
+          "title": "میوانپەروەری و ئاکتیبایی دیوانیا",
+          "text": "ئەگەر بانگکراو بن بۆ دیوانیای کوێت، سەرەتا سڵاو لە پیرانی بکە، قاوە عەرەبی بە دەستی ڕاست وەربگرە و کاتێک تەواو دەبێت، بە هێمنانە جامەکە لەیەکتر هەڵبگرە."
+        },
+        {
+          "title": "كامێرای شۆفێری و هاتوچۆ",
+          "text": "کوێت كامێرای خێرا و خۆڕایی سوور جێبەجێ دەکات؛ مۆڵەتی شۆفێری نێودەوڵەتی پێویستە بۆ سەردانیکەرانی کرێدانی ئۆتۆمبێل."
         }
       ]
     },
@@ -2182,7 +4306,22 @@
             "مدينة صباح السالم الجامعية (الشدادية)",
             "أبحاث الروبوتات وأنظمة التحكم والمركبات الذاتية والذكاء الاصطناعي"
           ],
-          "url": "https://www.ku.edu.kw/"
+          "url": "https://www.ku.edu.kw/",
+          "cols_fr": [
+            "Robotique académique, méchatronie et IA",
+            "Université de Sabah Al-Salem (Shadadiya)",
+            "Robotique, systèmes de contrôle, véhicules autonomes et recherche en ingénierie de l'IA"
+          ],
+          "cols_tr": [
+            "Akademik Robotik, Mekatronik ve Yapay zeka",
+            "Sabah Al-Salem Üniversitesi Şehri (Shadadiya)",
+            "Robotik, kontrol sistemleri, otonom araçlar ve AI mühendisliği araştırması"
+          ],
+          "cols_ckb": [
+            "ڕۆبۆتیک ئەکادیمی، مەکاترانکس و ئاید",
+            "زانکۆی شاری سه باح سه لام (شادیع)",
+            "ڕۆبۆتیک، سیستەمی کۆنترۆڵ، ئۆتۆمبێلی خۆبەڕێوەبەری و توێژینەوەی ئەندازیاری ئەژمارە زیرەکەکان"
+          ]
         },
         {
           "name_en": "Kuwait Institute for Scientific Research (KISR)",
@@ -2197,7 +4336,22 @@
             "الشويخ، الكويت",
             "أبحاث تطبيقية في أتمتة الطاقة وأنظمة المياه والطاقة الشمسية"
           ],
-          "url": "https://www.kisr.edu.kw/"
+          "url": "https://www.kisr.edu.kw/",
+          "cols_fr": [
+            "R&D et automatisation nationale appliquée",
+            "Shuwaikh, Koweït",
+            "Recherche appliquée dans l'automatisation énergétique, les systèmes d'eau/solarium intelligents et l'ingénierie des déserts"
+          ],
+          "cols_tr": [
+            "Ulusal Uygulama Araştırmaları ve Geliştirme ve Otomasyon",
+            "Shuwaikh, Kuveyt",
+            "Enerji otomasyonu, akıllı su/güneş sistemleri ve çöl mühendisliği alanındaki uygulanan araştırma"
+          ],
+          "cols_ckb": [
+            "توێژینەوە و گەشەپێدانی کاری نیشتمانی و ئۆتۆماتیزمی",
+            "شووئیخ، کوێت",
+            "توێژینەوەی کاری لە بواری ئۆتۆماتیزاسی وزە، سیستەمی زیرەکی ئاو/ خۆر و ئەندازیاری بیابان"
+          ]
         },
         {
           "name_en": "KFAS & Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC)",
@@ -2212,7 +4366,22 @@
             "مدينة الكويت",
             "مختبرات التصنيع الرقمي ومسابقات الروبوتات والمنح العلمية"
           ],
-          "url": "https://www.kfas.org/"
+          "url": "https://www.kfas.org/",
+          "cols_fr": [
+            "Innovation dans les STEM et robotique des jeunes",
+            "La ville du Koweït",
+            "Fab Labs, concours nationaux de robotique, prototypage et bourses STEM pour les jeunes"
+          ],
+          "cols_tr": [
+            "STEM Yenilik ve Gençlik Robotikası",
+            "Kuveyt Şehri",
+            "Fab laboratuvarları, ulusal robot yarışmaları, prototip oluşturma ve gençlik STEM yardımları"
+          ],
+          "cols_ckb": [
+            "داهێنان و ڕۆبۆتیکیی لاوانی STEM",
+            "شاری کوێت",
+            "تاقیگە فابەکان، کێبڕکێیەکی نیشتمانی ڕۆبۆتیک، بەرهەمهێنانی پڕۆتۆتایپ و یاریدەدانی STEM بۆ گەنج"
+          ]
         },
         {
           "name_en": "MOH Kuwait — Robotic Surgery Programmes",
@@ -2227,7 +4396,22 @@
             "مستشفى جابر الأحمد ومنطقة الصباح الطبية",
             "عمليات جراحية دقيقة بمساعدة الروبوت في المسالك والجراحة العامة"
           ],
-          "url": "https://www.moh.gov.kw/"
+          "url": "https://www.moh.gov.kw/",
+          "cols_fr": [
+            "Robotique chirurgicale clinique",
+            "Jaber Al-Ahmad et district médical de Sabah",
+            "Chirurgie urologique, gynécologique et chirurgie minimellement invasive générale assistée par robot"
+          ],
+          "cols_tr": [
+            "Klinik Cerrahi Robotik",
+            "Jaber Al-Ahmad & Sabah Tıp Bölgesi",
+            "Robot yardımlı urolojik, jinekolojik ve genel minimallereviz cerrahi"
+          ],
+          "cols_ckb": [
+            "ڕۆبۆتیزمی نەشتەرگەری",
+            "جابر ئەحمەد و ناوچەی پزیشکی سابه",
+            "نەشتەرگەری میزانی و ژنۆلۆژی و کەمە داگیرکەرانەی گشتی بە هاوکاری ڕۆبۆت"
+          ]
         },
         {
           "name_en": "American University of the Middle East (AUM) — Robotics & AI Center",
@@ -2242,7 +4426,22 @@
             "العقيلة، الكويت",
             "مختبرات هندسة وروبوتات وذكاء اصطناعي ومشاركات دولية"
           ],
-          "url": "https://www.aum.edu.kw/"
+          "url": "https://www.aum.edu.kw/",
+          "cols_fr": [
+            "Université privée Robotique et ingénierie",
+            "Egaila, Koweït",
+            "Laboratoires de robotique, d'IA et d'ingénierie de premier cycle participant à des compétitions internationales"
+          ],
+          "cols_tr": [
+            "Özel Üniversite Robotik & Mühendislik",
+            "Egaila, Kuveyt",
+            "Uluslararası yarışmalar için lisansüstü robot, AI ve mühendislik laboratuvarları"
+          ],
+          "cols_ckb": [
+            "زانکۆی تایبەت ڕۆبۆتیک و ئەندازیاری",
+            "ئیجائلا، کوێت",
+            "تاقیگەكانی زانكۆی رۆبۆتیك و ئاین و ئەندازیاری بەشداری لە پێشبڕكێی نێودەوڵەتی دەكەن"
+          ]
         }
       ],
       "facts_en": [
@@ -2270,13 +4469,73 @@
           "title_en": "Kuwait Institute for Scientific Research (KISR)",
           "title_ar": "معهد الكويت للأبحاث العلمية",
           "url": "https://www.kisr.edu.kw/",
-          "org": "KISR"
+          "org": "KISR",
+          "title_fr": "Institut de recherche scientifique du Koweït (KISR)",
+          "title_tr": "Kuveyt Bilimsel Araştırma Enstitüsü (KISR)",
+          "title_ckb": "پەیمانگای کوەیت بۆ توێژینەوەی زانستی (KISR)"
         },
         {
           "title_en": "Kuwait Foundation for the Advancement of Sciences (KFAS)",
           "title_ar": "مؤسسة الكويت للتقدم العلمي",
           "url": "https://www.kfas.org/",
-          "org": "KFAS"
+          "org": "KFAS",
+          "title_fr": "Fondation du Koweït pour l'avancement des sciences (KFAS)",
+          "title_tr": "Kuveyt Bilimler Gelişimi Vakfı (KFAS)",
+          "title_ckb": "دامەزراوەی کوەیت بۆ پێشخستنی زانستەکان (KFAS)"
+        }
+      ],
+      "short_blurb_fr": "5 centres académiques et cliniques vérifiés · KU, KISR et KFAS",
+      "meta_desc_fr": "Guide vérifié de la robotique au Koweït: Collège d'ingénierie de l'Université du Koweït, KISR (Institut de recherche scientifique du Koweït), programmes KFAS STEM et chirurgie robotique clinique.",
+      "columns_fr": [
+        "Institution",
+        "Domaine",
+        "Localisation",
+        "Activité vérifiée"
+      ],
+      "facts_fr": [
+        {
+          "title": "Écosystème à l'origine de la recherche",
+          "text": "L'activité robotique du Koweït est ancrée par l'Université du Koweït, KISR et KFAS plutôt que par les usines de matériel locales."
+        },
+        {
+          "title": "Automatisation du secteur pétrolier",
+          "text": "La Kuwait Petroleum Corporation (KPC) et la KOC déploient des technologies de surveillance et d'inspection automatisées sur les actifs en amont et dans les raffineries."
+        }
+      ],
+      "short_blurb_tr": "5 doğrulanmış akademik ve klinik merkezi · KU, KISR & KFAS",
+      "meta_desc_tr": "Kuveyt'teki robotlar için doğrulanmış rehber: Kuveyt Üniversitesi Mühendislik Koleji, KISR (Kuveyt Bilimsel Araştırma Enstitüsü), KFAS STEM programları ve klinik robotik cerrahi.",
+      "columns_tr": [
+        "Kurum",
+        "Alan",
+        "Yerleşim",
+        "Dayanmış Aktivite"
+      ],
+      "facts_tr": [
+        {
+          "title": "Araştırma Ökosistemi",
+          "text": "Kuveyt'in robotik faaliyetleri yerel donanım fabrikaları yerine Kuveyt Üniversitesi, KISR ve KFAS tarafından bağlanır."
+        },
+        {
+          "title": "Petrol sektörünün Otomasyonu",
+          "text": "Kuveyt Petroleum Corporation (KPC) ve KOC, yukarı akım ve rafinerinin varlıklarında otomatik izleme ve denetim teknolojilerini kullanmaktadır."
+        }
+      ],
+      "short_blurb_ckb": "5 ناوەندی ئەکادیمی و کلینیکی پشتڕاستکراو · KU، KISR & KFAS",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ ڕۆبۆتیک لە کوێت: کۆلێژی ئەندازیاری زانکۆی کوێت، KISR (ئینستیتۆی کوێت بۆ توێژینەوەی زانستی) ، بەرنامەکانی KFAS STEM، و نەشتەرگەری ڕۆبۆتیک کلینیکی.",
+      "columns_ckb": [
+        "دامەزراوەی",
+        "دۆمین",
+        "شوێنی",
+        "چالاکیی پشتڕاستکراو"
+      ],
+      "facts_ckb": [
+        {
+          "title": "ژینگەپارێزیی سەرکردایەتی توێژینەوە",
+          "text": "چالاکی ڕۆبۆتی کوەیت لە لایەن زانکۆی کوەیت، KISR و KFASەوە بەستراوە نەک لە لایەن کارگە ئامێرەکانی ناوخۆییەوە."
+        },
+        {
+          "title": "ئۆتۆماتیزەکردنی کەرتی نەوت",
+          "text": "كۆمپانیای نەوتی کوەیت (KPC) و كۆمپانیای كۆیتی كاروباری كارەبا (KOC) تەکنەلۆژیای چاودێری و پشكنینی ئۆتۆماتیكیان لە سەر سەر سەرچاوە پێشڕەوەكان و پاڵاوگاكاندا جێگیر دەكات."
         }
       ]
     },
@@ -2324,7 +4583,22 @@
             "مدينة صباح السالم الجامعية",
             "أُعلنت في ديسمبر 2026"
           ],
-          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise"
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+          "cols_fr": [
+            "Modernization du cloud de l'IA et de la recherche académique",
+            "Ville de l'université Sabah Al-Salem",
+            "Annoncé en décembre 2026"
+          ],
+          "cols_tr": [
+            "Akademik AI ve araştırma bulut modernizasyonu",
+            "Sabah Al-Salem Üniversitesi Şehri",
+            "2026 Aralık'ta duyurulmuştur."
+          ],
+          "cols_ckb": [
+            "مۆدێرنیزاسیۆنی تۆڕی ئەكتادیمیی ئەژنیار و توێژینەوە",
+            "زانکۆی شاری سه باح سه لام",
+            "ڕاگەیەندراو مانگی 12ی 2026"
+          ]
         },
         {
           "name_en": "CITRA (Communication & Information Technology Regulatory Authority)",
@@ -2339,7 +4613,22 @@
             "مدينة الكويت",
             "جهة تنظيمية وطنية فاعلة"
           ],
-          "url": "https://www.citra.gov.kw/"
+          "url": "https://www.citra.gov.kw/",
+          "cols_fr": [
+            "Régulateur national du cloud, des télécommunications et de la classification des données",
+            "La ville du Koweït",
+            "Régulateur national actif"
+          ],
+          "cols_tr": [
+            "Ulusal bulut, telekom ve veri sınıflandırma düzenleyicisi",
+            "Kuveyt Şehri",
+            "Etkin ulusal düzenleyici"
+          ],
+          "cols_ckb": [
+            "ڕێكخەری نیشتمانیی كلاود و پەیوەندییە تەلەفۆنییەكان و پۆلێنكردنی زانیارییەكان",
+            "شاری کوێت",
+            "رێکخەری نیشتمانی چالاک"
+          ]
         },
         {
           "name_en": "Kuwait Institute for Scientific Research (KISR)",
@@ -2354,7 +4643,22 @@
             "الشويخ، الكويت",
             "معهد أبحاث وطني فاعل"
           ],
-          "url": "https://www.kisr.edu.kw/"
+          "url": "https://www.kisr.edu.kw/",
+          "cols_fr": [
+            "R&D scientifique et technique nationale appliquée",
+            "Shuwaikh, Koweït",
+            "Institut national de recherche actif"
+          ],
+          "cols_tr": [
+            "Uygulanan ulusal bilimsel ve mühendislik araştırma ve geliştirme",
+            "Shuwaikh, Kuveyt",
+            "Etkin ulusal araştırma enstitüsü"
+          ],
+          "cols_ckb": [
+            "توێژینەوە و گەشەپێدانی زانستی و ئەندازیاریی نیشتمانیی",
+            "شووئیخ، کوێت",
+            "پەیمانگایەکی نیشتمانیی چالاک"
+          ]
         },
         {
           "name_en": "KFAS (Kuwait Foundation for the Advancement of Sciences)",
@@ -2369,7 +4673,22 @@
             "مدينة الكويت",
             "مؤسسة تمويل علمي فاعلة"
           ],
-          "url": "https://www.kfas.org/"
+          "url": "https://www.kfas.org/",
+          "cols_fr": [
+            "Financement de la recherche et renforcement des capacités des STEM",
+            "La ville du Koweït",
+            "Fondation de financement actif"
+          ],
+          "cols_tr": [
+            "Araştırma finanse edilmesi ve STEM kapasitesinin geliştirilmesi",
+            "Kuveyt Şehri",
+            "Etkin finansman fonasyonu"
+          ],
+          "cols_ckb": [
+            "دارایی توێژینەوە و بەهێزکردنی تواناکانی STEM",
+            "شاری کوێت",
+            "دامەزراوەی دارایی چالاک"
+          ]
         }
       ],
       "facts_en": [
@@ -2397,13 +4716,76 @@
           "title_en": "Google Cloud Press Corner — Kuwait University Modernizes Research with Google Cloud (Dec 2026)",
           "title_ar": "غوغل كلاود — جامعة الكويت تحدث بنيتها البحثية بغوغل كلاود (ديسمبر 2026)",
           "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
-          "org": "Google Cloud"
+          "org": "Google Cloud",
+          "title_fr": "Google Cloud Press Corner - Université du Koweït modernise la recherche avec Google Cloud (décembre 2026)",
+          "title_tr": "Google Cloud Basın Köşe - Kuveyt Üniversitesi Google Bulut ile Araştırmayı Modernleştirir (Aralık 2026)",
+          "title_ckb": "گوشاری چاپکردنی هەورامی گوگڵ - زانکۆی کوێت توێژینەوەی نوێ دەکاتەوە بە هەورامی گوگڵ (دزەمەنی 2026)"
         },
         {
           "title_en": "CITRA Kuwait",
           "title_ar": "هيئة تنظيم الاتصالات وتقنية المعلومات الكويتية",
           "url": "https://www.citra.gov.kw/",
-          "org": "CITRA"
+          "org": "CITRA",
+          "title_fr": "CITRA Koweït",
+          "title_tr": "CITRA Kuveyt",
+          "title_ckb": "سیترای کوێت"
+        }
+      ],
+      "short_blurb_fr": "Guide de contexte · Focus académique et en nuage sur l'IA au début",
+      "meta_desc_fr": "Guide contextuel honnête sur l'IA incarnée et la robotique humanoïde au Koweït: l'accent est mis sur la modernisation de l'IA dans le cloud (Université du Koweït et Google Cloud), CITRA et KISR.",
+      "context_note_fr": "Note de l'éditeur: Le Koweït n'a actuellement aucune industrie domestique de fabrication de robots humanoïdes ou de start-up commerciales d'IA incarnées à grande échelle. Ce guide documente honnêtement les piliers fondamental du cloud, académique et réglementaire actuellement actifs au Koweït.",
+      "columns_fr": [
+        "Institution",
+        "Le rôle actuel de la Fondation",
+        "Localisation",
+        "Statut"
+      ],
+      "facts_fr": [
+        {
+          "title": "Une évaluation honnête du marché",
+          "text": "Aucun fabricant de robots humanoïdes basé au Koweït n'existe à la fin de 2026; la dynamique technologique locale est axée sur la migration vers le cloud, la cybersécurité et l'IA d'entreprise."
+        },
+        {
+          "title": "Contextes régionaux",
+          "text": "Les universités et entreprises koweïtiennes s'appuient sur les vitrines régionales du CCG (telles que LEAP Riyadh et GITEX Dubai) pour le matériel physique d'IA émergent."
+        }
+      ],
+      "short_blurb_tr": "Kontext rehberliği · İlk aşamada akademik ve bulut AI odaklanma",
+      "meta_desc_tr": "Kuveyt'te insanüstü ve insanüstü robotların vücutlandırılmasına yönelik dürüst bağlamlı rehber: Bulut AI modernleşmesine (Kuveyt Üniversitesi ve Google Bulut), CITRA ve KISR'e odaklanmak.",
+      "context_note_tr": "Editör Not: Kuveyt şu anda yerli humanoid robot üretim endüstrisine veya küresel olarak ticari bedenli AI başlangıçlarına sahip değildir. Bu rehber, Kuveyt'te şu anda aktif olan temel bulut, akademik ve düzenleyici sütunları dürüstçe belgelendirir.",
+      "columns_tr": [
+        "Kurum",
+        "Şu anki Temel Rolü",
+        "Yerleşim",
+        "Durum"
+      ],
+      "facts_tr": [
+        {
+          "title": "Dürüst Bir Piyasa Değerlendirme",
+          "text": "Kuveyt merkezli humanoid robot üreticileri 2026'un sonuna kadar mevcut değil; yerel teknoloji momentumu bulut göçü, siber güvenlik ve kurumsal AI'ye odaklanmıştır."
+        },
+        {
+          "title": "Bölgesel bağlam",
+          "text": "Kuveyt üniversiteleri ve işletmeleri, gelişen fiziksel-AI donanımları için GCC bölgesel vitrinleri (Leap Riyadh ve GITEX Dubai gibi) kullanıyor."
+        }
+      ],
+      "short_blurb_ckb": "ڕێنمایی ناوەڕۆک · گرنگی دان بە ئەكادیمی و ئەهلی هونەری هەوری لە قۆناغی سەرەتایی",
+      "meta_desc_ckb": "ڕێبەری ڕاستگۆ بۆ ڕۆبۆتیکی مرۆڤایەتیە و هوشیارییە لە کوێت: گرنگیی ئێستا بە مۆدێرنکردنی هەورە هوشیارییە (زانکۆی کوێت و Google Cloud) ، CITRA و KISR.",
+      "context_note_ckb": "تێبینی: کوێت لە ئێستادا هیچ پیشەسازییەکی بەرهەمهێنانی ڕۆبۆتی مرۆڤایەنە ناوخۆیی یان دەستپێکێکی بازرگانی بە شێوەی ناسراوی بە شێوەی بەرچاوی نییە. ئەم ڕێنماییە بە شێوەیەکی ڕاستگۆیانە بەڵگەنامەی سەر بنەمایی هەورە، کۆڵەکەکانی ئەکادیمی و یاسایی کە لە کوێتدا کاردەکەن.",
+      "columns_ckb": [
+        "دامەزراوەی",
+        "ڕۆڵی ئێستای بنەمای دامەزراوەیی",
+        "شوێنی",
+        "پێگەی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "هەڵسەنگاندنی راستەقینە لە بازاڕ",
+          "text": "هیچ کۆمپانیایەکی بەرهەمهێنانی ڕۆبۆتی مرۆڤایەنە لە کوێت نییە لە کۆتایی ساڵی ٢٠٢٦؛ بزووتنەوەی تەکنەلۆژیای ناوخۆیی لە سەر کۆچکردنی هەور، ئاسایشی سایبری و هوشیاری کارگێڕییە."
+        },
+        {
+          "title": "چوارچێوەی هەرێم",
+          "text": "زانکۆ و کۆمپانیاکانی کوێت سوود لە دەرگای ناوچەیی کۆشکی کەنداو وەردەگرن (وەک لیپ ڕیاد و گیتێکس دوبەی) بۆ ئامێرە فزیکییە دەستکردەکانی تازە دروستکراوە."
         }
       ]
     },
@@ -2451,7 +4833,22 @@
             "المباركية / مدينة الكويت",
             "تتولى فحص ودمغ المعادن الثمينة ومراقبة الإفصاح الصحيح في فواتير المجوهرات"
           ],
-          "url": "https://www.moci.gov.kw/"
+          "url": "https://www.moci.gov.kw/",
+          "cols_fr": [
+            "Inspection officielle du hallmarking, de l'assurance et de la pierre précieuse",
+            "Al-Mubarakiya / Cité du Koweït",
+            "Tests et marquages d'or/métaux précieux et mise en place de l'honnêteté commerciale sur les ventes de pierres précieuses"
+          ],
+          "cols_tr": [
+            "Resmi Hallmarking, Assay & Gemstone Inspection",
+            "Al-Mubarakiya / Kuveyt Şehri",
+            "Altın/değerli metallerden test ve işaretleme ve taş satışlarında ticari dürüstlük uygulanması"
+          ],
+          "cols_ckb": [
+            "پشکنینی فەرمی Hallmarking، Assay & Gemstone",
+            "ئەلبارقیا / شاری کوێت",
+            "تاقیکردنەوە و دیاریکردنی زێڕ/مێتالی گرانبەها و سەپاندنی ڕاستودروستی بازرگانی لەسەر فرۆشی بەردە گرانبەهاکان"
+          ]
         },
         {
           "name_en": "Kuwait Central Gold Souq (Al-Mubarakiya)",
@@ -2466,7 +4863,22 @@
             "مدينة الكويت",
             "السوق التاريخي للذهب المدموغ وأطقم الألماس الطبيعي"
           ],
-          "url": "https://www.moci.gov.kw/"
+          "url": "https://www.moci.gov.kw/",
+          "cols_fr": [
+            "Vente au détail de l'or traditionnel et du diamant naturel",
+            "La ville du Koweït",
+            "Marché historique des ensembles de mariées en or et en diamants naturels de 18K/21K/22K"
+          ],
+          "cols_tr": [
+            "Geleneksel Altın ve Doğal Elmas perakendecisi",
+            "Kuveyt Şehri",
+            "Tarihi 18K/21K/22K altın ve doğal elmaslı gelin takımları pazarı"
+          ],
+          "cols_ckb": [
+            "فرۆشی ئاڵتون و ئەڵماسە سروشتییەکان",
+            "شاری کوێت",
+            "بازاڕی مێژوویی بۆ کۆمەڵی مێردانی زێڕ و ئەڵماسە سروشتییەکان بە هێڵی 18K/21K/22K"
+          ]
         },
         {
           "name_en": "GIA & IGI Certification (Consumer Standard)",
@@ -2481,7 +4893,22 @@
             "عالمي / معتمد لدى تجار المجوهرات",
             "يُنصح بطلب شهادة GIA أو IGI أصلية تحدد نوع الألماس بوضوح"
           ],
-          "url": "https://www.gia.edu/"
+          "url": "https://www.gia.edu/",
+          "cols_fr": [
+            "Vérification indépendante naturelle par rapport à celle réalisée en laboratoire",
+            "Global / Accepté par les bijoutiers koweïtiens",
+            "Vérifiez toujours les rapports originaux de l'IGI/GIA indiquant si un diamant est naturel ou cultivé en laboratoire."
+          ],
+          "cols_tr": [
+            "Doğal ve Laboratuvarın Başındaki Bağımsız Verifikasyon",
+            "Küveyt mücevherleri tarafından kabul edilmiştir",
+            "Bir elmasın doğal veya laboratuvarda yetiştirildiğini belirten orijinal GIA/IGI raporlarını her zaman doğrulayın."
+          ],
+          "cols_ckb": [
+            "پشکنینی سەربەخۆی سروشتی بەرامبەر تاقیگەی",
+            "جیهانی / لەلایەن جوهەرگەرانی کوێتەوە پەسەندکرا",
+            "هەمیشە پشتڕاستکردنەوەی ڕاپۆرتی دەستەواژەیی (GIA/IGI) ی بنەڕەتی کە ئاماژە بەوە دەکات ئەڵماسەکە سروشتییە یان لە تاقیگەیەکی بەرهەمهێنراوە"
+          ]
         }
       ],
       "facts_en": [
@@ -2509,13 +4936,76 @@
           "title_en": "Ministry of Commerce and Industry Kuwait",
           "title_ar": "وزارة التجارة والصناعة — دولة الكويت",
           "url": "https://www.moci.gov.kw/",
-          "org": "MOCI Kuwait"
+          "org": "MOCI Kuwait",
+          "title_fr": "Ministère du Commerce et de l'Industrie Koweït",
+          "title_tr": "Ticaret ve Sanayi Bakanlığı Kuveyt",
+          "title_ckb": "وەزارەتی بازرگانی و پیشەسازی کوێت"
         },
         {
           "title_en": "GIA — Gemological Institute of America",
           "title_ar": "المعهد الأمريكي للأحجار الكريمة (GIA)",
           "url": "https://www.gia.edu/",
-          "org": "GIA"
+          "org": "GIA",
+          "title_fr": "GIA - Institut géologique américain",
+          "title_tr": "GIA - Gemological Institute of America",
+          "title_ckb": "GIA - پەیمانگای جەوماڵی ئەمریکا"
+        }
+      ],
+      "short_blurb_fr": "Guide de contexte · Marché traditionnel de l'or et des diamants naturels",
+      "meta_desc_fr": "Guide contextuel honnête sur les diamants cultivés en laboratoire au Koweït: domination de l'or et des diamants naturels marqués par des marques, marquage par des marques du département d'assurance du MOCI et règles de divulgation auprès des consommateurs.",
+      "context_note_fr": "Note de l'éditeur: Le secteur de la joaillerie au Koweït reste fortement axé sur l'or et les diamants naturels 18K/21K. Les boutiques dédiées aux diamants cultivés en laboratoire sont rares; cette page couvre les autorités réglementaires réelles et les normes de vérification.",
+      "columns_fr": [
+        "Institution / centre",
+        "Le rôle du secteur de la joaillerie au Koweït",
+        "Localisation",
+        "Note clé"
+      ],
+      "facts_fr": [
+        {
+          "title": "Marque officielle du Koweït",
+          "text": "Les bijoux en or vendus commercialement au Koweït doivent porter le timbre officiel du département des métaux précieux du MOCI."
+        },
+        {
+          "title": "Révélation des factures",
+          "text": "La loi sur la fraude commerciale interdit la vente de diamants cultivés en laboratoire sans révélation écrite explicite sur le reçu."
+        }
+      ],
+      "short_blurb_tr": "Kontext rehberi · Geleneksel altın ve doğal elmas pazarı",
+      "meta_desc_tr": "Küveyt'te laboratuvarda yetiştirilen elmaslar için dürüst bir bağlamlı rehber: marka işareti altının ve doğal elmasların üstünlüğü, MOCI Assay Departmanının marka işareti ve tüketicilerin açıklama kuralları.",
+      "context_note_tr": "Editör Not: Kuveyt'in ince mücevher sektörü, 18K/21K altın ve doğal elmaslara yoğun olarak odaklanmaya devam ediyor.",
+      "columns_tr": [
+        "Kurum / Merkez",
+        "Kuveyt'in Jewelry Sektöründe Rol",
+        "Yerleşim",
+        "Anahtar Not"
+      ],
+      "facts_tr": [
+        {
+          "title": "Resmi Kuveyt'teki Tanıtım Markası",
+          "text": "Kuveyt'te ticari olarak satılan altın mücevherler MOCI'nin Değerli Metaller Departmanının resmi test damgasını taşımalıdır."
+        },
+        {
+          "title": "Faturayı Açıklama",
+          "text": "Ticari dolandırıcılık yasaları, makbuz üzerinde açıkça yazılı açıklama yapmadan laboratuvarda yetiştirilmiş elmas satmayı yasaklıyor."
+        }
+      ],
+      "short_blurb_ckb": "ڕێنمایی ناوەڕۆک · بازاڕی ئاڵتون و ئەڵماسە سروشتییەکان",
+      "meta_desc_ckb": "ڕێنمایی ڕاستگۆ بۆ ئەڵماسەکانی تاقیگەی لە کوێت: زاڵبوونی ئاڵتون و ئەڵماسە سروشتییەکان بە نیشانەی تایبەت، نیشانەی تایبەت بە بەشی تاقیکردنەوەی مۆسیۆ و یاساکانی ئاشکراکردنی بەکارهێنەران.",
+      "context_note_ckb": "تێبینی: کەرتی جواهرەکانی کوەیت بەردەوامە لە سەنتەری زێڕ و ئەڵماسە سروشتییەکانی 18K/21K. بوتیکەکانی ئەڵماسەی تایبەت بە تاقیگەکان دەگمەنن؛ ئەم پەڕەیە تایبەتە بە دەسەڵاتە یاساییەکان و ستانداردی پشتڕاستکردنەوەی ڕاستەقینە.",
+      "columns_ckb": [
+        "دامەزراوەی / ناوەندی",
+        "ڕۆڵ لە کەرتی جواهرات لە کوێت",
+        "شوێنی",
+        "تێبینی سەرەکی"
+      ],
+      "facts_ckb": [
+        {
+          "title": "نیشانەی فەرمی کوێت",
+          "text": "زیوەری زێڕ کە لە کوێت بە شێوەی بازرگانی دەفرۆشرێت دەبێت مۆری فەرمی تاقیکردنەوەی وەزارەتی فلەمی گرانبەهای MOCI هەبێت."
+        },
+        {
+          "title": "ئاشکراکردنی فاکۆرتەکان",
+          "text": "یاسای ساختەکاری بازرگانی قەدەغەی فرۆشتنی ئەڵماسەکانی تاقیگەیی کردووە بەبێ ئاشکراکردنی نووسراو لەسەر رەزامەندی."
         }
       ]
     },
@@ -2560,7 +5050,22 @@
             "CITRA الكويت",
             "يحدد فئات تراخيص مزودي السحابة وتوطين البيانات الحكومية والحساسة داخل الكويت"
           ],
-          "url": "https://www.citra.gov.kw/"
+          "url": "https://www.citra.gov.kw/",
+          "cols_fr": [
+            "Règlement national sur la cloud et la souveraineté des données",
+            "CITRA Koweït",
+            "Établit des licences de fournisseur de services cloud en bronze/argent/or et résidence dans le pays pour les données sensibles"
+          ],
+          "cols_tr": [
+            "Ulusal Bulut ve Veriler Egemenliği Yönetimi",
+            "CITRA Kuveyt",
+            "Hassas veriler için Bronze/Silver/Gold bulut hizmet sağlayıcı lisansları ve ülkedeki ikamet hakkını belirler"
+          ],
+          "cols_ckb": [
+            "یاسای نیشتمانیی هەور و سەروەریی زانیاری",
+            "سیترای کوێت",
+            "مۆڵەتی دابینکردنی خزمەتگوزاری هەوری بەرۆنز/چاندی/زیل و نیشتەجێبوونی وڵات بۆ داتاکانی هەستیار دیاری دەکات"
+          ]
         },
         {
           "name_en": "Google Cloud Kuwait Strategic Partnership",
@@ -2575,7 +5080,22 @@
             "غوغل كلاود / حكومة الكويت",
             "التحول الرقمي الوطني وإنشاء البنية السحابية داخل الدولة وتمكين القطاع العام"
           ],
-          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise"
+          "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+          "cols_fr": [
+            "Cloud et IA à l'échelle hyperscale dans le pays",
+            "Google Cloud / Gouvernement du Koweït",
+            "Transformation numérique nationale, infrastructure cloud dans le pays et activation de l'IA dans le secteur public"
+          ],
+          "cols_tr": [
+            "Ülke içi hiper ölçekli bulut ve AI",
+            "Google Bulut / Kuveyt Hükümeti",
+            "Ulusal dijital dönüşüm, ülkedeki bulut altyapısı ve kamu sektöründeki AI etkinleştirme"
+          ],
+          "cols_ckb": [
+            "هەور و هوشیاری ئای لە وڵاتدا",
+            "كۆمڵی گووگڵ / حکومەتی کوێت",
+            "گۆڕانكاریی دیجیتاڵی نیشتمانی، ژێرخانی هەورامیی ناوخۆی وڵات و تواناكردنی هوشیاری ئەهلیی لە کەرتی گشتی"
+          ]
         },
         {
           "name_en": "Central Agency for Information Technology (CAIT)",
@@ -2590,7 +5110,22 @@
             "حكومة دولة الكويت",
             "ينسّق معايير تقنية المعلومات الحكومية والبوابة الإلكترونية والمبادرات الرقمية"
           ],
-          "url": "https://www.cait.gov.kw/"
+          "url": "https://www.cait.gov.kw/",
+          "cols_fr": [
+            "La numérisation gouvernementale et l'adoption de l'IA",
+            "Gouvernement du Koweït",
+            "Coordonne les normes informatiques gouvernementales, le portail de gouvernement électronique et les initiatives numériques nationales"
+          ],
+          "cols_tr": [
+            "Hükümet Dijitalleşmesi ve Yapay zeka Kullanımı",
+            "Kuveyt Hükümeti",
+            "Hükümet BT standartlarını, e-Hükümet Portalı ve ulusal dijital girişimleri koordine eder"
+          ],
+          "cols_ckb": [
+            "دیجیتاڵیزاسیۆنی حکومەت و وەرگرتنی ئەژمارە زیرەکەکان",
+            "حکومەتی کوێت",
+            "هەماهەنگیکردنی ستانداردی ئایتی حکومەتی، پورتاڵی حکومەتی ئەلیکترۆنی و دەستپێشخەرییە دیجیتاڵییە نیشتمانییەکان"
+          ]
         },
         {
           "name_en": "National Cyber Security Center (NCSC Kuwait)",
@@ -2605,7 +5140,22 @@
             "المركز الوطني للأمن السيبراني",
             "يشرف على معايير الأمن السيبراني والاستجابة للحوادث وحماية المنظومات الوطنية"
           ],
-          "url": "https://www.ncsc.gov.kw/"
+          "url": "https://www.ncsc.gov.kw/",
+          "cols_fr": [
+            "Sécurité cybersécurité nationale et infrastructures critiques",
+            "CCSN Koweït",
+            "Supervise les normes nationales de cybersécurité, la réponse aux menaces et la résilience numérique souveraine"
+          ],
+          "cols_tr": [
+            "Ulusal Siber Güvenlik ve Kritik Altyapı",
+            "Kuveyt Ulusal Güvenlik Kurulu",
+            "Ulusal siber güvenlik standartlarını, tehditlere karşı tepki ve egemen dijital dayanıklılığı denetlemektedir."
+          ],
+          "cols_ckb": [
+            "ئاسایشی سایبری نیشتمانی و ژێرخانی هەستیار",
+            "کۆمەڵی نیشتمانی کوێت",
+            "چاودێریکردنی ستانداردی سیکورەتی سایبری نیشتمانی، وەڵامدانەوەی مەترسی و خۆڕاگریی دیجیتاڵی سەربەخۆیی"
+          ]
         },
         {
           "name_en": "Kuwait University — Google Cloud & Gemini Enterprise",
@@ -2620,7 +5170,22 @@
             "جامعة الكويت",
             "اتفاقية ديسمبر 2026 لتحديث البنية البحثية والأكاديمية بالذكاء الاصطناعي"
           ],
-          "url": "https://www.ku.edu.kw/"
+          "url": "https://www.ku.edu.kw/",
+          "cols_fr": [
+            "Recherche universitaire sur l'IA souveraine",
+            "Université du Koweït",
+            "Accord de décembre 2026 modernisant les capacités de recherche en IA et de cloud des universités"
+          ],
+          "cols_tr": [
+            "Akademik Sovereign AI Araştırması",
+            "Kuveyt Üniversitesi",
+            "Aralık 2026 anlaşması üniversite AI araştırma ve bulut kapasiteleri modernleştirmek"
+          ],
+          "cols_ckb": [
+            "توێژینەوەیەکی ئەکادیمی سەروەریی ئیتلاعاتی",
+            "زانکۆی کوێت",
+            "ڕێککەوتننامەی کانوونی یەکەمی 2026 نوێکردنەوەی تواناکانی توێژینەوەی AI و هەورامی زانکۆکان"
+          ]
         }
       ],
       "facts_en": [
@@ -2648,19 +5213,82 @@
           "title_en": "CITRA — Communication and Information Technology Regulatory Authority",
           "title_ar": "هيئة تنظيم الاتصالات وتقنية المعلومات (CITRA)",
           "url": "https://www.citra.gov.kw/",
-          "org": "CITRA Kuwait"
+          "org": "CITRA Kuwait",
+          "title_fr": "CITRA - Autorité de réglementation des technologies de la communication et de l'information",
+          "title_tr": "CITRA - İletişim ve Bilgi Teknolojisi Düzenleme Kuruluşu",
+          "title_ckb": "سیترای (CITRA) - دەسەڵاتی ڕێكخراوی تەکنەلۆژیای پەیوەندی و زانیاری"
         },
         {
           "title_en": "GLA & Company — Kuwait's Cloud Licensing Regime (Bronze, Silver, Gold)",
           "title_ar": "نظام تراخيص السحابة الكويتي (البرونزية والفضية والذهبية)",
           "url": "https://www.glaco.com/blog/bronze-silver-or-gold-kuwaits-new-cloud-licensing-regime-explained/",
-          "org": "GLA & Company"
+          "org": "GLA & Company",
+          "title_fr": "GLA & Company - Le régime de licence en nuage du Koweït (bronce, argent, or)",
+          "title_tr": "GLA & Company - Kuveyt'in Bulut Lisanslandırma Rejimleri (Bronze, Gümüş, Altın)",
+          "title_ckb": "GLA & Company - ڕێژیمی مۆڵەتی هەورامی کوێت (بەخش، زیو، زێڕ)"
         },
         {
           "title_en": "Google Cloud — Kuwait University AI Partnership (Dec 2026)",
           "title_ar": "غوغل كلاود — شراكة جامعة الكويت (ديسمبر 2026)",
           "url": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
-          "org": "Google Cloud"
+          "org": "Google Cloud",
+          "title_fr": "Google Cloud - Partenariat en IA de l'Université du Koweït (décembre 2026)",
+          "title_tr": "Google Bulut - Kuveyt Üniversitesi AI Ortaklığı (Aralık 2026)",
+          "title_ckb": "هاوبەشی گووگڵ کلاود - زانکۆی کوەیت لە بواری ئەژمارکردنی ئەژمار (دسامبر 2026)"
+        }
+      ],
+      "short_blurb_fr": "5 piliers vérifiés · niveaux de cloud CITRA, Google Cloud et CAIT",
+      "meta_desc_fr": "Guide vérifié sur l'IA souveraine et la gouvernance cloud au Koweït: Système de licence de cloud CITRA (Bronze/Silver/Gold), partenariat Google Cloud Kuwait, IA de l'Université du Koweït et CAIT.",
+      "columns_fr": [
+        "Autorités / Initiatives",
+        "Couche",
+        "Opérateur",
+        "Appétit vérifié"
+      ],
+      "facts_fr": [
+        {
+          "title": "Enforcement des résidences de données",
+          "text": "Le cadre réglementaire de la CITRA sur le cloud computing exige que les données gouvernementales classifiées de niveau 3 et de niveau 4 résident au Koweït."
+        },
+        {
+          "title": "Aucune LLM nationale indépendante",
+          "text": "Contrairement aux EAU (Falcon/Jais), au Qatar (Fanar) ou à l'Arabie saoudite (ALLaM), le Koweït n'a pas encore lancé un modèle de fondation nationale souveraine, se concentrant plutôt sur l'infrastructure cloud souveraine et l'adoption de l'IA par les entreprises."
+        }
+      ],
+      "short_blurb_tr": "5 doğrulanmış direk · CITRA bulut seviyeleri, Google Cloud & CAIT",
+      "meta_desc_tr": "Kuveyt'te egemen AI ve bulut yönetimi için doğrulanmış rehber: CITRA Bulut Lisans Rejim (Bronze/Gümüş/Alt), Google Cloud Kuveyt ortaklığı, Kuveyt Üniversitesi AI ve CAIT.",
+      "columns_tr": [
+        "Yetki / Giriş",
+        "Katman",
+        "Operatör",
+        "Kontrol edilen kapsam"
+      ],
+      "facts_tr": [
+        {
+          "title": "Veri Residensiyi Yönlendirmek",
+          "text": "CITRA'nın Bulut Bilgisayarı Yönetim Kurulu, Tier 3 ve Tier 4 sınıflandırılmış devlet verilerinin Kuveyt'te bulunmasını zorunlu kılar."
+        },
+        {
+          "title": "Henüz bağımsız ulusal LLM yok",
+          "text": "BAE (Falcon/Jais), Katar (Fanar) veya Suudi Arabistan (ALLaM) aksine Kuveyt henüz egemen ulusal bir temel modeli başlatmadı, bunun yerine egemen bulut altyapısına ve kurumsal AI benimsemesine odaklandı."
+        }
+      ],
+      "short_blurb_ckb": "5 کۆڵەکەی پشتڕاستکراو · سیتیرا، گووگڵ کلاوود و CAIT",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ ئیتلاعاتی خاوەن مافەکانی مرۆڤ و بەڕێوەبردنی هەورام لە کوێت: ڕێژیمی مۆڵەتیکردنی هەورامی CITRA (بەخش / زیو / زێڕ) ، هاوبەشی Google Cloud Kuwait، زانکۆی کوێت AI، و CAIT.",
+      "columns_ckb": [
+        "دەستەبەر / دەستپێشخەری",
+        "پێست",
+        "کارگێڕی",
+        "بەرانبەری چەککراو"
+      ],
+      "facts_ckb": [
+        {
+          "title": "جێبەجێکردنی نیشتەجێبوونی زانیاری",
+          "text": "چوارچێوەی یاسایی کۆمپیوتەری هەوری سیتیرا، مەرج دەدات کە داتاکانی حکومەتی چینایەتی سێیەم و چوارەم لە ناو کوێتدا بن."
+        },
+        {
+          "title": "هێشتا هیچ بڕوانامەیەکی یاسایی نیشتمانی سەربەخۆ نییە",
+          "text": "بە پێچەوانەی ئیمارات (فاکۆن/جەیس) ، قەتەر (فانار) یان عەرەبستانی سعودیە (ALLaM) ، کوێت هێشتا مۆدێلی دامەزراوەی نەتەوەیی سەربەخۆیی دەستپێکردووە، لەبری ئەوە گرنگی بە ژێرخانی هەورامی سەربەخۆیی و وەرگرتنی ئەعتیرافە دەستکردییە."
         }
       ]
     },
@@ -2705,7 +5333,22 @@
             "منطقة كبد (جنوب غرب مدينة الكويت)",
             "يستضيف السباقات الشتوية الأسبوعية (أكتوبر–أبريل) بدخول مجاني للجمهور"
           ],
-          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait"
+          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait",
+          "cols_fr": [
+            "Le National Racetrack et le Club directeur",
+            "Kabd (sud-ouest de la ville du Koweït)",
+            "Elle organise des courses d'hiver hebdomadaires (octobre-aprile), l'entrée gratuite au grand stade public & 93.1 FM commentaire"
+          ],
+          "cols_tr": [
+            "Ulusal Yarış Yolu & Yönetim Kulübü",
+            "Kabd (Kuwait Şehri'nin güney tarafında)",
+            "Haftalık kış yarışları (Okt-Apr), ücretsiz kamu stendinin giriş & 93.1 FM yorum"
+          ],
+          "cols_ckb": [
+            "یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یان",
+            "کابد (بە رۆژئاوای شاری کوێت)",
+            "پێشوازی لە پێشبڕکێی زستانەی هەفتانە (ئۆکتۆبەر-ئاپریل) ، دەرچوون بۆ شانۆی گشتی بەخۆڕایی & 93.1 FM لێدوان"
+          ]
         },
         {
           "name_en": "H.H. the Amir Annual International Camel Racing Festival",
@@ -2720,7 +5363,22 @@
             "ميدان كبد · الشتاء/الربيع",
             "أرفع مهرجان سنوي للهجن في الكويت بمشاركة خليجية واسعة"
           ],
-          "url": "https://www.kuna.net.kw/"
+          "url": "https://www.kuna.net.kw/",
+          "cols_fr": [
+            "Championnat annuel de l'équipage phare",
+            "La piste de course Kabd · Hiver/printemps",
+            "Le premier festival annuel du chameau du Koweït attirant les propriétaires du CCG et les trophées du championnat"
+          ],
+          "cols_tr": [
+            "Bayrak Gemi Yıllık Şampiyonası",
+            "Kabd Yarış Yolu · Kış/Başak",
+            "Kuveyt'in en büyük yıllık deve festivali, GCC sahiplerini ve şampiyonluk kuafelerini çeker"
+          ],
+          "cols_ckb": [
+            "پاڵەوانێتی ساڵانەی فڕۆکە",
+            "ریزەکانی کابد · زستان/ بەهار",
+            "فێستیڤاڵی سەرەکیی ساڵانەی کامیل لە کوێت کە خاوەنی وڵاتانی کۆمەڵی کەنداو و جامی پاڵەوانێتی ڕاکێشێت"
+          ]
         },
         {
           "name_en": "Al-Wafra & Kabd Camel Enclosures (Jawakheer)",
@@ -2735,7 +5393,22 @@
             "كبد والوفرة",
             "مزارع وجواخير صحراوية لتربية وتدريب الهجن الأصيلة"
           ],
-          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait"
+          "url": "https://kuwaitlocal.com/news/camel-racing-kuwait",
+          "cols_fr": [
+            "L'héritage de la femme et de la formation",
+            "Kabd et Al-Wafra",
+            "Ranches traditionnelles dans le désert où les propriétaires koweïtiens élèvent, entraînent et hivernent leurs chameaux de course"
+          ],
+          "cols_tr": [
+            "Miras Evlilik ve Eğitim",
+            "Kabd & Al-Wafra",
+            "Kuveytli sahipleri yarış develerini yetiştiren, eğiten ve kışlayan geleneksel çöl çiftlikleri"
+          ],
+          "cols_ckb": [
+            "میراتی هاوسەرگیری و ڕاهێنان",
+            "کابد و ئەلوەفرا",
+            "ڕەنچەکانی بیابانەی ئەنماوە کە خاوەنانی کوێت لە وێ تۆمەتەکانی ڕەسەنیدا هەڵدەستن و هەڵدەشن و زستان دەکەن"
+          ]
         },
         {
           "name_en": "Robot Jockey Standard",
@@ -2750,7 +5423,22 @@
             "جميع السباقات المعتمدة",
             "الراكب الآلي الخفيف الموجه عن بُعد بواسطة المضمرين"
           ],
-          "url": "https://www.kuna.net.kw/"
+          "url": "https://www.kuna.net.kw/",
+          "cols_fr": [
+            "Norme de sécurité moderne",
+            "Toutes les courses du Koweït sanctionnées",
+            "Des jockeys robots légers à télécommande, gérés par des entraîneurs le long de la piste"
+          ],
+          "cols_tr": [
+            "Modern Güvenlik Standartı",
+            "Tüm Kumaylı Yarışlar",
+            "Sporun yanında eğitmenler tarafından çalıştırılan hafif uzaktan kontrollü robot jockeys"
+          ],
+          "cols_ckb": [
+            "ستانداردی ئەمنییەتی سەردەم",
+            "هەموو ڕەسەنەکانی کوێت کە قەدەغە کراون",
+            "یاریزانانی ڕۆبۆتی سووك و بە کۆنتڕۆڵ لە دوورەوە، لەلایەن ڕاهێنەرانەوە لە تەنیشت پارتەکە بەڕێوەدەچن"
+          ]
         }
       ],
       "facts_en": [
@@ -2778,15 +5466,87 @@
           "title_en": "Kuwait News Agency (KUNA) — Sports & Heritage",
           "title_ar": "وكالة الأنباء الكويتية (كونا)",
           "url": "https://www.kuna.net.kw/",
-          "org": "KUNA"
+          "org": "KUNA",
+          "title_fr": "Agence de presse du Koweït (KUNA) - Sport et patrimoine",
+          "title_tr": "Kuveyt Haber Ajansı (KUNA) - Spor ve Miras",
+          "title_ckb": "ئاژانسی هەواڵی کوەیت (KUNA) - وەرزش و میراتی"
         },
         {
           "title_en": "Kuwait Local — Camel Racing Kuwait Visitor Guide",
           "title_ar": "دليل زوار سباقات الهجن في الكويت",
           "url": "https://kuwaitlocal.com/news/camel-racing-kuwait",
-          "org": "Kuwait Local"
+          "org": "Kuwait Local",
+          "title_fr": "Guide du visiteur au Koweït",
+          "title_tr": "Kuveyt Yerel - Devasa Yarış Kuveyt Ziyaretçi Rehberi",
+          "title_ckb": "کوەیت ناوخۆیی - ڕکابەری تۆڕەکان کوەیت ڕێنمایی سەردانیکەر"
+        }
+      ],
+      "short_blurb_fr": "4 lieux vérifiés et événements du patrimoine · Kabd Racetrack",
+      "meta_desc_fr": "Guide vérifié de course de chameaux au Koweït: Club de course de chameaux du Koweït à la piste de course de Kabd, calendrier de la saison hivernale, H.H. le festival Amir Camel, et accès des visiteurs.",
+      "columns_fr": [
+        "Lieu / événement / corps",
+        "Catégorie",
+        "Localisation / Timing",
+        "Détails vérifiés"
+      ],
+      "facts_fr": [
+        {
+          "title": "Accès gratuit aux visiteurs",
+          "text": "L'entrée au grand stand du Kuwait Camel Racing Club à Kabd est gratuite; les journées de course du samedi se déroulent généralement le matin et le milieu de l'après-midi pendant la saison octobre-avril."
+        },
+        {
+          "title": "Couverture des résultats officiels",
+          "text": "L'Agence de presse du Koweït (KUNA - kuna.net.kw) publie les résultats officiels et les horaires du festival annuel Amir et des réunions majeures."
+        }
+      ],
+      "short_blurb_tr": "4 doğrulanmış mekan ve miras etkinlikleri · Kabd Racetrack",
+      "meta_desc_tr": "Kuveyt'te deve yarışları için doğrulanmış rehber: Kuveyt Kamel Racing Club at Kabd Racetrack, kış mevsiminin programı, H.H. Amir Kamel Festivali ve ziyaretçi erişim.",
+      "columns_tr": [
+        "Yer / Olay / Vücut",
+        "Kategori",
+        "Yer / Zamanlama",
+        "Doğrulanmış Detaylar"
+      ],
+      "facts_tr": [
+        {
+          "title": "Ziyaretçilerin Ücretsiz Girişi",
+          "text": "Kabd'daki Kuveyt Kamel Yarış Kulübü'ne giriş ücretsizdir; Cumartesi yarış günleri genellikle Ekim-Epril sezonunda sabah ve öğleden sonra saatlerinde yürütülür."
+        },
+        {
+          "title": "Resmi Sonuçlar Kapsamı",
+          "text": "Kuveyt Haber Ajansı (KUNA - kuna.net.kw) yıllık Amir Festivali ve büyük toplantılar için resmi sonuçları ve programları yayınlıyor."
+        }
+      ],
+      "short_blurb_ckb": "4 شوێنی پشتڕاستکراو و ڕووداوەکانی شوێنەوار · Kabd Racetrack",
+      "meta_desc_ckb": "ڕێنماییەکی پشتڕاستکراو بۆ ڕکابەری تۆڕ لە کوێت: یانەی ڕکابەری تۆڕ لە کابد، خشتەی وەرزی زستان، فێستیڤاڵی ئەمیر تۆڕ و گەیشتنی سەردانیکەران.",
+      "columns_ckb": [
+        "شوێنی ڕووداو / ڕووداو / جەستەی",
+        "پۆل",
+        "شوێن / کات",
+        "وردەکاری پشتڕاستکراو"
+      ],
+      "facts_ckb": [
+        {
+          "title": "هاتنی بێ بەرامبەر بۆ سەردانیکەران",
+          "text": "رێگەی چوونە سەر پلەی یانەی کاویتی کامڵ ڕەسەن لە کابد بەخۆڕاییە؛ ڕۆژی سبەینێ ڕەسەن بە شێوەیەکی ئاسایی لە بەیانی و نیوەڕۆی مانگی ئۆکتۆبەر و نیسانی وەرزدا بەڕێوەدەچێت."
+        },
+        {
+          "title": "بەراوردی فەرمی",
+          "text": "ئاژانسی هەواڵدەریی کوەیت (KUNA - kuna.net.kw) ئەنجامی فەرمی و خشتەی ساڵانەی فێستیڤاڵی ئەمیر و کۆبوونەوەکانی سەرەکی بڵاودەکاتەوە."
         }
       ]
     }
+  },
+  "country_meta_fr": {
+    "name": "Koweït",
+    "capital": "Koweït"
+  },
+  "country_meta_tr": {
+    "name": "Kuveyt",
+    "capital": "Kuveyt"
+  },
+  "country_meta_ckb": {
+    "name": "کوێت",
+    "capital": "شاری کوێت"
   }
 }
