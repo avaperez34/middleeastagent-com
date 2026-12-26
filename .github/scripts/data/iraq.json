@@ -1,0 +1,2503 @@
+{
+  "country": "iraq",
+  "updated": "2026-12-26",
+  "country_meta_ckb": {
+    "name": "عێراق",
+    "capital": "بەغدا",
+    "intro": "عێراق و پایتەختەکەی بەغدا لانکەی شارستانیەتەکانی مێزۆپۆتامیایە و شەش شوێنەواری جیهانی یونسکۆ لە بابل و قەڵای هەولێرەوە تا ئەهوار لەخۆدەگرێت. ئەم ١٧ ڕێنماییە پشتڕاستکراوە زانیاری سەرچاوەدار لەسەر کەلەپوور، قوتابخانە نێودەوڵەتییەکان، تەندروستی، وەبەرهێنان و شارەکان پێشکەش دەکەن.",
+    "photo": "ئاسۆی بەغدا و قەڵای هەولێر"
+  },
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "8 heritage sites & museums · All 6 UNESCO sites (Babylon, Erbil Citadel, Ahwar, Samarra, Hatra, Ashur) & Iraq Museum",
+      "short_blurb_ar": "8 مواقع تراثية ومتاحف · مواقع اليونسكو الستة (بابل، قلعة أربيل، الأهوار، سامراء، الحضر، آشور) والمتحف العراقي",
+      "short_blurb_ckb": "٨ شوێنەوار و مۆزەخانە · هەر ٦ شوێنەواری یونسکۆ (بابل، قەڵای هەولێر، ئەهوار، سامەڕا، حەزەر، ئاشوور) و مۆزەخانەی عێراق",
+      "meta_desc_en": "Verified guide to Iraq's heritage and museums: all 6 UNESCO World Heritage Sites (Babylon, Erbil Citadel, The Ahwar & Ur, Samarra, Ashur, Hatra), The Iraq Museum, and Mustansiriya Madrasah.",
+      "meta_desc_ar": "دليل موثّق لتراث العراق ومتاحفه: مواقع التراث العالمي الستة لليونسكو (بابل، قلعة أربيل، الأهوار وأور، سامراء، آشور، الحضر) والمتحف العراقي والمدرسة المستنصرية.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی کەلەپوور و مۆزەخانەکانی عێراق: هەر ٦ شوێنەواری جیهانی یونسکۆ (بابل، قەڵای هەولێر، ئەهوار، سامەڕا، ئاشوور، حەزەر) و مۆزەخانەی عێراق.",
+      "intro_en": [
+        "Iraq preserves six properties inscribed on the UNESCO World Heritage List—spanning Sumerian, Babylonian, Assyrian, Parthian, Abbasid, and continuously inhabited Mesopotamian heritage from the Ahwar marshlands and Ur in the south to Babylon, Samarra, Ashur, Hatra, and the Erbil Citadel in the north.",
+        "Antiquities conservation is overseen by Iraq's State Board of Antiquities and Heritage (Ministry of Culture, Tourism and Antiquities) and, in the Kurdistan Region, the High Commission for Erbil Citadel Revitalization."
+      ],
+      "intro_ar": [
+        "يحتضن العراق ستة مواقع مسجلة على قائمة التراث العالمي لليونسكو تمتد عبر حضارات سومر وبابل وآشور والحضر والعباسيين وقلعة أربيل، من الأهوار وأور جنوباً حتى بابل وسامراء وقلعة أربيل شمالاً.",
+        "وتتولى الهيئة العامة للآثار والتراث العراقية والهيئة العليا لإحياء قلعة أربيل أعمال الصيانة والحفظ الأثري."
+      ],
+      "intro_ckb": [
+        "عێراق شەش شوێنەواری تۆمارکراوی لە لیستی کەلەپووری جیهانی یونسکۆ هەیە کە لە شارستانیەتەکانی سۆمەر و بابل و ئاشوور و عەباسییەکان و قەڵای هەولێر پێکدێن.",
+        "پاراستنی شوێنەوارەکان لەلایەن دەستەی گشتی شوێنەوار و کەلەپووری عێراق و کۆمیسیۆنی باڵای بووژاندنەوەی قەڵای هەولێرەوە سەرپەرشتی دەکرێت."
+      ],
+      "columns_en": [
+        "Site / Museum",
+        "Designation",
+        "Governorate",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المتحف",
+        "التصنيف",
+        "المحافظة",
+        "أبرز المعالم"
+      ],
+      "columns_ckb": [
+        "شوێنەوار / مۆزەخانە",
+        "پۆلێن",
+        "پارێزگا",
+        "تایبەتمەندییەکان"
+      ],
+      "entries": [
+        {
+          "name_en": "Babylon",
+          "name_ar": "بابل",
+          "name_ckb": "بابل",
+          "cols_en": [
+            "UNESCO World Heritage (2019)",
+            "Babil",
+            "Ancient Neo-Babylonian capital with Ishtar Gate foundations, Processional Way, and Lion of Babylon"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2019)",
+            "بابل",
+            "عاصمة بابل التاريخية وأسس بوابة عشتار وشارع الموكب وأسد بابل"
+          ],
+          "cols_ckb": [
+            "کەلەپووری جیهانی یونسکۆ (٢٠١٩)",
+            "بابل",
+            "پایتەختی مێژوویی بابل و پاشماوەی دەروازەی عەشتار و شێری بابل"
+          ],
+          "url": "https://whc.unesco.org/en/list/278/"
+        },
+        {
+          "name_en": "Erbil Citadel",
+          "name_ar": "قلعة أربيل",
+          "name_ckb": "قەڵای هەولێر",
+          "cols_en": [
+            "UNESCO World Heritage (2014)",
+            "Erbil",
+            "Fortified oval tell rising above Erbil with over 6,000 years of continuous human habitation"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2014)",
+            "أربيل",
+            "تل أثري محصّن يعلو مدينة أربيل بسكن بشري متواصل لأكثر من 6000 عام"
+          ],
+          "cols_ckb": [
+            "کەلەپووری جیهانی یونسکۆ (٢٠١٤)",
+            "هەولێر",
+            "گردێکی قەڵابەندکراوی مێژوویی بە زیاتر لە ٦٠٠٠ ساڵ نیشتەجێبوونی بەردەوام"
+          ],
+          "url": "https://whc.unesco.org/en/list/1437/"
+        },
+        {
+          "name_en": "The Ahwar of Southern Iraq (Ur, Uruk, Eridu & Marshlands)",
+          "name_ar": "أهوار جنوب العراق ومدن أور وأوروك وإريدو",
+          "name_ckb": "ئەهواری باشووری عێراق (ئوور، ئووروک و ئەهوار)",
+          "cols_en": [
+            "UNESCO Mixed Heritage (2016)",
+            "Dhi Qar, Maysan, Basra & Muthanna",
+            "Four marshland biodiversity refuges alongside the Sumerian archaeological cities of Ur, Uruk, and Eridu"
+          ],
+          "cols_ar": [
+            "تراث عالمي مختلط لليونسكو (2016)",
+            "ذي قار وميسان والبصرة والمثنى",
+            "أربع محميات أهوار طبيعية إلى جانب المدن السومرية أور وأوروك وإريدو"
+          ],
+          "cols_ckb": [
+            "کەلەپووری تێکەڵاوی یونسکۆ (٢٠١٦)",
+            "زیقار، میسان و بەسرە",
+            "چوار ناوچەی ئەهوار و شارە سۆمەرییەکانی ئوور، ئووروک و ئێریدو"
+          ],
+          "url": "https://whc.unesco.org/en/list/1481/"
+        },
+        {
+          "name_en": "Samarra Archaeological City",
+          "name_ar": "مدينة سامراء الأثرية",
+          "name_ckb": "شاری شوێنەواری سامەڕا",
+          "cols_en": [
+            "UNESCO World Heritage (2007)",
+            "Saladin",
+            "9th-century Abbasid imperial capital famous for the spiral Malwiya Minaret"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2007)",
+            "صلاح الدين",
+            "عاصمة الخلافة العباسية في القرن التاسع ومئذنتها الملوية الحلزونية"
+          ],
+          "cols_ckb": [
+            "کەلەپووری جیهانی یونسکۆ (٢٠٠٧)",
+            "سەلاحەدین",
+            "پایتەختی عەباسی لە سەدەی نۆیەم و منارەی مەلەوییە"
+          ],
+          "url": "https://whc.unesco.org/en/list/276/"
+        },
+        {
+          "name_en": "Hatra",
+          "name_ar": "مدينة الحضر",
+          "name_ckb": "حەزەر",
+          "cols_en": [
+            "UNESCO World Heritage (1985)",
+            "Nineveh",
+            "Fortified Parthian-era trading city blending Greco-Roman and Eastern temple architecture"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1985)",
+            "نينوى",
+            "مدينة تجارية محصنة تجمع العمارة الشرقية والرومانية اليونانية"
+          ],
+          "cols_ckb": [
+            "کەلەپووری جیهانی یونسکۆ (١٩٨٥)",
+            "نەینەوا",
+            "شارێکی قەڵابەندکراوی بازرگانی مێژوویی"
+          ],
+          "url": "https://whc.unesco.org/en/list/277/"
+        },
+        {
+          "name_en": "Ashur (Qal'at Sherqat)",
+          "name_ar": "آشور (قلعة الشرقاط)",
+          "name_ckb": "ئاشوور (قەڵای شەرقات)",
+          "cols_en": [
+            "UNESCO World Heritage (2003)",
+            "Saladin",
+            "First capital of the Assyrian Empire on the Tigris River"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2003)",
+            "صلاح الدين",
+            "العاصمة الأولى للإمبراطورية الآشورية على نهر دجلة"
+          ],
+          "cols_ckb": [
+            "کەلەپووری جیهانی یونسکۆ (٢٠٠٣)",
+            "سەلاحەدین",
+            "یەکەم پایتەختی ئیمپراتۆریەتی ئاشوور لەسەر ڕووباری دیجلە"
+          ],
+          "url": "https://whc.unesco.org/en/list/1130/"
+        },
+        {
+          "name_en": "The Iraq Museum (Baghdad)",
+          "name_ar": "المتحف العراقي (بغداد)",
+          "name_ckb": "مۆزەخانەی عێراق (بەغدا)",
+          "cols_en": [
+            "National Archaeological Museum",
+            "Salhiya, Baghdad",
+            "Founded 1926; houses 28 galleries of Sumerian, Akkadian, Babylonian, Assyrian, and Islamic treasures"
+          ],
+          "cols_ar": [
+            "متحف أثري وطني",
+            "الصالحية، بغداد",
+            "تأسس عام 1926 ويضم 28 قاعة لكنوز سومر وبابل وآشور والحضارة الإسلامية"
+          ],
+          "cols_ckb": [
+            "مۆزەخانەی شوێنەواری نیشتمانی",
+            "بەغدا",
+            "لە ساڵی ١٩٢٦ دامەزراوە و ٢٨ هۆڵی گەنجینە مێژووییەکان لەخۆدەگرێت"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Iraq_Museum"
+        },
+        {
+          "name_en": "Mustansiriya Madrasah",
+          "name_ar": "المدرسة المستنصرية",
+          "name_ckb": "قوتابخانەی موستەنسرییە",
+          "cols_en": [
+            "Historic Abbasid University (1227)",
+            "Rusafa, Baghdad",
+            "One of the oldest surviving medieval Islamic universities on the Tigris River"
+          ],
+          "cols_ar": [
+            "جامعة عباسية تاريخية (1227)",
+            "الرصافة، بغداد",
+            "من أقدم الجامعات التاريخية القائمة على ضفة دجلة منذ عام 1227"
+          ],
+          "cols_ckb": [
+            "زانکۆی مێژوویی عەباسی (١٢٢٧)",
+            "بەغدا",
+            "یەکێک لە کۆنترین زانکۆ مێژووییەکان لەسەر ڕووباری دیجلە"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Six UNESCO World Heritage Sites",
+          "text": "Iraq has five cultural properties and one mixed cultural-natural property (The Ahwar of Southern Iraq) on the UNESCO World Heritage List."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ستة مواقع على قائمة اليونسكو",
+          "text": "يضم العراق خمسة مواقع ثقافية وموقعاً مختلطاً واحداً (الأهوار) على قائمة التراث العالمي."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "شەش شوێنەواری جیهانی یونسکۆ",
+          "text": "عێراق پێنج شوێنەواری کەلتووری و یەک شوێنەواری تێکەڵاو (ئەهوار) لە لیستی یونسکۆ هەیە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Iraq",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – العراق",
+          "title_fr": "",
+          "title_ckb": "پەیماننامەی کەلەپووری جیهانی یونسکۆ – عێراق",
+          "url": "https://whc.unesco.org/en/statesparties/iq/",
+          "org": "UNESCO"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "5 international schools & American-style institutions · SABIS Erbil, BISK, French School Erbil, AUIS & AUIB",
+      "short_blurb_ar": "5 مدارس دولية ومؤسسات تعليمية · الشويفات أربيل، البريطانية الدولية، الفرنسية، والجامعتان الأمريكيتان",
+      "short_blurb_ckb": "٥ قوتابخانە و دامەزراوەی نێودەوڵەتی · شویفات هەولێر، قوتابخانەی بەریتانی، فەڕەنسی و زانکۆ ئەمریکییەکان",
+      "meta_desc_en": "Verified guide to international schools and international-curriculum institutions in Iraq (Erbil, Baghdad & Sulaymaniyah): ISC-Erbil (SABIS), British International School in Kurdistan (BISK), École Danielle Mitterrand, AUIS, and AUIB.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية والمؤسسات التعليمية ذات المناهج الدولية في العراق (أربيل وبغداد والسليمانية): مدرسة الشويفات، المدرسة البريطانية في كردستان والمدرسة الفرنسية.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی قوتابخانە نێودەوڵەتییەکان لە عێراق (هەولێر، بەغدا و سلێمانی): شویفات هەولێر، قوتابخانەی نێودەوڵەتی بەریتانی و قوتابخانەی فەڕەنسی.",
+      "intro_en": [
+        "International K–12 schooling in Iraq is most concentrated in Erbil, Sulaymaniyah, and Baghdad, offering SABIS, British IGCSE/A-Level, American AP, and French AEFE curricula.",
+        "Schools operate under the Federal Ministry of Education or the Kurdistan Regional Government Ministry of Education alongside international accreditation networks."
+      ],
+      "intro_ar": [
+        "تتركز المدارس الدولية في العراق في أربيل والسليمانية وبغداد، وتقدم مناهج سابيس (الشويفات) والمناهج البريطانية والأمريكية والفرنسية.",
+        "وتعمل هذه المدارس تحت ترخيص وزارة التربية الاتحادية أو وزارة التربية في إقليم كردستان."
+      ],
+      "intro_ckb": [
+        "قوتابخانە نێودەوڵەتییەکان لە عێراق بە زۆری لە هەولێر و سلێمانی و بەغدا کۆبوونەتەوە و پڕۆگرامەکانی سابیس، بەریتانی، ئەمریکی و فەڕەنسی پێشکەش دەکەن."
+      ],
+      "columns_en": [
+        "Institution",
+        "Curriculum",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "المنهج",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_ckb": [
+        "دامەزراوە",
+        "پڕۆگرام",
+        "شوێن",
+        "زانیاری"
+      ],
+      "entries": [
+        {
+          "name_en": "The International School of Choueifat – Erbil (SABIS)",
+          "name_ar": "مدرسة الشويفات الدولية — أربيل (سابيس)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی شویفات – هەولێر (سابیس)",
+          "cols_en": [
+            "SABIS / IGCSE / AP",
+            "Erbil",
+            "Established 2006; flagship K–12 SABIS network campus in Iraq"
+          ],
+          "cols_ar": [
+            "سابيس / IGCSE / AP",
+            "أربيل",
+            "تأسست عام 2006 ضمن شبكة مدارس سابيس الدولية"
+          ],
+          "cols_ckb": [
+            "سابیس / IGCSE / AP",
+            "هەولێر",
+            "لە ساڵی ٢٠٠٦ دامەزراوە و سەر بە تۆڕی نێودەوڵەتی سابیسە"
+          ],
+          "url": "https://iscerbil.sabis.net/"
+        },
+        {
+          "name_en": "British International School in Kurdistan (BISK)",
+          "name_ar": "المدرسة البريطانية الدولية في كردستان (BISK)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی بەریتانی لە کوردستان (BISK)",
+          "cols_en": [
+            "British (Cambridge IGCSE & A-Level)",
+            "Erbil",
+            "COBIS member school following the English National Curriculum"
+          ],
+          "cols_ar": [
+            "بريطاني (كامبريدج IGCSE وA-Level)",
+            "أربيل",
+            "مدرسة عضو في COBIS تتبع المنهج البريطاني الوطني"
+          ],
+          "cols_ckb": [
+            "بەریتانی (کامبریج IGCSE و A-Level)",
+            "هەولێر",
+            "قوتابخانەی ئەندام لە COBIS بە پڕۆگرامی نیشتمانی بەریتانی"
+          ],
+          "url": "https://biskurdistan.org/"
+        },
+        {
+          "name_en": "École Internationale Danielle Mitterrand (AEFE)",
+          "name_ar": "المدرسة الفرنسية الدولية دانيال ميتران",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی فەڕەنسی دانیال میتران",
+          "cols_en": [
+            "French National Curriculum",
+            "Erbil",
+            "AEFE-partner French-curriculum international school in Erbil"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني",
+            "أربيل",
+            "مدرسة دولية شريكة لشبكة AEFE الفرنسية في أربيل"
+          ],
+          "cols_ckb": [
+            "پڕۆگرامی نیشتمانی فەڕەنسی",
+            "هەولێر",
+            "قوتابخانەی هاوبەشی تۆڕی AEFEی فەڕەنسی لە هەولێر"
+          ],
+          "url": "https://aefe.gouv.fr/fr/etablissements/ecole-francaise-danielle-mitterrand"
+        },
+        {
+          "name_en": "American University of Iraq, Sulaimani (AUIS)",
+          "name_ar": "الجامعة الأمريكية في العراق — السليمانية (AUIS)",
+          "name_ckb": "زانکۆی ئەمریکی لە عێراق – سلێمانی (AUIS)",
+          "cols_en": [
+            "American Liberal Arts & Engineering",
+            "Sulaymaniyah",
+            "Founded 2007; non-profit English-language university"
+          ],
+          "cols_ar": [
+            "تعليم جامعي أمريكي باللغة الإنجليزية",
+            "السليمانية",
+            "تأسست عام 2007 كجامعة غير ربحية بالنظام الأمريكي"
+          ],
+          "cols_ckb": [
+            "زانکۆی ئەمریکی بە زمانی ئینگلیزی",
+            "سلێمانی",
+            "لە ساڵی ٢٠٠٧ وەک زانکۆیەکی قازانجنەویست دامەزراوە"
+          ],
+          "url": "https://auis.edu.krd/"
+        },
+        {
+          "name_en": "American University of Iraq – Baghdad (AUIB)",
+          "name_ar": "الجامعة الأمريكية في بغداد (AUIB)",
+          "name_ckb": "زانکۆی ئەمریکی لە بەغدا (AUIB)",
+          "cols_en": [
+            "American Higher Education",
+            "Baghdad",
+            "Private non-profit American-style university campus in Baghdad"
+          ],
+          "cols_ar": [
+            "تعليم عالٍ بالنظام الأمريكي",
+            "بغداد",
+            "جامعة خاصة غير ربحية بالنظام الأكاديمي الأمريكي في بغداد"
+          ],
+          "cols_ckb": [
+            "خوێندنی باڵای ئەمریکی",
+            "بەغدا",
+            "زانکۆیەکی تایبەتی قازانجنەویست بە سیستەمی ئەمریکی لە بەغدا"
+          ],
+          "url": "https://auib.edu.iq/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Accreditation Check",
+          "text": "Parents should verify both local Ministry of Education licensing and international examination-board accreditation (Cambridge, IB, College Board, or AEFE)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من الاعتماد",
+          "text": "يُنصح بالتحقق من ترخيص وزارة التربية إلى جانب اعتماد هيئات الامتحانات الدولية (كامبريدج، IB، أو AEFE)."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "پشکنینی مۆڵەت",
+          "text": "پێویستە دڵنیابیتەوە لە مۆڵەتی وەزارەتی پەروەردە و باوەڕپێکراوی نێودەوڵەتی (کامبریج، IB یان AEFE)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "ISC-Erbil (SABIS)",
+          "title_ar": "مدرسة الشويفات الدولية – أربيل",
+          "title_ckb": "قوتابخانەی شویفات – هەولێر",
+          "url": "https://iscerbil.sabis.net/",
+          "org": "SABIS"
+        },
+        {
+          "title_en": "British International School in Kurdistan",
+          "title_ar": "المدرسة البريطانية الدولية في كردستان",
+          "title_ckb": "قوتابخانەی نێودەوڵەتی بەریتانی لە کوردستان",
+          "url": "https://biskurdistan.org/",
+          "org": "BISK"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "4 major residential developments & investment bodies · Bismayah New City, Empire World Erbil, NIC & Basra IC",
+      "short_blurb_ar": "4 مشاريع سكنية وهيئات استثمار · مدينة بسماية، إمباير وورلد أربيل وهيئة الاستثمار الوطنية",
+      "short_blurb_ckb": "٤ پرۆژە و دەستەی وەبەرهێنان · شاری بسمایە، ئێمپایەر وۆرڵد هەولێر و دەستەی نیشتمانی وەبەرهێنان",
+      "meta_desc_en": "Verified guide to Iraq's major residential developments and property authorities: National Investment Commission (NIC), Bismayah New City, Empire World Erbil, and Basra Investment Commission.",
+      "meta_desc_ar": "دليل موثّق لأبرز المشاريع السكنية وهيئات الاستثمار العقاري في العراق: هيئة الاستثمار الوطنية، مدينة بسماية الجديدة، إمباير وورلد أربيل وهيئة استثمار البصرة.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی پرۆژە نیشتەجێبوونەکان و دەستەکانی وەبەرهێنان لە عێراق: شاری بسمایە، ئێمپایەر وۆرڵد هەولێر و دەستەی نیشتمانی وەبەرهێنان.",
+      "intro_en": [
+        "Iraq's modern residential real estate expansion is centred on large master-planned compounds in Baghdad (such as Bismayah New City), Erbil (Empire World, Italian Village, Dream City), Sulaymaniyah, and Basra.",
+        "Investment licensing is administered by the federal National Investment Commission (NIC) under Investment Law No. 13 of 2006 (as amended) and provincial investment commissions, alongside the Kurdistan Region Board of Investment."
+      ],
+      "intro_ar": [
+        "يتركز التوسع العمراني الحديث في العراق في المجمعات السكنية الكبرى في بغداد (مثل مدينة بسماية الجديدة) وأربيل (إمباير وورلد والقرية الإيطالية) والسليمانية والبصرة.",
+        "وتتولى الهيئة الوطنية للاستثمار وهيئات استثمار المحافظات وهيئة استثمار إقليم كردستان منح إجازات المشاريع السكنية."
+      ],
+      "intro_ckb": [
+        "گەشەسەندنی خانووبەرەی نوێ لە عێراق لە کۆمەڵگە نیشتەجێبوونە گەورەکانی بەغدا (وەک شاری بسمایە)، هەولێر (ئێمپایەر وۆرڵد)، سلێمانی و بەسرەدا کۆبووەتەوە."
+      ],
+      "columns_en": [
+        "Authority / Development",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "الهيئة / المشروع",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_ckb": [
+        "دەستە / پرۆژە",
+        "جۆر",
+        "شوێن",
+        "زانیاری"
+      ],
+      "entries": [
+        {
+          "name_en": "National Investment Commission (NIC Iraq)",
+          "name_ar": "الهيئة الوطنية للاستثمار العراقية (NIC)",
+          "name_ckb": "دەستەی نیشتمانی وەبەرهێنان (NIC)",
+          "cols_en": [
+            "Federal Investment Authority",
+            "Baghdad (Nationwide)",
+            "Regulates large-scale residential, commercial, and infrastructure investment projects under Law No. 13/2006"
+          ],
+          "cols_ar": [
+            "هيئة استثمار اتحادية",
+            "بغداد (على مستوى البلاد)",
+            "تشرف على منح إجازات المشاريع السكنية والتجارية الكبرى بموجب قانون الاستثمار"
+          ],
+          "cols_ckb": [
+            "دەستەی وەبەرهێنانی فیدراڵی",
+            "بەغدا",
+            "سەرپەرشتی مۆڵەتی پرۆژە گەورەکانی نیشتەجێبوون و ژێرخان دەکات"
+          ],
+          "url": "https://investpromo.gov.iq/"
+        },
+        {
+          "name_en": "Bismayah New City",
+          "name_ar": "مدينة بسماية الجديدة",
+          "name_ckb": "شاری نوێی بسمایە",
+          "cols_en": [
+            "Master-Planned City",
+            "Southeast Baghdad",
+            "Iraq's largest planned residential city targeting 100,000 housing units with schools and utilities"
+          ],
+          "cols_ar": [
+            "مدينة سكنية متكاملة",
+            "جنوب شرق بغداد",
+            "أكبر مدينة سكنية مخططة في العراق بقدرة مستهدفة تبلغ 100 ألف وحدة سكنية"
+          ],
+          "cols_ckb": [
+            "شاری نیشتەجێبوونی پلانداڕێژراو",
+            "باشووری ڕۆژهەڵاتی بەغدا",
+            "گەورەترین شاری نیشتەجێبوونی پلانداڕێژراو لە عێراق"
+          ],
+          "url": "https://investpromo.gov.iq/"
+        },
+        {
+          "name_en": "Empire World Erbil",
+          "name_ar": "إمباير وورلد أربيل",
+          "name_ckb": "ئێمپایەر وۆرڵد هەولێر",
+          "cols_en": [
+            "Mixed-Use Residential & Business District",
+            "Erbil",
+            "Large-scale residential towers, villas, and business-park complex near Erbil International Airport"
+          ],
+          "cols_ar": [
+            "مجمع سكني وتجاري متكامل",
+            "أربيل",
+            "أبراج سكنية وفيلات ومجمع أعمال قرب مطار أربيل الدولي"
+          ],
+          "cols_ckb": [
+            "کۆمەڵگەی نیشتەجێبوون و بازرگانی",
+            "هەولێر",
+            "تاوەری نیشتەجێبوون، ڤێلا و ناوەندی بازرگانی نزیک فڕۆکەخانەی هەولێر"
+          ],
+          "url": "https://empireworld.com/"
+        },
+        {
+          "name_en": "Basra Investment Commission",
+          "name_ar": "هيئة استثمار البصرة",
+          "name_ckb": "دەستەی وەبەرهێنانی بەسرە",
+          "cols_en": [
+            "Provincial Authority",
+            "Basra",
+            "Oversees residential, port-adjacent, and commercial real estate developments in southern Iraq"
+          ],
+          "cols_ar": [
+            "هيئة استثمار محلية",
+            "البصرة",
+            "تشرف على المشاريع السكنية والتجارية ومناطق التطوير في البصرة"
+          ],
+          "cols_ckb": [
+            "دەستەی وەبەرهێنانی پارێزگا",
+            "بەسرە",
+            "سەرپەرشتی پرۆژە نیشتەجێبوون و بازرگانییەکانی بەسرە دەکات"
+          ],
+          "url": "https://investbasrah.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Ownership Rules",
+          "text": "Foreign ownership of real estate in federal Iraq is subject to statutory reciprocity and residency conditions, while the Kurdistan Region applies its own Investment Law No. 4 of 2006."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضوابط التملك",
+          "text": "يخضع تملك الأجانب للعقارات في العراق الاتحادي لشروط الإقامة والمعاملة بالمثل، بينما يطبق إقليم كردستان قانون الاستثمار رقم 4 لسنة 2006."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "یاساکانی خاوەندارێتی",
+          "text": "خاوەندارێتی خانووبەرە لەلایەن بیانییەکانەوە بەپێی یاسای وەبەرهێنانی فیدراڵی و یاسای وەبەرهێنانی هەرێمی کوردستان ڕێکدەخرێت."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "National Investment Commission (NIC Iraq)",
+          "title_ar": "الهيئة الوطنية للاستثمار العراقية",
+          "title_ckb": "دەستەی نیشتمانی وەبەرهێنانی عێراق",
+          "url": "https://investpromo.gov.iq/",
+          "org": "NIC Iraq"
+        },
+        {
+          "title_en": "Basra Investment Commission",
+          "title_ar": "هيئة استثمار البصرة",
+          "title_ckb": "دەستەی وەبەرهێنانی بەسرە",
+          "url": "https://investbasrah.com/",
+          "org": "BIC"
+        }
+      ]
+    },
+    "fine-dining": {
+      "is_context_page": true,
+      "short_blurb_en": "Growing hotel & heritage dining · No MICHELIN/50 Best guide yet; flagship hotel tables & Baghdadi Masgouf",
+      "short_blurb_ar": "مشهد ضيافة متنامٍ · دون دليل ميشلان حالياً؛ مطاعم الفنادق الكبرى ومسكوف بغداد التراثي",
+      "short_blurb_ckb": "گەشەسەندنی چێشتخانەکان · بێ ڕێنمایی میشلان؛ چێشتخانەی هۆتێلە گەورەکان و مەسگووفی بەغدا",
+      "meta_desc_en": "Honest overview of upscale dining in Iraq: five-star hotel dining rooms in Erbil, Baghdad, and Sulaymaniyah alongside traditional Iraqi Masgouf and Kurdish culinary traditions.",
+      "meta_desc_ar": "نظرة موثّقة على المطاعم الراقية في العراق: مطاعم الفنادق الخمس نجوم في أربيل وبغداد والسليمانية إلى جانب تراث المسكوف البغدادي والمطبخ العراقي.",
+      "meta_desc_ckb": "پوختەی پشتڕاستکراوی چێشتخانە باڵاکانی عێراق: چێشتخانەی هۆتێلە پێنج ئەستێرەکان لە هەولێر و بەغدا و سلێمانی و چێشتی نەریتی مەسگووف.",
+      "context_note_en": "Editorial note: Neither the MICHELIN Guide nor MENA's 50 Best Restaurants currently lists venues in Iraq. Upscale dining is concentrated in international five-star hotels in Erbil, Baghdad, and Sulaymaniyah alongside celebrated traditional Iraqi Masgouf (grilled Tigris carp) restaurants.",
+      "context_note_ar": "ملاحظة تحريرية: لا يغطي دليل ميشلان أو قائمة أفضل 50 مطعماً في الشرق الأوسط العراق حالياً، وتتركز تجارب الطعام الراقية في الفنادق الدولية الخمس نجوم في أربيل وبغداد والسليمانية إلى جانب مطاعم المسكوف البغدادي التراثية.",
+      "context_note_ckb": "تێبینی سەرنووسەر: لە ئێستادا نە ڕێنمایی میشلان و نە لیستی ٥٠ باشترین چێشتخانەی ڕۆژهەڵاتی ناوەڕاست عێراق ناگرێتەوە. چێشتخانە باڵاکان لە هۆتێلە پێنج ئەستێرەکانی هەولێر و بەغدا و سلێمانی کۆبوونەتەوە.",
+      "intro_en": [
+        "Iraq's culinary heritage—including open-fire Tigris Masgouf, dolma, quzi, and northern Kurdish mountain dishes—is increasingly paired with international fine-dining rooms inside five-star hotels in Erbil and Baghdad."
+      ],
+      "intro_ar": [
+        "تجمع تجربة الطعام في العراق بين المطبخ التراثي العريق (المسكوف والدولمة والقوزي والمطبخ الكردي) والمطاعم العالمية داخل فنادق الخمس نجوم في أربيل وبغداد."
+      ],
+      "intro_ckb": [
+        "چێشتلێنانی عێراقی و کوردی (مەسگووف، دۆڵمە، قۆزی) لە پاڵ چێشتخانە جیهانییەکانی ناو هۆتێلە پێنج ئەستێرەکانی هەولێر و بەغدادا گەشەی کردووە."
+      ],
+      "columns_en": [
+        "Venue",
+        "Cuisine",
+        "City",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المطعم / الفندق",
+        "المطبخ",
+        "المدينة",
+        "النبذة"
+      ],
+      "columns_ckb": [
+        "شوێن",
+        "چێشتخانە",
+        "شار",
+        "زانیاری"
+      ],
+      "entries": [
+        {
+          "name_en": "Basilico (Erbil Rotana)",
+          "name_ar": "باسيليكو (روتانا أربيل)",
+          "name_ckb": "باسیلیکۆ (ڕۆتانا هەولێر)",
+          "cols_en": [
+            "Italian Fine Dining",
+            "Erbil",
+            "Flagship upscale Italian dining room inside Erbil Rotana"
+          ],
+          "cols_ar": [
+            "إيطالي راقٍ",
+            "أربيل",
+            "أبرز مطعم إيطالي راقٍ داخل فندق روتانا أربيل"
+          ],
+          "cols_ckb": [
+            "ئیتاڵی باڵا",
+            "هەولێر",
+            "چێشتخانەی ئیتاڵی باڵا لە ناو هۆتێل ڕۆتانا هەولێر"
+          ],
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+        },
+        {
+          "name_en": "Divan Erbil – Qi21 & Seasons",
+          "name_ar": "فندق ديفان أربيل — مطاعم الفندق",
+          "name_ckb": "هۆتێل دیڤان هەولێر",
+          "cols_en": [
+            "Asian & International",
+            "Erbil",
+            "Upscale dining rooms at Divan Erbil overlooking Sami Abdulrahman Park"
+          ],
+          "cols_ar": [
+            "آسيوي وعالمي",
+            "أربيل",
+            "مطاعم راقية في فندق ديفان أربيل المطل على حديقة سامي عبد الرحمن"
+          ],
+          "cols_ckb": [
+            "ئاسیایی و جیهانی",
+            "هەولێر",
+            "چێشتخانە باڵاکانی هۆتێل دیڤان هەولێر"
+          ],
+          "url": "https://www.divan.com.tr/en"
+        },
+        {
+          "name_en": "Babylon Rotana – Al-Sadaf & Terraces",
+          "name_ar": "بابل روتانا بغداد",
+          "name_ckb": "بابل ڕۆتانا بەغدا",
+          "cols_en": [
+            "Iraqi & International",
+            "Jadriya, Baghdad",
+            "Five-star Tigris-front hotel dining rooms in central Baghdad"
+          ],
+          "cols_ar": [
+            "عراقي وعالمي",
+            "الجادرية، بغداد",
+            "مطاعم فندق خمس نجوم مطل على نهر دجلة في بغداد"
+          ],
+          "cols_ckb": [
+            "عێراقی و جیهانی",
+            "بەغدا",
+            "چێشتخانەکانی هۆتێلی پێنج ئەستێرە لەسەر دیجلە"
+          ],
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Signature Culinary Heritage",
+          "text": "Baghdad's Abu Nuwas Street along the Tigris River remains the historic centre for open-fire Masgouf."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المسكوف التراثي",
+          "text": "يُعد شارع أبو نؤاس على ضفاف دجلة في بغداد المعلم التاريخي الأشهر لتقديم السمك المسكوف."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "کەلەپووری خواردن",
+          "text": "شەقامی ئەبوو نەواس لەسەر دیجلە لە بەغدا ناوەندی مێژوویی مەسگووفە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Erbil Rotana Dining",
+          "title_ar": "مطاعم روتانا أربيل",
+          "title_ckb": "چێشتخانەکانی ڕۆتانا هەولێر",
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
+          "org": "Rotana"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "4 investment & free-zone bodies · NIC Iraq, Khor Al-Zubair Free Zone (Basra), Kurdistan Board of Investment & Ports",
+      "short_blurb_ar": "4 هيئات ومناطق استثمارية · الهيئة الوطنية للاستثمار، المنطقة الحرة بخور الزبير وهيئة استثمار كردستان",
+      "short_blurb_ckb": "٤ دەستە و ناوچەی وەبەرهێنان · دەستەی نیشتمانی وەبەرهێنان، ناوچەی ئازادی خۆر زوبەیر و دەستەی وەبەرهێنانی کوردستان",
+      "meta_desc_en": "Verified guide to Iraq's free zones and investment authorities: National Investment Commission (NIC), Khor Al-Zubair Free Zone in Basra, Basra Investment Commission, and Kurdistan Region Board of Investment.",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة والاستثمار في العراق: الهيئة الوطنية للاستثمار، المنطقة الحرة في خور الزبير بالبصرة وهيئة استثمار إقليم كردستان.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی ناوچە ئازادەکان و وەبەرهێنان لە عێراق: دەستەی نیشتمانی وەبەرهێنان، ناوچەی ئازادی خۆر زوبەیر و دەستەی وەبەرهێنانی کوردستان.",
+      "intro_en": [
+        "Iraq operates statutory free zones under the General Commission for Free Zones (Ministry of Finance)—most actively Khor Al-Zubair Free Zone near Basra's deep-water ports—alongside tax-holiday investment regimes managed by the National Investment Commission (NIC) and the Kurdistan Region Board of Investment."
+      ],
+      "intro_ar": [
+        "تعمل في العراق مناطق حرة تشرف عليها الهيئة العامة للمناطق الحرة — وأنشطها المنطقة الحرة في خور الزبير قرب موانئ البصرة — إلى جانب حوافز الإعفاء الضريبي الممنوحة عبر الهيئة الوطنية للاستثمار وهيئة استثمار إقليم كردستان."
+      ],
+      "intro_ckb": [
+        "عێراق ناوچەی ئازاد لە خۆر زوبەیر لە بەسرە بەڕێوەدەبات لەگەڵ سیستەمی هاندانی باج لە ڕێگەی دەستەی نیشتمانی وەبەرهێنان و دەستەی وەبەرهێنانی هەرێمی کوردستانەوە."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Jurisdiction",
+        "Location",
+        "Focus"
+      ],
+      "columns_ar": [
+        "المنطقة / الهيئة",
+        "الاختصاص",
+        "الموقع",
+        "التخصص"
+      ],
+      "columns_ckb": [
+        "ناوچە / دەستە",
+        "دەسەڵات",
+        "شوێن",
+        "بوار"
+      ],
+      "entries": [
+        {
+          "name_en": "National Investment Commission (NIC)",
+          "name_ar": "الهيئة الوطنية للاستثمار (NIC)",
+          "name_ckb": "دەستەی نیشتمانی وەبەرهێنان (NIC)",
+          "cols_en": [
+            "Federal Iraq",
+            "Baghdad",
+            "Administers 10-year tax exemptions and customs relief for licensed projects under Investment Law No. 13/2006"
+          ],
+          "cols_ar": [
+            "العراق الاتحادي",
+            "بغداد",
+            "تمنح إعفاءات ضريبية وجمركية لمدة 10 سنوات للمشاريع المجازة بموجب قانون الاستثمار"
+          ],
+          "cols_ckb": [
+            "عێراقی فیدراڵ",
+            "بەغدا",
+            "بەخشینی باج و گومرگ بۆ ماوەی ١٠ ساڵ بۆ پرۆژە مۆڵەتپێدراوەکان"
+          ],
+          "url": "https://investpromo.gov.iq/"
+        },
+        {
+          "name_en": "Basra Investment Commission & Khor Al-Zubair Logistics",
+          "name_ar": "هيئة استثمار البصرة ومنطقة خور الزبير الحرة",
+          "name_ckb": "دەستەی وەبەرهێنانی بەسرە و خۆر زوبەیر",
+          "cols_en": [
+            "Basra Governorate",
+            "Basra / Khor Al-Zubair",
+            "Energy-services, maritime logistics, and port-linked industrial hub serving Umm Qasr and Al-Faw"
+          ],
+          "cols_ar": [
+            "محافظة البصرة",
+            "البصرة / خور الزبير",
+            "مركز خدمات الطاقة واللوجستيات البحرية والصناعية المرتبط بموانئ أم قصر والفاو"
+          ],
+          "cols_ckb": [
+            "پارێزگای بەسرە",
+            "بەسرە / خۆر زوبەیر",
+            "ناوەندی خزمەتگوزاری وزە و لۆجستیکی دەریایی"
+          ],
+          "url": "https://investbasrah.com/"
+        },
+        {
+          "name_en": "Kurdistan Region Board of Investment",
+          "name_ar": "هيئة استثمار إقليم كردستان",
+          "name_ckb": "دەستەی وەبەرهێنانی هەرێمی کوردستان",
+          "cols_en": [
+            "Kurdistan Region",
+            "Erbil, Sulaymaniyah & Duhok",
+            "Administers 10-year tax holidays and 100% foreign ownership under KRG Investment Law No. 4/2006"
+          ],
+          "cols_ar": [
+            "إقليم كردستان",
+            "أربيل والسليمانية ودهوك",
+            "تمنح إعفاءات ضريبية لمدة 10 سنوات وتملكاً أجنبياً 100% بموجب قانون استثمار الإقليم"
+          ],
+          "cols_ckb": [
+            "هەرێمی کوردستان",
+            "هەولێر، سلێمانی و دهۆک",
+            "بەخشینی باج بۆ ١٠ ساڵ و خاوەندارێتی ١٠٠٪ی بیانی بەپێی یاسای ژمارە ٤ی ٢٠٠٦"
+          ],
+          "url": "https://gov.krd/english/"
+        },
+        {
+          "name_en": "Iraq Stock Exchange (ISX)",
+          "name_ar": "سوق العراق للأوراق المالية (ISX)",
+          "name_ckb": "بۆرسەی عێراق (ISX)",
+          "cols_en": [
+            "Regulated Securities Market",
+            "Baghdad",
+            "Iraq's official securities exchange overseen by the Iraq Securities Commission"
+          ],
+          "cols_ar": [
+            "سوق مالي منظم",
+            "بغداد",
+            "البورصة الرسمية للأوراق المالية تحت إشراف هيئة الأوراق المالية العراقية"
+          ],
+          "cols_ckb": [
+            "بازاڕی دارایی فەرمی",
+            "بەغدا",
+            "بازاڕی فەرمی پشک و کاغەزە داراییەکانی عێراق"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Iraq_Stock_Exchange"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Investment Law Incentives",
+          "text": "Both federal Investment Law No. 13/2006 and KRG Investment Law No. 4/2006 provide multi-year corporate tax exemptions and capital repatriation rights for licensed projects."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حوافز قوانين الاستثمار",
+          "text": "يوفر قانونا الاستثمار الاتحادي وإقليم كردستان إعفاءات ضريبية لعدة سنوات وحق تحويل رؤوس الأموال والأرباح."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "ئاسانکاری یاسای وەبەرهێنان",
+          "text": "یاساکانی وەبەرهێنانی فیدراڵی و هەرێمی کوردستان بەخشینی باج و گواستنەوەی سەرمایە دەستەبەر دەکەن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "National Investment Commission (NIC)",
+          "title_ar": "الهيئة الوطنية للاستثمار",
+          "title_ckb": "دەستەی نیشتمانی وەبەرهێنان",
+          "url": "https://investpromo.gov.iq/",
+          "org": "NIC Iraq"
+        },
+        {
+          "title_en": "Iraq Stock Exchange",
+          "title_ar": "سوق العراق للأوراق المالية",
+          "title_ckb": "بۆرسەی عێراق",
+          "url": "https://en.wikipedia.org/wiki/Iraq_Stock_Exchange",
+          "org": "ISX"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "3 hospital-based dermatology & reconstructive departments · Faruk Medical City (JCI) & licensed centres",
+      "short_blurb_ar": "3 أقسام جلدية وتجميل في مستشفيات كبرى · مدينة فاروق الطبية (معتمدة JCI) ومستشفيات مرخصة",
+      "short_blurb_ckb": "٣ بەشی پێست و جوانکاری لە نەخۆشخانە گەورەکان · شاری پزیشکی فارووق (JCI) و نەخۆشخانە مۆڵەتپێدراوەکان",
+      "meta_desc_en": "Verified guide to hospital-based dermatology and reconstructive surgery in Iraq: Faruk Medical City (JCI accredited, Sulaymaniyah), Par Hospital Erbil, and regulatory verification.",
+      "meta_desc_ar": "دليل موثّق لطب الجلدية وجراحة التجميل والترميم داخل المستشفيات المعتمدة في العراق: مدينة فاروق الطبية (السليمانية) ومستشفى بار في أربيل.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی پێست و نەشتەرگەری جوانکاری لە نەخۆشخانە باوەڕپێکراوەکانی عێراق: شاری پزیشکی فارووق (سلێمانی) و نەخۆشخانەی پار لە هەولێر.",
+      "intro_en": [
+        "Patients considering dermatology or plastic and reconstructive surgery in Iraq should prioritise accredited hospital departments licensed by the Federal Ministry of Health or the Kurdistan Region Ministry of Health, led by JCI-accredited Faruk Medical City in Sulaymaniyah."
+      ],
+      "intro_ar": [
+        "يُوصى عند البحث عن خدمات الجلدية أو جراحة التجميل والترميم في العراق بالتوجه إلى أقسام المستشفيات المعتمدة والمرخصة من وزارة الصحة الاتحادية أو وزارة صحة إقليم كردستان، وعلى رأسها مدينة فاروق الطبية المعتمدة من JCI."
+      ],
+      "intro_ckb": [
+        "بۆ چارەسەری پێست و نەشتەرگەری جوانکاری لە عێراق، پێشنیار دەکرێت سەردانی بەشە باوەڕپێکراوەکانی ناو نەخۆشخانە گەورەکان بکرێت، وەک شاری پزیشکی فارووق لە سلێمانی."
+      ],
+      "columns_en": [
+        "Hospital / Department",
+        "Specialty",
+        "City",
+        "Accreditation / Profile"
+      ],
+      "columns_ar": [
+        "المستشفى / القسم",
+        "التخصص",
+        "المدينة",
+        "الاعتماد والنبذة"
+      ],
+      "columns_ckb": [
+        "نەخۆشخانە / بەش",
+        "پسپۆڕی",
+        "شار",
+        "باوەڕپێکراوی"
+      ],
+      "entries": [
+        {
+          "name_en": "Faruk Medical City (FMC) – Dermatology & Plastic Surgery",
+          "name_ar": "مدينة فاروق الطبية — الجلدية وجراحة التجميل",
+          "name_ckb": "شاری پزیشکی فارووق – پێست و جوانکاری",
+          "cols_en": [
+            "Hospital Dermatology & Reconstructive Surgery",
+            "Sulaymaniyah",
+            "JCI-accredited multi-specialty tertiary hospital"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل وترميم بمستشفى معتمد",
+            "السليمانية",
+            "مستشفى تخصصي متعدد التخصصات معتمد من JCI"
+          ],
+          "cols_ckb": [
+            "پێست و نەشتەرگەری جوانکاری",
+            "سلێمانی",
+            "نەخۆشخانەیەکی پسپۆڕی باوەڕپێکراوی JCI"
+          ],
+          "url": "https://farukmedicalcity.com/"
+        },
+        {
+          "name_en": "Par Hospital – Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى بار — الجلدية والتجميل",
+          "name_ckb": "نەخۆشخانەی پار – پێست و جوانکاری",
+          "cols_en": [
+            "Hospital Dermatology",
+            "Erbil",
+            "Licensed private tertiary hospital in Erbil"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل",
+            "أربيل",
+            "مستشفى خاص مرخص متعدد التخصصات في أربيل"
+          ],
+          "cols_ckb": [
+            "پێست و جوانکاری",
+            "هەولێر",
+            "نەخۆشخانەیەکی تایبەتی مۆڵەتپێدراو لە هەولێر"
+          ],
+          "url": "https://parhospital.org/"
+        },
+        {
+          "name_en": "Al-Kafeel Specialist Hospital – Reconstructive & Dermatology",
+          "name_ar": "مستشفى الكفيل التخصصي — الجلدية والترميم",
+          "name_ckb": "نەخۆشخانەی پسپۆڕی کەفیل",
+          "cols_en": [
+            "Hospital Dermatology & Reconstructive",
+            "Karbala",
+            "Major private multi-specialty hospital serving central and southern Iraq"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة ترميمية",
+            "كربلاء",
+            "مستشفى تخصصي كبير يخدم وسط وجنوب العراق"
+          ],
+          "cols_ckb": [
+            "پێست و نەشتەرگەری چاککردنەوە",
+            "کەربەلا",
+            "نەخۆشخانەیەکی پسپۆڕی گەورە لە ناوەڕاست و باشووری عێراق"
+          ],
+          "url": "https://kh.iq/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Licensing Verification",
+          "text": "Medical aesthetic procedures should only be carried out by specialist physicians registered with the Iraqi Medical Association or Kurdistan Medical Syndicate."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التحقق من الترخيص",
+          "text": "يجب أن تُجرى الإجراءات التجميلية الطبية فقط لدى أطباء اختصاصيين مسجلين في نقابة الأطباء."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "دڵنیابوون لە مۆڵەت",
+          "text": "کارە پزیشکییەکانی جوانکاری دەبێت تەنها لەلایەن پزیشکانی پسپۆڕی تۆمارکراوەوە ئەنجام بدرێن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Faruk Medical City (JCI Accredited)",
+          "title_ar": "مدينة فاروق الطبية",
+          "title_ckb": "شاری پزیشکی فارووق",
+          "url": "https://farukmedicalcity.com/",
+          "org": "FMC"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "4 major referral & private hospitals · Faruk Medical City (JCI), Baghdad Medical City, Par Hospital & Al-Kafeel",
+      "short_blurb_ar": "4 مستشفيات كبرى · مدينة فاروق الطبية (JCI)، مدينة الطب بغداد، مستشفى بار ومستشفى الكفيل",
+      "short_blurb_ckb": "٤ نەخۆشخانەی گەورە · شاری پزیشکی فارووق (JCI)، شاری پزیشکی بەغدا، نەخۆشخانەی پار و کەفیل",
+      "meta_desc_en": "Verified guide to leading hospitals in Iraq: Faruk Medical City (JCI-accredited, Sulaymaniyah), Baghdad Medical City, Par Hospital Erbil, and Al-Kafeel Specialist Hospital Karbala.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في العراق: مدينة فاروق الطبية (السليمانية)، مدينة الطب في بغداد، مستشفى بار أربيل ومستشفى الكفيل التخصصي.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی نەخۆشخانە سەرەکییەکانی عێراق: شاری پزیشکی فارووق (سلێمانی)، شاری پزیشکی بەغدا، نەخۆشخانەی پار و کەفیل.",
+      "intro_en": [
+        "Iraq's tertiary hospital landscape combines major public teaching complexes such as Baghdad Medical City with modern private hospitals in the Kurdistan Region and central/southern governorates, led by Joint Commission International (JCI)-accredited Faruk Medical City in Sulaymaniyah."
+      ],
+      "intro_ar": [
+        "يجمع القطاع الاستشفائي في العراق بين المجمعات التعليمية الحكومية الكبرى مثل مدينة الطب في بغداد والمستشفيات الخاصة الحديثة في إقليم كردستان والمحافظات، وعلى رأسها مدينة فاروق الطبية المعتمدة من JCI."
+      ],
+      "intro_ckb": [
+        "کەرتی نەخۆشخانە گەورەکانی عێراق پێکدێت لە کۆمەڵگە فێرکارییە گشتییەکان وەک شاری پزیشکی بەغدا و نەخۆشخانە تایبەتە پێشکەوتووەکان وەک شاری پزیشکی فارووق (باوەڕپێکراوی JCI)."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Type / Accreditation",
+        "City",
+        "Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "النوع / الاعتماد",
+        "المدينة",
+        "التخصصات"
+      ],
+      "columns_ckb": [
+        "نەخۆشخانە",
+        "جۆر / باوەڕپێکراوی",
+        "شار",
+        "پسپۆڕییەکان"
+      ],
+      "entries": [
+        {
+          "name_en": "Faruk Medical City (FMC)",
+          "name_ar": "مدينة فاروق الطبية (FMC)",
+          "name_ckb": "شاری پزیشکی فارووق (FMC)",
+          "cols_en": [
+            "Private Tertiary · JCI Accredited",
+            "Sulaymaniyah",
+            "210-bed multi-specialty hospital covering cardiac surgery, oncology, orthopaedics, and neurosurgery"
+          ],
+          "cols_ar": [
+            "خاص تخصصي · معتمد JCI",
+            "السليمانية",
+            "مستشفى يضم 210 أسرّة لجراحة القلب والأورام والعظام وجراحة الأعصاب"
+          ],
+          "cols_ckb": [
+            "تایبەت · باوەڕپێکراوی JCI",
+            "سلێمانی",
+            "٢١٠ قەرەوێڵە بۆ نەشتەرگەری دڵ، شێرپەنجە، ئێسک و دەمار"
+          ],
+          "url": "https://farukmedicalcity.com/"
+        },
+        {
+          "name_en": "Par Hospital",
+          "name_ar": "مستشفى بار",
+          "name_ckb": "نەخۆشخانەی پار",
+          "cols_en": [
+            "Private Tertiary Hospital",
+            "Erbil",
+            "Multi-specialty private hospital with surgical, ICU, and emergency services in Erbil"
+          ],
+          "cols_ar": [
+            "مستشفى خاص تخصصي",
+            "أربيل",
+            "مستشفى خاص متعدد التخصصات يضم الجراحة والعناية المركزة والطوارئ"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانەی تایبەتی پسپۆڕی",
+            "هەولێر",
+            "نەشتەرگەری، چاودێری چڕ و فریاکەوتن لە هەولێر"
+          ],
+          "url": "https://parhospital.org/"
+        },
+        {
+          "name_en": "Al-Kafeel Specialist Hospital",
+          "name_ar": "مستشفى الكفيل التخصصي",
+          "name_ckb": "نەخۆشخانەی پسپۆڕی کەفیل",
+          "cols_en": [
+            "Private Tertiary Hospital",
+            "Karbala",
+            "Modern multi-specialty surgical centre serving central and southern Iraq"
+          ],
+          "cols_ar": [
+            "مستشفى تخصصي خاص",
+            "كربلاء",
+            "مركز جراحي حديث متعدد التخصصات يخدم وسط وجنوب العراق"
+          ],
+          "cols_ckb": [
+            "نەخۆشخانەی پسپۆڕی تایبەت",
+            "کەربەلا",
+            "ناوەندی نەشتەرگەری فرەپسپۆڕ بۆ ناوەڕاست و باشووری عێراق"
+          ],
+          "url": "https://kh.iq/"
+        },
+        {
+          "name_en": "Baghdad Medical City",
+          "name_ar": "مدينة الطب — بغداد",
+          "name_ckb": "شاری پزیشکی بەغدا",
+          "cols_en": [
+            "Public Teaching Complex",
+            "Bab Al-Moatham, Baghdad",
+            "Iraq's largest public tertiary medical and teaching hospital complex"
+          ],
+          "cols_ar": [
+            "مجمع طبي تعليمي حكومي",
+            "باب المعظم، بغداد",
+            "أكبر مجمع طبي وتعليمي حكومي في العراق"
+          ],
+          "cols_ckb": [
+            "کۆمەڵگەی پزیشکی فێرکاری گشتی",
+            "بەغدا",
+            "گەورەترین کۆمەڵگەی نەخۆشخانەی فێرکاری گشتی لە عێراق"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Baghdad_Medical_City"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Numbers",
+          "text": "Ambulance dispatch in Iraq is 122; police 104."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أرقام الطوارئ",
+          "text": "رقم الإسعاف في العراق هو 122، والشرطة 104."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "ژمارەکانی فریاکەوتن",
+          "text": "فریاکەوتنی تەندروستی ١٢٢ و پۆلیس ١٠٤."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Faruk Medical City",
+          "title_ar": "مدينة فاروق الطبية",
+          "title_ckb": "شاری پزیشکی فارووق",
+          "url": "https://farukmedicalcity.com/",
+          "org": "FMC"
+        },
+        {
+          "title_en": "Par Hospital Erbil",
+          "title_ar": "مستشفى بار أربيل",
+          "title_ckb": "نەخۆشخانەی پار هەولێر",
+          "url": "https://parhospital.org/",
+          "org": "Par Hospital"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "4 enduring cultural & scholarly landmarks · Mustansiriya (1227), Al-Mutanabbi Street, Erbil Citadel & Iraqi National Symphony",
+      "short_blurb_ar": "4 معالم ثقافية وعلمية عريقة · المستنصرية (1227)، شارع المتنبي، قلعة أربيل والأوركسترا الوطنية",
+      "short_blurb_ckb": "٤ هێمای کەلتووری و زانستی · موستەنسرییە (١٢٢٧)، شەقامی موتەنەبی، قەڵای هەولێر و ئۆرکێسترای نیشتمانی",
+      "meta_desc_en": "Verified guide to Iraq's enduring literary, architectural, and scholarly heritage: Mustansiriya Madrasah (1227), Al-Mutanabbi Street & Shabandar Café, Erbil Citadel, and the Iraqi National Symphony Orchestra.",
+      "meta_desc_ar": "دليل موثّق للتراث الثقافي والأدبي العريق في العراق: المدرسة المستنصرية (1227)، شارع المتنبي ومقهى الشابندر، قلعة أربيل والأوركسترا السيمفونية الوطنية العراقية.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی کەلەپووری ئەدەبی و زانستی عێراق: موستەنسرییە (١٢٢٧)، شەقامی موتەنەبی، قەڵای هەولێر و ئۆرکێسترای سەمفۆنی نیشتمانی.",
+      "intro_en": [
+        "Iraq's classical cultural identity is rooted in centuries of scholarship, calligraphy, literature, and music—exemplified by Baghdad's 13th-century Mustansiriya Madrasah, the historic book market of Al-Mutanabbi Street, the 6,000-year-old Erbil Citadel, and the Iraqi National Symphony Orchestra (founded 1959)."
+      ],
+      "intro_ar": [
+        "تتجذر الهوية الثقافية العريقة للعراق في قرون من العلم والخط العربي والأدب والموسيقى، وتتجلى في المدرسة المستنصرية (1227) وشارع المتنبي وقلعة أربيل والأوركسترا السيمفونية الوطنية العراقية."
+      ],
+      "intro_ckb": [
+        "ناسنامەی کەلتووری عێراق ڕەگ و ڕیشەی لە چەندین سەدە زانست و ئەدەب و مۆسیقادا هەیە، وەک قوتابخانەی موستەنسرییە، شەقامی موتەنەبی، قەڵای هەولێر و ئۆرکێسترای سەمفۆنی نیشتمانی."
+      ],
+      "columns_en": [
+        "Institution / Landmark",
+        "Origin",
+        "City",
+        "Heritage Profile"
+      ],
+      "columns_ar": [
+        "المعلم / المؤسسة",
+        "الأصل",
+        "المدينة",
+        "الطابع التراثي"
+      ],
+      "columns_ckb": [
+        "شوێن / دامەزراوە",
+        "مێژوو",
+        "شار",
+        "کەلەپوور"
+      ],
+      "entries": [
+        {
+          "name_en": "Al-Mutanabbi Street & Shabandar Café",
+          "name_ar": "شارع المتنبي ومقهى الشابندر",
+          "name_ckb": "شەقامی موتەنەبی و قاوەخانەی شابەندەر",
+          "cols_en": [
+            "Abbasid book market / Café 1917",
+            "Old Rusafa, Baghdad",
+            "Historic centre of Iraqi booksellers, calligraphers, printers, and Friday literary gatherings"
+          ],
+          "cols_ar": [
+            "سوق الكتب العباسي / المقهى 1917",
+            "الرصافة، بغداد",
+            "المركز التاريخي للكتب والخط العربي والملتقيات الأدبية في بغداد"
+          ],
+          "cols_ckb": [
+            "بازاڕی کتێب / قاوەخانە ١٩١٧",
+            "بەغدا",
+            "ناوەندی مێژوویی کتێبفرۆشان و کۆڕە ئەدەبییەکانی بەغدا"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street"
+        },
+        {
+          "name_en": "Mustansiriya Madrasah",
+          "name_ar": "المدرسة المستنصرية",
+          "name_ckb": "قوتابخانەی موستەنسرییە",
+          "cols_en": [
+            "1227 CE",
+            "Baghdad",
+            "Monumental brickwork Abbasid university overlooking the Tigris River"
+          ],
+          "cols_ar": [
+            "1227 م",
+            "بغداد",
+            "صرح جامعي عباسي تاريخي مطل على نهر دجلة"
+          ],
+          "cols_ckb": [
+            "١٢٢٧ ز",
+            "بەغدا",
+            "زانکۆیەکی مێژوویی عەباسی لەسەر دیجلە"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Al-Mustansiriya_Madrasa"
+        },
+        {
+          "name_en": "Erbil Citadel & Kurdish Textile Museum",
+          "name_ar": "قلعة أربيل ومتحف النسيج الكردي",
+          "name_ckb": "قەڵای هەولێر و مۆزەخانەی چنراوی کوردی",
+          "cols_en": [
+            "Ancient tell / Museum 2004",
+            "Erbil",
+            "Preserves historic citadel mansions and traditional Kurdish handwoven kilims and textiles"
+          ],
+          "cols_ar": [
+            "تل أثري / متحف 2004",
+            "أربيل",
+            "تحفظ بيوت القلعة التراثية وفنون النسيج والبسط الكردية اليدوية"
+          ],
+          "cols_ckb": [
+            "قەڵای مێژوویی / مۆزەخانە ٢٠٠٤",
+            "هەولێر",
+            "پاراستنی خانووە مێژووییەکانی قەڵا و مۆزەخانەی فەرش و چنراوی کوردی"
+          ],
+          "url": "https://whc.unesco.org/en/list/1437/"
+        },
+        {
+          "name_en": "Iraqi National Symphony Orchestra",
+          "name_ar": "الأوركسترا السيمفونية الوطنية العراقية",
+          "name_ckb": "ئۆرکێسترای سەمفۆنی نیشتمانی عێراق",
+          "cols_en": [
+            "1959",
+            "Baghdad",
+            "One of the Middle East's oldest classical symphony orchestras"
+          ],
+          "cols_ar": [
+            "1959",
+            "بغداد",
+            "واحدة من أقدم فرق الأوركسترا السيمفونية الكلاسيكية في الشرق الأوسط"
+          ],
+          "cols_ckb": [
+            "١٩٥٩",
+            "بەغدا",
+            "یەکێک لە کۆنترین ئۆرکێسترا سەمفۆنییە کلاسیکییەکانی ڕۆژهەڵاتی ناوەڕاست"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Iraqi_National_Symphony_Orchestra"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Iraqi Maqam & Crafts",
+          "text": "The Iraqi Maqam classical music tradition is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المقام العراقي",
+          "text": "أُدرج المقام العراقي على القائمة التمثيلية للتراث الثقافي غير المادي للبشرية في اليونسكو."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "مەقامی عێراقی",
+          "text": "نەریتی مۆسیقای مەقامی عێراقی لە لیستی کەلەپووری ناماددی مرۆڤایەتی یونسکۆدا تۆمارکراوە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO – Erbil Citadel",
+          "title_ar": "اليونسكو – قلعة أربيل",
+          "title_ckb": "یونسکۆ – قەڵای هەولێر",
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "org": "UNESCO"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "4 flagship five-star hotels · Erbil Rotana, Divan Erbil, Babylon Rotana Baghdad & Grand Millennium Sulaimani",
+      "short_blurb_ar": "4 فنادق خمس نجوم رائدة · روتانا أربيل، ديفان أربيل، بابل روتانا بغداد وغراند ميلينيوم السليمانية",
+      "short_blurb_ckb": "٤ هۆتێلی پێنج ئەستێرەی پێشەنگ · ڕۆتانا هەولێر، دیڤان هەولێر، بابل ڕۆتانا بەغدا و گراند میلینیۆم سلێمانی",
+      "meta_desc_en": "Verified guide to five-star hospitality and executive services in Iraq: Erbil Rotana, Divan Erbil, Babylon Rotana Baghdad, and Grand Millennium Sulaimani.",
+      "meta_desc_ar": "دليل موثّق لفنادق الخمس نجوم وخدمات رجال الأعمال في العراق: روتانا أربيل، ديفان أربيل، بابل روتانا بغداد وغراند ميلينيوم السليمانية.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی هۆتێلە پێنج ئەستێرەکان و خزمەتگوزاری بازرگانی لە عێراق: ڕۆتانا هەولێر، دیڤان هەولێر، بابل ڕۆتانا و گراند میلینیۆم سلێمانی.",
+      "intro_en": [
+        "International five-star business hospitality in Iraq is anchored by established regional and Turkish luxury operators in Erbil, Baghdad, Sulaymaniyah, and Basra, providing executive suites, conference facilities, and airport transfers."
+      ],
+      "intro_ar": [
+        "تتركز الضيافة الفاخرة وفنادق رجال الأعمال من فئة الخمس نجوم في أربيل وبغداد والسليمانية والبصرة عبر مجموعات فندقية إقليمية ودولية معتمدة."
+      ],
+      "intro_ckb": [
+        "هۆتێلە پێنج ئەستێرەکانی پێشوازی بازرگانی لە هەولێر، بەغدا، سلێمانی و بەسرە لەلایەن گرووپە هۆتێلییە نێودەوڵەتییەکانەوە بەڕێوەدەبرێن."
+      ],
+      "columns_en": [
+        "Property",
+        "Category",
+        "City",
+        "Profile"
+      ],
+      "columns_ar": [
+        "الفندق",
+        "الفئة",
+        "المدينة",
+        "النبذة"
+      ],
+      "columns_ckb": [
+        "هۆتێل",
+        "پۆلێن",
+        "شار",
+        "زانیاری"
+      ],
+      "entries": [
+        {
+          "name_en": "Erbil Rotana",
+          "name_ar": "فندق روتانا أربيل",
+          "name_ckb": "هۆتێل ڕۆتانا هەولێر",
+          "cols_en": [
+            "Five-Star Business Hotel",
+            "Erbil",
+            "201-room flagship hotel adjacent to Sami Abdulrahman Park with Club Rotana and Zen Spa"
+          ],
+          "cols_ar": [
+            "فندق أعمال خمس نجوم",
+            "أربيل",
+            "فندق رائد يضم 201 غرفة بجوار حديقة سامي عبد الرحمن مع نادي روتانا وسبا"
+          ],
+          "cols_ckb": [
+            "هۆتێلی بازرگانی پێنج ئەستێرە",
+            "هەولێر",
+            "٢٠١ ژوور لە تەنیشت پارکی سامی عەبدولڕەحمان"
+          ],
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+        },
+        {
+          "name_en": "Divan Erbil Hotel",
+          "name_ar": "فندق ديفان أربيل",
+          "name_ckb": "هۆتێل دیڤان هەولێر",
+          "cols_en": [
+            "Five-Star Luxury Hotel",
+            "Erbil",
+            "Koç Group luxury property featuring executive suites, ballroom, and wellness club"
+          ],
+          "cols_ar": [
+            "فندق فاخر خمس نجوم",
+            "أربيل",
+            "فندق فاخر تابع لمجموعة كوتش يضم أجنحة تنفيذية وقاعات مؤتمرات وسبا"
+          ],
+          "cols_ckb": [
+            "هۆتێلی باڵای پێنج ئەستێرە",
+            "هەولێر",
+            "هۆتێلی باڵا بە سویتی بازرگانی و یانەی تەندروستی"
+          ],
+          "url": "https://www.divan.com.tr/en"
+        },
+        {
+          "name_en": "Babylon Rotana Baghdad",
+          "name_ar": "فندق بابل روتانا بغداد",
+          "name_ckb": "هۆتێل بابل ڕۆتانا بەغدا",
+          "cols_en": [
+            "Five-Star Landmark Hotel",
+            "Jadriya, Baghdad",
+            "Iconic stepped-ziggurat Baghdad hotel overlooking the Tigris River"
+          ],
+          "cols_ar": [
+            "فندق خمس نجوم معلم",
+            "الجادرية، بغداد",
+            "فندق بغداد الأيقوني المصمم على هيئة زقورة مطلة على نهر دجلة"
+          ],
+          "cols_ckb": [
+            "هۆتێلی پێنج ئەستێرەی بەناوبانگ",
+            "بەغدا",
+            "هۆتێلی مێژوویی بەغدا لەسەر ڕووباری دیجلە"
+          ],
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/baghdad/babylonrotana"
+        },
+        {
+          "name_en": "Grand Millennium Sulaimani",
+          "name_ar": "فندق غراند ميلينيوم السليمانية",
+          "name_ckb": "هۆتێل گراند میلینیۆم سلێمانی",
+          "cols_en": [
+            "Five-Star Tower Hotel",
+            "Sulaymaniyah",
+            "39-storey landmark hotel with panoramic mountain views and conference centre"
+          ],
+          "cols_ar": [
+            "برج فندقي خمس نجوم",
+            "السليمانية",
+            "برج فندقي من 39 طابقاً بإطلالات جبلية ومركز مؤتمرات"
+          ],
+          "cols_ckb": [
+            "تاوەری هۆتێلی پێنج ئەستێرە",
+            "سلێمانی",
+            "تاوەرێکی ٣٩ نهۆمی بە دیمەنی شاخ و ناوەندی کۆنفرانس"
+          ],
+          "url": "https://www.millenniumhotels.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "International Airports",
+          "text": "Primary international gateways are Baghdad (BGW), Erbil (EBL), Basra (BSR), Najaf (NJF), and Sulaymaniyah (ISU)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المطارات الدولية",
+          "text": "تشمل البوابات الجوية الدولية الرئيسية مطارات بغداد وأربيل والبصرة والنجف والسليمانية."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "فڕۆکەخانە نێودەوڵەتییەکان",
+          "text": "فڕۆکەخانە سەرەکییەکان بریتین لە بەغدا (BGW)، هەولێر (EBL)، بەسرە (BSR)، نەجەف (NJF) و سلێمانی (ISU)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Rotana Hotels – Iraq",
+          "title_ar": "فنادق روتانا – العراق",
+          "title_ckb": "هۆتێلەکانی ڕۆتانا – عێراق",
+          "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana",
+          "org": "Rotana"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "6 major cities · Baghdad, Erbil, Basra, Sulaymaniyah, Mosul & Najaf/Karbala",
+      "short_blurb_ar": "6 مدن رئيسية · بغداد، أربيل، البصرة، السليمانية، الموصل والنجف وكربلاء",
+      "short_blurb_ckb": "٦ شاری سەرەکی · بەغدا، هەولێر، بەسرە، سلێمانی، مووسڵ و نەجەف/کەربەلا",
+      "meta_desc_en": "Verified guide to Iraq's main cities: Baghdad, Erbil, Basra, Sulaymaniyah, Mosul, and Najaf & Karbala.",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن العراقية: بغداد، أربيل، البصرة، السليمانية، الموصل والنجف وكربلاء.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی شارە سەرەکییەکانی عێراق: بەغدا، هەولێر، بەسرە، سلێمانی، مووسڵ و نەجەف و کەربەلا.",
+      "intro_en": [
+        "Iraq's urban geography spans the Tigris-Euphrates plain—anchored by the capital Baghdad and the southern Gulf port city of Basra—northward to the historic cities of Mosul, Erbil, and Sulaymaniyah in the foothills and mountains of the Kurdistan Region."
+      ],
+      "intro_ar": [
+        "تمتد المدن العراقية الرئيسية من سهل دجلة والفرات — وعلى رأسها العاصمة بغداد وميناء البصرة الجنوبي — شمالاً نحو الموصل وأربيل والسليمانية."
+      ],
+      "intro_ckb": [
+        "شارە سەرەکییەکانی عێراق لە دەشتی دیجلە و فوراتەوە (بەغدا و بەسرە) درێژدەبنەوە بۆ باکوور و هەرێمی کوردستان (هەولێر، سلێمانی و مووسڵ)."
+      ],
+      "columns_en": [
+        "City",
+        "Region",
+        "Role",
+        "Key Landmarks"
+      ],
+      "columns_ar": [
+        "المدينة",
+        "المنطقة",
+        "الدور",
+        "أبرز المعالم"
+      ],
+      "columns_ckb": [
+        "شار",
+        "ناوچە",
+        "ڕۆڵ",
+        "هێما سەرەکییەکان"
+      ],
+      "entries": [
+        {
+          "name_en": "Baghdad",
+          "name_ar": "بغداد",
+          "name_ckb": "بەغدا",
+          "cols_en": [
+            "Central Iraq (Tigris River)",
+            "Federal capital & largest city",
+            "The Iraq Museum, Mustansiriya Madrasah, Al-Mutanabbi Street, Jadriya, and Mansour"
+          ],
+          "cols_ar": [
+            "وسط العراق (نهر دجلة)",
+            "العاصمة الاتحادية وأكبر المدن",
+            "المتحف العراقي والمدرسة المستنصرية وشارع المتنبي والجادرية والمنصور"
+          ],
+          "cols_ckb": [
+            "ناوەڕاستی عێراق",
+            "پایتەختی فیدراڵی و گەورەترین شار",
+            "مۆزەخانەی عێراق، موستەنسرییە و شەقامی موتەنەبی"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Baghdad"
+        },
+        {
+          "name_en": "Erbil (Hawler)",
+          "name_ar": "أربيل",
+          "name_ckb": "هەولێر",
+          "cols_en": [
+            "Kurdistan Region",
+            "Regional capital & commercial hub",
+            "UNESCO Erbil Citadel, Sami Abdulrahman Park, Empire World, and Erbil International Airport"
+          ],
+          "cols_ar": [
+            "إقليم كردستان",
+            "عاصمة الإقليم ومركز الأعمال",
+            "قلعة أربيل المدرجة باليونسكو وحديقة سامي عبد الرحمن وإمباير وورلد"
+          ],
+          "cols_ckb": [
+            "هەرێمی کوردستان",
+            "پایتەختی هەرێم و ناوەندی بازرگانی",
+            "قەڵای هەولێر (یونسکۆ)، پارکی سامی عەبدولڕەحمان و فڕۆکەخانەی هەولێر"
+          ],
+          "url": "https://whc.unesco.org/en/list/1437/"
+        },
+        {
+          "name_en": "Basra",
+          "name_ar": "البصرة",
+          "name_ckb": "بەسرە",
+          "cols_en": [
+            "Southern Iraq (Shatt al-Arab)",
+            "Maritime port & energy capital",
+            "Umm Qasr and Al-Faw ports, Shatt al-Arab Corniche, and Basra Museum"
+          ],
+          "cols_ar": [
+            "جنوب العراق (شط العرب)",
+            "العاصمة البحرية والنفطية",
+            "موانئ أم قصر والفاو وكورنيش شط العرب ومتحف البصرة الحضاري"
+          ],
+          "cols_ckb": [
+            "باشووری عێراق",
+            "پایتەختی بەندەر و وزە",
+            "بەندەرەکانی ئوم قەسر و فاو، کۆرنیشی شەتولعەرەب و مۆزەخانەی بەسرە"
+          ],
+          "url": "https://investbasrah.com/"
+        },
+        {
+          "name_en": "Sulaymaniyah",
+          "name_ar": "السليمانية",
+          "name_ckb": "سلێمانی",
+          "cols_en": [
+            "Kurdistan Region",
+            "Cultural, university & healthcare hub",
+            "AUIS, Faruk Medical City, Sulaymaniyah Museum, and Azmar Mountain"
+          ],
+          "cols_ar": [
+            "إقليم كردستان",
+            "مركز ثقافي وجامعي وصحي",
+            "الجامعة الأمريكية AUIS ومدينة فاروق الطبية ومتحف السليمانية"
+          ],
+          "cols_ckb": [
+            "هەرێمی کوردستان",
+            "پایتەختی ڕۆشنبیری، زانکۆ و تەندروستی",
+            "زانکۆی ئەمریکی AUIS، شاری پزیشکی فارووق و مۆزەخانەی سلێمانی"
+          ],
+          "url": "https://auis.edu.krd/"
+        },
+        {
+          "name_en": "Mosul",
+          "name_ar": "الموصل",
+          "name_ckb": "مووسڵ",
+          "cols_en": [
+            "Nineveh Governorate",
+            "Historic northern Tigris metropolis",
+            "Ancient Nineveh ruins and UNESCO-supported heritage restoration in Old Mosul"
+          ],
+          "cols_ar": [
+            "محافظة نينوى",
+            "حاضرة الشمال التاريخية على دجلة",
+            "آثار نينوى القديمة ومبادرة اليونسكو لإحياء روح الموصل"
+          ],
+          "cols_ckb": [
+            "پارێزگای نەینەوا",
+            "شاری مێژوویی باکوور لەسەر دیجلە",
+            "شوێنەواری نەینەوای کۆن و پڕۆژەی نۆژەنکردنەوەی یونسکۆ"
+          ],
+          "url": "https://www.unesco.org/en/revive-mosul"
+        },
+        {
+          "name_en": "Najaf & Karbala",
+          "name_ar": "النجف وكربلاء",
+          "name_ckb": "نەجەف و کەربەلا",
+          "cols_en": [
+            "Middle Euphrates",
+            "Major religious pilgrimage & scholarly centres",
+            "Historic theological seminaries, Najaf International Airport, and major hospitality infrastructure"
+          ],
+          "cols_ar": [
+            "الفرات الأوسط",
+            "مركزان رئيسيان للسياحة الدينية والعلم",
+            "الحوزات العلمية ومطار النجف الدولي والبنية الفندقية الكبرى"
+          ],
+          "cols_ckb": [
+            "فوراتی ناوەڕاست",
+            "ناوەندە گەورەکانی گەشتیاری ئایینی",
+            "مەزارگە مێژووییەکان و فڕۆکەخانەی نێودەوڵەتی نەجەف"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Najaf"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Governorates",
+          "text": "Iraq comprises 18 governorates (plus Halabja in the Kurdistan Region), with Arabic and Kurdish both recognised as official national languages under the Iraqi Constitution."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المحافظات واللغات الرسمية",
+          "text": "يتألف العراق من 18 محافظة، وتُعد اللغتان العربية والكردية لغتين رسميتين بموجب الدستور العراقي."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "پارێزگاکان و زمانە فەرمییەکان",
+          "text": "بەپێی دەستووری عێراق، هەردوو زمانی عەرەبی و کوردی زمانی فەرمین لە وڵاتدا."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO – Revive the Spirit of Mosul",
+          "title_ar": "اليونسكو – إحياء روح الموصل",
+          "title_ckb": "یونسکۆ – زیندووکردنەوەی ڕۆحی مووسڵ",
+          "url": "https://www.unesco.org/en/revive-mosul",
+          "org": "UNESCO"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "4 major malls & historic bazaars · Family Mall Erbil, Baghdad Mall, Mansour Mall & Qaysari Bazaar",
+      "short_blurb_ar": "4 مراكز تسوق وأسواق تراثية · فاميلي مول أربيل، بغداد مول، المنصور مول وسوق القيصرية",
+      "short_blurb_ckb": "٤ مۆڵ و بازاڕی مێژوویی · فامیلی مۆڵ هەولێر، بەغدا مۆڵ، مەنسوور مۆڵ و بازاڕی قەیسەری",
+      "meta_desc_en": "Verified guide to shopping malls and historic bazaars in Iraq: Family Mall Erbil, Baghdad Mall, Mansour Mall, and the historic Qaysari Bazaar beneath Erbil Citadel.",
+      "meta_desc_ar": "دليل موثّق لمراكز التسوق والأسواق التاريخية في العراق: فاميلي مول أربيل، بغداد مول، المنصور مول وسوق القيصرية التراثي.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی مۆڵ و بازاڕە مێژووییەکانی عێراق: فامیلی مۆڵ هەولێر، بەغدا مۆڵ، مەنسوور مۆڵ و بازاڕی قەیسەری هەولێر.",
+      "intro_en": [
+        "Retail in Iraq blends large contemporary shopping malls in Erbil, Baghdad, Sulaymaniyah, and Basra with centuries-old covered bazaars such as Erbil's Qaysari Bazaar and Baghdad's historic Copper Souk (Souq al-Safafeer)."
+      ],
+      "intro_ar": [
+        "يمزج التسوق في العراق بين المراكز التجارية الحديثة الكبرى في أربيل وبغداد والسليمانية والبصرة والأسواق المسقوفة العريقة كسوق القيصرية بأربيل وسوق الصفافير في بغداد."
+      ],
+      "intro_ckb": [
+        "بازاڕکردن لە عێراق مۆڵە گەورە هاوچەرخەکانی هەولێر و بەغدا و سلێمانی لەگەڵ بازاڕە دێرینە سەرداپۆشراوەکانی وەک بازاڕی قەیسەری هەولێر تێکەڵ دەکات."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "City",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "المدينة",
+        "أبرز المزايا"
+      ],
+      "columns_ckb": [
+        "شوێن",
+        "جۆر",
+        "شار",
+        "تایبەتمەندییەکان"
+      ],
+      "entries": [
+        {
+          "name_en": "Family Mall Erbil",
+          "name_ar": "فاميلي مول أربيل",
+          "name_ckb": "فامیلی مۆڵ هەولێر",
+          "cols_en": [
+            "Regional Mall",
+            "Erbil",
+            "Major lifestyle mall connected to Family Fun amusement park with international retail brands"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "أربيل",
+            "أحد أبرز المراكز التجارية في أربيل للعلامات العالمية والترفيه العائلي"
+          ],
+          "cols_ckb": [
+            "مۆڵی هەرێمی",
+            "هەولێر",
+            "مۆڵێکی گەورەی براندە جیهانییەکان و کات بەسەربردنی خێزانی"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Erbil"
+        },
+        {
+          "name_en": "Baghdad Mall",
+          "name_ar": "بغداد مول",
+          "name_ckb": "بەغدا مۆڵ",
+          "cols_en": [
+            "Mixed-Use Mall",
+            "Al-Harthiya, Baghdad",
+            "Multi-storey shopping, dining, and hotel complex in central Baghdad"
+          ],
+          "cols_ar": [
+            "مجمع تسوق وفندق",
+            "الحارثية، بغداد",
+            "مجمع تسوق ومطاعم وفندق متعدد الطوابق في وسط بغداد"
+          ],
+          "cols_ckb": [
+            "مۆڵ و هۆتێل",
+            "حارسییە، بەغدا",
+            "کۆمەڵگەی بازاڕکردن و چێشتخانە لە ناوەڕاستی بەغدا"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Baghdad_Mall"
+        },
+        {
+          "name_en": "Qaysari Bazaar (Erbil)",
+          "name_ar": "سوق القيصرية التراثي (أربيل)",
+          "name_ckb": "بازاڕی قەیسەری هەولێر",
+          "cols_en": [
+            "Historic Covered Bazaar",
+            "Citadel Foot, Erbil",
+            "Ottoman-era vaulted brick bazaar selling gold, spices, carpets, and Kurdish traditional dress"
+          ],
+          "cols_ar": [
+            "سوق تراثي مسقوف",
+            "أسفل قلعة أربيل",
+            "سوق تاريخي مسقوف للذهب والتوابل والسجاد والأزياء الكردية التقليدية"
+          ],
+          "cols_ckb": [
+            "بازاڕی مێژوویی سەرداپۆشراو",
+            "بەردەم قەڵای هەولێر",
+            "بازاڕی مێژوویی بۆ زێڕ، بەهارات، فەرش و جلوبەرگی کوردی"
+          ],
+          "url": "https://whc.unesco.org/en/list/1437/"
+        },
+        {
+          "name_en": "Souq al-Safafeer (Baghdad Copper Market)",
+          "name_ar": "سوق الصفافير (بغداد)",
+          "name_ckb": "بازاڕی سەفافیر (بەغدا)",
+          "cols_en": [
+            "Heritage Artisan Market",
+            "Old Rusafa, Baghdad",
+            "Centuries-old coppersmiths' lane near Mustansiriya and Al-Mutanabbi Street"
+          ],
+          "cols_ar": [
+            "سوق حرفي تراثي",
+            "الرصافة، بغداد",
+            "سوق النحاسين العريق قرب المدرسة المستنصرية وشارع المتنبي"
+          ],
+          "cols_ckb": [
+            "بازاڕی پیشەسازی دەستی",
+            "بەغدا",
+            "بازاڕی دێرینی مسگەران لە نزیک شەقامی موتەنەبی"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Baghdad"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Currency & Payments",
+          "text": "Cash in Iraqi Dinars (IQD) remains dominant for everyday retail and bazaars, though cards are accepted at international hotels and larger mall chains."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "العملة والدفع",
+          "text": "يبقى الدفع النقدي بالدينار العراقي هو السائد في الأسواق، مع قبول متزايد للبطاقات في الفنادق والمراكز التجارية الكبرى."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "دراو و پارەدان",
+          "text": "پارەی کاش بە دیناری عێراقی سەرەکییە لە بازاڕەکاندا، لەگەڵ قبوڵکردنی کارتی بانکی لە هۆتێل و مۆڵە گەورەکاندا."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Family Mall Erbil",
+          "title_ar": "فاميلي مول أربيل",
+          "title_ckb": "فامیلی مۆڵ هەولێر",
+          "url": "https://en.wikipedia.org/wiki/Erbil",
+          "org": "Family Mall"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "5 official visitor & currency portals · Iraq e-Visa (evisa.iq), KRG e-Visa, Central Bank of Iraq & Iraqi Airways",
+      "short_blurb_ar": "5 بوابات رسمية للزوار والعملة · التأشيرة الإلكترونية للعراق وإقليم كردستان والبنك المركزي العراقي",
+      "short_blurb_ckb": "٥ پۆرتاڵی فەرمی گەشتیاران · ڤیزای ئەلیکترۆنی عێراق و هەرێمی کوردستان و بانکی ناوەندی عێراق",
+      "meta_desc_en": "Verified practical guide to visiting Iraq: official Iraq e-Visa portal (evisa.iq), Kurdistan Region e-Visa portal (visit.gov.krd), Central Bank of Iraq (IQD), and Iraqi Airways.",
+      "meta_desc_ar": "دليل عملي موثّق لزيارة العراق: بوابة التأشيرة الإلكترونية للعراق (evisa.iq)، بوابة تأشيرة إقليم كردستان، البنك المركزي العراقي والخطوط الجوية العراقية.",
+      "meta_desc_ckb": "ڕێنمایی کرداری پشتڕاستکراو بۆ سەردانی عێراق: پۆرتاڵی ڤیزای ئەلیکترۆنی عێراق، پۆرتاڵی ڤیزای هەرێمی کوردستان و بانکی ناوەندی عێراق.",
+      "intro_en": [
+        "Iraq operates an official federal e-Visa portal (evisa.iq) for entry via Baghdad, Basra, and Najaf, while the Kurdistan Regional Government operates a separate online visa portal (visit.gov.krd) for direct arrivals into Erbil and Sulaymaniyah.",
+        "The official currency is the Iraqi Dinar (IQD), issued by the Central Bank of Iraq. Arabic and Kurdish are both official languages."
+      ],
+      "intro_ar": [
+        "تعمل في العراق بوابة التأشيرة الإلكترونية الاتحادية (evisa.iq) للدخول عبر بغداد والبصرة والنجف، بينما يتيح إقليم كردستان بوابته الخاصة (visit.gov.krd) للقادمين مباشرة إلى أربيل والسليمانية.",
+        "العملة الرسمية هي الدينار العراقي (IQD) تحت إشراف البنك المركزي العراقي."
+      ],
+      "intro_ckb": [
+        "عێراق پۆرتاڵی فەرمی ڤیزای ئەلیکترۆنی فیدراڵی (evisa.iq) هەیە، هەروەها حکومەتی هەرێمی کوردستان پۆرتاڵی تایبەتی خۆی (visit.gov.krd) بۆ گەشتیارانی فڕۆکەخانەکانی هەولێر و سلێمانی هەیە.",
+        "دراوی فەرمی دیناری عێراقییە (IQD) و هەردوو زمانی کوردی و عەرەبی فەرمین."
+      ],
+      "columns_en": [
+        "Authority / Service",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / الخدمة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "columns_ckb": [
+        "دەزگا / خزمەتگوزاری",
+        "پۆلێن",
+        "سنوور",
+        "ڕێنمایی فەرمی"
+      ],
+      "entries": [
+        {
+          "name_en": "Iraq Official e-Visa Portal (evisa.iq)",
+          "name_ar": "البوابة الرسمية للتأشيرة الإلكترونية العراقية",
+          "name_ckb": "پۆرتاڵی فەرمی ڤیزای ئەلیکترۆنی عێراق",
+          "cols_en": [
+            "Federal Visas",
+            "Federal Iraq (BGW, BSR, NJF)",
+            "Official Ministry of Interior online visa application portal"
+          ],
+          "cols_ar": [
+            "التأشيرات الاتحادية",
+            "العراق الاتحادي",
+            "البوابة الرسمية لوزارة الداخلية العراقية للتقديم الإلكتروني على التأشيرة"
+          ],
+          "cols_ckb": [
+            "ڤیزای فیدراڵی",
+            "عێراقی فیدراڵ",
+            "پۆرتاڵی فەرمی وەزارەتی ناوخۆی عێراق بۆ داواکردنی ڤیزا"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq"
+        },
+        {
+          "name_en": "Kurdistan Region e-Visa Portal (visit.gov.krd)",
+          "name_ar": "بوابة التأشيرة الإلكترونية لإقليم كردستان",
+          "name_ckb": "پۆرتاڵی ڤیزای ئەلیکترۆنی هەرێمی کوردستان",
+          "cols_en": [
+            "Regional Visas",
+            "Erbil & Sulaymaniyah (EBL, ISU)",
+            "Official KRG Ministry of Interior e-Visa portal for entry into the Kurdistan Region"
+          ],
+          "cols_ar": [
+            "تأشيرات الإقليم",
+            "أربيل والسليمانية",
+            "البوابة الرسمية لوزارة داخلية إقليم كردستان لإصدار التأشيرة الإلكترونية"
+          ],
+          "cols_ckb": [
+            "ڤیزای هەرێم",
+            "هەولێر و سلێمانی",
+            "پۆرتاڵی فەرمی وەزارەتی ناوخۆی هەرێمی کوردستان بۆ ڤیزای ئەلیکترۆنی"
+          ],
+          "url": "https://visit.gov.krd/"
+        },
+        {
+          "name_en": "Central Bank of Iraq (CBI)",
+          "name_ar": "البنك المركزي العراقي",
+          "name_ckb": "بانکی ناوەندی عێراق (CBI)",
+          "cols_en": [
+            "Currency & Banking",
+            "Nationwide",
+            "Official IQD exchange rates and banking supervision"
+          ],
+          "cols_ar": [
+            "العملة والبنوك",
+            "على مستوى البلاد",
+            "أسعار صرف الدينار العراقي والرقابة المصرفية"
+          ],
+          "cols_ckb": [
+            "دراو و بانکەکان",
+            "سەرتاسەری عێراق",
+            "نرخی فەرمی دیناری عێراقی و چاودێری بانکی"
+          ],
+          "url": "https://cbi.iq/"
+        },
+        {
+          "name_en": "Iraqi Airways",
+          "name_ar": "الخطوط الجوية العراقية",
+          "name_ckb": "هێڵی ئاسمانی عێراقی",
+          "cols_en": [
+            "National Carrier",
+            "BGW, EBL, BSR & Regional Routes",
+            "Iraq's national airline connecting Baghdad, Erbil, Basra, and regional hubs"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "بغداد وأربيل والبصرة والمنطقة",
+            "الناقل الوطني العراقي للرحلات الداخلية والإقليمية"
+          ],
+          "cols_ckb": [
+            "هێڵی ئاسمانی نیشتمانی",
+            "بەغدا، هەولێر و بەسرە",
+            "هێڵی ئاسمانی نیشتمانی عێراق بۆ گەشتی ناوخۆیی و هەرێمی"
+          ],
+          "url": "https://www.ia.gov.iq/"
+        },
+        {
+          "name_en": "Communications and Media Commission (CMC)",
+          "name_ar": "هيئة الإعلام والاتصالات العراقية (CMC)",
+          "name_ckb": "کۆمیسیۆنی ڕاگەیاندن و گەیاندن (CMC)",
+          "cols_en": [
+            "Telecoms Regulator",
+            "Nationwide",
+            "Regulator for Iraq's mobile networks (Zain Iraq, Asiacell, Korek)"
+          ],
+          "cols_ar": [
+            "تنظيم الاتصالات",
+            "على مستوى البلاد",
+            "الجهة المنظمة لشبكات المحمول في العراق (زين، آسياسيل، كورك)"
+          ],
+          "cols_ckb": [
+            "ڕێکخەری پەیوەندییەکان",
+            "سەرتاسەری عێراق",
+            "دەستەی ڕێکخەری تۆڕەکانی مۆبایل (زەین، ئاسیاسێڵ، کۆڕەک)"
+          ],
+          "url": "https://www.cmc.iq/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Separate Visa Note",
+          "text": "A Kurdistan Region e-Visa (visit.gov.krd) covers travel within the Kurdistan Region only; travel to federal Iraq (Baghdad, Babylon, Basra, Najaf) requires a federal Iraq visa via evisa.iq."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تنبيه بشأن التأشيرات",
+          "text": "تغطي تأشيرة إقليم كردستان الإقليم فقط، بينما يتطلب السفر إلى بغداد وبابل والبصرة الحصول على التأشيرة العراقية الاتحادية عبر evisa.iq."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "تێبینی ڤیزا",
+          "text": "ڤیزای هەرێمی کوردستان تەنها بۆ ناو هەرێمە؛ سەردانی بەغدا و بابل و بەسرە پێویستی بە ڤیزای فیدراڵی عێراقە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Iraq Official e-Visa Portal",
+          "title_ar": "بوابة التأشيرة الإلكترونية العراقية",
+          "title_ckb": "پۆرتاڵی ڤیزای ئەلیکترۆنی عێراق",
+          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq",
+          "org": "MoI Iraq"
+        },
+        {
+          "title_en": "KRG e-Visa Portal",
+          "title_ar": "بوابة تأشيرة إقليم كردستان",
+          "title_ckb": "پۆرتاڵی ڤیزای هەرێمی کوردستان",
+          "url": "https://visit.gov.krd/",
+          "org": "KRG"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "4 engineering universities · University of Baghdad, University of Technology Iraq, AUIS & UKH Erbil",
+      "short_blurb_ar": "4 جامعات هندسية · جامعة بغداد، الجامعة التكنولوجية، الأمريكية بالسليمانية وجامعة كردستان أربيل",
+      "short_blurb_ckb": "٤ زانکۆی ئەندازیاری · زانکۆی بەغدا، زانکۆی تەکنۆلۆجی، AUIS و زانکۆی کوردستان هەولێر",
+      "meta_desc_en": "Verified guide to robotics and mechatronics engineering universities in Iraq: University of Baghdad, University of Technology–Iraq, AUIS, and University of Kurdistan Hewlêr (UKH).",
+      "meta_desc_ar": "دليل موثّق لجامعات هندسة الروبوتات والميكاترونكس في العراق: جامعة بغداد، الجامعة التكنولوجية، الجامعة الأمريكية في السليمانية وجامعة كردستان أربيل.",
+      "meta_desc_ckb": "ڕێنمایی پشتڕاستکراوی زانکۆکانی ڕۆبۆتیک و ئەندازیاری لە عێراق: زانکۆی بەغدا، زانکۆی تەکنۆلۆجی، AUIS و زانکۆی کوردستان هەولێر.",
+      "intro_en": [
+        "Robotics and mechatronics education in Iraq is anchored in public engineering universities in Baghdad—led by the University of Baghdad and the University of Technology–Iraq—alongside English-language engineering programmes at AUIS in Sulaymaniyah and the University of Kurdistan Hewlêr (UKH)."
+      ],
+      "intro_ar": [
+        "يرتكز تعليم الروبوتات والميكاترونكس في العراق في الجامعات الهندسية الكبرى ببغداد — مثل جامعة بغداد والجامعة التكنولوجية — إلى جانب برامج الهندسة باللغة الإنجليزية في السليمانية وأربيل."
+      ],
+      "intro_ckb": [
+        "خوێندنی ڕۆبۆتیک و میکاترۆنیکس لە عێراق لە زانکۆ گەورەکانی بەغدا (زانکۆی بەغدا و زانکۆی تەکنۆلۆجی) و زانکۆکانی هەرێمی کوردستان (AUIS و UKH) بەڕێوەدەچێت."
+      ],
+      "columns_en": [
+        "University",
+        "Type",
+        "City",
+        "Engineering Focus"
+      ],
+      "columns_ar": [
+        "الجامعة",
+        "النوع",
+        "المدينة",
+        "التخصص الهندسي"
+      ],
+      "columns_ckb": [
+        "زانکۆ",
+        "جۆر",
+        "شار",
+        "پسپۆڕی ئەندازیاری"
+      ],
+      "entries": [
+        {
+          "name_en": "University of Baghdad – Al-Khwarizmi College of Engineering",
+          "name_ar": "جامعة بغداد — كلية هندسة الخوارزمي",
+          "name_ckb": "زانکۆی بەغدا – کۆلێژی ئەندازیاری خوارەزمی",
+          "cols_en": [
+            "Public Research University",
+            "Baghdad",
+            "Dedicated Department of Mechatronics Engineering and automation labs"
+          ],
+          "cols_ar": [
+            "جامعة بحثية حكومية",
+            "بغداد",
+            "قسم متخصص لهندسة الميكاترونكس ومختبرات الأتمتة والروبوتات"
+          ],
+          "cols_ckb": [
+            "زانکۆی گشتی",
+            "بەغدا",
+            "بەشی تایبەتی ئەندازیاری میکاترۆنیکس و تاقیگەی ئۆتۆمەیشن"
+          ],
+          "url": "https://en.uobaghdad.edu.iq/"
+        },
+        {
+          "name_en": "University of Technology – Iraq",
+          "name_ar": "الجامعة التكنولوجية — العراق",
+          "name_ckb": "زانکۆی تەکنۆلۆجی – عێراق",
+          "cols_en": [
+            "Public Engineering University",
+            "Baghdad",
+            "Control and Systems Engineering department covering robotics, CNC, and industrial control"
+          ],
+          "cols_ar": [
+            "جامعة هندسية حكومية",
+            "بغداد",
+            "قسم هندسة السيطرة والنظم المتخصص في الروبوتات والتحكم الصناعي"
+          ],
+          "cols_ckb": [
+            "زانکۆی ئەندازیاری گشتی",
+            "بەغدا",
+            "بەشی ئەندازیاری کۆنترۆڵ و سیستەمەکان بۆ ڕۆبۆتیک"
+          ],
+          "url": "https://uotechnology.edu.iq/"
+        },
+        {
+          "name_en": "University of Kurdistan Hewlêr (UKH)",
+          "name_ar": "جامعة كردستان — أربيل (UKH)",
+          "name_ckb": "زانکۆی کوردستان – هەولێر (UKH)",
+          "cols_en": [
+            "Public English-Medium University",
+            "Erbil",
+            "School of Science and Engineering offering computer engineering and AI/robotics coursework"
+          ],
+          "cols_ar": [
+            "جامعة حكومية باللغة الإنجليزية",
+            "أربيل",
+            "كلية العلوم والهندسة لبرامج هندسة الحاسوب والذكاء الاصطناعي والروبوتات"
+          ],
+          "cols_ckb": [
+            "زانکۆی گشتی بە زمانی ئینگلیزی",
+            "هەولێر",
+            "کۆلێژی زانست و ئەندازیاری بۆ ئەندازیاری کۆمپیوتەر و زیرەکی دەستکرد"
+          ],
+          "url": "https://en.wikipedia.org/wiki/University_of_Kurdistan_Hewl%C3%AAr"
+        },
+        {
+          "name_en": "American University of Iraq, Sulaimani (AUIS)",
+          "name_ar": "الجامعة الأمريكية في السليمانية (AUIS)",
+          "name_ckb": "زانکۆی ئەمریکی لە عێراق – سلێمانی (AUIS)",
+          "cols_en": [
+            "Non-Profit University",
+            "Sulaymaniyah",
+            "Accredited engineering and IT programmes supporting student robotics projects"
+          ],
+          "cols_ar": [
+            "جامعة غير ربحية",
+            "السليمانية",
+            "برامج هندسة وتقنية معلومات تدعم مشاريع الروبوتات الطلابية"
+          ],
+          "cols_ckb": [
+            "زانکۆی قازانجنەویست",
+            "سلێمانی",
+            "بەرنامەکانی ئەندازیاری و تەکنەلۆژیای زانیاری"
+          ],
+          "url": "https://auis.edu.krd/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Academic Base",
+          "text": "Iraq's robotics activity is centred in university mechatronics departments and youth STEM clubs in Baghdad, Erbil, and Basra."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "القاعدة الأكاديمية",
+          "text": "يتركز نشاط الروبوتات في العراق داخل أقسام هندسة الميكاترونكس بالجامعات وأندية STEM الشبابية."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "بنکەی ئەکادیمی",
+          "text": "چالاکی ڕۆبۆتیک لە عێراق لە بەشەکانی میکاترۆنیکسی زانکۆکاندا کۆبووەتەوە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "University of Baghdad",
+          "title_ar": "جامعة بغداد",
+          "title_ckb": "زانکۆی بەغدا",
+          "url": "https://en.uobaghdad.edu.iq/",
+          "org": "UoB"
+        },
+        {
+          "title_en": "University of Kurdistan Hewlêr",
+          "title_ar": "جامعة كردستان أربيل",
+          "title_ckb": "زانکۆی کوردستان هەولێر",
+          "url": "https://en.wikipedia.org/wiki/University_of_Kurdistan_Hewl%C3%AAr",
+          "org": "UKH"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Academic stage only · No commercial humanoid or embodied-AI manufacturing in Iraq",
+      "short_blurb_ar": "مرحلة أكاديمية فقط · لا يوجد تصنيع تجاري للروبوتات البشرية في العراق حالياً",
+      "short_blurb_ckb": "تەنها قۆناغی ئەکادیمی · هیچ پیشەسازییەکی بازرگانی ڕۆبۆتی مرۆڤئاسا لە عێراق نییە",
+      "meta_desc_en": "Honest context on embodied AI in Iraq: academic computer-vision and mechatronics coursework only, with no commercial humanoid robotics manufacturing.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي المجسّد في العراق: يقتصر النشاط على المقررات والأبحاث الجامعية دون صناعة تجارية للروبوتات البشرية.",
+      "meta_desc_ckb": "پوختەی پشتڕاستکراوی زیرەکی دەستکردی جەستەیی لە عێراق: تەنها لێکۆڵینەوەی زانکۆییە و هیچ کارگەیەکی بازرگانی نییە.",
+      "context_note_en": "Editorial note: Iraq does not currently have commercial embodied-AI or humanoid-robot manufacturers. Activity is limited to university research in mechatronics, automation, and computer vision.",
+      "context_note_ar": "ملاحظة تحريرية: لا يوجد في العراق حالياً تصنيع تجاري للروبوتات البشرية أو الذكاء الاصطناعي المجسّد، ويقتصر المجال على أبحاث الجامعات الهندسية.",
+      "context_note_ckb": "تێبینی سەرنووسەر: لە ئێستادا هیچ کارگەیەکی بازرگانی ڕۆبۆتی مرۆڤئاسا لە عێراق نییە و چالاکییەکان تەنها لە زانکۆکاندان.",
+      "intro_en": [
+        "Relevant technical training takes place inside Iraq's engineering faculties such as the University of Baghdad, University of Technology–Iraq, and UKH."
+      ],
+      "intro_ar": [
+        "تُدرّس أسس الأتمتة والرؤية الحاسوبية داخل كليات الهندسة العراقية مثل جامعة بغداد والجامعة التكنولوجية وجامعة كردستان أربيل."
+      ],
+      "intro_ckb": [
+        "فێرکاری ئۆتۆمەیشن و بینینی کۆمپیوتەری لە کۆلێژەکانی ئەندازیاری زانکۆکانی عێراقدا دەخوێندرێت."
+      ],
+      "columns_en": [
+        "Institution",
+        "Role",
+        "City",
+        "Relevance"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "الدور",
+        "المدينة",
+        "الصلة"
+      ],
+      "columns_ckb": [
+        "دامەزراوە",
+        "ڕۆڵ",
+        "شار",
+        "پەیوەندی"
+      ],
+      "entries": [
+        {
+          "name_en": "University of Technology – Iraq",
+          "name_ar": "الجامعة التكنولوجية — العراق",
+          "name_ckb": "زانکۆی تەکنۆلۆجی – عێراق",
+          "cols_en": [
+            "Academic Engineering",
+            "Baghdad",
+            "Control systems and mechatronics engineering research"
+          ],
+          "cols_ar": [
+            "هندسة أكاديمية",
+            "بغداد",
+            "أبحاث هندسة السيطرة والنظم والميكاترونكس"
+          ],
+          "cols_ckb": [
+            "ئەندازیاری ئەکادیمی",
+            "بەغدا",
+            "لێکۆڵینەوەی کۆنترۆڵ و میکاترۆنیکس"
+          ],
+          "url": "https://uotechnology.edu.iq/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Current Stage",
+          "text": "Commercial deployment of physical AI systems in Iraq remains limited primarily to industrial telemetry in energy and port operations."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المرحلة الحالية",
+          "text": "يقتصر التطبيق التجاري للأنظمة المؤتمتة غالباً على قطاع الطاقة والعمليات الصناعية."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "قۆناغی ئێستا",
+          "text": "بەکارهێنانی بازرگانی سیستەمە ئۆتۆماتیکییەکان زیاتر لە کەرتی وزە و پیشەسازیدایە."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "University of Technology – Iraq",
+          "title_ar": "الجامعة التكنولوجية – العراق",
+          "title_ckb": "زانکۆی تەکنۆلۆجی – عێراق",
+          "url": "https://uotechnology.edu.iq/",
+          "org": "UoT Iraq"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Minimal retail presence · 21k gold dominates Iraq's jewellery market under COSQC hallmarking",
+      "short_blurb_ar": "حضور محدود جداً · يهيمن الذهب عيار 21 على سوق المجوهرات تحت إشراف الجهاز المركزي للتقييس",
+      "short_blurb_ckb": "بازاڕێکی زۆر سنووردار · زێڕی عەیار ٢١ زاڵە بەسەر بازاڕی زێڕینگریدا",
+      "meta_desc_en": "Honest context on lab-grown diamonds in Iraq: 21k gold bullion and traditional natural-diamond jewellery dominate, with minimal lab-grown retail.",
+      "meta_desc_ar": "نظرة موثّقة حول الألماس المصنّع مخبرياً في العراق: يهيمن الذهب عيار 21 والألماس الطبيعي على السوق مع حضور هامشي جداً للألماس المخبري.",
+      "meta_desc_ckb": "پوختەی پشتڕاستکراوی ئەڵماسی تاقیگەیی لە عێراق: زێڕی عەیار ٢١ زاڵە و ئەڵماسی تاقیگەیی زۆر سنووردارە.",
+      "context_note_en": "Editorial note: Iraq's jewellery trade—centred on historic gold souks in Baghdad, Erbil, Basra, and Najaf—is overwhelmingly focused on 21k gold bullion and natural diamonds. Lab-grown diamonds have negligible retail presence and no local manufacturing.",
+      "context_note_ar": "ملاحظة تحريرية: يتركز سوق المجوهرات في العراق على الذهب عيار 21 والألماس الطبيعي، مع حضور ضئيل جداً للألماس المصنّع مخبرياً دون أي إنتاج محلي.",
+      "context_note_ckb": "تێبینی سەرنووسەر: بازاڕی زێڕینگەری لە عێراق بە تەواوی لەسەر زێڕی عەیار ٢١ و ئەڵماسی سروشتی وەستاوە و ئەڵماسی تاقیگەیی بەرهەمهێنانی ناوخۆیی نییە.",
+      "intro_en": [
+        "Buyers evaluating diamonds in Iraq should rely on international gemological certification from GIA to verify whether a stone is natural or laboratory-grown."
+      ],
+      "intro_ar": [
+        "يُنصح دائماً بالاعتماد على الشهادات الدولية مثل GIA للتحقق من كون الألماس طبيعياً أم مصنّعاً مخبرياً."
+      ],
+      "intro_ckb": [
+        "بۆ دڵنیابوون لە جۆری ئەڵماس پێویستە پشت بە بڕوانامەی نێودەوڵەتی GIA ببەسترێت."
+      ],
+      "columns_en": [
+        "Standard",
+        "Role",
+        "Scope",
+        "Guidance"
+      ],
+      "columns_ar": [
+        "المعيار",
+        "الدور",
+        "النطاق",
+        "التوجيه"
+      ],
+      "columns_ckb": [
+        "پێوەر",
+        "ڕۆڵ",
+        "سنوور",
+        "ڕێنمایی"
+      ],
+      "entries": [
+        {
+          "name_en": "Gemological Institute of America (GIA)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "name_ckb": "پەیمانگای ئەڵماسی ئەمریکی (GIA)",
+          "cols_en": [
+            "International Grading Lab",
+            "Global",
+            "Primary independent report verifying natural vs. laboratory-grown diamonds"
+          ],
+          "cols_ar": [
+            "مختبر تصنيف دولي",
+            "عالمي",
+            "المرجع الدولي المستقل للتحقق من نوع وجودة الألماس"
+          ],
+          "cols_ckb": [
+            "تاقیگەی پۆلێنکردنی جیهانی",
+            "جیهانی",
+            "سەرچاوەی سەربەخۆ بۆ جیاکردنەوەی ئەڵماسی سروشتی و تاقیگەیی"
+          ],
+          "url": "https://www.gia.edu/laboratory-grown-diamond"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Gold Preference",
+          "text": "Iraqi households overwhelmingly treat 21k gold jewellery as a liquid store of value rather than opting for synthetic gemstones."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تفضيل الذهب",
+          "text": "يفضّل المستهلك العراقي الذهب عيار 21 لقيمته الادخارية وسهولة تسييله."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "خواستی زێڕ",
+          "text": "خێزانەکان بە زۆری زێڕی عەیار ٢١ وەک پاشەکەوت هەڵدەبژێرن."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "GIA – Laboratory-Grown Diamonds",
+          "title_ar": "معهد GIA – الألماس المصنّع مخبرياً",
+          "title_ckb": "GIA – ئەڵماسی تاقیگەیی",
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "org": "GIA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Early foundation stage · E-governance & telecom modernisation (CMC / KRG Digital); no sovereign GPU cluster yet",
+      "short_blurb_ar": "مرحلة تأسيس أولية · جهود التحول الرقمي وتحديث الاتصالات دون بنية حوسبة سيادية للذكاء الاصطناعي بعد",
+      "short_blurb_ckb": "قۆناغی سەرەتایی · هەوڵەکانی حکومەتی دیجیتاڵی؛ هێشتا ناوەندی کۆمپیوتەری سەروەری AI نییە",
+      "meta_desc_en": "Honest overview of sovereign AI and digital infrastructure in Iraq: federal digital-governance initiatives, CMC telecom oversight, and KRG digitalisation efforts.",
+      "meta_desc_ar": "نظرة موثّقة حول الذكاء الاصطناعي السيادي والبنية التحتية الرقمية في العراق: جهود الحكومة الإلكترونية وهيئة الإعلام والاتصالات والتحول الرقمي.",
+      "meta_desc_ckb": "پوختەی پشتڕاستکراوی زیرەکی دەستکردی سەروەری لە عێراق: هەوڵەکانی حکومەتی ئەلیکترۆنی و پەرەپێدانی ژێرخانی دیجیتاڵی.",
+      "context_note_en": "Editorial note: Iraq does not currently operate a sovereign AI compute cluster or a standalone statutory national AI framework. Public digital priorities focus on foundational e-government portals (Ur platform), payment modernisation led by the Central Bank of Iraq, and fibre/telecom expansion.",
+      "context_note_ar": "ملاحظة تحريرية: لا يمتلك العراق حالياً بنية حوسبة سيادية للذكاء الاصطناعي، وتركز الأولويات الرقمية الوطنية على بوابة أور للخدمات الحكومية الإلكترونية وتحديث المدفوعات الرقمية وتوسيع شبكات الألياف الضوئية.",
+      "context_note_ckb": "تێبینی سەرنووسەر: لە ئێستادا عێراق ناوەندێکی سەروەری زیرەکی دەستکردی نییە و لەپێشینەی کارەکان گەشەپێدانی حکومەتی ئەلیکترۆنی و پارەدانی دیجیتاڵی و تۆڕی فایبەرە.",
+      "intro_en": [
+        "Foundational digital infrastructure in Iraq is coordinated by the federal government's Ur e-Services portal, the Communications and Media Commission (CMC), the Central Bank of Iraq's electronic-payments push, and the Kurdistan Regional Government's Department of Information Technology."
+      ],
+      "intro_ar": [
+        "تتولى بوابة أور للخدمات الحكومية وهيئة الإعلام والاتصالات والبنك المركزي العراقي ودائرة تكنولوجيا المعلومات في إقليم كردستان قيادة مشاريع التحول الرقمي الأساسية."
+      ],
+      "intro_ckb": [
+        "ژێرخانی سەرەتایی دیجیتاڵی لە ڕێگەی پۆرتاڵی ئوور، کۆمیسیۆنی گەیاندن (CMC)، بانکی ناوەندی و فەرمانگەی تەکنەلۆژیای زانیاری هەرێمەوە بەڕێوەدەچێت."
+      ],
+      "columns_en": [
+        "Institution",
+        "Role",
+        "Scope",
+        "Digital Mandate"
+      ],
+      "columns_ar": [
+        "الجهة",
+        "الدور",
+        "النطاق",
+        "الاختصاص الرقمي"
+      ],
+      "columns_ckb": [
+        "دەزگا",
+        "ڕۆڵ",
+        "سنوور",
+        "ئەرکی دیجیتاڵی"
+      ],
+      "entries": [
+        {
+          "name_en": "Communications and Media Commission (CMC)",
+          "name_ar": "هيئة الإعلام والاتصالات العراقية (CMC)",
+          "name_ckb": "کۆمیسیۆنی ڕاگەیاندن و گەیاندن (CMC)",
+          "cols_en": [
+            "Telecom Regulator",
+            "Nationwide",
+            "Spectrum licensing, telecom infrastructure regulation, and digital policy"
+          ],
+          "cols_ar": [
+            "تنظيم الاتصالات",
+            "على مستوى البلاد",
+            "ترخيص الطيف الترددي وتنظيم البنية التحتية للاتصالات"
+          ],
+          "cols_ckb": [
+            "ڕێکخەری پەیوەندییەکان",
+            "سەرتاسەری عێراق",
+            "مۆڵەتی تۆڕەکان و ڕێکخستنی ژێرخانی پەیوەندییەکان"
+          ],
+          "url": "https://www.cmc.iq/"
+        },
+        {
+          "name_en": "Central Bank of Iraq – Digital Payments Modernisation",
+          "name_ar": "البنك المركزي العراقي — تحديث المدفوعات الرقمية",
+          "name_ckb": "بانکی ناوەندی عێراق – پارەدانی دیجیتاڵی",
+          "cols_en": [
+            "Financial Infrastructure",
+            "Nationwide",
+            "National POS, electronic-payment, and financial-inclusion rollout"
+          ],
+          "cols_ar": [
+            "بنية مالية رقمية",
+            "على مستوى البلاد",
+            "تعميم نقاط البيع والمدفوعات الإلكترونية والشمول المالي"
+          ],
+          "cols_ckb": [
+            "ژێرخانی دارایی",
+            "سەرتاسەری عێراق",
+            "فراوانکردنی پارەدانی ئەلیکترۆنی و بانکی"
+          ],
+          "url": "https://cbi.iq/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Foundational Priorities",
+          "text": "Expanding broadband fibre, digital identity, and electronic payments are Iraq's current building blocks ahead of future national AI compute."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أولويات البنية التحتية",
+          "text": "يمثل توسيع الألياف الضوئية والهوية الرقمية والمدفوعات الإلكترونية المرحلة التأسيسية الراهنة في العراق."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "لەپێشینەکانی ئێستا",
+          "text": "فراوانکردنی ئینتەرنێتی فایبەر و پارەدانی ئەلیکترۆنی قۆناغی بنەڕەتی ئێستان."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Communications and Media Commission (CMC)",
+          "title_ar": "هيئة الإعلام والاتصالات العراقية",
+          "title_ckb": "کۆمیسیۆنی ڕاگەیاندن و گەیاندن",
+          "url": "https://www.cmc.iq/",
+          "org": "CMC Iraq"
+        },
+        {
+          "title_en": "Central Bank of Iraq",
+          "title_ar": "البنك المركزي العراقي",
+          "title_ckb": "بانکی ناوەندی عێراق",
+          "url": "https://cbi.iq/",
+          "org": "CBI"
+        }
+      ]
+    },
+    "camel-racing": {
+      "is_context_page": true,
+      "short_blurb_en": "Traditional desert heritage only · Informal Bedouin festivals in Muthanna & Anbar; no international stadium circuit",
+      "short_blurb_ar": "تراث بدوي تقليدي · فعاليات محلية محدودة في المثنى والأنبار دون مضامير دولية دائمة",
+      "short_blurb_ckb": "کەلەپووری نەریتی بیابان · چالاکی ناوخۆیی لە موسەننا و ئەنبار بێ یاریگای نێودەوڵەتی",
+      "meta_desc_en": "Honest context on camel racing in Iraq: traditional camel herding and occasional local heritage festivals in southern and western desert governorates (Muthanna, Anbar, Basra), with no permanent international stadium circuit.",
+      "meta_desc_ar": "نظرة موثّقة حول سباقات الهجن في العراق: تربية الإبل التقليدية ومهرجانات محلية محدودة في بادية المثنى والأنبار والبصرة دون مضامير دولية دائمة.",
+      "meta_desc_ckb": "پوختەی پشتڕاستکراوی پێشبڕکێی حوشتر لە عێراق: بەخێوکردنی نەریتی حوشتر لە بیابانەکانی باشوور و ڕۆژئاوا، بەبێ بوونی یاریگای نێودەوڵەتی.",
+      "context_note_en": "Editorial note: Iraq has a deep-rooted desert camel-herding tradition across Muthanna (Samawah), Anbar, Najaf, and Basra, with occasional local Bedouin festivals, but it does not operate a permanent international camel-racing stadium circuit comparable to the GCC, Egypt, or Jordan.",
+      "context_note_ar": "ملاحظة تحريرية: يمتلك العراق تقليداً بدوياً عريقاً في تربية الإبل في بادية المثنى والأنبار والنجف والبصرة مع فعاليات تراثية محلية متفرقة، لكنه لا يضم حالياً مضامير دولية دائمة لسباقات الهجن على غرار دول الخليج ومصر والأردن.",
+      "context_note_ckb": "تێبینی سەرنووسەر: عێراق نەریتێکی کۆنی بەخێوکردنی حوشتری لە بیابانەکانی موسەننا و ئەنبار و بەسرە هەیە، بەڵام خاوەنی یاریگا و پاڵەوانێتی نێودەوڵەتی بەردەوام نییە.",
+      "intro_en": [
+        "Camel husbandry in Iraq is primarily agricultural and cultural—valued for milk, meat, and desert heritage in southern and western governorates—rather than an organised commercial racing circuit."
+      ],
+      "intro_ar": [
+        "ترتبط تربية الإبل في العراق أساساً بالإنتاج الزراعي والتراث البدوي في البادية الجنوبية والغربية أكثر من كونها رياضة سباقات احترافية."
+      ],
+      "intro_ckb": [
+        "بەخێوکردنی حوشتر لە عێراق زیاتر پەیوەندی بە کشتوکاڵ و کەلەپووری بیابانەوە هەیە نەک وەرزشی پێشبڕکێی پیشەگەرانە."
+      ],
+      "columns_en": [
+        "Context",
+        "Region",
+        "Status",
+        "Notes"
+      ],
+      "columns_ar": [
+        "السياق",
+        "المنطقة",
+        "الحالة",
+        "ملاحظات"
+      ],
+      "columns_ckb": [
+        "دۆخ",
+        "ناوچە",
+        "بارودۆخ",
+        "تێبینی"
+      ],
+      "entries": [
+        {
+          "name_en": "Southern & Western Desert Camel Heritage",
+          "name_ar": "تراث الإبل في البادية الجنوبية والغربية",
+          "name_ckb": "کەلەپووری حوشتر لە بیابانەکانی باشوور و ڕۆژئاوا",
+          "cols_en": [
+            "Muthanna (Samawah), Anbar & Basra",
+            "Informal local heritage",
+            "Occasional community camel festivals; no permanent automated international racetrack"
+          ],
+          "cols_ar": [
+            "المثنى والأنبار والبصرة",
+            "تراث محلي غير رسمي",
+            "مهرجانات محلية متفرقة دون مضمار دولي دائم"
+          ],
+          "cols_ckb": [
+            "موسەننا، ئەنبار و بەسرە",
+            "کەلەپووری ناوخۆیی",
+            "فیستیڤاڵی ناوخۆیی سنووردار بەبێ یاریگای نێودەوڵەتی"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Al-Muthanna_Governorate"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Regional Racing Hubs",
+          "text": "Organised international Arab camel racing is centred in the UAE, Qatar, Saudi Arabia, Kuwait, Oman, Jordan (Wadi Rum), and Egypt (Sharm El Sheikh)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "مراكز السباقات الإقليمية",
+          "text": "تتركز بطولات الهجن الدولية المنظمة في الإمارات وقطر والسعودية والكويت وعُمان والأردن ومصر."
+        }
+      ],
+      "facts_ckb": [
+        {
+          "title": "ناوەندە هەرێمییەکان",
+          "text": "پێشبڕکێی نێودەوڵەتی حوشتر زیاتر لە ئیمارات، قەتەر، سعودیە، ئوردن و میسر ئەنجام دەدرێت."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO – Iraq Heritage Overview",
+          "title_ar": "اليونسكو – نظرة على التراث العراقي",
+          "title_ckb": "یونسکۆ – کەلەپووری عێراق",
+          "url": "https://whc.unesco.org/en/statesparties/iq/",
+          "org": "UNESCO"
+        }
+      ]
+    }
+  }
+}
