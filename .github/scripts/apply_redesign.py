@@ -1573,7 +1573,7 @@ def mea_main():
                  (S["nav_data"],r_root+"data.html"),(S["nav_notify"],"#newsletter"),("infinitle.com","https://infinitle.com/")]
         else:
             nav=[(T("Countries","الدول"),"index.html#countries"),(T("United Arab Emirates","الإمارات"),"uae.html"),
-                 (T("Data","البيانات"),"data.html"),(T("Notify me","أبلغني"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
+                 (T("Data","البيانات"),"data.html"),(T("Newsletter","النشرة البريدية"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
         h=build_head(D,cfg,lang,depth_root,title,"\n".join(seo))
         h=h.replace("</style>",MEA_CSS+"\n"+MEA_TOPIC_CSS+"\n</style>",1)
         hdr=build_header(D,cfg,lang,depth_lang,nav,alt)
@@ -1621,17 +1621,11 @@ def mea_main():
     def newsletter(lang,c=None):
         ar=lang=="ar"
         s=build_newsletter_section(D,lang)
-        has_live = (c and (c[0]=="uae" or c[0] in country_data))
-        if c:
-            old_h="اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
-            new_h=(f"أبلغني بتحديثات أدلة {c[2]}" if has_live else f"أبلغني عند إطلاق أدلة {c[2]}") if ar else (f"Get updates on {c[1]} guides" if has_live else f"Notify me when {c[1]} guides launch")
-        else:
-            old_h="اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
-            new_h="أبلغني عند إطلاق أدلة جديدة" if ar else "Notify me when new country guides launch"
+        old_h="اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
+        new_h="النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
         s=s.replace(f"<h2>{old_h}</h2>",f"<h2>{E(new_h)}</h2>")
         s=re.sub(r'(<div><p class="eyebrow">.*?</p><h2>.*?</h2><p>).*?(</p></div>)',
-                 lambda m:m.group(1)+("اشترك في النشرة البريدية لشبكة Infinitle لتصلك أخبار إطلاق الأدلة الجديدة وتحديثاتها في دول الشرق الأوسط." if ar else "Join the Infinitle network newsletter for updates and newly published country guides across the Middle East.")+m.group(2),s,flags=re.S)
-        s=s.replace(">اشترك</button>",">أبلغني</button>").replace(">Subscribe</button>",">Notify me</button>")
+                 lambda m:m.group(1)+("نشرة موحّدة عبر جميع مواقع شبكة Infinitle الـ 18 (17 دليلاً متخصصاً + middleeastagent.com): بيانات جديدة وأدلة محدثة وأبرز التحولات — بلا رسائل مزعجة." if ar else "One shared briefing across all 18 Infinitle network publications (17 specialist guides + middleeastagent.com): new datasets, updated guides, and key shifts — zero spam.")+m.group(2),s,flags=re.S)
         s=s.replace(f'Newsletter signup – {D}',f'Newsletter signup – {D}'+(f' – {c[1]}' if c else ''))
         if c:
             field=f'<input type="hidden" name="language" value="{lang}">'
@@ -1675,7 +1669,7 @@ def mea_main():
           f'<section class="hero"><div class="wrap mea-hero"><div>'
           f'<p class="eyebrow">{T(f"Infinitle network · {n_live_countries} of 12 countries live",f"شبكة Infinitle · {n_live_countries} من 12 دولة متاحة الآن")}</p>'
           f'<h1>{T("The Middle East, country by country","الشرق الأوسط، دولةً بعد دولة")}</h1>'
-          f'<p class="lead">{T("middleeastagent.com brings the independent, source-verified guides of the Infinitle network to the wider Middle East, starting with the Gulf. Explore our live country guides and discover the countries launching next.","ينقل موقع middleeastagent.com أدلة شبكة Infinitle المستقلة والموثّقة بالمصادر إلى مختلف دول الشرق الأوسط، بدءاً بدول الخليج. استكشف أدلة الدول المتاحة الآن وتعرّف على الدول القادمة.")}</p>'
+          f'<p class="lead">{T("middleeastagent.com brings the independent, source-verified guides of the Infinitle network to the wider Middle East. Explore all 12 live country guides across 17 specialist topics each, in 5 languages.","ينقل موقع middleeastagent.com أدلة شبكة Infinitle المستقلة والموثّقة بالمصادر إلى مختلف دول الشرق الأوسط. استكشف أدلة الدول الـ 12 المتاحة الآن عبر 17 موضوعاً متخصصاً لكل دولة، بخمس لغات.")}</p>'
           f'<form class="search" id="site-search" role="search"><input type="search" placeholder="{ph}" aria-label="{ph}"><button type="submit">{T("Search","بحث")}</button></form>'
           f'<div class="chips">{chips}</div></div>'
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
@@ -1685,7 +1679,7 @@ def mea_main():
                   T(gcc_sub_en,gcc_sub_ar),
                   country_tiles(lang,COUNTRIES[:6]))
         home+=sec("wider-region",T("Beyond the Gulf","خارج الخليج"),T("The wider Middle East and North Africa","الشرق الأوسط وشمال أفريقيا"),
-                  T("More countries will follow as the network expands.","ستنضم دول أخرى مع توسع الشبكة."),
+                  T("All 6 wider Middle East and North Africa countries are now live with 17 sourced guides each.","جميع دول الشرق الأوسط وشمال أفريقيا الست متاحة الآن مع 17 دليلاً موثّقاً لكل دولة."),
                   country_tiles(lang,COUNTRIES[6:]),True)
         home+=f'<section class="section"><div class="wrap"><div class="data-callout"><div><strong>{T("Middle East country data","بيانات دول الشرق الأوسط")}</strong><span>{T("Compare population, capitals, currencies and official languages across 12 countries.","قارن عدد السكان والعواصم والعملات واللغات الرسمية في 12 دولة.")}</span></div><a href="data.html">{T("Explore the dataset","تصفح البيانات")}</a></div></div></section>\n'
         about=(f'<section class="section"><div class="wrap"><div class="about"><div>'
@@ -1696,7 +1690,7 @@ def mea_main():
                f'</div></div></div></section>\n')
         home+=about+newsletter(lang)+build_network_section(D,lang)
         render(lang,"index.html",T("middleeastagent.com — Middle East guides, country by country","middleeastagent.com — أدلة الشرق الأوسط دولةً بعد دولة"),
-               T("The Middle East expansion of the Infinitle network. Explore live sourced guides across the Gulf and upcoming countries across the region.","امتداد شبكة Infinitle إلى الشرق الأوسط. استكشف الأدلة الموثّقة المتاحة في دول الخليج والدول القادمة في المنطقة."),home)
+               T("Explore live, source-verified guides across 12 Middle East countries and 17 specialist topics in 5 languages, part of the Infinitle network.","استكشف الأدلة المستقلة والموثّقة عبر 12 دولة في الشرق الأوسط و17 موضوعاً متخصصاً بخمس لغات، ضمن شبكة Infinitle."),home)
 
         for c in COUNTRIES:
             c_slug=c[0]

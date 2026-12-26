@@ -56,10 +56,10 @@ UI_EXTRA = {
 NL_EXTRA = {
     "fr": dict(
         ey="Newsletter du réseau Infinitle",
-        h2="Recevez les mises à jour vérifiées",
-        p="Recevez les nouvelles données et guides vérifiés de {domain} et des 18 sites du réseau Infinitle.",
+        h2="Newsletter du réseau Infinitle",
+        p="Une seule newsletter partagée pour les 18 publications du réseau Infinitle (17 guides spécialisés + middleeastagent.com) : nouvelles données, guides mis à jour et tendances clés — zéro spam.",
         ph="Votre adresse e-mail",
-        btn="Me prévenir",
+        btn="S'inscrire",
         consent="J'accepte de recevoir la newsletter du réseau Infinitle et je peux me désinscrire à tout moment.",
         f_t1="Newsletter du réseau Infinitle",
         f_t2="Nouveaux guides et données vérifiées des 18 sites du réseau Infinitle.",
@@ -69,10 +69,10 @@ NL_EXTRA = {
     ),
     "tr": dict(
         ey="Infinitle Ağı Bülteni",
-        h2="Doğrulanmış güncellemeleri alın",
-        p="{domain} ve 18 sitelik Infinitle ağından yeni veri setleri ve doğrulanmış rehber güncellemeleri.",
+        h2="Infinitle Ağı Bülteni",
+        p="18 Infinitle ağı yayınının tamamı için tek ortak bülten (17 uzman rehber + middleeastagent.com): yeni veri setleri, güncellenen rehberler ve temel gelişmeler — spam yok.",
         ph="E-posta adresiniz",
-        btn="Beni bilgilendir",
+        btn="Abone ol",
         consent="Infinitle ağı bültenini almayı kabul ediyorum; istediğim zaman abonelikten çıkabilirim.",
         f_t1="Infinitle Ağı Bülteni",
         f_t2="18 sitelik Infinitle ağından doğrulanmış rehberler ve yeni veriler tek bültende.",
@@ -82,10 +82,10 @@ NL_EXTRA = {
     ),
     "ckb": dict(
         ey="نامەی هەواڵی تۆڕی Infinitle",
-        h2="نوێکارییە پشتڕاستکراوەکان وەربگرە",
-        p="نوێکاری و ڕێنماییە پشتڕاستکراوەکانی {domain} و هەر ١٨ ماڵپەڕی تۆڕی Infinitle لە یەک نامەدا.",
+        h2="نامەی هەواڵی تۆڕی Infinitle",
+        p="یەک نامەی هەواڵی هاوبەش بۆ هەر ١٨ بڵاوکراوەی تۆڕی Infinitle (١٧ ڕێنمایی تایبەت + middleeastagent.com): داتای نوێ و ڕێنمایی نوێکراوە — بێ سپام.",
         ph="ناونیشانی ئیمەیڵەکەت",
-        btn="ئاگادارم بکەرەوە",
+        btn="بەشداربە",
         consent="ڕازیم بە وەرگرتنی نامەی هەواڵی تۆڕی Infinitle و هەر کاتێک بمەوێت دەتوانم هەڵیبوەشێنمەوە.",
         f_t1="نامەی هەواڵی تۆڕی Infinitle",
         f_t2="ڕێنمایی و داتا پشتڕاستکراوەکانی ١٨ ماڵپەڕی تۆڕی Infinitle لە یەک نامەدا.",
@@ -157,7 +157,7 @@ TOPICS_I18N = {
 
 STRINGS = {
     "fr": dict(
-        nav_countries="Pays", nav_uae="Émirats arabes unis", nav_data="Données", nav_notify="Alertes",
+        nav_countries="Pays", nav_uae="Émirats arabes unis", nav_data="Données", nav_notify="Newsletter",
         live="En ligne", capital="Capitale : {cap}",
         explore_topics="Explorer les thèmes", all_countries="Tous les pays",
         topics_ey="Sujets", topics_h="Guides vérifiés pour {country}",
@@ -182,7 +182,7 @@ STRINGS = {
         meta_country="Guides vérifiés pour {country} sur middleeastagent.com : {n} thèmes documentés à partir de sources officielles.",
     ),
     "tr": dict(
-        nav_countries="Ülkeler", nav_uae="BAE", nav_data="Veriler", nav_notify="Bildirim al",
+        nav_countries="Ülkeler", nav_uae="BAE", nav_data="Veriler", nav_notify="Bülten",
         live="Yayında", capital="Başkent: {cap}",
         explore_topics="Konuları keşfet", all_countries="Tüm ülkeler",
         topics_ey="Konular", topics_h="{country} için doğrulanmış rehberler",
@@ -207,7 +207,7 @@ STRINGS = {
         meta_country="middleeastagent.com üzerinde {country} için doğrulanmış rehberler: resmi kaynaklara dayalı {n} konu.",
     ),
     "ckb": dict(
-        nav_countries="وڵاتەکان", nav_uae="ئیمارات", nav_data="داتاکان", nav_notify="ئاگادارم بکەرەوە",
+        nav_countries="وڵاتەکان", nav_uae="ئیمارات", nav_data="داتاکان", nav_notify="هەواڵنامە",
         live="بەردەستە", capital="پایتەخت: {cap}",
         explore_topics="بابەتەکان ببینە", all_countries="هەموو وڵاتەکان",
         topics_ey="بابەتەکان", topics_h="ڕێنماییە پشتڕاستکراوەکان بۆ {country}",
