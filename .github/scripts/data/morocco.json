@@ -75,7 +75,9 @@
             "میراتی جیهانیی یونیسکۆ (1981)",
             "فەز",
             "گەورەترین مەدینی شارستانی بێ ئۆتۆمبێل و ماڵی (القراويين) ( دامەزراوە لە ساڵی 859 عیسوی)"
-          ]
+          ],
+          "name_tr": "Fez Medine",
+          "name_ckb": "مەدینای فێز"
         },
         {
           "name_en": "Medina of Marrakesh",
@@ -106,7 +108,9 @@
             "میراتی جیهانیی یونیسکۆ (1985)",
             "مەریخ",
             "مزگەوتی کوتوبیە، باخیە و کۆشکی ئەلبەدی، گۆڕەکانی سەعدی و گۆڕەپانی جمەعە ئەلفنا"
-          ]
+          ],
+          "name_tr": "Marrakesh Medine",
+          "name_ckb": "مەدینای مراکێش"
         },
         {
           "name_en": "Rabat, Modern Capital and Historic City",
@@ -137,7 +141,9 @@
             "میراتی جیهانی یۆنەسکۆ (2012)",
             "رابات",
             "کاسباى ئودایەکان، بورجى حەسەن، چێلا و شارستانییەتى پلانی سەرەتای سەدەی بیستەم"
-          ]
+          ],
+          "name_tr": "Rabat, Modern Başkent ve Tarihi Şehir",
+          "name_ckb": "رابات، پایتەختی سەردەم و شارێکی مێژوویی"
         },
         {
           "name_en": "Ksar of Aït-Ben-Haddou",
@@ -168,7 +174,9 @@
             "میراتی جیهانیی یونیسکۆ (1987)",
             "ئۆارزازات (درا-تافیلاڵێت)",
             "کاروانێکی مۆڵەتی زەمینیی بەهێز لە درێژەی ڕێڕەوی مێژوویی سەر بە سەحەرا"
-          ]
+          ],
+          "name_tr": "Aït-Ben-Haddou'nun Ksarı",
+          "name_ckb": "کزارى ئایت بن هادۆ"
         },
         {
           "name_en": "Archaeological Site of Volubilis",
@@ -199,7 +207,9 @@
             "میراتی جیهانیی یونیسکۆ (1997)",
             "نزیک مەکنە",
             "باشترین پارێزراوەی شاری ڕۆمانی لە باکووری ئەفریقا لەگەڵ مۆزاییکەکانی لە شوێنی خۆیدا و قوسەی سەرکەوتن"
-          ]
+          ],
+          "name_tr": "Volubilis'in Arkeolojik Sitesi",
+          "name_ckb": "شوێنەواری ڤولوبلیس"
         },
         {
           "name_en": "Medina of Essaouira (formerly Mogador)",
@@ -230,7 +240,9 @@
             "میراتی جیهانیی یونیسکۆ (2001)",
             "ئيساویرا",
             "بەندەری دەریای ئەتلانتیک لە سەدەی ١٨ دا کە تێکەڵی بیناسازی سەربازیی باکووری ئەفریقا و ئەوروپا دەکات"
-          ]
+          ],
+          "name_tr": "Essaouira Medine (eski Mogador)",
+          "name_ckb": "مەدینای ئیساویرە (کوردی پێشوو)"
         },
         {
           "name_en": "Historic City of Meknes, Medina of Tétouan & El Jadida",
@@ -261,7 +273,9 @@
             "سێ شوێنەواری جیهانیی یونسکۆ",
             "مێکنیس، تیتوان و ئێل جادیدا",
             "باب مەنسور و پایتەختی ئیسماعیلی (1996) ، تیتۆوانی ئاندالوس (1997) و زەوهەری مازگان (2004)"
-          ]
+          ],
+          "name_tr": "Meknes Tarihi Şehri, Tétouan ve El Jadida Medine",
+          "name_ckb": "شاری مێژوویی مەکنە، مەدینای تیتوان و ئێل جادیدا"
         },
         {
           "name_en": "Musée Yves Saint Laurent Marrakech & Jardin Majorelle",
@@ -292,7 +306,9 @@
             "دامەزراوەی کولتووری و مۆزەخانە",
             "مەریخ",
             "مۆزەخانەی جلوبەرگ کە لەلایەن ستۆدیۆی کۆی دیزاین کراوە، مۆزەخانەی بەربەر و باخچەی بوتانیکی ژاک مۆرێل"
-          ]
+          ],
+          "name_tr": "Musée Yves Saint Laurent Marrakech & Jardin Majorelle",
+          "name_ckb": "مۆزێ ئیڤ سین لۆرێن مەریخ و جاردین مۆرێل"
         }
       ],
       "facts_en": [
@@ -360,6 +376,14 @@
           "title": "نۆ شوێنەواری جیهانیی یونسکۆ",
           "text": "مۆروکۆ ٩ شوێنەواری فەرهەنگی لە لیستی میراتی جیهانیی یونیسکۆدا تۆمارکراوە و هەروەها میراتی نامەردی دەوڵەمەند کە لەوانە جێما ئەل فنا و تان تان موسسم."
         }
+      ],
+      "intro_tr": [
+        "Fas'ta UNESCO Dünya Mirası Listesi'ne kaydedilen dokuz kültürel mülk bulunmaktadır. Bu şehirler imparatorluk medinalarını (Fez, Marrakesh, Meknes, Rabat), Roma Volubilis'ini, Portekiz Mazagan'ını (El Jadida), Atlantik Essaouira'yı, Andalusia Tetouan'ı ve Aït-Ben-Haddou'nun toprak ksarını kapsıyor.",
+        "Müzeler yönetimi, Jardin Majorelle ve Musée Yves Saint Laurent Marrakech gibi önemli özel kuruluşlarla birlikte Fondation Nationale des Musées (FNM) tarafından desteklenir."
+      ],
+      "intro_ckb": [
+        "مۆڕۆک نۆ شوێنەوارێکی کەلتوری هەیە کە لە لیستی میراتی جیهانی یونیسکۆدا تۆمارکراوە - کە تێیدا مەدینا ئیمپراتۆرییەکان (فێز، ماراکێش، مەکنە، رابات) ، ڤولوبلیس ڕۆمانی، مازاغانی پۆرتووگالی (ئێل جادیدا) ، ئیتلانتیک ئيساویرا، تەتۆوان ئاندالوس و کزارە خاکەکەی ئایت بن هادوو تێدایە.",
+        "بەڕێوەبردنی مۆزەخانەکان لەلایەن فۆنداسیۆنی نەتەوەیی مۆزەخانەکان (FNM) وە پاڵ دامەزراوە تایبەتییە دیارەکانی وەک جاردین مۆرێل و مۆزەخانەی یڤس سان لۆرەن مەریخەوە بەستراوە."
       ]
     },
     "international-schools": {
@@ -426,7 +450,9 @@
             "دیپلۆما ئەمریکی / IB",
             "کازابلانکا",
             "دامەزراوە لە ساڵی ١٩٧٣، قوتابخانەی NEASC و IB کە بەھۆی دامەزراندنی تۆڕی کۆمەڵایەتیی تۆڕی کۆمەڵایەتیی (K-12)"
-          ]
+          ],
+          "name_tr": "Casablanca American School (CAS)",
+          "name_ckb": "قوتابخانەی ئەمریکی کاسابلانکا (CAS)"
         },
         {
           "name_en": "Rabat American School (RAS)",
@@ -457,7 +483,9 @@
             "دیپلۆما ئەمریکی / IB",
             "رابات",
             "دامەزراوە لە ساڵی ١٩٦٢، قوتابخانەی دیپلۆماسی و نێودەوڵەتی بێ قازانج کە لەلایەن MSA و IBەوە akreditable"
-          ]
+          ],
+          "name_tr": "Rabat Amerikan Okulu (RAS)",
+          "name_ckb": "قوتابخانەی ئەمریکی رابات (RAS)"
         },
         {
           "name_en": "Lycée Lyautey (AEFE)",
@@ -488,7 +516,9 @@
             "نیشتمانیی فەڕەنسی (باکالۆریات)",
             "کازابلانکا",
             "دامەزراوە لە ساڵی ١٩٢١؛ یەکێک لە گەورەترین لیكسییە فەرەنسییەکان کە لەلایەن AEFEەوە بەڕێوەدەبرێت لە جیهاندا"
-          ]
+          ],
+          "name_tr": "Lycée Lyautey (AEFE)",
+          "name_ckb": "لیكسیۆ لیۆتی (AEFE)"
         },
         {
           "name_en": "Lycée Descartes (AEFE)",
@@ -519,7 +549,9 @@
             "نیشتمانیی فەڕەنسی (باکالۆریات)",
             "رابات",
             "قوتابخانەی ناوەندی فەرەنسی لە پایتەختی مەغریب کە لەلایەن AEFE بەڕێوەدەبرێت"
-          ]
+          ],
+          "name_tr": "Lise Descartes (AEFE)",
+          "name_ckb": "لیكسیۆ دیكارت (AEFE)"
         },
         {
           "name_en": "George Washington Academy (GWA)",
@@ -550,7 +582,9 @@
             "ئەمریکی / AP",
             "دار بوازا، کازابلانکا",
             "دامەزراوە لە ساڵی ١٩٩٨، قوتابخانەی نێودەوڵەتی ئەمریکی مۆڵەتی MSA لەگەڵ دەوڵەمەندکردنی سێ زمان"
-          ]
+          ],
+          "name_tr": "George Washington Akademisi (GWA)",
+          "name_ckb": "ئەکادیمیای جۆرج واشنتن (GWA)"
         },
         {
           "name_en": "American School of Marrakesh (ASM)",
@@ -581,7 +615,9 @@
             "ئەمریکی / AP",
             "مەریخ",
             "دامەزراوە لە ساڵی ١٩٩٥، قوتابخانەی K-12 کە لەلایەن MSAەوە مۆڵەتی پێدراوە و خزمەت بە کۆمەڵگەی نێودەوڵەتی مارەکێشی دەکات"
-          ]
+          ],
+          "name_tr": "Marrakesh Amerikan Okulu (ASM)",
+          "name_ckb": "قوتابخانەی ئەمریکی مراکێش (ASM)"
         }
       ],
       "facts_en": [
@@ -649,6 +685,12 @@
           "title": "ڕێڕەوەکانی زۆر زمان",
           "text": "قوتابخانەکانی نێودەوڵەتی لە مەغریب بە شێوەیەکی ئاسایی فێرکردنی ئینگلیزی یان فەرەنسی بە زمانی عەرەبی و ئیسپانی/فەڕەنسی پێکەوە دەبەستن."
         }
+      ],
+      "intro_tr": [
+        "Fas, dünyanın en büyük AEFE Fransız uluslararası okul ağlarından birini, Casablanca, Rabat, Tanger ve Marrakech'teki Amerikan, IB ve İngiliz kampüsleri ile birlikte ev sahipliği yapıyor."
+      ],
+      "intro_ckb": [
+        "مەغریب یەکێک لە گەورەترین تۆڕەکانی قوتابخانەی نێودەوڵەتی فەرەنسی AEFE لە جیهاندا لەگەڵ دامەزراوەکانی ئەمریکی، IB و بەریتانی لە کاسابلانکا، رابات، تانجیەر و مارەکێشی میوانداری دەکات."
       ]
     },
     "property-communities": {
@@ -718,7 +760,9 @@
             "تۆمارکردنی زەوییەکانی حکومەت",
             "لە سەرانسەری وڵاتدا",
             "دەسەڵاتی فەرمی دەرکردنی Titre Foncier (بەشی سەرمایەی خاوەندارێتی) و چاودێریی دیجیتاڵی موهەفاداتی"
-          ]
+          ],
+          "name_tr": "ANCFCC - Ulusal Toprak Kaydı ve Kadastı",
+          "name_ckb": "ANCFCC - تۆماری نیشتمانی زەوی و کاستر"
         },
         {
           "name_en": "Casa Anfa & Casablanca Finance City District",
@@ -749,7 +793,9 @@
             "ناوەندی شارستانیی نەخشەڕێگای سەرکردەیی",
             "کازابلانکا",
             "ناوچەی بازرگانی و نیشتەجێبوون و پارکێکی بەردەوام کە 350 هێکتارە لەسەر فڕۆکەخانەی پێشووی ئەنفا دروستکراوە"
-          ]
+          ],
+          "name_tr": "Casa Anfa & Casablanca Finans Şehri Bölgesi",
+          "name_ckb": "شارۆچکەی دارایی کازا ئەنفا و کازابلانکا"
         },
         {
           "name_en": "Bouregreg Valley & Rabat Souissi",
@@ -780,7 +826,9 @@
             "ناوچەکانی دیپلۆماسی و کەناری دەریا",
             "رابات سالێ",
             "گەڕەکی باڵیۆزخانەی سوسی لە پاڵ دەروازەی بورێگرێگ، شانۆی گەورەی رابات و تاوەری محەمەد شەشەم"
-          ]
+          ],
+          "name_tr": "Bouregreg Vadisi & Rabat Souissi",
+          "name_ckb": "دۆڵی بورێگرگ و رابات سوسی"
         },
         {
           "name_en": "Marrakech Palmeraie, Hivernage & Historic Riads",
@@ -811,7 +859,9 @@
             "نیشتەجێبوونى کۆڕۆت و میرات",
             "مەریخ",
             "ڤیلایەکانی پێشووی گۆڵف لە درێژەی روتی د ئیل اوریکا/ ئامیزمیز، نیشتەجێبوونەکانی هاوین و رێگای نوێ کراوەکانی مەدینا"
-          ]
+          ],
+          "name_tr": "Marrakech Palmeraie, Hivernage & Historic Riads",
+          "name_ckb": "مارەکێش Palmeraie، Hivernage & Historic Riads"
         },
         {
           "name_en": "Office des Changes (Foreign Currency Repatriation)",
@@ -842,7 +892,9 @@
             "ڕێكخەری دراو",
             "لە سەرانسەری وڵاتدا",
             "گەرەنتی گەڕانەوەی تەواوی داهات و قازانجی سەرمایەداری کاتێک کە موڵک بە دراوێکی بیانی لە ڕێگەی هەژماری دیرامی گۆڕاوەوە دارایی دەکرێتەوە"
-          ]
+          ],
+          "name_tr": "Değişiklikler Bürosu (Yabancı Para Çekimi)",
+          "name_ckb": "ئۆفیسی گۆڕان (گەڕانەوەی دراوەکانی دەرەوە)"
         }
       ],
       "facts_en": [
@@ -910,6 +962,14 @@
           "title": "یاسای دیرامی گۆڕراو",
           "text": "کڕیارانی بیانی پێویستە پارەی کڕین بە دراوی بیانی لە ڕێگەی بانکی مەغریبەوە (لێکراو بۆ نوسینگەی گۆڕان) گواستنەوە بۆ مافەکانی گەڕاندنەوەی گەرەنتی لە کاتی دووبارە فرۆشتنەوە."
         }
+      ],
+      "intro_tr": [
+        "Marokko'nun en önemli konut bölgelerinden bazıları Casablancasın Anfa ve yeni Casa Anfa kent merkezi, Rabat'ın diplomatik Souissi ve Bouregreg Marina, Marrakech'in tarihi Medina riads ve Palmeraie golf alanları ve Tanger'in Akdeniz Körfezi.",
+        "Yabancı bireylerin kendi mülkiyetine sahip olması, Ulusal Toprak Koruma, Kadastır ve Kartografi Ajansı (ANCFCC) ile kayıtlı kent, konut ve ticari isimli mülkiyet (Titre Foncier) için izin verilir; tarım arazi özel tarım dışı meslek izni (AVNA) gerektirir."
+      ],
+      "intro_ckb": [
+        "ناوچە نیشتەجێیە سەرەکییەکانی مەغریب بریتین لە قەزای ئەنفا لە کاسابلانکا و شارەدێی نوێی قەزای ئەنفا، سۆسی دیپلۆماسی و بورێگرێگ مارینا لە رابات، ڕیادەکانی مێژوویی مەدینای مەریخ و کۆڵاکانی گۆڵفی پالمەرای و کەنداوی ناوەڕاست لە تانجیەر.",
+        "خاوەندارێتی خاوەندارێتی لەلایەن کەسانی بیانیەوە بۆ موڵکێکی شارەوانی و نیشتەجێبوون و بازرگانی ڕێگە پێدراوە (Titre Foncier) کە لە ئاژانسی نیشتمانیی پاراستنی زەوی و کاستر و کارتوگرافی (ANCFCC) تۆمار کراوە؛ زەوی کشتوکاڵی پێویستی بە مۆڵەتی تایبەت بۆ پیشەسازیی کشتوکاڵی نییە (AVNA)."
       ]
     },
     "fine-dining": {
@@ -976,7 +1036,9 @@
             "زمانی مۆڕۆکانی-فەڕەنسی هاوچەرخ",
             "کازابلانکا",
             "ژمارە 11 لە 50 باشترین رستۆرانتەکانی ناوچەی MENA لە ساڵی 2026 و باشترین رستۆرانتەکانی مەغریب لە ساڵی 2026"
-          ]
+          ],
+          "name_tr": "Tablo 3 (Sef Fayçal Bettioui)",
+          "name_ckb": "مه زجێ 3 (شاف فایچال بتیووی)"
         },
         {
           "name_en": "La Grande Table Marocaine (Royal Mansour)",
@@ -1007,7 +1069,9 @@
             "ئاشوبازانی بەرز لە مەغریب",
             "مەریخ",
             "ژمارە 19 لە 50 باشترین خەڵاتی ساڵی 2026 و هونەری میوانپەروەریی ساڵی 2026"
-          ]
+          ],
+          "name_tr": "La Grande Table Marocaine (Royal Mansour)",
+          "name_ckb": "لا گراندى مێبل مارۆکایین (ڕایال مانسۆر)"
         },
         {
           "name_en": "Le Petit Cornichon",
@@ -1038,7 +1102,9 @@
             "بیسترونومیی مۆدێرن لە فەڕەنسا",
             "گولیز، ماراکیش",
             "ژمارە 21 لە 50 باشترین وڵاتانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست لە ساڵی 2026"
-          ]
+          ],
+          "name_tr": "Le Petit Cornichon",
+          "name_ckb": "لێتیت کۆرنیخۆن"
         },
         {
           "name_en": "Sesamo (Royal Mansour)",
@@ -1069,7 +1135,9 @@
             "ئیتالیایی جوان (خودا ئەلاجیمۆ)",
             "مەریخ",
             "ژمارە 24 لە 50 باشترین وڵاتانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست لە ساڵی 2026"
-          ]
+          ],
+          "name_tr": "Sesamo (Royal Mansour)",
+          "name_ckb": "سەسامۆ (ڕایال مەنسور)"
         },
         {
           "name_en": "+61",
@@ -1100,7 +1168,9 @@
             "هاوچەرخی ئوسترالیا-مۆرۆک",
             "گولیز، ماراکیش",
             "ژمارە 31 لە 50 باشترین وڵاتانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست لە ساڵی 2026"
-          ]
+          ],
+          "name_tr": "+61",
+          "name_ckb": "+61"
         },
         {
           "name_en": "Farmers",
@@ -1131,7 +1201,9 @@
             "خواردنەوەی بەردەوام لە کێڵگەیەک بۆ مێزی",
             "مەریخ",
             "ژمارە 49 لە 50 باشترین ڕێستۆرانەکانی ساڵی 2026 و ڕێستۆرانێکی بەردەوام لە ساڵی 2026"
-          ]
+          ],
+          "name_tr": "Çiftçiler",
+          "name_ckb": "جوتیاران"
         }
       ],
       "facts_en": [
@@ -1199,6 +1271,12 @@
           "title": "50 باشترین پاڵەوانی ساڵی 2026 لە ناوچەی MENA",
           "text": "شەش چێشتخانەی مەغریب لە لیستی 50 باشترینەکانی ناوچەی MENA لە ساڵی 2026 دا هاتوون - پێنج لە ماراکێش و ژمارە 11 لە خشتەی 3 لە کاسابلانکا."
         }
+      ],
+      "intro_tr": [
+        "Marok ise, Orta Doğu ve Kuzey Afrika'nın 2026'da 50 En İyi Restoranları listesine - sadece BAE'nin ardından - altı restoran yerleştirdi. Casablanca'daki Tablo 3'ün liderliği altında (#11, Marok'taki En İyi Restoran) ve Royal Mansour'daki La Grande Table Marocaine (#19, 2026 Konukseverlik Sanatı Ödülü kazanan) ve Farmers (#49, Sürdürülebilir Restoran Ödülü dahil olmak üzere beş Marakes yemek odası."
+      ],
+      "intro_ckb": [
+        "مەغریب شەش رستۆرانت لە 50 باشترین رستۆرانتەکانی ڕۆژهەڵاتی ناوەڕاست و باکووری ئەفریقا لە ساڵی 2026 دا داناوە - دووەم تەنها لە ئیمارات - بە پێشەنگایەتی میز 3 لە کاسابلانکا (# 11, باشترین رستۆرانت لە مەغریب) و پێنج ژووری خواردن لە مارەکێش لەوانە La Grande Table Marocaine لە شاڵ مانسور (# 19, براوەی خەڵاتی هونەری میوانپەروەری ساڵی 2026) و جوتیاران (# 49, خەڵاتی رستۆرانتێکی بەردەوام)."
       ]
     },
     "free-zones": {
@@ -1265,7 +1343,9 @@
             "ناوەندی سەرەکی دارایی و ناوچەیی",
             "کازابلانکا",
             "ناوەندی دارایی باڵای ئەفریقا کە مۆڵەتی 5 ساڵەی لێدوان لە بارەی CIT دەدات، پاشان ڕێژەی 20%، ڤیزای ئاسانکاری و ئازادی فۆرمەکانی ئاڵوگۆڕ"
-          ]
+          ],
+          "name_tr": "Casablanca Finans Şehri (CFC)",
+          "name_ckb": "شاری دارایی کاسابلانکا (CFC)"
         },
         {
           "name_en": "Tanger Med Zones (Tangier Free Zone & Automotive City)",
@@ -1296,7 +1376,9 @@
             "ناوچەکانی خێراکردنی پیشەسازی (ZAI)",
             "تانجیەر-تەتۆوان",
             "زیاتر لە 1200 کۆمپانیای پیشەسازی نێودەوڵەتی لە بواری ئۆتۆمبیل، ئاسمانی و لۆجستی لە تەنیشت دەروازەی کانتینەری یەکەمی ئەفریقا"
-          ]
+          ],
+          "name_tr": "Tanger Med Bölgeleri (Tanger Free Zone & Automotive City)",
+          "name_ckb": "ناوچەکانی تانگەر مید (تەنگەر ناوچەی ئازاد و شاری ئۆتۆمۆبیل)"
         },
         {
           "name_en": "Midparc Casablanca (Aerospace ZAI)",
@@ -1327,7 +1409,9 @@
             "ناوچەی پیشەسازی ئاسمانی",
             "نواسۆر، کاسابلانکا",
             "ناوچەی تایبەت بۆ بەرهەمهێنانی ئاسمانی و بەرگری لە نزیک فڕۆکەخانەی نێودەوڵەتی محەمەد پێنجەم"
-          ]
+          ],
+          "name_tr": "Midparc Casablanca (Aerospace ZAI)",
+          "name_ckb": "Midparc Casablanca (ZAI)"
         },
         {
           "name_en": "Technopolis Rabat",
@@ -1358,7 +1442,9 @@
             "پارکی ICT & Offshoring",
             "سالێ / رابات",
             "پارکی ئایتی، ئەندازیاری و توێژینەوە و گەشەپێدان لە دەریا نزیک رابات"
-          ]
+          ],
+          "name_tr": "Teknopolis Rabat",
+          "name_ckb": "تەکنۆپۆڵیس رابات"
         },
         {
           "name_en": "AMDIE – Moroccan Investment & Export Development Agency",
@@ -1389,7 +1475,9 @@
             "ئاژانسی نیشتمانیی وەبەرهێنان",
             "رابات",
             "بەڕێوەبردنی یاریدەدانییەکانی پەیڕەوی نوێی وەبەرهێنان لە مەغریب و پەسەندکردنی پڕۆژە ستراتیژییەکان"
-          ]
+          ],
+          "name_tr": "AMDIE - Faslı Yatırım ve İhracat Geliştirme Ajansı",
+          "name_ckb": "AMDIE - ئاژانسی گەشەپێدانی وەبەرهێنان و هەناردەکردنی مەغریب"
         }
       ],
       "facts_en": [
@@ -1457,6 +1545,12 @@
           "title": "ڕێککەوتنە بازرگانییەکان",
           "text": "مەغریب ڕێکەوتنەکانی بازرگانی ئازاد لەگەڵ یەکێتی ئەوروپا و ئەمریکا و هەروەها AfCFTA و GAFTA هەیە."
         }
+      ],
+      "intro_tr": [
+        "Fas, geleneksel serbest bölgelerini Endüstriyel Akselerasyon Bölgeleri (Zones d'Accélération Industrielle - ZAI) olarak yeniden adlandırmıştır."
+      ],
+      "intro_ckb": [
+        "مەغریب ناوچە ئازادە کۆنەکانی بە ناوچەی خێراکردنی پیشەسازی (Zones d'Accélération Industrielle - ZAI) گۆڕی، کە لە لایەن ناوچەکانی تانجر مید (سەرکردە لە ناوچەی ناوەڕاست و ناوەندی هەناردەکردنی ئۆتۆمبێل لە ئەفریقا) و شاری دارایی کاسابلانکا (CFC) ، ناوەندی سەرەکی دارایی و سەرکردەی کارپۆرتی ئەفریقا بەستراوە."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1523,7 +1617,9 @@
             "دەرماتۆلۆژی ئەکادیمی و نەشتەرگەری پلاستیکی",
             "کازابلانکا",
             "نەخۆشخانەی فێرکاری بنکەی سەرکردەی بنکەی ناحکومی (بنکەی محمد ٦ی زانست و تەندروستی)"
-          ]
+          ],
+          "name_tr": "Hôpital Universitaire International Cheikh Khalifa (HCK)",
+          "name_ckb": "Hôpital Universitaire International شێخ خەلیفە (HCK)"
         },
         {
           "name_en": "Hôpital Universitaire International Cheikh Zaid",
@@ -1554,7 +1650,9 @@
             "پزیشکی دەرمی و نەشتەرگەری ئاوەدانکردنەوە",
             "رابات",
             "نەخۆشخانەی گەورەی فێرکاری بێ قازانج کە سەر بە UIASS لە پایتەختی مەغریبە"
-          ]
+          ],
+          "name_tr": "Hôpital Universitaire International Şeikh Zaid",
+          "name_ckb": "Hôpital Universitaire International شێخ زاید"
         },
         {
           "name_en": "Akdital Group (Listed Private Hospitals)",
@@ -1585,7 +1683,9 @@
             "تۆڕی نەخۆشخانەکانی زۆر تایبەتمەندی",
             "کاسابلانکا، رابات، مارەکێش و تانجیەر",
             "تۆڕی نەخۆشخانەکانی کازابلانکا کە لە بورسی هەڵمەتی هەڵمەتییان هەیە کە فەرمانگە تایبەتمەندەکانی مۆڵەتدار دەکەن"
-          ]
+          ],
+          "name_tr": "Akdital Grubu (Sitelenmiş Özel Hastaneler)",
+          "name_ckb": "گروپی ئەکدیتال ( نەخۆشخانەکانی تایبەت بە لیست)"
         },
         {
           "name_en": "CNOM – Conseil National de l'Ordre des Médecins",
@@ -1616,7 +1716,9 @@
             "رێکخەری فەرمی پزیشکی",
             "رابات (سەر ئاستی وڵات)",
             "دەستەی یاسایی تایبەت بە مۆڵەتی پزیشک و ئەخلاقی پزیشکی لە مەغریب"
-          ]
+          ],
+          "name_tr": "CNOM - Conseil National de l'Ordre des Médecins",
+          "name_ckb": "CNOM - Conseil national de l'Ordre des Médecins"
         }
       ],
       "facts_en": [
@@ -1684,6 +1786,12 @@
           "title": "چەککردن",
           "text": "دڵنیابە لەوەی هەموو پزیشکی پێست یا جراحە پلاستیکییەکان لە ئەنجومەنی نیشتمانی پزیشکان (CNOM) تۆمارکراون."
         }
+      ],
+      "intro_tr": [
+        "Marokko'da tıbbi dermatoloji ve rekonstrüktif/estetik cerrahi sağlık ve sosyal koruma bakanlığı ve National Council de l'Ordre des Médecins (CNOM) tarafından düzenlenir. Hastalar CNOM uzman kayıtlarını kontrol etmeli ve Casablanca, Rabat ve Marrakech'teki üniversite veya büyük özel hastane departmanlarına öncelik vermelidirler."
+      ],
+      "intro_ckb": [
+        "پزیشکی پێست و نەشتەرگەری ئاوەدانکردنەوە/شێوەیی لە مەغریب لەلایەن وەزارەتی تەندروستی و پاراستنی کۆمەڵایەتی و ئەنجومەنی نیشتمانیی فەرماندەیی پزیشکانەوە (CNOM) دا ڕێژیم دەکرێت. نەخۆشەکان پێویستە پشکنینی تۆمارکردنی پسپۆڕی CNOM بکەن و پێشەنگایەتی بکەن لە بەشی زانکۆ و نەخۆشخانەکانی سەرەکی تایبەت لە کاسابلانکا، رابات و مارەکێش."
       ]
     },
     "surgeons-hospitals": {
@@ -1750,7 +1858,9 @@
             "نەخۆشخانەی زانکۆیە بێ قازانج",
             "کازابلانکا",
             "ئۆنكۆڵۆجی، دڵپۆشینی، نەشتەرگەری دەمار، گواستنەوەی ئەندام، و 24/7 فریاكەوتن"
-          ]
+          ],
+          "name_tr": "Hôpital Universitaire International Cheikh Khalifa (HCK)",
+          "name_ckb": "Hôpital Universitaire International شێخ خەلیفە (HCK)"
         },
         {
           "name_en": "Hôpital Universitaire International Cheikh Zaid",
@@ -1781,7 +1891,9 @@
             "نەخۆشخانەی زانکۆیە بێ قازانج",
             "رابات",
             "نەشتەرگەری دڵ و دڵ، ئۆنكۆلۆژی، ئۆرتۆپیدیا و چاودێریی نێودەوڵەتی نەخۆش"
-          ]
+          ],
+          "name_tr": "Hôpital Universitaire International Şeikh Zaid",
+          "name_ckb": "Hôpital Universitaire International شێخ زاید"
         },
         {
           "name_en": "Hôpital Universitaire International Mohammed VI (HUIM6)",
@@ -1812,7 +1924,9 @@
             "نەخۆشخانەی ئەکادیمی بێ قازانج",
             "بۆسکوورا، کازابلانکا",
             "نەخۆشخانەی خوێندنی باڵای UM6SS بە 325 جێگا لەگەڵ نەشتەرگەری ڕۆبۆتی و ئۆنکۆلۆژیا"
-          ]
+          ],
+          "name_tr": "Hôpital Universitaire International Mohammed VI (HUIM6)",
+          "name_ckb": "Hôpital Universitaire International Mohammed VI (HUIM6)"
         },
         {
           "name_en": "Akdital Group (25+ Hospitals Nationwide)",
@@ -1843,7 +1957,9 @@
             "گروپی نەخۆشخانەی تایبەت بە لیستی CSE",
             "کاسابلانکا، رابات، مارەکێش، تانجیەر، فێز",
             "نەخۆشییەکانی دڵ، ئۆنکۆلۆژی، چاودێری چڕ و نەشتەرگەری تایبەتمەندی"
-          ]
+          ],
+          "name_tr": "Akdital Grubu (Ülke çapında 25+ Hastane)",
+          "name_ckb": "گروپی ئاکدیتال (٥٥+ نەخۆشخانە لە سەرتاسەری وڵات)"
         }
       ],
       "facts_en": [
@@ -1911,6 +2027,12 @@
           "title": "ژمارەکانی فریاکەوتن",
           "text": "لە مەغریب، ژمارە ١٥ بۆ پاراستنی مەدەنی/ فریاکەوتن، ١٩ بۆ پۆلیسی شار و ١٧٧ بۆ جەندارمیری شاڵ."
         }
+      ],
+      "intro_tr": [
+        "Fas'taki yüksek lisans hastanesi ağı, Akdital tarafından yönetilen kar amacı gütmeyen uluslararası üniversite hastaneleri (Fondation Mohammed VI des Sciences et de la Santé, Cheikh Zaid Foundation) ve Casablanca'da listelenen özel ağlar aracılığıyla hızla genişledi."
+      ],
+      "intro_ckb": [
+        "تۆڕی نەخۆشخانەکانی تری مارۆکۆس بە خێرایی فراوان بوو لە ڕێگەی نەخۆشخانەکانی زانکۆیە نێودەوڵەتییە بێ قازانجەکان (Fondation Mohammed VI des Sciences et de la Santé، Fondation Cheikh Zaid) و تۆڕە تایبەتەکانی سەر بە کازابلانکا کە لەلایەن Akditalەوە سەرکردایەتی دەکرێن."
       ]
     },
     "old-money-heritage": {
@@ -1977,7 +2099,9 @@
             "١٩٢٣ (باغەکانی پاشایەتی سەدەی ١٨)",
             "مەریخ",
             "هۆتێلێکی ئەرت دیکۆ و کۆشکی مۆرش لە 8 هێکتار باخچەی زەیتوون و سیتروسی"
-          ]
+          ],
+          "name_tr": "La Mamounia",
+          "name_ckb": "لامانیا"
         },
         {
           "name_en": "Royal Mansour Marrakech",
@@ -2008,7 +2132,9 @@
             "2010 (١٥٠٠ کاری هونەری)",
             "مەریخ",
             "کۆشکێکی کۆشکی زۆر کە وەک دەرگایەکی زیندوو لە زێلیج، سدر و ستۆک کاری کاریاڕێژکراوەکانی مەغریب دروستکرا"
-          ]
+          ],
+          "name_tr": "Royal Mansour Marrakech",
+          "name_ckb": "شاڵ مەنسور مارەکێش"
         },
         {
           "name_en": "University of Al-Qarawiyyin & Historic Library",
@@ -2039,7 +2165,9 @@
             "859 CE",
             "فەز",
             "دامەزراوە لەلایەن فاتیما الفیهری؛ لەلایەن یونیسکۆەوە وەک کۆنترین دامەزراوەی دەرکردنی بڕوانامە بە بەردەوامی دادەنرێت"
-          ]
+          ],
+          "name_tr": "Al-Qarawiyyin Üniversitesi & Tarihi Kütüphanesi",
+          "name_ckb": "زانکۆی ئەلقەرەویین و کتێبخانەی مێژوویی"
         },
         {
           "name_en": "Royal Golf Dar Es Salam",
@@ -2070,7 +2198,9 @@
             "١٩٧١ (رۆبێرت ترێنت جۆنس)",
             "رابات",
             "یانەی دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دارستانە دار"
-          ]
+          ],
+          "name_tr": "Royal Golf Dar Es Salam",
+          "name_ckb": "شاڵ گۆڵف دار ئیس سالام"
         },
         {
           "name_en": "Salon du Cheval d'El Jadida & Tbourida",
@@ -2101,7 +2231,9 @@
             "میراتی نامەردیی یونیسکۆ (2021)",
             "ئێل جادیدا / لە ئاستی وڵاتدا",
             "ساڵانە ئاهەنگی نێودەوڵەتی بۆ میراتی ئەسپەکانی مارۆک و عەرەبی-بارب"
-          ]
+          ],
+          "name_tr": "Salon du Cheval d'El Jadida & Tbourida",
+          "name_ckb": "سالۆنی شەریعەتی جەیدیدا و تبوریدا"
         }
       ],
       "facts_en": [
@@ -2169,6 +2301,12 @@
           "title": "میراتی نامەردیی یونیسکۆ",
           "text": "تبوریدای ئەسپانی ئەنماڵیی مەغریب لە ساڵی 2021 لە لیستی نوێنەرایەتیی یونیسکۆ لە میراتی مەعنەوییە نامەردییەکانی مرۆڤایەتی تۆمارکرا."
         }
+      ],
+      "intro_tr": [
+        "Fas, 9. yüzyılda Fez'teki Al-Qarawiyyin Üniversitesi'nden Marrakeş'teki 1923 saray otelinin La Mamounia'ya ve Royal Mansour'un usta usta sanatçı zellige, kedir ağacı ve tadelakt salonlarına kadar kesintisiz bir sanat, eğitim ve kraliyet misafirperverliği çizgisini koruyor."
+      ],
+      "intro_ckb": [
+        "مەغریب هێڵی بێ پچڕان لە کاری هونەری و خوێندنی زانا و میوانداری شاڵەتیی خۆی پاراستووە - لە زانکۆی قەرەویین لە فەز لە سەدەی نۆیەمەوە تا هۆتێلەکەی قەڵای لا مامۆنیا لە شاری مارەکێشی ساڵی 1923 و هۆڵەکانی زێلیج، دارچەم و تەدلاکت لە شاڵ مانسۆر."
       ]
     },
     "luxury-private-services": {
@@ -2235,7 +2373,9 @@
             "کۆڕۆرتێکی نایاب",
             "مەریخ",
             "یەکەمین شوێنی ئارامکردنی ئەفریقایی ئەمان؛ باڵەخانەکانی بە دیوارە گوڵانەکان و خانووەکان کە چوارچێوەی حەوزەی ناوەندی ئارام دەکەن"
-          ]
+          ],
+          "name_tr": "Amanjena",
+          "name_ckb": "ئەمەنجا"
         },
         {
           "name_en": "Mandarin Oriental, Marrakech",
@@ -2266,7 +2406,9 @@
             "ڤیلای فلیج ریزۆرتی",
             "مەریخ",
             "54 ڤیلای مەلەوانگەی تایبەت و 9 سویتی لە 20 هێکتار زەیتوونە ڕووبەرووی چیاکانی ئاتڵاس"
-          ]
+          ],
+          "name_tr": "Mandarin Oriental, Marrakech",
+          "name_ckb": "ماندارین ئۆریانتال، ماراکیش"
         },
         {
           "name_en": "Four Seasons Hotel Rabat at Kasr Al Bahr",
@@ -2297,7 +2439,9 @@
             "هۆتێل پەڵاس ئۆشەنفۆرت",
             "رابات",
             "کۆشکی پاشایی سەر کەناری دەریا کە سەرووی ئەتلانتیکە"
-          ]
+          ],
+          "name_tr": "Kasr Al Bahr'de bulunan Four Seasons Hotel Rabat",
+          "name_ckb": "هۆتێلی چوار وەرز لە شاری کەرەسە"
         },
         {
           "name_en": "Royal Mansour Casablanca",
@@ -2328,7 +2472,9 @@
             "هۆتێلێکی ئایکۆنی شاری پەڵاس",
             "کازابلانکا",
             "شوێنەوارێکی مۆدێرنیستی ساڵی 1950 لە ناوەندی کاسابلانکا بە خواردنەوە لەسەر سەرشاوەکان"
-          ]
+          ],
+          "name_tr": "Royal Mansour Casablanca",
+          "name_ckb": "شاڵ مانسۆر کازابلانکا"
         },
         {
           "name_en": "Attijariwafa bank – Banque Privée",
@@ -2359,7 +2505,9 @@
             "بانکی تایبەت",
             "کازابلانکا و نیشتمانی",
             "بەشی بەڕێوەبردنی سامانی گەورەترین گروپی بانکی مەغریب، بەسەرپەرشتی بانکی ئەلمەغریبدا"
-          ]
+          ],
+          "name_tr": "Attijariwafa banka - Banque Privée",
+          "name_ckb": "بانکی ئەتتیجاریوافا - بانکی پرائیوی"
         }
       ],
       "facts_en": [
@@ -2427,6 +2575,12 @@
           "title": "فڕۆکەخانەی جێبەجێکاری",
           "text": "مەریخ مەینارا (RAK) ، کاسابلانکا محەمەد پێنجەم (CMN) ، رابات سالێ (RBA) و تانجیەر (TNG) مەرکەزی جێبەجێکاری FBO پێشکەش دەکەن."
         }
+      ],
+      "intro_tr": [
+        "Marok ise, Marakes'in saray otellerinden (Royal Mansour, La Mamounia, Amanjena, Mandarin Oriental) ve son zamanlarda deniz kenarındaki dört mevsimlik otel Rabat'ten Kasr Al Bahr ve Royal Mansour Casablanca'dan oluşan Afrika'nın ultra lüks konukseverlik için referans hedefi."
+      ],
+      "intro_ckb": [
+        "مەغریب شوێنی سەرەکیی ئەفریقایە بۆ میوانپەروەریی نایاب - بە هۆتێلەکانی کۆشکی مارەکێش (ڕۆیال مەنسور، لا مامۆنیا، امانژەنا، ماندارین ئۆریۆنتال) و کەشتییە باڵاکەکانی ئەم دواییە لە کەنارەکانی دەریا، لەوانە فۆر سیزۆنز هۆتێل رابات لە کاسر ئەل بەهر و راۆیال مەنسور کاسابلانکا."
       ]
     },
     "cities-neighbourhoods": {
@@ -2493,7 +2647,9 @@
             "کەناری ئەتلانتیک",
             "سەرمایەی ئابووری و دارایی",
             "مزگەوتی حەسەن دووەم، شاری دارایی کاسابلانکا، سەنت دیکۆ ناوەندی شار، ئەنفا کۆرنش"
-          ]
+          ],
+          "name_tr": "Casablanca",
+          "name_ckb": "کازابلانکا"
         },
         {
           "name_en": "Rabat",
@@ -2524,7 +2680,9 @@
             "کەناری ئەتلانتیک",
             "پایتەختی نەتەوەیی و شاری یونیسکۆ",
             "کاسبەى ئودایەکان، کۆشکى حەسەن، مۆسیۆمى هونەرى مۆدێرنى محەمەد شەشەم، سۆسی"
-          ]
+          ],
+          "name_tr": "Rabat",
+          "name_ckb": "رابات"
         },
         {
           "name_en": "Marrakech",
@@ -2555,7 +2713,9 @@
             "تۆپەکانی ئەتلاس",
             "سەرمایەی کولتووری، میوانپەروەری لوکس و خواردن",
             "یۆنسکۆ مەدینا، گولیز، جاردین مۆرێل، ٥ باشترین ٥٠ ڕێستۆرانی ٢٠٢٦ لە ناوچەی MENA"
-          ]
+          ],
+          "name_tr": "Marrakesh",
+          "name_ckb": "مەریخ"
         },
         {
           "name_en": "Tangier",
@@ -2586,7 +2746,9 @@
             "گەرووی جبرالتر",
             "دەروازەی پیشەسازی و دەریایی و گەردوونی",
             "بەندەری تانگەر، قاسبە، کیپ سپارتل و کۆتایی باکووری ئەل بۆراک"
-          ]
+          ],
+          "name_tr": "Tangier",
+          "name_ckb": "تانجیر"
         },
         {
           "name_en": "Fez",
@@ -2617,7 +2779,9 @@
             "ناوخۆی باکوور",
             "سەرمایەی ڕۆحی و هونەری و زانایی",
             "یۆنسکۆ مەدینا، ئەلقەرەویین، چۆوارە و کۆمەڵەکانی زێلیج/پەناس"
-          ]
+          ],
+          "name_tr": "Fez",
+          "name_ckb": "فەز"
         },
         {
           "name_en": "Essaouira",
@@ -2648,7 +2812,9 @@
             "کەناری ئەتلانتیک",
             "شاری بەندەر و مۆسیقا کە لەلایەن یونیسکۆەوە بەهێزکرا",
             "دیوارەکانی سکیلە، کارگەکانی مارکتری دار، کیتسۆرفینگ و فێستیڤاڵی گناوا"
-          ]
+          ],
+          "name_tr": "Essaouira",
+          "name_ckb": "ئيساویرا"
         }
       ],
       "facts_en": [
@@ -2707,6 +2873,12 @@
           "title": "هێڵی خێرای ئەلبۆراک",
           "text": "ئەل بۆراک لە ئۆنسیف لە دوو کاتژمێر و 10 خولەکدا لە ڕێگەی کینیترا و راباتەوە تانجێر بە کاسابلانکا دەبەستێت."
         }
+      ],
+      "intro_tr": [
+        "Marokko'nun Atlantik-Akdeniz koridoru, Afrika'nın ilk yüksek hızlı treninden (ONCF Al Boraq, 320 km/saat) Tangier, Rabat ve Casablanca'yı birleştirirken, Marrakech ve Fez ülkenin imparatorluk iç mirasını demirleştiriyor."
+      ],
+      "intro_ckb": [
+        "کۆریدیۆرەکانی ئەتلانتیک و ناوەڕاست لە مەغریب لەڕێگەی یەکەمین شەمەندەفەرێکی خێرای ئەفریقا (ONCF Al Boraq، 320 کیلۆمەتر لە کاتژمێرێکدا) تانجیەر، رابات و کاسابلانکا دەبەستێتەوە، لە کاتێکدا مارەکێش و فێز میراتەخی ناوخۆیی ئیمپراتۆریی وڵاتەکە دەبەستێنن."
       ]
     },
     "boutiques-shopping": {
@@ -2773,7 +2945,9 @@
             "بازاڕی ناوخۆیی باڵان",
             "کۆرنش، کاسابلانکا",
             "گەورەترین مۆڵی گەشتیاری ئەفریقا لەگەڵ بوتیکەکانی لوکس، گالریزەکانی فرۆشتنی بەشەکانی شێوازی لافایێت و ئاکۆدێرام"
-          ]
+          ],
+          "name_tr": "Fas Fas Altı",
+          "name_ckb": "بازاڕی مۆڕۆک"
         },
         {
           "name_en": "M Avenue Marrakech",
@@ -2804,7 +2978,9 @@
             "ڕێڕەوی ژیان لە ئاسماندا",
             "هاوین، مارەکێش",
             "شەقامی 500 مەتری بوتیک، خواردنەوە، سەنتەری کولتووری میدن و چوار وەرزی هاوسن"
-          ]
+          ],
+          "name_tr": "M Aveniyası Marrakech",
+          "name_ckb": "شەقامی M مەریخ"
         },
         {
           "name_en": "Arribat Center",
@@ -2835,7 +3011,9 @@
             "بازاڕی شارستانی بەکارھێنانی تێکەڵ",
             "ئاجدال، رابات",
             "کۆمپلیکسێکی فرۆشتنی هەرێمی کوردستان"
-          ]
+          ],
+          "name_tr": "Arribat Merkezi",
+          "name_ckb": "سەنتەری ئاریبات"
         },
         {
           "name_en": "Marrakech & Fez Artisan Souks (Ensemble Artisanal)",
@@ -2866,7 +3044,9 @@
             "پیشەسازیی و گرێبەستەکانی نرخ دیاریکراو",
             "فێز و مارەکێش",
             "بەرگەکانی بەربەر بە دەست بەستراو، سیرامیکی فەز، کاری پێست، فانەکانی ماسەن و کۆئاپەراتیڤەکانی ئەرگان"
-          ]
+          ],
+          "name_tr": "Marrakech & Fez Sanatçı Souks (Ensemble Artisanal)",
+          "name_ckb": "سۆکسەکانی کاری هونەری مەریخ و فێز (ئەنجام کاری هونەری)"
         }
       ],
       "facts_en": [
@@ -2934,6 +3114,12 @@
           "title": "گەڕانەوەی پارەی لە بارەی کرێی زیادکراو (Détaxe)",
           "text": "سەردانیکەرانی نیشتەجێ نەبوون کە 2,000 مادی یان زیاتر لە کەرەستەی شایستە خەرج دەکەن لە دوکانە بەشداربووەکان دەتوانن داوای گەڕاندنەوەی 20% لە باج لە گومرگی فڕۆکەخانە بکەن لە کاتی چوونە دەرەوە."
         }
+      ],
+      "intro_tr": [
+        "Marokko'da alışveriş yapmak, Casablanca ve Rabat'taki büyük Atlantik perakende merkezlerini, Marrakech'in çağdaş tasarımcı promenadlarını (M Avenue ve Guéliz) ve Fez ve Marrakech medinalarında yüzyıllarlık zanaatçı kulüplerini köprüler."
+      ],
+      "intro_ckb": [
+        "بازاڕکردن لە مەغریب پلە لە ناوەندە سەرەکییەکانی خەندەڵی ئەتلانتیک لە کاسابلانکا و رابات، دەروازە دیزاینەرەکانی هاوچەرخ لە مارەکێش (M Avenue و Guéliz) و کۆمەڵە کاری هونەری سەدە ساڵان لە مەدینەکانی فێز و مارەکێش."
       ]
     },
     "city-guidelines": {
@@ -3003,7 +3189,9 @@
             "ڤیزا و هاتن",
             "لە سەرانسەری وڵاتدا",
             "پۆرتالی فەرمی وەزارەتی دەرەوەی وڵات بۆ ڤیزای ئەلیکترۆنی و مۆڵەتی AEVM"
-          ]
+          ],
+          "name_tr": "Access Maroc - Resmi e-viza portalı",
+          "name_ckb": "Accès Maroc - دەروازەی فەرمی ڤیزای ئەلیکترۆنی"
         },
         {
           "name_en": "ONCF (Moroccan Railways & Al Boraq High-Speed Rail)",
@@ -3034,7 +3222,9 @@
             "هێڵی ئاسایشی نیشتمانی",
             "تانجیەر-ڕابات-کازابلانکا-ماراکیش-فێز",
             "کاربەدەستانی ریلەکانی فەرمی بە ڕێڕەوی 320 کیلۆمەتر لە کاتژمێرێکدا لە ئارادا لە ئارادەی ریلەکانی ئەل بۆراک و ئەتڵاس لە نێوان شارەکان"
-          ]
+          ],
+          "name_tr": "ONCF (Morocco Demiryolları ve Al Boraq Yüksek Hızlı Demiryolları)",
+          "name_ckb": "ئۆنسیف (هێڵی ئاسایشی مەغریب و هێڵی ئاسایشی خێرای ئەل بۆراق)"
         },
         {
           "name_en": "Royal Air Maroc (RAM)",
@@ -3065,7 +3255,9 @@
             "هەڵگری ئاڵای نیشتمانی",
             "ناوەندی کاسابلانکا (CMN)",
             "فڕۆکە هەڵگریی هاوپەیمانیی oneworld کە کاسابلانکا بە ئەفریقا، ئەوروپا، ڕۆژهەڵاتی ناوەڕاست و ئەمریکایەوە دەبەستێت"
-          ]
+          ],
+          "name_tr": "Royal Air Maroc (RAM)",
+          "name_ckb": "Royal Air Maroc (RAM)"
         },
         {
           "name_en": "Bank Al-Maghrib (Central Bank of Morocco)",
@@ -3096,7 +3288,9 @@
             "دراو و بانکی",
             "لە سەرانسەری وڵاتدا",
             "نرخەکانی ئاڵوگۆڕی فەرمی MAD و چاودێری بانکی"
-          ]
+          ],
+          "name_tr": "Bank Al-Maghrib (Morocco Merkez Bankası)",
+          "name_ckb": "بانکی ئەلمەغریب (بانکی ناوەندی مەغریب)"
         },
         {
           "name_en": "ANRT (National Telecoms Regulatory Agency)",
@@ -3127,7 +3321,9 @@
             "تەلەفۆن و سیم",
             "لە سەرانسەری وڵاتدا",
             "ڕێكخەری كاروباری تۆڕەكانی مۆبایل لە ناوخۆدا"
-          ]
+          ],
+          "name_tr": "ANRT (Ulusal Telekomsal Düzenleme Ajansı)",
+          "name_ckb": "ANRT (ئاژانسێکی نیشتمانیی چاودێری پەیوەندییەکان)"
         }
       ],
       "facts_en": [
@@ -3195,6 +3391,14 @@
           "title": "قەدەغەی فڕۆکەکانی بێفڕۆکەوان",
           "text": "هاوردە کردن یان فڕۆکەوانی فڕۆکە بێ فڕۆکەوانەکانی مەدەنی لە مەغریب بەبێ مۆڵەتی پێشووی بەڕێوەبەرایەتی گشتی فڕۆکەخانەی مەدەنی و وەزارەتی ناوخۆ بە توندی قەدەغەیە. فڕۆکە بێ فڕۆکەوانەکانی مۆڵەتی لە گومرگی دەست بەسەردا دەگیرێن."
         }
+      ],
+      "intro_tr": [
+        "AB, İngiltere, ABD, Kanada ve GCC ülkelerinin vatandaşları, 90 güne kadar Fas'a vize olmadan girerler; diğer uygun vatandaşlar Dışişleri Bakanlığı e-Visa portalı (acces-maroc.ma) üzerinden çevrimiçi olarak başvuruda bulunurlar.",
+        "Fas Dirhamı (MAD) kısıtlı bir para birimidir - yabancı ziyaretçiler, kalkışta geri kalan dirhamları dönüştürmek için değişim kviteleri tutmalıdırlar."
+      ],
+      "intro_ckb": [
+        "هاوڵاتیانی وڵاتانی یەکێتی ئەوروپا، بەریتانیا، ئەمریکا، کەنەدا و وڵاتانی کۆمەڵەی کەنداو بۆ ماوەی 90 ڕۆژ بێ ڤیزە دەچنە مەغریب؛ نەتەوە پاڵێوراوەکانی دیکە لەڕێگەی ئۆنلاینەوە لەڕێگەی دەروازەی ڤیزەی ئەلیکترۆنی وەزارەتی دەرەوە (acces-maroc.ma) داوا دەکەن.",
+        "درامى مەغرىبى (MAD) درامێکى سنوورداریە - گەشتیارانى بیانی پێویستە بڕوانامەى ئاڵوگۆڕى بۆ گۆڕینى درامى پاشەکەوت لە کاتی چوونەوەدا بپارێزن. عەرەبى و ئامازی زمانى فەرمىن و فەرەنسى بە شێوەیەکی بەرفراوان قسە دەکرێت لەگەڵ زێدەدانى زوانى ئینگلیزى."
       ]
     },
     "robotics": {
@@ -3261,7 +3465,9 @@
             "زانکۆی توێژینەوەی بەکارهێنراو",
             "بنگوییر (لە نزیک ماراکیش)",
             "کۆلێژی کۆمپیوتەر، ڕۆبۆتیکای کشتوکاڵی/پێوەندازی، فڕۆکە بێ فڕۆکەوانییە خۆبەڕێوەبەرییەکان و پارکی وزەی سەوز"
-          ]
+          ],
+          "name_tr": "Mohammed VI Politeknik Üniversitesi (UM6P)",
+          "name_ckb": "زانکۆی پۆلیتەکنیکی محەمەد شەشەم (UM6P)"
         },
         {
           "name_en": "Université Internationale de Rabat (UIR)",
@@ -3292,7 +3498,9 @@
             "زانکۆی توێژینەوە",
             "تەکنۆپۆڵیس، رابات سالێ",
             "تاقیگەى ئەندازیاریى فڕۆکە و ئاسمانى و ئۆتۆمۆبیل و مەکاترانى و ڕۆبۆتى"
-          ]
+          ],
+          "name_tr": "Rabat Uluslararası Üniversitesi (UIR)",
+          "name_ckb": "زانکۆی نێودەوڵەتی رابات (UIR)"
         },
         {
           "name_en": "Al Akhawayn University (AUI)",
@@ -3323,7 +3531,9 @@
             "زانکۆی گشتی مۆدێلی ئەمریکی",
             "ئیفراین",
             "قوتابخانەی زانست و ئەندازیاری ڕۆبۆتیک و تاقیگە سیستەمی جێگیرکراو"
-          ]
+          ],
+          "name_tr": "Al Akhawayn Üniversitesi (AUI)",
+          "name_ckb": "زانکۆی ئەلقواوین (AUI)"
         },
         {
           "name_en": "MAScIR (Moroccan Foundation for Advanced Science, Innovation & Research)",
@@ -3354,7 +3564,9 @@
             "سەنتەری توێژینەوە و گەشەپێدانی جێبەجێکراو",
             "رابات / بەنگوییر",
             "مایکرۆ ئەلێکترۆنی، ئۆپتیکەی جێگیرکراو، هەستەوەری و سیستەمی زیرەکی پیشەسازی توێژینەوە و گەشەپێدان"
-          ]
+          ],
+          "name_tr": "MAScIR (Morocco Gelişmiş Bilim, Yenilik ve Araştırma Vakfı)",
+          "name_ckb": "MAScIR (زانستی مۆروکان بۆ زانستە پێشکەوتووەکان، داهێنان و توێژینەوە)"
         }
       ],
       "facts_en": [
@@ -3422,6 +3634,12 @@
           "title": "شۆفێری ئۆتۆماتیزەی پیشەسازی",
           "text": "مەغریب گەورەترین بەرهەمهێنەری ئۆتۆمبێلی سەرنشین لە ئەفریقایە و پێویستییەکی زۆری ناوخۆیی بۆ ئەندازیارانی تێکەڵکردنی ڕۆبۆتیکی پیشەسازی و ڕاگرتنی هەیە."
         }
+      ],
+      "intro_tr": [
+        "Fas'ın robotik ekosisteminin köprüleri Afrika'nın en büyük otomobil üretim montaj hatları (Renault Tangier ve Stellantis Kenitra, endüstriyel robotlarla yoğun bir şekilde otomatikleştirilmiş) ve Benguerir'deki Mohammed VI Politeknik Üniversitesi (UM6P) ve Rabat Uluslararası Üniversitesi (UIR) de uygulanan mühendislik araştırmaları ile bağlantılıdır."
+      ],
+      "intro_ckb": [
+        "سیستەمی ڕۆبۆتیکی مەغریب پلەکانی نێوان گەورەترین هێڵی کۆکردنەوەی بەرهەمهێنانی ئۆتۆمبێلی ئەفریقا (ڕەناڵت تانجیر و ستێلانتیس کینیترا، بە شێوەیەکی بەرچاو بە ڕۆبۆتەکانی پیشەسازی ئۆتۆماتیکی کراوە) و توێژینەوەی ئەندازیاری کاری لە زانکۆی پۆلیتەکنیکی محەمەد شەشەم (UM6P) لە بنگوییر و زانکۆی نێودەوڵەتی رابات (UIR) دەکات."
       ]
     },
     "embodied-ai": {
@@ -3492,7 +3710,9 @@
             "سەنتەری ئەژمارکردنی ئەژمارکردنی ئەژمارکردنی ئەژمارکردنی ئەژمارکردنی ئەژمار",
             "رابات",
             "ئیتلاعاتی کاریکردووی ئیتلاعاتی، ڕۆبۆتیک، بینینی کۆمپیوتەر و دروستکردنی توانای ئیتلاعاتی ئەفریقایی"
-          ]
+          ],
+          "name_tr": "Ai Hareketi - Uluslararası Marokko Yapay zeka Merkezi (UM6P)",
+          "name_ckb": "بزووتنەوەی ئای - ناوەندی نێودەوڵەتیی ئیتلاعاتی ئەعشیفی لە مەغریب (UM6P)"
         }
       ],
       "facts_en": [
@@ -3553,6 +3773,12 @@
           "title": "پێگەی پۆلەکانی دووەمی یونیسکۆ",
           "text": "بزوتنەوەی ئایی UM6P لە رابات وەک ناوەندی پۆلێنی دووەمی یونیسکۆ بۆ زیرەکی دەستکرد کە خزمەت بە ئەفریقا دەکات دیاریکرا."
         }
+      ],
+      "intro_tr": [
+        "Marokzo'nun havacılık, otomotiv mühendisliği ve yenilenebilir enerjiyle çalışan HPC alanındaki güçlü yönleri, otonom sanayi ve tarım sistemleri için güvenilir bir araştırma temeli oluşturur."
+      ],
+      "intro_ckb": [
+        "بەهێزەکانی مەغریب لە بواری ئاسمانی و ئاسمانی و ئەندازیاری ئوتومبێل و HPC بە وزەی نوێ دەکرێتەوە بنەمایەکی باوەڕپێکراوی توێژینەوە بۆ سیستەمی سەربەخۆی پیشەسازی و کشتوکاڵی دروست دەکەن."
       ]
     },
     "lab-grown-diamonds": {
@@ -3623,7 +3849,9 @@
             "دەزگای نیشتمانیی هەڵسەنگاندن",
             "مۆرکۆ",
             "پێگەى فەرمىى دەوڵەتى (سەرى بەردە / هەڵۆى) بۆ زێڕ و پلاتین"
-          ]
+          ],
+          "name_tr": "ADII - Değerli Metaller Garanti ve Hallmarking",
+          "name_ckb": "ADII - گەرەنتیی کانزای گرانبەها و نیشانکردنی کۆشکی"
         },
         {
           "name_en": "Gemological Institute of America (GIA)",
@@ -3654,7 +3882,9 @@
             "ستانداردی نێودەوڵەتی پێناسە",
             "جیهانی",
             "ڕاپۆرتێکی ستاندارد بۆ جیاکردنەوەی ئەڵماسە سروشتییەکان لە ئەڵماسە تاقیگەییەکان"
-          ]
+          ],
+          "name_tr": "Amerika Gemological Institute (GIA)",
+          "name_ckb": "پەیمانگای جیمۆلۆژی ئەمریکا (GIA)"
         }
       ],
       "facts_en": [
@@ -3724,6 +3954,12 @@
           "title": "پشکنینی نیشانەی دیاریکراو",
           "text": "هەمیشە نیشانەی فەرمی ADII لەسەر پارچەکانی زێڕ پشتڕاستبکەرەوە و داوای دۆسیەی سەربەخۆی GIA بۆ ئەڵماس بکە."
         }
+      ],
+      "intro_tr": [
+        "Marokko'da değerli metaller için işaretleme (poinçon) Adminstrasyon des Douanes et Impôts Indirects (ADII) tarafından yönetilirken elmasların gerçekliği ve doğal vs laboratuvar kökeni GIA sertifikaları ile doğrulanır."
+      ],
+      "intro_ckb": [
+        "پێناسەی پێناسەی بەرزی لە مۆرووک لەلایەن ئیدارەی گومرگی و باج دەرەنجامەکان (ADII) بەڕێوەدەچێت، لەکاتێکدا ڕاستگۆیی ئەڵماس و سەرچاوەی سروشتی لە بەرامبەر تاقیگە بە ڕێگەی بڕوانامەکانی GIAەوە پشتڕاست دەکرێتەوە."
       ]
     },
     "sovereign-ai": {
@@ -3790,7 +4026,9 @@
             "HPC و AI Computing",
             "بانگوییر",
             "بەهێزترین سوپەر کۆمپیوتەری ئەفریقا (ڕیزبەندی TOP500) ، کە هێزی کارکردنی ئیتلاعاتی چێن، کەشوهەوا و بارەگاکانی زانستی دەدات"
-          ]
+          ],
+          "name_tr": "Afrika Süper Bilgisayar Merkezi - Toubkal (UM6P)",
+          "name_ckb": "سەنتەری سوپەرحاسبوبەری ئەفریقایی - تۆبکال (UM6P)"
         },
         {
           "name_en": "Digital Development Agency (ADD) – Digital Morocco 2030",
@@ -3821,7 +4059,9 @@
             "ستراتیژیی دیجیتاڵی نیشتمانی",
             "رابات",
             "جێبەجێکردنی ئامانجەکانی حکومەتی ئەلیکترۆنی، هەورامی سەروەری و بەهرە دیجیتاڵی نیشتمانی تا ساڵی 2030"
-          ]
+          ],
+          "name_tr": "Dijital Gelişim Ajansı (ADD) - Dijital Marocco 2030",
+          "name_ckb": "ئاژانسی گەشەپێدانی دیجیتاڵ (ADD) - مارۆکۆی دیجیتاڵی ٢٠٣٠"
         },
         {
           "name_en": "CNDP – National Commission for the Control of Personal Data Protection",
@@ -3852,7 +4092,9 @@
             "دەستەی پاراستنی زانیاری",
             "رابات",
             "رێکخەری سەربەخۆ جێبەجێکردنی یاسای ژمارە 09-08 لە مەغریب سەبارەت بە پەیڕەوی بە زانیارییە کەسییەکان و تایبەتمەندییەکانی هوشیاری ئەلیکترۆنی"
-          ]
+          ],
+          "name_tr": "CNDP - Kişisel Veriler Koruma Kontrolü Ulusal Komisyonu",
+          "name_ckb": "CNDP - کۆمیسیۆنی نیشتمانی بۆ کۆنترۆڵکردنی پاراستنی زانیارییە کەسییەکان"
         },
         {
           "name_en": "N+ONE Datacenters (Casablanca & Benguerir)",
@@ -3883,7 +4125,9 @@
             "ناوەندەکانی داتای بازرگانی پلەی سێیەم",
             "کاسابلانکا / نواسۆر",
             "ئۆپەراتۆری هەور و کۆلۆکاسیۆنی مەغریب کە بێلایەنە لە بەرھەمھێنەران و کارەکانی سەر بە کارەکانی کۆمپانیاکان و دەوڵەتەکان"
-          ]
+          ],
+          "name_tr": "N+ONE Veri Merkezleri (Casablanca & Benguerir)",
+          "name_ckb": "ناوەندی داتای N+ONE (Casablanca & Benguerir)"
         }
       ],
       "facts_en": [
@@ -3951,6 +4195,12 @@
           "title": "سوودەکانی کۆمپیوتەری سەوز",
           "text": "توانای گەورەی خۆر و وزەی مەغریب (نۆر ئۆارزازات و پارکە ھەواڵییەکانی باشوور) وەک کۆریدیۆەری ناوەندی داتای بە کارەبای نوێ بۆ ئەوروپا و ئەفریقا جێگیر دەکات."
         }
+      ],
+      "intro_tr": [
+        "Fas, hükümetin Dijital Fas 2030 stratejisi ve CNDP (Yasa No. 09-08) çerçevesinde yasal kişisel verilerin yönetimiyle birlikte, Afrika'nın en güçlü süper bilgisayarı Toubkal'ın ev sahipliği yapan Benguerir'deki UM6P'deki Afrika Süper Bilgisayar Merkezi aracılığıyla Kuzey Afrika'yı egemen bilimsel hesaplama alanında liderlik ediyor."
+      ],
+      "intro_ckb": [
+        "مەغریب لە بواری ژمێریاری زانستی سەربەخۆیی لە باکووری ئەفریقا پێشەنگ دەبێت لە ڕێگەی سەنتەری سوپەركومپیوتەری ئەفریقایی لە UM6P لە بنگوییر - ماڵەوەی تۆبکال، بەهێزترین سوپەركومپیوتەری ئەفریقیا - لەگەڵ ستراتیژیی دیجیتاڵی مەغریب لە ساڵی 2030 و بەڕێوەبردنی یاسای زانیارییە کەسییەکان لەژێر یاسای CNDP ( یاسای ژمارە 09-08)."
       ]
     },
     "camel-racing": {
@@ -4017,7 +4267,9 @@
             "ئێنێکسۆ میراتی کەلتوری نامەردی (2008)",
             "تان تان (گێلمیم-اوید ناو)",
             "کۆبوونەوەی ساڵانەی زیاتر لە ٣٠ خێڵی کۆچبەری سەحەری کە تێیدا ڕەساتی جامی فەرمی، تبوریدا و شیعر نمایش دەکرێن"
-          ]
+          ],
+          "name_tr": "Tan-Tan'ın Moussem (Döşek Yarışı ve Göçmen Toplantısı)",
+          "name_ckb": "موسمی تان تان (ڕەسبی جامیل و کۆکردنەوەی کۆچبەران)"
         },
         {
           "name_en": "Guelmim Historic Camel Market (Amhayrich)",
@@ -4048,7 +4300,9 @@
             "بازاڕی نەریتوی سەحەری",
             "گێڵمیم (دەروازەی سەحارا)",
             "بازاڕی بازرگانی سەدەیەکی شەممە کە مارکیسی باشوری مەغریب و بەخێزانانی سەهەری دەبەستێتەوە"
-          ]
+          ],
+          "name_tr": "Guelmim Tarihi Devel Piyasası (Amhayrich)",
+          "name_ckb": "بازاڕی مێژوویی جامی گۆڵمیم (امەیریش)"
         },
         {
           "name_en": "Fondation Almouggar (Tan-Tan Moussem Organiser)",
@@ -4079,7 +4333,9 @@
             "دامەزراوەی رۆشنبیری",
             "تان تان / رابات",
             "دامەزراوەی قازانج ناجائز کە ئاسایشی میراتەکانی مۆسیوم و ڕەسمی تۆمی سەحەری دەکات"
-          ]
+          ],
+          "name_tr": "Fond Almouggar (Tan-Tan Moussem Organizatörü)",
+          "name_ckb": "فۆنداسیۆنی ئالموگار (ڕێکخەری تەن تەن موس)"
         }
       ],
       "facts_en": [
@@ -4138,15 +4394,25 @@
           "title": "ناساندنی یونیسکۆ",
           "text": "موسمی تان تان لە ساڵی ٢٠٠٥ دا وەک شاهەکاری میراتی زاراوەیی و نامەردی مرۆڤایەتی ڕاگەیەندرا و لە ساڵی ٢٠٠٨دا لە لیستی نوێنەرانی یونیسکۆ تۆمارکرا."
         }
+      ],
+      "intro_tr": [
+        "Güney Maroko, 2008 yılında UNESCO'nun insanlığın maddi olmayan kültürel mirası temsilci listesine yer alan Tan-Tan'ın yıllık Moussem'ine odaklanan canlı Sahra dromedary yarışları ve göçmen mirasını koruyor."
+      ],
+      "intro_ckb": [
+        "باشووری مەغریب میراتێکی پڕ لەژیان لە سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ سبەینێ"
       ]
     }
   },
   "country_meta_tr": {
     "name": "Fas",
-    "capital": "Rabat"
+    "capital": "Rabat",
+    "intro": "Fas, Atlantik Okyanusu ve Akdeniz'de, kuzeybatı Afrika'da yer alan ve başkenti Rabat'tır.",
+    "photo": "Bahia Sarayı, Marrakesh"
   },
   "country_meta_ckb": {
     "name": "مەغریب",
-    "capital": "ڕیبات"
+    "capital": "ڕیبات",
+    "intro": "مەغریب لە باکووری ڕۆژئاوای ئەفریقا لە ئاکامی ئۆقیانوسی ئەتلانتیک و دەریای ناوەڕاست و پایتەختیش راباتە.",
+    "photo": "کۆشکی بایا، مراکەش"
   }
 }

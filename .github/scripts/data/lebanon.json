@@ -75,7 +75,9 @@
             "میراتی جیهانیی یونیسکۆ (1984)",
             "دۆڵی بێکا",
             "شوێنەوارە پیرۆزەکانی ڕۆمانییەکانی جووتیەر، باکۆس و ڤینۆس"
-          ]
+          ],
+          "name_tr": "Baalbek",
+          "name_ckb": "بەلبەک"
         },
         {
           "name_en": "Byblos (Jbeil)",
@@ -106,7 +108,9 @@
             "میراتی جیهانیی یونیسکۆ (1984)",
             "چیای لوبنان",
             "یەکێک لە کۆنترین شارە دەروازەکانی فینکییەکان کە بەردەوام دانیشتووی تێدا بووە؛ پەیوەندی بە بڵاوبوونەوەی ئەلفوبێی فینکییەکانەوە هەیە"
-          ]
+          ],
+          "name_tr": "Byblos (Jbeil)",
+          "name_ckb": "بایبڵۆس (Jbeil)"
         },
         {
           "name_en": "Tyre (Sour)",
@@ -137,7 +141,9 @@
             "میراتی جیهانیی یونیسکۆ (1984)",
             "باشووری لوبنان",
             "هێزی دەریایی فینکیای کۆن کە لە ئارای ریزگای ڕۆمانی، قوسەی سەرکەوتن و نەقۆپۆڵسدا"
-          ]
+          ],
+          "name_tr": "Tir (Kızık)",
+          "name_ckb": "تایر (حەیز)"
         },
         {
           "name_en": "Anjar",
@@ -168,7 +174,9 @@
             "میراتی جیهانیی یونیسکۆ (1984)",
             "دۆڵی بێکا",
             "شارێکی بازرگانیی بێ وێنەیی یومایایدی سەدەی هەشتەم لەسەر شەکەیەکی ڕۆمانی"
-          ]
+          ],
+          "name_tr": "Anjar",
+          "name_ckb": "ئەنجار"
         },
         {
           "name_en": "Ouadi Qadisha & the Forest of the Cedars of God",
@@ -199,7 +207,9 @@
             "میراتی جیهانیی یونیسکۆ (1998)",
             "باکووری لوبنان",
             "گڵۆکە قووڵەکەی خانەوادەکانی بەرد و دارستانەکانی قەدیمی سدروس لیبان"
-          ]
+          ],
+          "name_tr": "Ouadi Qadisha ve Tanrı'nın Çedri Ormanı",
+          "name_ckb": "ئۆادی قادیشا و دارستانی سێدرەکانی خودا"
         },
         {
           "name_en": "Rachid Karami International Fair – Tripoli",
@@ -230,7 +240,9 @@
             "میراتی جیهانیی یونیسکۆ (2023)",
             "تریپۆلی، باکووری لوبنان",
             "کۆمەڵەی تەلارسازی مۆدێرنیستی کە لەلایەن ئەندازیاری بەڕازیلی ئۆسکار نیمیێرەوە لە ساڵانی شەستەکاندا دیزاین کراوە"
-          ]
+          ],
+          "name_tr": "Rachid Karami Uluslararası fuarı - Tripoli",
+          "name_ckb": "پێشانگای نێونەتەوەیی راشد کارامی - تریپۆلی"
         },
         {
           "name_en": "National Museum of Beirut",
@@ -261,7 +273,9 @@
             "مۆزەخانەی نیشتمانی شوێنەواری",
             "بادارو / گۆڕەپانی مۆزەخانەکان، بەیروت",
             "مۆسیۆمی باسکەرای سەرەکی کە دارگای سارکۆفای ئەحیرام و پەیکەرەکانی زێڕینی کانزی فینکییە"
-          ]
+          ],
+          "name_tr": "Beyrut Ulusal Müzesi",
+          "name_ckb": "مۆزەخانەی نیشتمانی بەیروت"
         },
         {
           "name_en": "Sursock Museum",
@@ -292,7 +306,9 @@
             "مۆدێرنی و مۆدێرنی مۆزەخانەی هونەر",
             "ئەشکافی، بەیروت",
             "1912 کۆشکێکی ڤەنێسی-عوسمانی کە کۆلێکتی هونەری مۆدێرن لە لوبنان و نێودەوڵەتی تێدا هەڵگیرسێنراوە"
-          ]
+          ],
+          "name_tr": "Sursock Müzesi",
+          "name_ckb": "مۆزەخانەی سۆرسۆک"
         }
       ],
       "facts_en": [
@@ -380,6 +396,14 @@
           "title": "ڕاوێژکاری بۆ سەردانیکەران",
           "text": "گەشتیارانی کە پلانیان بۆ سەردانی شوێنەوارەکان هەیە لە دەرەوەی بەیروت پێویستە کاتژمێرەکانی کردنەوە و بارودۆخی ڕێگاوبانەکانی ناوچەکە لەپێشوەختەوە پشتڕاست بکەنەوە."
         }
+      ],
+      "intro_tr": [
+        "Lübnan, UNESCO Dünya Mirası Listesi'ne kaydedilen altı mülkiyetin sahibi - Baalbek'in devasa Roma tapınak kompleksi ve Byblos ve Tyre'nin Fenike limanlarından Kadisha Vadisi sedar ormanlarına ve Oscar Niemeyer'in Modernist Rachid Karami Uluslararası Fuarı'na kadar (Tripoli'de 2023'te kaydedildi).",
+        "Ulusal antik şeyler ve müzeler, kültür bakanlığı altındaki Antiklikler Genel Müdürlüğü tarafından Achrafieh'deki Sursock Müzesi gibi özel kültürel kuruluşlarla birlikte yönetilir."
+      ],
+      "intro_ckb": [
+        "لوبنان شەش موڵک هەیە کە لە لیستی میراتی جیهانیی یونیسکۆدا تۆمارکراوە - لە کۆلکەی مەزنی پەرستگای ڕۆمانیی بەالبەک و بەندەرەکانی فینیکیای بایبڵۆس و تێرەوە بۆ دارستانەکانی دارستانی سەدرەکانی دۆڵی قادشا و پێشانگای نێودەوڵەتیی ڕەشید کارامی مۆدێرنستی ئۆسکار نیمیێر لە تریپۆلی (لە ساڵی 2023 تۆمارکراوە).",
+        "کۆنە و مۆزەخانەکانی نیشتمانی لەلایەن بەڕێوەبەرایەتی گشتیی کۆنە و شوێنەواریی وەزارەتی رۆشنبیرییەوە بەڕێوەدەبرێن، لەگەڵ دامەزراوە فەرهەنگییە تایبەتەکان وەک مۆزەخانەی سورسۆک لە ئەچرافیه."
       ]
     },
     "international-schools": {
@@ -449,7 +473,9 @@
             "دیپلۆماى IB / Bac فەرەنسی / Bac لوبنانی",
             "ڕاس بەیروت و ئاین ئار",
             "دامەزراوە لە ساڵی ١٨٩١، قوتابخانەی بێ قازانج ناسراو بە NEASC، CIS و AEFE"
-          ]
+          ],
+          "name_tr": "Uluslararası Koleji (IC Beyrut)",
+          "name_ckb": "کۆلێژی نێودەوڵەتی (IC Beirut)"
         },
         {
           "name_en": "American Community School Beirut (ACS)",
@@ -480,7 +506,9 @@
             "دیپلۆما ئەمریکی / IB / لیبان",
             "ڕاس بەیروت",
             "دامەزراوە لە ساڵی ١٩٠٥، قوتابخانەی KG-12 کە بەھۆی مۆڵەتی MSA و IB مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_tr": "Amerikan Toplum Okulları Beyrut (ACS)",
+          "name_ckb": "قوتابخانەی کۆمەڵگەی ئەمریکی بەیروت (ACS)"
         },
         {
           "name_en": "Grand Lycée Franco-Libanais (GLFL)",
@@ -511,7 +539,9 @@
             "زانکۆی نیشتمانیی فەڕەنسی (باکالۆریات) و زانکۆی لوبنانی",
             "ئەشکافی، بەیروت",
             "دامەزراوە لە ساڵی ١٩٠٩، مۆزینگەى Mission laïque française (MLF) & lycée homologé AEFE"
-          ]
+          ],
+          "name_tr": "Grand Lycée Franco-Libananais (GLFL)",
+          "name_ckb": "گراند لیكسیۆ فرەنسی لوبنانی (GLFL)"
         },
         {
           "name_en": "Collège Louise Wegmann (CLW)",
@@ -542,7 +572,9 @@
             "بەکالۆریۆتی فەڕەنسی و بەکالۆریۆتی لوبنانی",
             "بادارو و بچەمون",
             "قوتابخانەی سێکولارێکی بێ قازانج کە لەلایەن AEFEەوە پەسەندکرا لە ساڵی ١٩٦٦ دامەزراوە"
-          ]
+          ],
+          "name_tr": "Koleji Louise Wegmann (CLW)",
+          "name_ckb": "کۆلیج لویز وێگمان (CLW)"
         },
         {
           "name_en": "Brummana High School (BHS)",
@@ -573,7 +605,9 @@
             "دیپلۆماى IB / IGCSE / Bac لەبانی",
             "برومنا، چیای لوبنان",
             "1873 دامەزراوە، ڕۆژی جیهانیی کوکێر و قوتابخانەی نیشتەجێبوون"
-          ]
+          ],
+          "name_tr": "Brummana Lisesi (BHS)",
+          "name_ckb": "ئامادەیی برومنا (BHS)"
         },
         {
           "name_en": "Lycée Abdel Kader",
@@ -604,7 +638,9 @@
             "زانکۆی نیشتمانیی فەڕەنسی (باکالۆریات) و زانکۆی لوبنانی",
             "Bata / Ras Beirut",
             "قوتابخانەی سێ زمانەی پەیڕەوی AEFE کە لەگەڵ دامەزراوەی Hariri و MLF بەڕێوەدەچێت"
-          ]
+          ],
+          "name_tr": "Lycée Abdel Kader",
+          "name_ckb": "لیكسیۆ عەبدولکادر"
         }
       ],
       "facts_en": [
@@ -672,6 +708,14 @@
           "title": "تۆڕی AEFE",
           "text": "لوبنان یەکێک لە گەورەترین کۆنتڕۆڵاتی قوتابخانەکانی پرۆگرامی فەرەنسی کە لەلایەن AEFEەوە پەسەندکراون لە جیهاندا لە دەرەوەی فەڕەنسا میوانداری دەکات."
         }
+      ],
+      "intro_tr": [
+        "Lübnan, üç dilli Arap-Fransız-İngiliz okulunu akredite Amerikan, Fransız Baccalauréat, İngiliz ve Uluslararası Baccalaureate (IB) programları ile birleştiren yüzyıldan kalma çok dilli bir eğitim geleneğine sahiptir.",
+        "Beyrut ve Mount Lebanon'daki en önemli kar amacı gütmeyen okullar NEASC, CIS, IB, AEFE ve Mission laïque française (MLF) tarafından uluslararası akreditasyonlara sahiptir."
+      ],
+      "intro_ckb": [
+        "لوبنان خاوەنی نەریتێکی خوێندنی چەندین زمانە سەدەیە کە خوێندنی سێ زمانەی عەرەبی-فەڕەنسی- ئینگلیزی لەگەڵ بەرنامەکانی بەکالۆریەتی ئەمەریکی، فەڕەنسی، بەریتانی و نێودەوڵەتی (IB) ی akredیت کردووە.",
+        "قوتابخانەکانی بێ قازانج لە بەیروت و چیای لوبنان خاوەنی بڕوانامەی نێودەوڵەتی NEASC، CIS، IB، AEFE، و Mission laïque française (MLF)."
       ]
     },
     "property-communities": {
@@ -741,7 +785,9 @@
             "خاوەن گەشەپێدەرانی سەرکردەی لیستکراو",
             "ناوەندی بەیروت",
             "کۆمپانیایەکی بەرپرس لە بورسی بەربەست لە بەیروت کە بەڕێوەبەری ناوچەی ناوەندی بەیروتە"
-          ]
+          ],
+          "name_tr": "Solidere (Beyrut Merkez Bölgesi)",
+          "name_ckb": "سۆلیدێر (قەزای ناوەندی بەیروت)"
         },
         {
           "name_en": "Saifi Village",
@@ -772,7 +818,9 @@
             "گەڕەکی نیشتەجێبوونی میراتی",
             "ناوچەی ناوەندی بەیروت",
             "گەڕەکی نیشتەجێبوون و دیزاین لە بەردینی ئۆکر کە لە نزیک گۆڕەپانی شەهیدان دروست کراوە"
-          ]
+          ],
+          "name_tr": "Saifi köyü",
+          "name_ckb": "گوندی سیفی"
         },
         {
           "name_en": "Achrafieh",
@@ -803,7 +851,9 @@
             "ناوچەی شارستانی مێژوویی",
             "رۆژهەڵاتی بەیروت",
             "گەڕەکی دانیشتوانی سەر بەرزایی کە کۆشکە شوێنەوارەکان، مۆزەخانەی Sursock و تاوەرە مۆدێرنەکان پێکەوە دەبەستێت"
-          ]
+          ],
+          "name_tr": "Achrafieh",
+          "name_ckb": "ئەشکرافیه"
         },
         {
           "name_en": "Faqra & Kfardebian (Mzaar)",
@@ -834,7 +884,9 @@
             "کۆمەڵی ئارامگاکانی ئالپین",
             "کێسروان، چیای لوبنان",
             "ساڵانە شاڵت و ڤیلای شاخ و هاوسنوور بە مزار سکی ریزورت و شوێنەوارە ڕۆمانەکان"
-          ]
+          ],
+          "name_tr": "Faqra & Kfardebian (Mzaar)",
+          "name_ckb": "فەقرا و کفاردیبیان (مزار)"
         },
         {
           "name_en": "Beirut Stock Exchange (Listed Real Estate)",
@@ -865,7 +917,9 @@
             "ئاڵوگۆڕی رێکخراو",
             "بەیروت",
             "کۆتیکردنی بەربەستە فەرمیەکانی سندوقەکانی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی سندوقی"
-          ]
+          ],
+          "name_tr": "Beyrut Borsa (Sitelenmiş Emlak)",
+          "name_ckb": "بورسیای بیروت (ملاک و مستەفی لیستکراو)"
         }
       ],
       "facts_en": [
@@ -933,6 +987,14 @@
           "title": "یاسای ژمارە 296ی ساڵی 2001",
           "text": "تاکەکانی دەرەوەی لوبنان دەتوانن بەبێ بڕیاری کابینەکە تا ٣٠٠٠ مەتر چوارگۆشەی زەوی لە سەرتاسەری وڵات بکڕن، بە مەرجێک لە سەر سەر سەر سنوورێکی ٣٪ لە سەر خاوەندارێتی بیانی."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın konut mülkiyet pazarı, Achrafieh, Saifi Village ve Ras Beirut gibi tarihi Beyrut bölgelerini, yeniden inşa edilen Beyrut Merkez Bölgesi (Solidere), Lübnan Dağı kayak ve Faqra ve Broummana gibi yaz köylerini ve Batroun ve Byblos gibi kıyı kasabalarını kapsar.",
+        "Lübnanlı olmayan vatandaşların emlak mülkiyeti, yasalara bağlı olarak Bakanlık fermanı olmadan yabancıların ülkede 3.000 metrekareye kadar mülkiyet edinmelerini sağlayan 2001 yılının 296 nömrəli Kanunu (Yönetim Kurulu'nun 1969 yılının 11614 nömresi ile değiştirilen) tarafından yönetilir."
+      ],
+      "intro_ckb": [
+        "بازاڕی نیشتەجێبوونی لوبنان دەگرێتەوە بۆ ناوچەکانی مێژوویی بەیروت وەک: Achrafieh، گوندی سیفی و Ras Beirut، ناوچەی ناوەندی بەیروت (Solidere) ی بنیاتنانەوە، شاخەکانی لوبنان و گوندەکانی هاوین وەک فەقرا و برومنا، و شارەکانی کەناراوایی وەک باتروون و بایبڵۆس.",
+        "خاوەندارێتی خانوو و سامانی هاوڵاتیانی دەرەوەی لوبنان بەپێی یاسای ژمارە 296ی ساڵی 2001 (لە یاسای ژمارە 11614ی ساڵی 1969دا هەموار دەکرێت) بەڕێوەدەچێت، کە ڕێگە دەدات بیانییەکان بەبێ بڕیاری کابینەت تا 3000 مەتر چوارگۆشەی زەوی لە سەرتاسەری وڵاتدا بەدەستبهێنن، بە گوێرەی سنووری یاسایی."
       ]
     },
     "fine-dining": {
@@ -1002,7 +1064,9 @@
             "ماڵی هاوچەرخی لاوانتی و کولتووری",
             "گەمەیزێ، بەیروت",
             "ژمارە 5 لە 50 باشترین رستۆرانتەکانی ناوچەی MENA ٢٠٢٦ (ئەزیزترین هاتنی نوێ و باشترین رستۆرانت لە لوبنان)"
-          ]
+          ],
+          "name_tr": "Beihouse",
+          "name_ckb": "بی هاوس"
         },
         {
           "name_en": "Em Sherif",
@@ -1033,7 +1097,9 @@
             "خواردنێکی کلاسیک لوبنانی",
             "ئەشکافی، بەیروت",
             "ژمارە 13 لە 50 باشترین رستۆرانتەکانی ناوچەی مینیا ٢٠٢٦؛ ماڵی سەرەکی شیرینی شیر شیر شیرینی میریل هایک"
-          ]
+          ],
+          "name_tr": "Em Şerif",
+          "name_ckb": "ئیم شەریف"
         },
         {
           "name_en": "Buco",
@@ -1064,7 +1130,9 @@
             "بیستۆى هاوچەرخ",
             "بەیروت",
             "ژمارە 39 لە 50 باشترین رستۆرانتەکانی ناوچەی مینا ٢٠٢٦"
-          ]
+          ],
+          "name_tr": "Buco",
+          "name_ckb": "بوکۆ"
         },
         {
           "name_en": "Tawlet (Souk El Tayeb)",
@@ -1095,7 +1163,9 @@
             "چێشتخانەی جوتیارانی لابان",
             "مار میخایل، بەیروت",
             "مینۆی گۆڕانی پیرۆز کە ڕۆژانە لەلایەن ژنانی سەرباکی گوندەکانی لوبنانەوە پشکێندراوە"
-          ]
+          ],
+          "name_tr": "Tawlet (Souk El Tayeb)",
+          "name_ckb": "تۆڵەت (سوق ئەل تەیب)"
         },
         {
           "name_en": "Liza Beirut",
@@ -1126,7 +1196,9 @@
             "زمانی لوبنانیی نوێ",
             "ئەشکافی، بەیروت",
             "لە کۆشکی لبنانی سەدەی نۆزدەهەمدا کە سەرووی بەیروتە"
-          ]
+          ],
+          "name_tr": "Liza Beyrut",
+          "name_ckb": "لیزا بەیروت"
         },
         {
           "name_en": "Babel (Dbayeh & Bay)",
@@ -1157,7 +1229,9 @@
             "بەرهەمی لوبنانی و دەریایی",
             "دەریای دبیە و زایتunay",
             "رستۆرانتەکانی تەلارسازی بەردەم گەرمی ناسراون بۆ چێشتخانەی پێشکەوتووی لوبنان و دەریا"
-          ]
+          ],
+          "name_tr": "Babel (Dbayeh & Bay)",
+          "name_ckb": "بابل (دبایێ و بای)"
         }
       ],
       "facts_en": [
@@ -1225,6 +1299,14 @@
           "title": "50 باشترین وڵاتانی ناوچەی مینا لە ساڵی 2026",
           "text": "سێ چێشتخانەی بەیروت لە لیستی 50 باشترینەکانی ناوچەی ناوەڕاستی ڕۆژهەڵاتی ناوەڕاست لە ساڵی 2026 دا دانراون (#5 Beihouse، #13 Em Sherif، #39 Buco)."
         }
+      ],
+      "intro_tr": [
+        "Beyrut, Ortadoğu'nun en iyi 50 Restoranı 2026'da üç restoranı Orta Doğu ve Kuzey Afrika'nın en iyi restoranları sırasına yerleştirerek Ortadoğu'nun mutfak başkentlerinden biri olarak kalıyor: Beihouse (# 5, Lübnan'daki En Yüksek Yeni Giriş ve En İyi Restoran), Em Sherif (# 13), ve Buco (# 39).",
+        "Güzel yemek yenilikçilerinin yanı sıra, Tawlet (Souk El Tayeb) gibi bölgesel miras mutfağı ve Liza Beyrut ve Babel gibi önemli Lübnan kurumları ülkenin yemek kültürünü tanımlar."
+      ],
+      "intro_ckb": [
+        "بەیروت یەکێکە لە پایتەختی چێشتلێنانەکانی ڕۆژهەڵاتی ناوەڕاست، سێ رستۆرانت لە 50 باشترین رستۆرانتەکانی ڕۆژهەڵاتی ناوەڕاست و باکووری ئەفریقا لە ساڵی 2026 دا داناوە: Beihouse (#5, بەرزترین هاتنی نوێ و باشترین رستۆرانت لە لوبنان) ، Em Sherif (#13) ، و Buco (#39).",
+        "لە پاڵ داهێنەرانی خواردنە جوانەکان، چێشتخانەکانی میراتە ناوچەییەکان وەک Tawlet (Souk El Tayeb) و دامەزراوە بەناوبانگەکانی لوبنان وەک لیزا بەیروت و بابل کولتووری خواردنەکانی وڵاتەکەیان دیاری دەکەن."
       ]
     },
     "free-zones": {
@@ -1294,7 +1376,9 @@
             "ناوچەی ئابووریی تایبەت بە یاسا",
             "تریپۆلی، باکووری لوبنان",
             "دەسەڵاتی سەربەخۆی گشتی کە دەروازەی مالیاتی و مۆڵەتی یەکسەری لە دەروازەی تریپۆلی دەدات"
-          ]
+          ],
+          "name_tr": "Tripoli Özel Ekonomik Bölgesi (TSEZ)",
+          "name_ckb": "ناوچەی ئابووری تایبەتی تریپۆلی (TSEZ)"
         },
         {
           "name_en": "Beirut Digital District (BDD)",
@@ -1325,7 +1409,9 @@
             "ناوەندی تەکنەلۆژیا و داهێنان",
             "باچورا، بەیروتی ناوەندی",
             "کۆمپانیاکانی بەرنامەی نیشتەجێبوون و دەستپێکردن و تیمەکانی ئەندازیاری هەرێم"
-          ]
+          ],
+          "name_tr": "Beyrut Dijital Bölgesi (BDD)",
+          "name_ckb": "ناوچەی دیجیتاڵی بەیروت (BDD)"
         },
         {
           "name_en": "Berytech",
@@ -1356,7 +1442,9 @@
             "ژینگەی داهێنان و هەڵگیرسانی",
             "مار ڕۆکۆز، ماتاف و بی دی",
             "دامەزراوە لەگەڵ USJ؛ وێستگەی سەرەکی دامەزراندنی سەرەتایی لوبنان، ناوەندی کشتوكاڵی خۆراکی و داهێنان لە بواری تەکنەلۆژیای پاک"
-          ]
+          ],
+          "name_tr": "Berytech",
+          "name_ckb": "بەریتێک"
         },
         {
           "name_en": "IDAL – Investment Development Authority of Lebanon",
@@ -1387,7 +1475,9 @@
             "ئاژانسی نیشتمانیی وەبەرهێنان",
             "بەیروت",
             "دەزگای فەرمی بەڕێوەبردنی یاسای وەبەرهێنان ژمارە 360 هاندەر بۆ ICT، پیشەسازی و گەشتوگوزار"
-          ]
+          ],
+          "name_tr": "IDAL - Lübnan Yatırım Geliştirme Kurumu",
+          "name_ckb": "IDAL - دەزگای گەشەپێدانی وەبەرهێنان لە لوبنان"
         }
       ],
       "facts_en": [
@@ -1455,6 +1545,14 @@
           "title": "چوارچێوەی یاسایی TSEZ",
           "text": "TSEZ بە یاسای ژمارە 18 (2008) دامەزراوە، وەک ناوچەیەکی لۆجستی، پیشەسازی و خزمەتگوزاریی بێ باج پێکهاتووە لە تەنیشت دووەم گەورەترین بەندەری لوبنان."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın resmi özel bölge çerçevesinde, Lübnan Yatırım Geliştirme Kurulu (IDAL) ve Beyrut Dijital Bölgesi (BDD) ve Berytech tarafından yönetilen özel teknoloji parkları ile birlikte, Trifol Limanına gelen gümrük ve vergi istisnaları ile 2008 tarihli 18 sayılı Kanunla kurulan Trifol Özel Ekonomik Bölgesi (TSEZ) dayanmaktadır.",
+        "Lübnan'da faaliyet gösteren işletmeler, bankacılık, para birimi ve ticari kayıt prosedürleri konusunda yerel nitelikli yasal ve vergi danışmanlarıyla görüşmelidir."
+      ],
+      "intro_ckb": [
+        "چوارچێوەی ناوچە تایبەتەکانی لوبنان لە لایەن ناوچەی ئابووری تایبەتی تریپۆلی (TSEZ) - کە بە پێی یاسای ژمارە 18 لە ساڵی 2008 دامەزراوە و لەگەڵ دەروازەی تریپۆلی بە دەروازەی گومرگی و باجەوە ئازاد کراوە - لەگەڵ دەزگای گەشەپێدانی وەبەرهێنان لە لوبنان (IDAL) و پارکی تایبەتی تەکنەلۆژی بە سەرکردایەتی ناوچەی دیجیتاڵی بەیروت (BDD) و بەریتێک بەستراوە.",
+        "پێویستە كاروبەران لە لوبناندا كاربكەن و ڕاوێژكارانی یاسایی و باجى شارەزایى ناوچەكەیان بۆ پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس و پرس"
       ]
     },
     "aesthetics-anti-aging": {
@@ -1524,7 +1622,9 @@
             "پزیشکی دەرمی و نەشتەرگەری ئاوەدانکردنەوە",
             "هامرا، بەیروت",
             "سەنتەری پزیشکی ئەکادیمی کە لەلایەن JCIەوە akredیت کراوە و سەر بە زانکۆی ئەمریکی بەیروتە"
-          ]
+          ],
+          "name_tr": "AUBMC - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "AUBMC - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Hôtel-Dieu de France (USJ) – Dermatology & Plastic Surgery",
@@ -1555,7 +1655,9 @@
             "بەشی نەخۆشخانەی ئەکادیمی",
             "ئەشکافی، بەیروت",
             "نەخۆشخانەی فێرکاری فەرەنسیی زانکۆی سان جۆزێف"
-          ]
+          ],
+          "name_tr": "Hôtel-Dieu de France (USJ) - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "هۆتێل دیۆ دی فەڕەنس (USJ) - دەرما و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Clemenceau Medical Center (CMC) – Dermatology & Aesthetics",
@@ -1586,7 +1688,9 @@
             "نەخۆشخانەی تایبەت دەرماتۆلۆژی و لیزەر",
             "کلیمانسو، بەیروت",
             "نەخۆشخانەی تایبەتی بە سندەی JCI لە ناوەندی بەیروت"
-          ]
+          ],
+          "name_tr": "Clemenceau Tıp Merkezi (CMC) - Dermatoloji & Estetik",
+          "name_ckb": "سەنتەری پزیشکی کلیمێنسو (CMC) - دەرما و جوانکاری"
         },
         {
           "name_en": "LAU Medical Center – Rizk Hospital",
@@ -1617,7 +1721,9 @@
             "دەرماتۆلۆژی ئەکادیمی و نەشتەرگەری پلاستیکی",
             "ئەشکافی، بەیروت",
             "نەخۆشخانەی مامۆستای زانکۆی جیلبرتی و ڕۆز-ماری شاجوری پزیشکی زانکۆی ئەمریکی لوبنان"
-          ]
+          ],
+          "name_tr": "LAU Tıp Merkezi - Rizk Hastanesi",
+          "name_ckb": "ناوەندی پزیشکی لاو - نەخۆشخانەی رزک"
         }
       ],
       "facts_en": [
@@ -1685,6 +1791,14 @@
           "title": "چاودێریی یاسایی",
           "text": "هەمیشە دڵنیابە لەوەی کە پزیشکەکان لە ڕێكخراوی پزیشکانی لوبنان تۆمارکراوە (بەیروت یان تریپۆلی) و لە کلینیکەکانی وەزارەتی تەندروستی گشتی مۆڵەتی کار دەکەن."
         }
+      ],
+      "intro_tr": [
+        "Beyrut, Levant'ta tarihsel olarak Amerikan, Fransız ve Lübnan üniversite hastanesi sistemlerinde eğitim görmüş, kurul sertifikalı dermatologlar ve plastik ve rekonstrüksiyon cerrahları için bilinir.",
+        "Tıp uygulaması Halk Sağlığı Bakanlığı ve Lübnan Doktorları Düzenleri tarafından düzenlenir; hastalar doktor kayıtlarını kontrol etmeli ve akredite hastane bölümlerine öncelik vermelidir."
+      ],
+      "intro_ckb": [
+        "بەیروت لە مێژوودا بەناوبانگە لە هەموو ناوچەی لاوانت بەهۆی پزیشکانی پێست و نەشتەرگەری پلاستیکی و بنیاتنانی کە لە سیستەمی نەخۆشخانەی زانکۆی ئەمریکی، فەرەنسی و لوبنان ڕاهاتوون.",
+        "كاروباری پزیشكی لەلایەن وەزارەتی تەندروستی گشتی و ڕێكخراوی پزیشكانی لوبنانەوە ڕێكخراوە، پێویستە نەخۆشەكان پشكنینی تۆماركردنی پزیشكیان بكەن و بەشی نەخۆشخانەی مۆڵەتییان پێبدەن."
       ]
     },
     "surgeons-hospitals": {
@@ -1751,7 +1865,9 @@
             "AUB · JCI, CAP & Magnet ئەكریدید",
             "هامرا، بەیروت",
             "سەنتەری وەرگرتنی وەرزشەکانی تری بۆ ئۆنکۆلۆژیا، کاردیۆلۆژیا، نەشتەرگەری دەمار و گواستنەوەی ئەندام"
-          ]
+          ],
+          "name_tr": "Beyrut Amerikan Üniversitesi Tıp Merkezi (AUBMC)",
+          "name_ckb": "سەنتەری پزیشکی زانکۆی ئەمریکی بەیروت (AUBMC)"
         },
         {
           "name_en": "Hôtel-Dieu de France (HDF)",
@@ -1782,7 +1898,9 @@
             "زانکۆی سان جۆزێف (USJ)",
             "ئەشکافی، بەیروت",
             "نەخۆشخانەی سەرەکی ئەکادیمیی زمانی فەڕەنسایی کە تایبەتە بە نەشتەرگەری، ئۆنکۆلۆژی، کاردیۆلۆژی و پزیشکی منداڵان"
-          ]
+          ],
+          "name_tr": "Hôtel-Dieu de France (HDF)",
+          "name_ckb": "هۆتێل دیۆ دی فەڕەنس (HDF)"
         },
         {
           "name_en": "Clemenceau Medical Center (CMC)",
@@ -1813,7 +1931,9 @@
             "تایبەت و سێهەم · پێدانی مۆڵەتی JCI",
             "کلیمانسو، بەیروت",
             "نەشتەرگەری ڕۆبۆتی، نەخۆشی دڵ، نەخۆشی ئۆنكۆلۆژی و خزمەتگوزاریی نێودەوڵەتی بۆ نەخۆشەکان"
-          ]
+          ],
+          "name_tr": "Clemenceau Tıp Merkezi (CMC)",
+          "name_ckb": "سەنتەری پزیشکی کلیمانسو (CMC)"
         },
         {
           "name_en": "LAU Medical Center – Rizk Hospital",
@@ -1844,7 +1964,9 @@
             "زانکۆی ئەمەریکی لوبنانی",
             "ئەشکافی، بەیروت",
             "نەخۆشخانەی ئەکادیمی کە نەشتەرگەری و نەشتەرگەری چاو و پزیشکی ناوخۆ پێشکەش دەکات"
-          ]
+          ],
+          "name_tr": "LAU Tıp Merkezi - Rizk Hastanesi",
+          "name_ckb": "ناوەندی پزیشکی لاو - نەخۆشخانەی رزک"
         },
         {
           "name_en": "Saint George Hospital University Medical Center",
@@ -1875,7 +1997,9 @@
             "زانکۆی بالاماند",
             "ئەشکافی، بەیروت",
             "دامەزراوە لە ساڵی ١٨٧٨، سەنتەری پزیشکی زانکۆیە مێژوویی و قازانجناوازە"
-          ]
+          ],
+          "name_tr": "Saint George Hastanesi Üniversite Tıp Merkezi",
+          "name_ckb": "نەخۆشخانەی سان جۆرج سەنتەری پزیشکی زانکۆ"
         }
       ],
       "facts_en": [
@@ -1943,6 +2067,12 @@
           "title": "پەیوەندییە بەپەلەەکان",
           "text": "ناردنی فریاکەوتنی خاچی سووری لوبنان لە سەرتاسەری وڵات بە ژمارە 140، بەرگری شارستانی بە ژمارە 125 گەیشتووە."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın yükseköğretim sağlık sektörü, Amerikan ve Fransız akademik tıp geleneklerini birleştiren Beyrut'taki tarihi üniversite tıp merkezlerinin etrafında inşa edilmiştir. AUBMC (1902 yılında kurulmuş), Hôtel-Dieu de France (1923), Saint George Hastanesi (1878), LAU Tıp Merkezi-Rizk Hastanesi ve Clemenceau Tıp Merkezi tarafından yönetiliyor."
+      ],
+      "intro_ckb": [
+        "کەرتی تەندروستیی باڵای لوبنان لە دەوری سەنتەرە پزیشکییە زانکۆییە مێژووییەکانی بەیروت دروستکراوە کە کۆکردنەوەی نەریتەکانی پزیشکی ئەکادیمیی ئەمریکی و فەڕەنسی دەکات - بە سەرۆکایەتی AUBMC ( دامەزراوە لە ساڵی ١٩٠٢، Hotel-Dieu de France (١٩٢٣، نەخۆشخانەی سانت جۆرج (١٨٧٨، سەنتەری پزیشکی LAU-Rizk Hospital، و سەنتەری پزیشکی Clemenceau."
       ]
     },
     "old-money-heritage": {
@@ -2010,7 +2140,9 @@
             "1866",
             "ڕاس بەیروت",
             "کەمپۆزی مێژوویی لە تەنیشت چیاکانێکی دەریای ناوەڕاست لەگەڵ مۆسیۆمی شوێنەواری (1868) و باخچەی بوتانیکی"
-          ]
+          ],
+          "name_tr": "Beyrut'taki Amerikan Üniversitesi (AUB)",
+          "name_ckb": "زانکۆی ئەمریکی بەیروت (AUB)"
         },
         {
           "name_en": "Université Saint-Joseph de Beyrouth (USJ)",
@@ -2041,7 +2173,9 @@
             "1875",
             "بەیروت",
             "زانکۆی مێژوویی فەڕەنسایی و پارێزەری کتێبخانەی ڕۆژهەڵات (1875)"
-          ]
+          ],
+          "name_tr": "Saint-Joseph de Beyrut Üniversitesi (USJ)",
+          "name_ckb": "زانکۆی سان جۆزێف لە بەیروت (USJ)"
         },
         {
           "name_en": "Château Ksara",
@@ -2072,7 +2206,9 @@
             "1857",
             "زاهڵ، دۆڵی بێکا",
             "کۆنترین شیرینی بازرگانی لوبنان لەگەڵ دوو کیلۆمەتر چۆلەکانی بەردینی رۆم"
-          ]
+          ],
+          "name_tr": "Château Ksara",
+          "name_ckb": "شاتۆی کسرە"
         },
         {
           "name_en": "Château Musar",
@@ -2103,7 +2239,9 @@
             "1930",
             "غەزیر / دۆڵی بێکا",
             "کۆکردنەوەی بین المللی کۆیلەی خێزانی شەرابی دامەزراوە لەلایەن Gaston Hochar"
-          ]
+          ],
+          "name_tr": "Şato Musar",
+          "name_ckb": "شاتۆی موسار"
         },
         {
           "name_en": "Hippodrome du Parc de Beyrouth",
@@ -2134,7 +2272,9 @@
             "1916",
             "بادارو / دارستانە دارستانەکە، بەیروت",
             "رێگای مێژووی ڕەسبی عەرەبی بە دارە شاخەکانی حۆرش بەیروت دەورووبەری"
-          ]
+          ],
+          "name_tr": "Beyrut Parkı Hipodromu",
+          "name_ckb": "هیپۆدۆم دو پارکی بەیروت"
         },
         {
           "name_en": "Automobile et Touring Club du Liban (ATCL)",
@@ -2165,7 +2305,9 @@
             "1919",
             "کاسلیک، جۆنیه",
             "یانەی تایبەتی مێژوویی بۆ یەختی، وەرزش و وەرزشکردنی ئۆتۆمبیل"
-          ]
+          ],
+          "name_tr": "Otomobile et Touring Club du Liban (ATCL)",
+          "name_ckb": "یانەی ئوتومبێل و گەشتکردن لە لوبنان (ATCL)"
         }
       ],
       "facts_en": [
@@ -2233,6 +2375,14 @@
           "title": "ڕەسەنگەریی وادی بێکا",
           "text": "کشتوکاڵی مەڕزایی لە دۆڵی بێکا دەگەڕێتەوە بۆ زیاتر لە ٥٠٠٠ ساڵ لە سەردەمی کۆنەکانی فینکی و هێشتا یەکێکە لە هەناردەکردنی میراتە دیارییەکانی لوبنان."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın kurumsal mirası 19. yüzyıl üniversitelerini, 1857 ve 1930'larda kurulan Bekaa Vadisi şarap alanlarını, Achrafieh'deki Osmanlı-Venetistan saraylarını ve 1916 Hipodrome du Parc de Beyrut'u kapsar.",
+        "Bu kurumlar, Lübnan'ın uzun süredir devam eden bilimsel, üzüm, mimarlık ve atcılık geleneklerini yansıtır."
+      ],
+      "intro_ckb": [
+        "میراتی دامەزراوەیی لوبنان لە زانکۆکانی سەدەی ١٩ی زایینی، کۆشکەکانی شەرابەکانی دۆڵی بێکا کە لە ساڵانی ١٨٥٧ و ١٩٣٠ دامەزراون، کۆشکەکانی عوسمانی و ڤەنێسی لە ئەشکافییە و هیپۆدۆم دو پارکی بەیروتی ١٩١٦ دەگرێتەوە.",
+        "ئەم دامەزراوەشان دەرخەری نەریتە زانستە و مەعنەوییە و تەلارسازیی و ئەسپپەرستییەکانی لوبنانن."
       ]
     },
     "luxury-private-services": {
@@ -2299,7 +2449,9 @@
             "هۆتێلێکی پێنج ئەستێرە",
             "ماینێت ئەل حسن، بەیروت",
             "هۆتێلێکی بەناوبانگی دەریا لە بەیروت ساڵی 1961 کراوەتەوە و سەرووی زایتونەی Bay"
-          ]
+          ],
+          "name_tr": "Fenicia Oteli Beyrut",
+          "name_ckb": "فۆنیسیا هۆتێل بەیروت"
         },
         {
           "name_en": "Albergo Hotel (Relais & Châteaux)",
@@ -2330,7 +2482,9 @@
             "هۆتێلێکی بوتیک هیریت",
             "ئەشکافی، بەیروت",
             "1930 خانووی لبنانی بە 33 سویتی کۆن و مبلێغ و ژورە خواردن لەسەر سەربان"
-          ]
+          ],
+          "name_tr": "Albergo Hotel (Relais & Châteaux)",
+          "name_ckb": "هۆتێل ئەلبێگۆ (ڕەیل و شاتۆ)"
         },
         {
           "name_en": "Arthaus Beirut",
@@ -2361,7 +2515,9 @@
             "دیزاینی هۆتێل",
             "گەمەیزێ، بەیروت",
             "کۆلێکسی شوێنەواری چاککراو کە لە دەوری پاشماوەی شوێنەواری ڕۆمانی و باخچەی تایبەت دروستکراوە"
-          ]
+          ],
+          "name_tr": "Arthaus Beyrut",
+          "name_ckb": "Arthaus بەیروت"
         },
         {
           "name_en": "Mzaar Ski Resort (Kfardebian)",
@@ -2392,7 +2548,9 @@
             "کۆڕۆژۆتی سکی ئالپین",
             "چیای لوبنان (1,850-2,465 مەتر)",
             "گەورەترین شوێنی شیکردنی لە ڕۆژهەڵاتی ناوەڕاستدا بە 42 لێدان و هۆتێلێکی شاخاوی ئینتەر کانتیننتاڵ مزار"
-          ]
+          ],
+          "name_tr": "Mzaar Skı Resort (Kfardebian)",
+          "name_ckb": "مزار سکی ریزورت (Kfardebian)"
         },
         {
           "name_en": "Zaitunay Bay",
@@ -2423,7 +2581,9 @@
             "مارینا یەخت و دەریاچەک",
             "ناوەندی بەیروت",
             "دەریاچەی دەریاچەی دەریاچەی دەریاچەی دیزاینکراوی ستیڤن هۆڵ و دەریاچەی خواردنەوە"
-          ]
+          ],
+          "name_tr": "Zaitunay Körfezi",
+          "name_ckb": "کەنداوی زایتونایی"
         }
       ],
       "facts_en": [
@@ -2491,6 +2651,12 @@
           "title": "دەروازەی فڕۆکەوانی",
           "text": "فڕۆکەخانەی نێودەوڵەتی بەیروت-ڕافیخی حەریری (BEY) شوێنی کارکردنی فڕۆکەخانەی تایبەت بۆ فڕۆکەخانەی FBO و سیدەر لۆزەی ئەرلاینزەکانی ڕۆژهەڵاتی ناوەڕاستە."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın lüks misafirperverliği, Beyrut'un ikonik deniz kenarında mülklerini, 1930'ların restore edilmiş Achrafieh saraylarında gelen geleneksel butik oteller, Zaitunay Körfezi ve Kaslik'teki Akdeniz yat limanları ve Mzaar Kfardebian'daki yüksek yükseklik kış kayak istasyonlarını birleştirir."
+      ],
+      "intro_ckb": [
+        "میوانداری لوکس لە لوبنان کۆبکاتەوە کە تایبەتمەندییە بەناوبانگەکانی بەیروت لە کەنار دەریا، هۆتێلەکانی بوتیک کە شوێنەوارییان لە خانەوادەکانی Achrafieh لە ساڵانی ١٩٣٠ی ڕابردوودا چاککراونەتەوە، دەروازە دەریایەکانی بەلەمەی ناوەراست لە زایتونەی Bay و Kaslik و شوێنی وەرزی زستان لە Mzaar Kfardebian."
       ]
     },
     "cities-neighbourhoods": {
@@ -2557,7 +2723,9 @@
             "رۆژهەڵاتی بەیروت",
             "گردی نیشتەجێبوون و کولتووری مێژوویی",
             "مۆزەخانەی سورسۆک، گراند لیسکۆ، هۆتێل دیو دی فەڕەنس، گۆڕەپانی ساسین، ABC Achrafieh"
-          ]
+          ],
+          "name_tr": "Achrafieh",
+          "name_ckb": "ئەشکرافیه"
         },
         {
           "name_en": "Gemmayzeh & Mar Mikhael",
@@ -2588,7 +2756,9 @@
             "ناوەڕاستی ڕۆژهەڵاتی بەیروت",
             "کۆریۆری خواردن و دیزاین و ماڵی شوێنەوار",
             "بی هاوس، تاولیت، گالری هونەری و ماڵی شارستانییە ترادسیۆنەکانی سەردەمی عوسمانییە"
-          ]
+          ],
+          "name_tr": "Gemmayzeh ve Mar Mikhael",
+          "name_ckb": "گەمەیزێح و مار میخایل"
         },
         {
           "name_en": "Hamra & Ras Beirut",
@@ -2619,7 +2789,9 @@
             "ڕۆژئاوای بەیروت",
             "زانکۆ، پزیشکی و ناوەندی دەروازەی کەناراو",
             "AUB، AUBMC، IC Beirut، Corniche El Manara، و بەردی کۆچی (Raouche)"
-          ]
+          ],
+          "name_tr": "Hamra & Ras Beyrut",
+          "name_ckb": "حەمرە و ڕاس بەیروت"
         },
         {
           "name_en": "Byblos (Jbeil)",
@@ -2650,7 +2822,9 @@
             "کەناری چیای لوبنان",
             "شاری بەندەری فینکیی یونسکۆ",
             "قەڵای خاچپەرستەکان، بەندەری کۆنی ڕاوچی و قەڵای بەردین چاککراو"
-          ]
+          ],
+          "name_tr": "Byblos (Jbeil)",
+          "name_ckb": "بایبڵۆس (Jbeil)"
         },
         {
           "name_en": "Batroun",
@@ -2681,7 +2855,9 @@
             "کەناری باکووری لوبنان",
             "شارۆچکەی بەردەری کەناراو سەنتەری میوانپەروەری هاوین",
             "دیواری دەریای فینکی، سۆک کۆن، لیمۆنادێکی دەستکاری و کەنارەکانی دەریای ناوەڕاست"
-          ]
+          ],
+          "name_tr": "Batroun",
+          "name_ckb": "بارزانی"
         },
         {
           "name_en": "Tripoli",
@@ -2712,7 +2888,9 @@
             "باکووری لوبنان",
             "دووەم گەورەترین شار و پایتەختی میراتی ماملۆک",
             "قەڵای رەیمۆندی سانتی گیل، سوکەکانی ماملۆک، بەندەری تریپۆلی و TSEZ"
-          ]
+          ],
+          "name_tr": "Tripoli",
+          "name_ckb": "تریپۆلی"
         }
       ],
       "facts_en": [
@@ -2780,6 +2958,12 @@
           "title": "پارێزگاکان",
           "text": "لوبنان بە هەشت پارێزگا پێکهاتووە (بەیروت، چیای لوبنان، باکوور، ئاکار، بێکا، بەالبک-هرمل، باشوور و ناباتیه)."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın kıyı ve dağlı coğrafi alanı, tarihi Fenike limanlarını, canlı Beyrut mahalleleri ve 2.000 metrelik alp zirvelerini bir saatlik mesafede yerleştirir."
+      ],
+      "intro_ckb": [
+        "لە لابان، کە بە شێوەیەکی پتەو و بەرزی، دەروازەی فینکیایی مێژوویی، گەڕەکی پڕ لە ژیان لە بەیروت و لوتکە بەرزاییەکانی 2000 مەتری لە یەک کاتژمێرێک بە ئۆتۆمبێلەوە لە یەکتری دوور دەکەوێت."
       ]
     },
     "boutiques-shopping": {
@@ -2846,7 +3030,9 @@
             "دوکان و مۆڵی ژیان",
             "ئەشکافیە و ڤەردەن، بەیروت",
             "گروپی فرۆشتنی فرۆشیاری لە لوبنان لە ساڵی 1936ەوە لەگەڵ مۆد، جوانی و تێراسی نێودەوڵەتی"
-          ]
+          ],
+          "name_tr": "ABC Achrafieh & ABC Verdun",
+          "name_ckb": "ABC Achrafieh & ABC Verdun"
         },
         {
           "name_en": "City Centre Beirut",
@@ -2877,7 +3063,9 @@
             "بازاڕی ناوچەیی",
             "هازمیه، بەیروتی گەورە",
             "مۆڵەکەی مەجید ئەل فۆتاییم کە 200+ دوکانە خەسڵەتگوزارییەکان، کارفۆر و سینەمای VOX تێدایە"
-          ]
+          ],
+          "name_tr": "Beyrut Şehir Merkezi",
+          "name_ckb": "ناوەندی شار بەئیروت"
         },
         {
           "name_en": "Beirut Souks",
@@ -2908,7 +3096,9 @@
             "ناوچەی بازرگانیی بۆشایی ئاسمان",
             "ناوچەی ناوەندی بەیروت",
             "ناوچەی بازرگانی پێشی لەلایەن رافائیل مونێۆەوە لە سەر هێڵی شەقامی مێژوویی داڕێژراوە"
-          ]
+          ],
+          "name_tr": "Beyrut Souks",
+          "name_ckb": "سوکەکانی بەیروت"
         },
         {
           "name_en": "Saifi Village Design Quarter",
@@ -2939,7 +3129,9 @@
             "بوتیکی سەربەخۆی دیزاین",
             "ناوەندی بەیروت",
             "کۆمەڵێک کارگەکانی ئامادەکاری لوبنان، زیو و کەرەستەی سیرامیک و گالری"
-          ]
+          ],
+          "name_tr": "Saifi Köy Tasarım Bölgesi",
+          "name_ckb": "شارستانی دیزاین سایفی"
         },
         {
           "name_en": "Tripoli & Byblos Historic Souks",
@@ -2970,7 +3162,9 @@
             "بازاڕەکانی شوێنەوار",
             "تریپۆلی و بایبڵۆس",
             "سابوونە نەریتیە زەیتوونییەکە (خان ئەلسەبون) ، کاری کانزای، دەزگاو و شیرینی لوبنان"
-          ]
+          ],
+          "name_tr": "Tripoli ve Byblos Tarihi Köyüleri",
+          "name_ckb": "شوێنەوارەکانی تریپۆلی و بایبڵۆس"
         }
       ],
       "facts_en": [
@@ -3038,6 +3232,12 @@
           "title": "چوارچێوەی ڤایچ و پارە",
           "text": "لوبنان ڕێژەی ١١٪ی ڤایچ دادەنێت؛ نرخی خرده وه به گشتی له دۆلار له گه ڵ LBP به ده ست ده درێت، هه ردوو دۆلار و کارت له مۆڵگه گه وره كاندا قبوڵ ده كرێن."
         }
+      ],
+      "intro_tr": [
+        "Beyrut, ABC (Achrafieh, Verdun ve Dbayeh) ve Majid Al Futtaim'in Beyrut Şehir Merkezi tarafından yönetilen modern department store ve alışveriş merkezleri ile birlikte bağımsız Lübnan moda, yüksek kıyafet ve mücevher ateliörleri için ünlüdür."
+      ],
+      "intro_ckb": [
+        "بەیروت بەناوبانگە بۆ مۆدی سەربەخۆی لوبنان، خەسڵەت و ئەجیوبەرگی و لە پاڵ دوکانە گەورەو مۆڵەکانی مۆدێرن کە لەلایەن ABC (Achrafieh، Verdun، و Dbayeh) و ناوەندی شاری بەیروت لەلایەن Majid Al Futtaim بەڕێوەدەبرێت."
       ]
     },
     "city-guidelines": {
@@ -3107,7 +3307,9 @@
             "ڤیزا و کۆچ",
             "لە سەرانسەری وڵاتدا",
             "دەسەڵاتی فەرمی ڤیزای هاتن، مۆڵەتی نیشتەجێبوون و پشکنینی پاسپۆرت"
-          ]
+          ],
+          "name_tr": "Genel Güvenlik Genel Müdürlüğü",
+          "name_ckb": "بەڕێوەبەرایەتی گشتی ئاسایشی گشتی"
         },
         {
           "name_en": "Beirut–Rafic Hariri International Airport (BEY)",
@@ -3138,7 +3340,9 @@
             "فڕۆکەخانەی نێودەوڵەتی",
             "بەیروت",
             "فڕۆکەخانەی نێودەوڵەتی بازرگانیی یەکتا لە لوبنان، دەکەوێتە ٩ کیلۆمەتر لە باشووری ناوەڕاستی بەیروت"
-          ]
+          ],
+          "name_tr": "Beyrut-Rafic Hariri Uluslararası Havaalanı (BEY)",
+          "name_ckb": "فڕۆکەخانەی نێودەوڵەتی بەیروت-ڕافیخی حەریری (BEY)"
         },
         {
           "name_en": "Middle East Airlines (MEA)",
@@ -3169,7 +3373,9 @@
             "هەڵگری ئاڵای نیشتمانی",
             "BEY Hub",
             "هێڵی ئاسمانی ئەندامی SkyTeam لە ئەوروپا، کەنداو و ڕۆژهەڵاتی ناوەڕاستدا کاردەکات"
-          ]
+          ],
+          "name_tr": "Ortadoğu Hava Yolları (MEA)",
+          "name_ckb": "هێڵی ئاسمانی ڕۆژهەڵاتی ناوەڕاست (MEA)"
         },
         {
           "name_en": "Banque du Liban (BDL)",
@@ -3200,7 +3406,9 @@
             "بانکی ناوەندی",
             "لە سەرانسەری وڵاتدا",
             "بانکی ناوەندی چاودێریی پاوەندی لوبنان (LBP) و یاساکانی کەرتی بانکداری"
-          ]
+          ],
+          "name_tr": "Banque du Liban (BDL)",
+          "name_ckb": "بانکی لوبنان (BDL)"
         },
         {
           "name_en": "Ministry of Tourism – Destination Lebanon",
@@ -3231,7 +3439,9 @@
             "دەروازەی فەرمی گەشتوگوزار",
             "لە سەرانسەری وڵاتدا",
             "ڕێبەری فەرمی بۆ سەردانیکەران، هۆتێلەکانی مۆڵەت پێدراو و ڕۆژژمێری کولتووری"
-          ]
+          ],
+          "name_tr": "Turizm Bakanlığı - Destinasyon Lübnan",
+          "name_ckb": "وەزارەتی گەشتوگوزار - مەبەست لە لوبنان"
         }
       ],
       "facts_en": [
@@ -3299,6 +3509,14 @@
           "title": "تۆڕەکانی مۆبایل",
           "text": "دوو ئۆپەراتۆری مۆبایلەی دەوڵەتی لوبنان (Alfa و Touch) ، کارتی سیم پێشوەختەی گەشتوگوزار لە فڕۆکەخانەی BEY و لقی شارەکان بە تۆمارکردنی پاسپۆرت بەردەستن."
         }
+      ],
+      "intro_tr": [
+        "Ziyaretçiler öncelikle Beyrut-Rafic Hariri Uluslararası Havaalanı (BEY) üzerinden Lübnan'a girer. GCC devletlerinin, AB, İngiltere, ABD, Kanada ve diğer birkaç ülkenin vatandaşları genellikle General Security giriş kurallarına tabi olarak gelince ücretsiz 1 aylık bir turizm vizesi alır.",
+        "Arapça resmi dildir, Fransızca ve İngilizce iş, misafirperverlik ve günlük yaşamda yaygın olarak konuşulur. Ziyaretçiler uluslararası banka kartları ile birlikte nakit işlemleri için temiz USD banknotlarını da taşımalıdır."
+      ],
+      "intro_ckb": [
+        "گەشتیارەکان لە لوبنان بە شێوەیەکی سەرەکی لە ڕێگەی فڕۆکەخانەی نێودەوڵەتی بەیروت-ڕافیشی حەریری (BEY) دەچنەوە. هاوڵاتیانی وڵاتانی کۆبوونەوەی خلیجەکان، یەکێتی ئەوروپا، بەریتانیا، ئەمریکا، کەنەدا و چەند وڵاتێکی دیکە بە گشتی ڤیزای گەشتیاری یەک مانگ لە کاتی هاتنەوە وەردەگرن (توسەدەکرێت) ، بە گوێرەی یاساکانی هاتنی ئاسایشی گشتی.",
+        "زمانی عەرەبی زمانی فەرمییە و زمانی فەڕەنسی و ئینگلیزی بە شێوەیەکی بەرفراوان لە بواری بازرگانی و میوانپەروەری و ژیانی ڕۆژانەیشدا قسە دەکرێت. سەردانیکەران پێویستە چەند تێبینیەکی پاک لە دۆلار لەگەڵ کارتی بانکی نێودەوڵەتیدا هەڵبگرن بۆ مامەڵەی پارە."
       ]
     },
     "robotics": {
@@ -3365,7 +3583,9 @@
             "زانکۆی توێژینەوە",
             "بەیروت",
             "سیستەمی خۆبەڕێوەبەری، ڕۆبۆتیک بە دیدەوە بەڕێوەدەچێت، و تاقیگە میکاترۆنیکی بایۆمیدی"
-          ]
+          ],
+          "name_tr": "AUB - Maroun Semaan Mühendislik ve Mimarlık Fakültesi",
+          "name_ckb": "AUB - Maroun Semaan فاکۆلتی ئەندازیاری و تەلارسازی"
         },
         {
           "name_en": "LAU – School of Engineering (VEX Robotics Lebanon)",
@@ -3396,7 +3616,9 @@
             "زانکۆی توێژینەوە",
             "بایبڵۆس و بەیروت",
             "ئەندازیاری میکاترۆنیک و رێکخەری کێبڕکێی ڕۆبۆتیکی ڤیکس لوبنان و ڕۆبۆتیکی نیشتمانی"
-          ]
+          ],
+          "name_tr": "LAU - Mühendislik Fakültesi (VEX Robotik Lübnan)",
+          "name_ckb": "لیوان - قوتابخانەی ئەندازیاری (VEX Robotics لوبنان)"
         },
         {
           "name_en": "USJ – École Supérieure d'Ingénieurs de Beyrouth (ESIB)",
@@ -3427,7 +3649,9 @@
             "قوتابخانەی ئەندازیاری فەرەنسی",
             "مار روکۆز، چیای لوبنان",
             "دامەزراوە ١٩١٣؛ ئۆتۆماتیزمی پیشەسازی، کۆنترۆڵکردنی داخراو، و توێژینەوەی ڕۆبۆتیک"
-          ]
+          ],
+          "name_tr": "USJ - Ecole Supérieure d'Engénieurs de Beyrut (ESIB)",
+          "name_ckb": "USJ - École Supérieure d'Engénieurs de Beyrouth (ESIB)"
         },
         {
           "name_en": "Berytech Fab Lab",
@@ -3458,7 +3682,9 @@
             "تاقیگەی بەرهەمهێنانی ئامێر",
             "مار ڕۆکۆز",
             "تاقیگەی دروستکردنی دیجیتاڵی چارترکراو لە MIT کە پشتگیری لە بەرهەمهێنانی ئەلیکترۆنی و ڕۆبۆتیک دەکات"
-          ]
+          ],
+          "name_tr": "Berytech Fab Laboratuvarı",
+          "name_ckb": "تاقیگەی \"بیریتیک فاب\""
         }
       ],
       "facts_en": [
@@ -3526,6 +3752,12 @@
           "title": "بەهرەی ئەندازیاری",
           "text": "دەرچووانی ئەندازیاری لوبنان لە AUB، LAU، و USJ زۆر لە تیمی ڕۆبۆتیک و AI لە ئەوروپا، ئەمریکای باکوور و کەنداو نوێنەرایەتییان هەیە."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın robotik faaliyetleri, mekatronik, kontrol ve otonom sistem mühendislerini eğiten ve VEX Robotics Lübnan gibi ulusal gençlik robotik yarışmaları düzenleyen AUB, LAU ve USJ'nin Ecole Supérieure d'Ingénieurs de Beyruth (ESIB) en iyi mühendislik üniversiteleri tarafından yönlendirilir."
+      ],
+      "intro_ckb": [
+        "چالاکی ڕۆبۆتەکانی لوبنان لەلایەن زانکۆکانی باڵای ئەندازیارییەوە بەڕێوەدەبرێت - AUB، LAU، و USJ's École Supérieure d'Ingénieurs de Beirut (ESIB) - کە ئەندازیاری میکاترانکس، کۆنترۆڵ و سیستەمی خۆبەڕێوەبەری ڕاهێنانە و پێشوازی لە کێبڕکێیەکی ڕۆبۆتەکانی لاوانی نیشتمانی دەکەن وەک VEX Robotics لوبنان."
       ]
     },
     "embodied-ai": {
@@ -3596,7 +3828,9 @@
             "توێژینەوەی ئەکادیمی",
             "بەیروت",
             "بینینی کۆمپیوتەر، فێربوونی ئامێر و توێژینەوەی سیستەمی خۆبەڕێوەبەری"
-          ]
+          ],
+          "name_tr": "AUB - AI, Veri Bilim & Bilgisayar Merkezi",
+          "name_ckb": "AUB - AI، زانست و کۆمپیوتەری داتاکان"
         }
       ],
       "facts_en": [
@@ -3657,6 +3891,12 @@
           "title": "بەرنامە لە سەر ئامێر",
           "text": "دەستپێکردنەکانی تەکنەلۆژیای لوبنان بە شێوەیەکی بەرچاو لە خزمەتگوزارییە نەرمەکاڵەکانی SaaS، fintech و AI زیاتر گرنگی دەدەن نەک ڕۆبۆتیکی فیزیکی سەرمایەدار."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'da yapılmış AI çalışması yalnızca Beyrut Dijital Bölgesi'ndeki üniversite mühendislik fakültetleri ve küçük yazılım mühendisliği ekipleri içinde gerçekleşir."
+      ],
+      "intro_ckb": [
+        "کارکردن لە بواری کاری بە هوشیاری لە لوبنان بە تایبەت لە ناو زانکۆەکانی ئەندازیاری و تیمەکانی بچووکی ئەندازیاری نەرمەکاڵا لە ناوچەی دیجیتاڵی بەیروت ئەنجام دەدرێت."
       ]
     },
     "lab-grown-diamonds": {
@@ -3727,7 +3967,9 @@
             "ستانداردی نێودەوڵەتی پێناسە",
             "جیهانی",
             "ڕاپۆرتێکی سەربەخۆی ستاندارد کە لەلایەن جواهرکارانی لوبنانەوە بۆ بڕوانامەی ئەڵماسە سروشتییەکان و ئەڵماسە تاقیگەییەکان بەکاردەهێنرێت"
-          ]
+          ],
+          "name_tr": "Amerika Gemological Institute (GIA)",
+          "name_ckb": "پەیمانگای جیمۆلۆژی ئەمریکا (GIA)"
         }
       ],
       "facts_en": [
@@ -3788,6 +4030,12 @@
           "title": "ڕاهێنانی ئاشکراکردن",
           "text": "هەمیشە داوای فاکۆرتێکی نووسراو بکە کە ئاماژە بە سەرچاوەی سروشتی و بەرهەمی تاقیگەی بکاتەوە لەگەڵ ژمارەی دۆسیەی GIA."
         }
+      ],
+      "intro_tr": [
+        "Beyrut'ta elmasları değerlendiren alıcılar - ister doğal ister laboratuvarda yetiştirilmiş olsun - Amerika Gemological Institute'ın (GIA) bağımsız uluslararası gemolojik raporlarına güveniyorlar."
+      ],
+      "intro_ckb": [
+        "کڕوان کە ئەڵماسەکان لە بەیروت هەڵسەنگێنن، چ لە سروشتی یان لە تاقیگەکاندا هەڵسەنگێندراون، پشت بە ڕاپۆرتی جیمۆگرافی نێودەوڵەتی سەربەخۆیان دەبەستێت کە لە پەیمانگای جیمۆگرافی ئەمریکا (GIA) وەرگیراوە."
       ]
     },
     "sovereign-ai": {
@@ -3858,7 +4106,9 @@
             "ستراتیژیی دیجیتاڵی گشتی",
             "بەیروت",
             "کۆئوردینکردنی ستراتیژی گۆڕانی دیجیتاڵی لوبنان (2020-2030) و ستانداردی حکومەتی ئەلیکترۆنی"
-          ]
+          ],
+          "name_tr": "OMSAR - İdaret Reformları Devlet Bakanı Ofisi",
+          "name_ckb": "ئۆمسەر - نوسینگەی وەزیری دەوڵەتی چاکسازیی ئیداری"
         },
         {
           "name_en": "Beirut Digital District (BDD)",
@@ -3889,7 +4139,9 @@
             "کۆمەڵی تایبەت بۆ تەکنۆلۆژیا",
             "بەیروت",
             "میوانداری کۆمپانیاکانی داهێنانی نەرمەکاڵای ئەلیکترۆنی و ئۆفیسەکانی تەکنیکی ناوچەیی دەکات"
-          ]
+          ],
+          "name_tr": "Beyrut Dijital Bölgesi (BDD)",
+          "name_ckb": "ناوچەی دیجیتاڵی بەیروت (BDD)"
         }
       ],
       "facts_en": [
@@ -3959,6 +4211,12 @@
           "title": "یاسای پاراستنی زانیاری ژمارە 81/2018",
           "text": "یاسای ژمارە 81 لە ئۆکتۆبەری 2018دا دەرچوو، مامەڵەی ئەلیکترۆنی، ئیمزای ئەلیکترۆنی، تاوانی سایبری و مامەڵەی زانیارییە کەسییەکان لە لوبنان بەڕێوەدەبات."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'ın AI ekosisteminin özel sektör ve üniversite tarafından yönetiliyor, Beyrut Dijital Bölgesi, AUB, LAU ve USJ'de yer almaktadır ve güçlü uluslararası diaspora bağlantıları vardır."
+      ],
+      "intro_ckb": [
+        "سیستەمی ئەژنیارکردنی ئەژنیار لە لوبنان لە کەرتی تایبەت و زانکۆ بەڕێوەدەچێت، لە ناوچەی دیجیتاڵی بەیروت، AUB، LAU و USJ بەستراوە، پەیوەندیی بەهێزەکانی دیاسپۆرا نێودەوڵەتی هەیە."
       ]
     },
     "camel-racing": {
@@ -4029,7 +4287,9 @@
             "1916",
             "بەیروت",
             "رێگای مێژووی ڕەسبی عەرەبی لوبنان (SPARCA)"
-          ]
+          ],
+          "name_tr": "Beyrut Parkı Hipodromu",
+          "name_ckb": "هیپۆدۆم دو پارکی بەیروت"
         }
       ],
       "facts_en": [
@@ -4090,15 +4350,25 @@
           "title": "هیچ شوێنێکی ڕکابەری تۆڕ نییە",
           "text": "لە لوبنان هیچ ریزێکی ڕکابەری تۆڕی تۆڕ و فیدراسیۆنێک نییە؛ دڵسۆزانی ناوچەکە بەرەو ئوردن (وادی رۆم) ، میسر (شارم ئەل شێخ) یان کەنداو دەڕۆن."
         }
+      ],
+      "intro_tr": [
+        "Lübnan'da atlılık mirası ile ilgilenen ziyaretçiler, bir yüzyıldan fazla süredir Arap at yarışlarının düzenlendiği tarihi Beyrut Parkı Hipodromu'na bakmalıdırlar."
+      ],
+      "intro_ckb": [
+        "سەردانیکەرانی کە گرنگی بە میراتەکانی ئەسپ سواری لە لوبنان دەدەن، پێویستە لەبری ئەوە سەیری هیپۆدۆمێکی مێژوویی پارک دی بەیروت بکەن، کە زیاتر لە سەدەیەک پێشبڕکێی ئەسپەکانی عەرەبی تێدا ساز دەکرێت."
       ]
     }
   },
   "country_meta_tr": {
     "name": "Lübnan",
-    "capital": "Beyrut"
+    "capital": "Beyrut",
+    "intro": "Lübnan Akdeniz'in doğu kıyısında yer alır ve başkenti Beyrut'dur. Dağları, kıyı şehirleri ve Byblos ve Baalbek gibi tarihi yerler mirasının merkezi.",
+    "photo": "Kuş Kayaları, Beyrut"
   },
   "country_meta_ckb": {
     "name": "لوبنان",
-    "capital": "بەیرووت"
+    "capital": "بەیرووت",
+    "intro": "لوبنان لە کەناری ڕۆژهەڵاتی دەریای ناوەڕاستدا دەکەوێتە سەر، پایتەختیش بەیروتە. شاخەکانی، شارەکانی کەناراو و شوێنە مێژووییەکانی وەک بایبڵۆس و بەعلبک سەنتەری میراتی ئەو وڵاتەن.",
+    "photo": "بەردەکانی کۆحم، بەیروت"
   }
 }

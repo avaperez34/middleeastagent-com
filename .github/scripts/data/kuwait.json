@@ -58,7 +58,10 @@
             "کۆلێکسێکی مۆزەخانەی نیشتمانی",
             "سلێمانی، کوێت",
             "22 گالری لە مێژوی سروشتی، زانست، فەزا، زانست و هونەری جوان"
-          ]
+          ],
+          "name_fr": "Centre culturel Sheikh Abdullah Al Salem (ASCC)",
+          "name_tr": "Şeyh Abdullah Al Salem Kültürel Merkezi (ASCC)",
+          "name_ckb": "سەنتەری کولتووری شێخ عەبدوڵڵا ئەل سالم (ASCC)"
         },
         {
           "name_en": "Souq Al-Mubarakiya",
@@ -88,7 +91,10 @@
             "بازاڕی مێژوویی و ڕەوشتی",
             "شاری کوێت (عەسیمە)",
             "200 ساڵەی میرات بۆ میوە، خورما، oud، زێڕ، کۆنە و خواردنە نەریتیە کوەیتییەکان"
-          ]
+          ],
+          "name_fr": "Souq Al-Mubarakiya",
+          "name_tr": "Souq Al-Mubarakiya",
+          "name_ckb": "سوق ئەلباراکیا"
         },
         {
           "name_en": "Kuwait Towers",
@@ -118,7 +124,10 @@
             "ئایکۆنی نیشتمانی ئەندازیاری",
             "شەقامی عەرەبی کەنداو، شارق",
             "1979; دەستپێکردن؛ لیستی کاتیی یونیسکۆ شوێنەواری مۆدێرن لەگەڵ کایەی چاودێری"
-          ]
+          ],
+          "name_fr": "Tour du Koweït",
+          "name_tr": "Kuveyt Kulesi",
+          "name_ckb": "تاوەرەکانی کوێت"
         },
         {
           "name_en": "Sadu House (Al Sadu Society)",
@@ -148,7 +157,10 @@
             "مۆزەخانەی خەسڵەت و دەزگای خەسڵەت",
             "شەقامی عەرەبی کەنداو، شاری کوێت",
             "پارێزگاری لە پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکانی پێوەندییە نەرمەکان"
-          ]
+          ],
+          "name_fr": "Maison Sadu (Société Al Sadu)",
+          "name_tr": "Sadu Evi (Al Sadu Topluluğu)",
+          "name_ckb": "ماڵی سادو (کۆمەڵەی سادو)"
         },
         {
           "name_en": "Sheikh Jaber Al-Ahmad Cultural Centre (JACC)",
@@ -178,7 +190,10 @@
             "سەنتەری هونەری و کولتووری",
             "شاری کوێت",
             "ئۆپەرە نیشتمانییەكان، هۆڵەكانی كۆنسێرت، سەنتەری مۆسیقا و شوێنەوارێكی بینایی"
-          ]
+          ],
+          "name_fr": "Centre culturel Sheikh Jaber Al-Ahmad (CACJ)",
+          "name_tr": "Şeyh Jaber Al-Ahmad Kültür Merkezi (JACC)",
+          "name_ckb": "سەنتەری رۆشنبیری شێخ جابر ئەحمەد (JACC)"
         },
         {
           "name_en": "Tareq Rajab Museum",
@@ -208,7 +223,10 @@
             "مۆزەخانەی تایبەتی هونەری ئیسلامی و نەتەوایەتی",
             "جەبریا، کوێت",
             "دامەزراوە ١٩٨٠؛ دەستنوسییە نایابەکانی ئیسلامی، خەتەنووس، سیرامیک، زیو و جلوبەرگەکانی کەنداو"
-          ]
+          ],
+          "name_fr": "Musée Tareq Rajab",
+          "name_tr": "Tareq Rajab Müzesi",
+          "name_ckb": "مۆزەخانەی تەڕەق ڕاجاب"
         },
         {
           "name_en": "Dar al-Athar al-Islamiyyah (Amricani Cultural Centre)",
@@ -238,7 +256,10 @@
             "پەیمانگای هونەری ئیسلامی",
             "شاری کوێت",
             "پارێزەری کۆلێکسیۆنی ئەلبەح لە هونەری ئیسلامی لە بینای نەخۆشخانەی مێژوویی ساڵی ١٩١٤ دا"
-          ]
+          ],
+          "name_fr": "Le centre culturel américain",
+          "name_tr": "Dar al-Athar al-Islamiyyah (Amerikan Kültür Merkezi)",
+          "name_ckb": "دار ئەلتار ئەلسلامییە (سەنتەری رۆشنبیری ئەمریکی)"
         },
         {
           "name_en": "Failaka Island Archaeological Sites",
@@ -268,7 +289,10 @@
             "دوورگەی شوێنەواری",
             "20 کیلۆمەتر لە شاری کوەیت (خەڵکی عەرەبی)",
             "نیشتەجێبوونەکانی سەردەمی کانزەی دیلمون، پاشماوەی قەڵای یۆنانی و گوندێکی مێژوویی کوەیت"
-          ]
+          ],
+          "name_fr": "Les sites archéologiques de l'île de Failaka",
+          "name_tr": "Failaka Adası Arkeolojik Siteleri",
+          "name_ckb": "شوێنەوارەکانی ئارکیۆلۆژی دوورگەی فایلاکا"
         }
       ],
       "facts_en": [
@@ -393,6 +417,21 @@
           "title": "چاودێریی NCCAL",
           "text": "ئەنجومەنی نیشتمانی بۆ کولتوور و هونەر و ئەدەب (nccal.gov.kw) مۆزەخانەکان، شوێنەوارەکان و فێستیڤاڵەکانی میراتی کوەیت بەڕێوەدەبات."
         }
+      ],
+      "intro_fr": [
+        "L'identité du Koweït est façonnée par des siècles de commerce maritime, de construction navale de dhow, de plongée en perle et d'héritage textile bédouin - ancrée culturellement par la tradition du diwaniya, la salle de réception du quartier où les Koweïtens se réunissent pour des conversations civiques, commerciales et sociales.",
+        "La préservation du patrimoine est supervisée par le Conseil national de la culture, des arts et des lettres (NCCAL), aux côtés d'institutions historiques telles que le Sheikh Abdullah Al Salem Cultural Centre (un des plus grands complexes muséologiques du monde), le Sheikh Jaber Al-Ahmad Cultural Centre (JACC) et la Maison Sadu, qui préserve les tissus traditionnels bédouins Al-Sadu inscrits sur la liste du patrimoine culturel immatériel de l'UNESCO.",
+        "Au cœur de la ville du Koweït, Souq Al-Mubarakiya préserve plus de deux siècles de vie marchande vivante, tandis que l'île de Failaka au large de la côte abrite des vestiges archéologiques du Bronze Age et du Dilmun hellénistique."
+      ],
+      "intro_tr": [
+        "Kuveyt'in kimliği yüzyıllar süren deniz ticaretinden, dhow gemisi yapımından, inciler dalışından ve bedüin tekstil mirasından oluşur. Kuveytliler vatandaş, iş ve sosyal sohbet için toplandıkları mahalle resepsiyon salonları olan diwaniya geleneğiyle kültürel olarak bağlanmıştır.",
+        "Miras korunması, UNESCO'nun Maddi Maddelenmeyen Kültür Mirası listesine kaydedilen geleneksel Bedüin El-Sadu dokusunu koruyan Şeyh Abdullah Al Salem Kültür Merkezi (dünyanın en büyük müzelerinden biri), Şeyh Jaber Al-Ahmad Kültür Merkezi (JACC) ve Sadu Evi gibi önemli kurumlarla birlikte Kültür, Sanatlar ve Edebiyat Ulusal Konseyi (NCCAL) tarafından denetlenir.",
+        "Kuveyt Şehri'nin kalbinde, Souq Al-Mubarakiya iki yüzyıldan fazla canlı pazar yaşamını koruyor, Failaka Adası ise sahilden uzakta Bronz Çağı Dilmun ve Yunan arkeolojik kalıntıları bulunmaktadır."
+      ],
+      "intro_ckb": [
+        "ناسنامەی کوێت بە سەدەها بازرگانی دەریایی، دروستکردنی کەشتیی دۆیۆ، هەڵکوتانی مرواردە و میراتە تێکستایلییەکانی بێدووین پێکهاتووە - کە لەڕووی کلتورییەوە بە نەریتەکانی دیوانییا، هۆڵی پێشوازی گەڕەک کە کوێتییەکان بۆ گفتوگۆیە شارستانییەکان، بازرگانییەکان و کۆمەڵایەتییەکان کۆدەبنەوە.",
+        "پاراستنی میراتی لەلایەن ئەنجومەنی نیشتمانیی بۆ کولتوور، هونەر و ئەدەب (NCCAL) ، لەگەڵ دامەزراوە دیارەکانی وەک سەنتەری کولتووری شێخ عەبدوڵا ئەل سالم (یەکێک لە گەورەترین کۆلێکسەکانی مۆزەخانەکانی جیهان) ، سەنتەری کولتووری شێخ جابر ئەل ئەحمەد (JACC) و ماڵی سادو، کە خەسارەی نەرمەیی بێدووینی ئەل سادو کە لە لیستی میراتی کەلتوری نامەرجەیدا لە یۆنێسکۆدا تۆمارکراوە، چاودێری دەکرێت.",
+        "لە ناوەندی شاری کوەیت، سوق ئەلمباراکیا زیاتر لە دوو سەدەی ژیانی بازاڕی زیندووی پاراستووە، لە کاتێکدا دوورگەی فایلایکا لە کەناراوەکان، دیلمونی سەردەمی کانز و پاشماوەی شوێنەواریی یۆنانیی هەیە."
       ]
     },
     "international-schools": {
@@ -451,7 +490,10 @@
             "بەریتانی (EYFS بۆ ئاستی A · Nord Anglia)",
             "BSO، COBIS، CIS",
             "سالوا، کوێت"
-          ]
+          ],
+          "name_fr": "L'École britannique du Koweït (BSK)",
+          "name_tr": "Kuveyt İngiliz Okulu (BSK)",
+          "name_ckb": "قوتابخانەی بەریتانی کوێت (BSK)"
         },
         {
           "name_en": "The American School of Kuwait (ASK)",
@@ -481,7 +523,10 @@
             "ئەمریکی (AP)",
             "MSA، CIS · دامەزراوە لە ساڵی 1964",
             "هاوللی، کوێت"
-          ]
+          ],
+          "name_fr": "L'École américaine du Koweït (ASK)",
+          "name_tr": "Kuveyt Amerikan Okulu (ASK)",
+          "name_ckb": "قوتابخانەی ئەمریکی کوێت (ASK)"
         },
         {
           "name_en": "American International School of Kuwait (AIS)",
@@ -511,7 +556,10 @@
             "درێژەی (PYP، MYP، DP) و دیپلۆمی ئەمریکا",
             "IBO، MSA، CIS",
             "مەیدان هەوللی، کوێت"
-          ]
+          ],
+          "name_fr": "École internationale américaine du Koweït (AIS)",
+          "name_tr": "Kuveyt Amerikan Uluslararası Okulu (AIS)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی ئەمریکی کوێت (AIS)"
         },
         {
           "name_en": "The New English School (NES)",
@@ -541,7 +589,10 @@
             "بەریتانی (EYFS بۆ ئاستی A)",
             "BSO، COBIS · دامەزراوە لە ساڵی ١٩٦٩",
             "جەبریا، کوێت"
-          ]
+          ],
+          "name_fr": "La nouvelle école d'anglais (NES)",
+          "name_tr": "Yeni İngilizce Okulu (NES)",
+          "name_ckb": "قوتابخانەی نوێی ئینگلیزی (NES)"
         },
         {
           "name_en": "Kuwait English School (KES)",
@@ -571,7 +622,10 @@
             "بەریتانی (EYFS بۆ ئاستی A)",
             "BSO، COBIS، CIS · دامەزراوە لە ساڵی 1978",
             "سالوا، کوێت"
-          ]
+          ],
+          "name_fr": "École d'anglais du Koweït (KES)",
+          "name_tr": "Kuveyt İngilizce Okulu (KES)",
+          "name_ckb": "قوتابخانەی ئینگلیزی کوێت (KES)"
         },
         {
           "name_en": "Universal American School (UAS)",
@@ -601,7 +655,10 @@
             "دیبلۆمی ئەمریکی (AP) و IB",
             "NEASC، CIS، IBO",
             "هاوللی، کوێت"
-          ]
+          ],
+          "name_fr": "École américaine universelle (UAS)",
+          "name_tr": "Universal American School (UAS)",
+          "name_ckb": "قوتابخانەی گەردوونی ئەمریکی (UAS)"
         },
         {
           "name_en": "Kuwait National English School (KNES)",
@@ -631,7 +688,10 @@
             "بەریتانی (IGCSE بۆ ئاستی A)",
             "BSO، COBIS، CIS",
             "هاوللی، کوێت"
-          ]
+          ],
+          "name_fr": "École nationale d'anglais du Koweït (KNES)",
+          "name_tr": "Kuveyt Ulusal İngilizce Okulu (KNES)",
+          "name_ckb": "قوتابخانەی نەتەوەیی ئینگلیزی کوێت (KNES)"
         },
         {
           "name_en": "Lycée Français de Koweït (LFK)",
@@ -661,7 +721,10 @@
             "پرۆگرامی نیشتمانی فەرەنسی (باکالۆری)",
             "قوتابخانەی هاوبەشی AEFE",
             "سلێمانی، کوێت"
-          ]
+          ],
+          "name_fr": "Lycée français de Koweït (LFK)",
+          "name_tr": "Koweyt Fransız Lisesi (LFK)",
+          "name_ckb": "لیكسیۆ فەڕەنسیی كوەیت (LFK)"
         }
       ],
       "facts_en": [
@@ -786,6 +849,21 @@
           "title": "ڕاشكاوێتی پشكنینی BSO",
           "text": "قوتابخانەکانی پێشەنگی بەریتانی لە کوێت (وەک NES، BSK، KES، و KNES) ڕاپۆرتی پشکنینی سەربەخۆی قوتابخانەکانی بەریتانی لە دەرەوەی وڵات (BSO) بڵاو دەکەنەوە."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït possède l'un des plus anciens écosystèmes scolaires internationaux et les plus établis du Golfe, avec plusieurs écoles britanniques et américaines de premier plan fondées dans les années 1960 et 1970.",
+        "Les campus britanniques de programmes d'enseignement détiennent des inspections britanniques reconnues par le Royaume-Uni à l'étranger (BSO) et l'adhésion au Conseil des écoles internationales britanniques (COBIS), tandis que les écoles américaines et internationales de baccalauréat (IB) détiennent des accréditations de l'AMS, du NEASC, du CIS et de l'IBO.",
+        "La plupart des campus sont situés à Salwa, Hawalli, Jabriya, Salmiya et Maidan Hawalli. Les familles doivent vérifier les licences actuelles du ministère de l'Éducation, les rapports d'accréditation internationale et les frais de scolarité approuvés directement auprès de chaque école."
+      ],
+      "intro_tr": [
+        "Kuveyt, Körfez'teki en eski ve en iyi kurulmuş uluslararası okul ekosistemlerinden birine sahiptir. 1960 ve 1970'lerde kurulan birkaç önde gelen İngiliz ve Amerikan okulları vardır. Özel ve yabancı okullar Eğitim Bakanlığı'nın Özel Eğitim Genel Müdürlüğü tarafından lisanslandırılır ve denetlenir.",
+        "İngiliz kurikulum kampüsleri, İngiltere tarafından tanınan İngiliz Okulları Dışarıda (BSO) denetimleri ve British International Schools Council (COBIS) üyeliği gerçekleştirirken, Amerikan ve Uluslararası Lisans (IB) okulları MSA, NEASC, CIS ve IBO'dan akreditasyonlara sahiptir.",
+        "Çoğu kampüs Salwa, Hawalli, Jabriya, Salmiya ve Maidan Hawalli'de bulunur.Aileler mevcut MOE lisansını, uluslararası akreditasyon raporlarını ve onaylanmış eğitim ücretlerini her okulla doğrudan kontrol etmelidir."
+      ],
+      "intro_ckb": [
+        "کوێت یەکێکە لە کۆنترین و دامەزراوترین سیستەمەکانی خوێندنی نێودەوڵەتی لە کەنداو، لەگەڵ چەند قوتابخانەیەکی سەرکردەی بەریتانی و ئەمریکی کە لە ساڵانی شەست و حەفتاکانی سەدەی رابردوودا دامەزراون. قوتابخانەکانی تایبەت و بیانی لەلایەن بەڕێوەبەرایەتی گشتی پەروەردەی تایبەت وەزارەتی پەروەردەەوە مۆڵەت پێدراون و چاودێری دەکرێت.",
+        "لە زانکۆکانی پرۆگرامی بەریتانیادا پشکنینی قوتابخانەکانی بەریتانی لە دەرەوەی وڵات (BSO) و ئەندامەتی ئەنجومەنی قوتابخانەکانی نێودەوڵەتی بەریتانی (COBIS) ئەنجام دەدرێن، لە کاتێکدا قوتابخانەکانی ئەمریکی و نێودەوڵەتی بەکالۆریۆس (IB) مۆڵەتی مۆڵەتی لە MSA، NEASC، CIS و IBO وەردەگرن.",
+        "زۆربەی کامپۆزەکان لە سالوا، هاوالی، جەبریا، سالمیا و مەیدان هاوالی دانراون. پێویستە خێزانەکان مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵ"
       ]
     },
     "property-communities": {
@@ -844,7 +922,10 @@
             "هاوالی",
             "شوقە تایبەت بە سەرمایەگوزاری (کرێ)",
             "ناوەندی کەناراوەکان لەگەڵ تاوەرەکانی دەریا، مارینا کرێسێنت، کافێ و کلینیکەکانی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Salmiya et Ras Salmiya",
+          "name_tr": "Salmiya & Ras Salmiya",
+          "name_ckb": "سالمیا و راس سالمیا"
         },
         {
           "name_en": "Sharq & Bneid Al-Qar",
@@ -874,7 +955,10 @@
             "ئەعسیما (سەرمایە)",
             "نیشتەجێبوون وەبەرهێنانەکانی بازرگانی و باڵا",
             "ئاسۆی کاری ناوەندی، نزیکبوونەوە لە تاوەرەکانی کوێت، تاوەرەکانی بەڕێوەبەری و نەخۆشخانە"
-          ]
+          ],
+          "name_fr": "Sharq et Bneid Al-Qar",
+          "name_tr": "Sharq & Bneid Al-Qar",
+          "name_ckb": "شارق و بنید ئەلقار"
         },
         {
           "name_en": "Shaab Al-Bahri & Salwa",
@@ -904,7 +988,10 @@
             "هاوالی",
             "شوقە دەریاکان و کۆمەڵی ڤیلای خێزان",
             "ناوبانگ لە نێوان خێزانەکانی کۆچبەران لە نزیک BSK، KES و Arabian Gulf Road"
-          ]
+          ],
+          "name_fr": "Shaab Al-Bahri et Salwa",
+          "name_tr": "Shaab Al-Bahri & Salwa",
+          "name_ckb": "شاب ئەلبەهری و سالوا"
         },
         {
           "name_en": "Sabah Al-Salem & Messila",
@@ -934,7 +1021,10 @@
             "موبارەک ئەلقابیر",
             "شوقە نیشتەجێیە مۆدێرنەکان و کۆمەڵی کەناراو",
             "کۆشکە نوێکانی باڵا و کۆمەڵی خێزانی کەناراو"
-          ]
+          ],
+          "name_fr": "Sabah Al-Salem et Messila",
+          "name_tr": "Sabah Al-Salem & Messila",
+          "name_ckb": "ساباح ئەلسەڵەم و مێسیلا"
         },
         {
           "name_en": "Abdullah Al-Salem, Mishref & Bayan",
@@ -964,7 +1054,10 @@
             "ئەعسیما / هاوالی",
             "نیشتەجێبوونی تایبەت (کووەیت و خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن خاوەن",
             "شارۆچکەی ویلایەتی کوەیت کە کەمی چڕی هەیە و شوێنی نیشتەجێبوونی دیپلۆماسی هەیە"
-          ]
+          ],
+          "name_fr": "Abdullah Al-Salem, Mishref et Bayan",
+          "name_tr": "Abdullah Al-Salem, Mishref & Bayan",
+          "name_ckb": "عبدالله السلم، مشرف و بایان"
         },
         {
           "name_en": "Al-Khiran (Sabah Al-Ahmad Sea City)",
@@ -994,7 +1087,10 @@
             "ئەحمەدی",
             "کۆمەڵی شاڵت و مارینا",
             "رێگای ئاوی قەڵای تایبەت و کەناڵە دەستکردەکان و کازێنەکانی کەنارەکانی هەفتەی کۆتایی هەفتە لە باشووری کوێت"
-          ]
+          ],
+          "name_fr": "Al-Khiran (Cité de la mer de Sabah Al-Ahmad)",
+          "name_tr": "Al-Khiran (Sabah Al-Ahmad Deniz Şehri)",
+          "name_ckb": "ئەلخیران (شاری سبح ئەلئەحمەد دەریایی)"
         }
       ],
       "facts_en": [
@@ -1110,6 +1206,21 @@
           "title": "ستانداردی کرێدانی کۆچبەران",
           "text": "کرێدانی نیشتەجێبوونە ستانداردەکان لە کوێت بۆ ماوەی یەک ساڵ بەردەوامە، بە شێوەیەکی ئاسایی بە شێوەی مانگانە لەگەڵ دانانی یەک مانگ کە دەدرێت بە پاشەکشە."
         }
+      ],
+      "intro_fr": [
+        "Contrairement aux Émirats arabes unis ou au Qatar, le Koweït maintient l'un des cadres de propriété immobilière étrangère les plus restrictifs du Golfe. 7 de 2025), dans le cadre duquel les ressortissants du CCG jouissent de droits de propriété résidentielle étendus, les ressortissants arabes sont confrontés à des conditions strictes de résidence, de réciprocité et de résidence unique (exigant l'approbation du Cabinet/conseil des ministres), et les étrangers non arabes ne peuvent généralement pas acheter de terres propriétaires - ce qui rend le Koweït largement un marché de location pour les expatriés.",
+        "La demande de logements pour les expatriés se concentre dans les districts côtiers et centraux de zones d'investissement tels que Salmiya, Hawalli, Sharq, Bneid Al-Qar, Shaab Al-Bahri, Mahboula et Sabah Al-Salem, tandis que les villas familiales koweïtiennes prédominent dans les banlieues résidentielles à faible densité comme Abdullah Al-Salem, Mishref, Bayan et Salwa.",
+        "Les principaux développements à usage mixte et au bord de l'eau sont menés par des développeurs cotés au Koweït, dont Mabanee Company, Tamdeen Group et Salhia Real Estate, avec l'enregistrement de titres supervisé par le ministère de la Justice."
+      ],
+      "intro_tr": [
+        "BAE veya Katar'dan farklı olarak Kuveyt, Körfez'in en kısıtlayıcı yabancı emlak mülkiyet çerçevelerinden birini sürdürmektedir. 7'nin 2025 yılı) altında, GCC vatandaşlarının geniş konut mülkiyet haklarından faydalanması, Arap vatandaşlarının sıkı bir ikamet, karşılıklılık ve tek bir ikamet koşullarıyla (Kabine / Bakanlar Konseyi onayını gerektiren) karşı karşıya kalması ve Arap olmayan yabancı bireyler genellikle serbest mülkiyet arazi satın alamayabilmeleri - Kuveyt'i büyük ölçüde göçmenler için kira pazarı haline getirmesi.",
+        "Göçmenlerin konut talebi, Salmiya, Hawalli, Sharq, Bneid Al-Qar, Shaab Al-Bahri, Mahboula ve Sabah Al-Salem gibi kıyı ve merkezi yatırım bölgelerinde yoğunlaşırken, Kuveyt ailesi villaları Abdullah Al-Salem, Mishref, Bayan ve Salwa gibi düşük yoğunluklu konut banliyölerinde üstünlük verir.",
+        "Büyük karışık kullanım ve deniz kenarındaki gelişmeler, Mabanee Company, Tamdeen Group ve Salhia Real Estate de dahil olmak üzere Kuveyt'teki listelenmiş geliştiriciler tarafından yönetilir. Adalet Bakanlığı Emlak Kayıt Departmanı tarafından yönetilen başlık kayıtları ile."
+      ],
+      "intro_ckb": [
+        "بە پێچەوانەی ئیمارات و قەتەر، کوەیت یەکێک لە سنورە سنووردارترینەکانی خاوەندارێتی خانوو و خانوویە بیانییەکانی کەنداوەکە هەیە. خاوەندارێتی دەرەوەی کوەیت بە بڕیاری یاسای ژمارە 74ی ساڵی 1979 (کە بە بڕیاری یاسای ژمارە 74) ی هەموارکرا) بەڕێوەدەچێت. 7 ی ساڵی 2025) ، کە بەپێی ئەو مافە هاوڵاتیانی وڵاتانی وڵاتانی کەنداو مافی گەورەی خاوەندارێتی لە نیشتەجێبوونیان هەیە، هاوڵاتیانی عەرەب ڕووبەڕووی مەرجێکی توند و توند دەبنەوە لە نیشتەجێبوون، بەرامبەربوون و نیشتەجێبوونی تاک (پێویستی بە پەسەندکردنی ئەنجومەنی وەزیران/ ئەنجومەنی وەزیران هەیە) ، هەروەها کەسانی دەرەوەی عەرەب بە گشتی ناتوانن زەویی سەربەخۆ بکڕن - کە ئەمەش وایکردووە کوێت بە شێوەیەکی زۆر بازاڕی کرێدانی بۆ کۆچبەران بێت.",
+        "خواست لەسەر نیشتەجێبوونی کۆچبەران لە ناوچەکانی کەناراوەرزی و ناوەندی و دەڤەرەکانی سەرمایەداری وەک سلێمانی، هەوللی، شارق، بنەید ئەلقار، شاب ئەلبەهری، مەهبوڵا و سابا ئەلسەلم، لەکاتێکدا ڤیلای خێزانی کوەیت لە شارەدێی نیشتەجێبوونی کەمی چڕی وەک عەبدوڵا ئەلسەلم، مشریف، بایان و سالوا زاڵە.",
+        "گەشەپێدانی سەرەکیی بەکارھێنانی تێکەڵ و کەنار دەریا لەلایەن گەشەپێدەرانی لیستکراوەی کوێت کە بریتین لە کۆمپانیای Mabanee Company، Tamdeen Group و Salhia Real Estate، بەڕێوەدەبرێن، لەگەڵ تۆمارکردنی سەرناوی لەلایەن وەزارەتی داد و کۆمەڵی تۆمارکردنی خانوو."
       ]
     },
     "fine-dining": {
@@ -1168,7 +1279,10 @@
             "هاوچەرخی پان ئاسیا (سینگاپور، تۆکیۆ، هۆنگ کۆنگ)",
             "هۆتێل فۆر سیزۆنس کوێت، بورج ئەلشایا",
             "ئاسۆی سەروازەی 21 خەوێکی جوان لەگەڵ شۆرای سۆشی و گریلی ڕۆباتا"
-          ]
+          ],
+          "name_fr": "Sintoho",
+          "name_tr": "Sintoho",
+          "name_ckb": "سینتۆ"
         },
         {
           "name_en": "Dai Forni",
@@ -1198,7 +1312,10 @@
             "ئیتالیایی جوان",
             "هۆتێل فۆر سیزۆنس کوێت، بورج ئەلشایا",
             "نانخۆرانی ئیتاڵی لە سەربانە و بە کورە و باخچەیەکی دارەوە و دیمەنێکی پانۆرامی شار"
-          ]
+          ],
+          "name_fr": "Dai Forni",
+          "name_tr": "Dai Forni",
+          "name_ckb": "دایە فۆرنی"
         },
         {
           "name_en": "ROKA Kuwait",
@@ -1228,7 +1345,10 @@
             "روباتایکی ژاپۆنی هاوچەرخ",
             "واڵدۆرف ئه ستۆریا کوێت، ڕێگا",
             "ڕوباتایکی نێودەوڵەتی کە پێشکەش بە دەریایی گڕکراو بە گڕ و وگیو دەکات"
-          ]
+          ],
+          "name_fr": "ROKA Koweït",
+          "name_tr": "ROKA Kuveyt",
+          "name_ckb": "ROKA کوێت"
         },
         {
           "name_en": "Dar Hamad",
@@ -1258,7 +1378,10 @@
             "کۆچی باو و باو",
             "جادەی کەنداوى عەرەبى، سلێمانی",
             "ئاوەدانکردنی ماڵەوە لە شیوازی میرات کۆیتیدا کە خزمەتگوزاری ماچبو، موتاباک ژەنزایدی و کلاسیکەکانی کەناراوەیە"
-          ]
+          ],
+          "name_fr": "Le Dar Hamad",
+          "name_tr": "Dar Hamad",
+          "name_ckb": "دار حەمەد"
         },
         {
           "name_en": "White Robata",
@@ -1288,7 +1411,10 @@
             "فیژنی ژاپۆنی مۆدێرن",
             "سەنتەری رۆشنبیری شێخ جابر ئەحمەد (JACC)",
             "ژووری خواردنەوەی هاوچەرخی ژاپۆنی بە سەرچاوەی کانیاوەکانی جاکس"
-          ]
+          ],
+          "name_fr": "Robates blanches",
+          "name_tr": "Beyaz Robata",
+          "name_ckb": "ڕۆباتای سپی"
         },
         {
           "name_en": "Al Boom Steak & Seafood Restaurant",
@@ -1318,7 +1444,10 @@
             "دەریایی و گۆشتی ساتیک",
             "هۆتێل ڕادیسۆن بلۆ کوێت، سالوا",
             "نانخواردنی نموونەیی لەناو دەرگایەکی تەقلیدی لە دار دروستکراوی دەستی کوەیتیدا"
-          ]
+          ],
+          "name_fr": "Résultat:",
+          "name_tr": "Al Boom Steak & Seafood Restoransı",
+          "name_ckb": "ڕیستۆرانەی \"ال بوم ستێک و دەریایی\""
         },
         {
           "name_en": "Riccardo",
@@ -1348,7 +1477,10 @@
             "کلاسیک ئیتالیایی جوان",
             "کۆلکەی سانت رژیس کوێت (کۆلێکسەی شێراتۆن)",
             "دامەزراوەیەکی درێژی شاری کوێت بۆ خزمەتگوزاری ئیتاڵی بە ستۆڵی سپی"
-          ]
+          ],
+          "name_fr": "Le président",
+          "name_tr": "Riccardo",
+          "name_ckb": "ریکاردۆ"
         },
         {
           "name_en": "Freej Swaeleh",
@@ -1378,7 +1510,10 @@
             "میراتی کلاسیک کوەیت",
             "سالمیا و سوق ئەلمباراکیا",
             "دەزگایەكی خۆشترینی كوایتیە ناسراو بە خواردنی دەریای خولی دەریا و برنج"
-          ]
+          ],
+          "name_fr": "Le président",
+          "name_tr": "Freej Swaeleh",
+          "name_ckb": "فریج سوئیلە"
         }
       ],
       "facts_en": [
@@ -1503,6 +1638,21 @@
           "title": "کاتی نانخواردن",
           "text": "خزمەتگوزاری ئێوارە لە کوێت زۆر بەرزە - بەتایبەتیش لە شەوانی پێنجشەممە و هەینی لە نێوان کاتژمێر 8:30 و 11:30ی ئێوارە."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït n'a pas encore d'édition dédiée du Guide MICHELIN, mais la ville du Koweït est largement reconnue dans le Golfe pour avoir l'une des cultures de restauration et de café spécialisés les plus sophistiquées et axées sur le design au Moyen-Orient.",
+        "La restauration de l'hôtel est dirigée par Four Seasons Hotel Kuwait à Burj Alshaya (domicile des lieux de rooftop Dai Forni et Sintoho) et Waldorf Astoria Kuwait à The Avenues (domicile ROKA Kuwait et Ava).",
+        "Les concepts koweïtiens nationaux - y compris Dar Hamad pour la cuisine du patrimoine koweïtien élevé, le White Robata au Sheikh Jaber Al-Ahmad Cultural Centre et les hubs de table / restauration aux Avenues Prestige et Murouj - ancrent la gastronomie zéro-proof vibrante de la ville."
+      ],
+      "intro_tr": [
+        "Kuveyt henüz özel bir MICHELIN Rehberi baskısına sahip değil, ancak Kuveyt Şehri, Orta Doğu'daki en sofistike, tasarım yönlendirilen restoran ve özel kahve kültürlerinden birine sahip olduğu için Körfez boyunca yaygın olarak tanınır.",
+        "Hotel Fine Dining'i Burj Alshaya'daki Four Seasons Hotel Kuwait (Dai Forni ve Sintoho'nun çatı mekanlarına ev sahipliği yapan) ve The Avenues'daki Waldorf Astoria Kuwait (ROKA Kuwait ve Ava'nın ev sahipliği yapan) yönetiyor.",
+        "Evde yetiştirilen Kuveyt kavramları - Yüksek Kuveyt mirası mutfağı için Dar Hamad, Şeyh Jaber Al-Ahmad Kültür Merkezinde Beyaz Robata ve The Avenues Prestige ve Murouj'daki Tabel / yemek merkezi dahil - şehrin canlı sıfır kanıtlı gastronomiyi demirleştiriyor."
+      ],
+      "intro_ckb": [
+        "کوەیت هێشتا بڵاوکراوەیەکی تایبەت بە مائیکلین گاید نییە، بەڵام شاری کوەیت بە شێوەیەکی بەرفراوان لە ناوچەکانی کەنداو ناسراوە بە یەکێک لە پێشکەوتووترین، دیزاین-دڕێژراوەکان و کلتوری تایبەتمەندی قاوە لە ڕۆژهەڵاتی ناوەڕاست.",
+        "هۆتێلێکی خۆش بۆ نانخواردن لەلایەن هۆتێل فۆر سيزۆنس کوێت لە بورج ئەلشایا (ماڵ بۆ شوێنی سەربانەی دای فۆرنی و سینتۆهو) و واڵدۆرف ئەستۆریا کوێت لە دەروازەکان (ماڵ بۆ ROKA کوێت و ئاڤا) بەڕێوەدەچێت.",
+        "چەمکەکانی کوەیتەی ناوخۆیی - لەوانە دار حەمەد بۆ چێشتخانەی سەرفراوان و شوێنەواری کوەیت، روباتای سپی لە ناوەندی کولتووری شێخ جابر ئەحمەد، و ناوەندەکانی تابل/خواردنی لە رێگاکانی پرستیج و موروج - کە گوێزەرەوەی گەسترومۆنیی بێسەرپەریی ئەم شارە."
       ]
     },
     "free-zones": {
@@ -1561,7 +1711,10 @@
             "تا 100% خاوەندارێتی بیانی (کۆمپانیە، لقی یان نوسینگەی نوێنەر)",
             "تا 10 ساڵ مۆڵەتی باج و دەربازکردنی گومرگی بۆ پڕۆژە پاڵێوراوەکانی زیادکردنی بەهای (قانون 116/2013)",
             "شاری کوێت"
-          ]
+          ],
+          "name_fr": "KDIPA - Autorité pour la promotion des investissements directs au Koweït",
+          "name_tr": "KDIPA - Kuveyt Doğrudan Yatırımları Teşvik Etme Kurumu",
+          "name_ckb": "KDIPA - دەستەی گەشەپێدانی وەبەرهێنانی ڕاستەوخۆی کوێت"
         },
         {
           "name_en": "MOCI — Kuwait Business Center (Mainland WLL / LLC)",
@@ -1591,7 +1744,10 @@
             "کۆمپانیای کۆنترۆڵ (بە گشتی 51% هاوبەشی کوێت/GCC مەگەر بەدەر بێت)",
             "15% باج لەسەر داهاتی کۆمپانیاکان لەسەر پشکی کۆمپانیاکانی بیانی لە دەرەوەی وڵاتانی وڵاتانی کەڵک وەرگرن؛ هیچ باجێکی زیاتر لە باج نییە",
             "شاری کوێت / ئۆنلاین"
-          ]
+          ],
+          "name_fr": "MOCI - Centre d'affaires du Koweït (Mainland WLL / LLC)",
+          "name_tr": "MOCI - Kuveyt İşletme Merkezi (Mainland WLL / LLC)",
+          "name_ckb": "مۆسیۆ - سەنتەری بازرگانی کوێت (Mainland WLL / LLC)"
         },
         {
           "name_en": "Capital Markets Authority (CMA Kuwait)",
@@ -1621,7 +1777,10 @@
             "بەربەستەکان، بەڕێوەبردنی داراییەکان، کاربەدەستان و ڕاوێژکاریی وەبەرهێنان",
             "ڕێكخراوی بورسا كوێت و چالاكیەكانی سندوقە دراوەكان",
             "شاری کوێت"
-          ]
+          ],
+          "name_fr": "Autorités des marchés des capitaux (CMA Koweït)",
+          "name_tr": "Sermaye Piyasaları Yönetimi (CMA Kuveyt)",
+          "name_ckb": "دەزگای بازاڕەکانی سەرمایە (CMA کوێت)"
         },
         {
           "name_en": "Central Bank of Kuwait (CBK) — FinTech & Banking",
@@ -1651,7 +1810,10 @@
             "بانکە، دابینکەری پارەدانە ئەلیکترۆنیەکان و سندوقی یاسایی",
             "چاودێریکردنی بانکداری و خزمەتگوزارییەکانی پارەدان و مۆڵەتی دانانی سندوکسی فینتەک",
             "شاری کوێت"
-          ]
+          ],
+          "name_fr": "Banque centrale du Koweït (CBK) - FinTech & Banking",
+          "name_tr": "Kuveyt Merkez Bankası (CBK) - FinTech & Banking",
+          "name_ckb": "بانکی ناوەندی کوێت (CBK) - FinTech & Banking"
         },
         {
           "name_en": "Public Authority for Industry (PAI)",
@@ -1681,7 +1843,10 @@
             "زەوییە پیشەسازیەکان و مۆڵەتی بەرهەمهێنان (شەیبا، سوبهان، مینا عەبدوڵڵا)",
             "دابەشکردنی زەوییە پیشەسازییەکان و مۆڵەتی بەرهەمهێنان لە ناوچە پیشەسازییەکانی کوێت",
             "باشووری سورە، کوێت"
-          ]
+          ],
+          "name_fr": "Autorités publiques pour l'industrie (API)",
+          "name_tr": "Sanayi Kamu Yetkililiği (PAI)",
+          "name_ckb": "دەزگای گشتی بۆ پیشەسازی (PAI)"
         }
       ],
       "facts_en": [
@@ -1806,6 +1971,21 @@
           "title": "ناوچەی بازرگانی ئازاد شوواخ تێبینی",
           "text": "پێویستە سەرمایەدارانی بیانی داهاتووی کۆکنەوەی KDIPA بکەن نەک پشتبەستن بە ئاماژەکانی کۆنتر بۆ ناوچەی بازرگانی ئازاد شوعەیخ کە ناوەندێکی کارپێکراوی گشتیی بۆ دامەزراندنی ناوچەی ئازاد نییە."
         }
+      ],
+      "intro_fr": [
+        "Contrairement aux Émirats arabes unis ou au Qatar, le Koweït n'exploite pas un grand réseau de zones franches commerciales - la zone commerciale franche historique de Shuwaikh a été confrontée à de longues restrictions administratives sur les nouveaux permis commerciaux.",
+        "Grâce au KDIPA, les entreprises étrangères admissibles peuvent créer une société koweïtienne 100% étrangère, une succursale directe ou un bureau de représentation, et demander une exonération de l'impôt sur le revenu des sociétés et une allégation des droits de douane sur les équipements de capital pendant 10 ans - à condition que le projet démontre une valeur économique, un transfert de technologie ou la création d'emplois koweïtiens.",
+        "En dehors de la KDIPA, les sociétés continentales standard (WLL / LLC) sont enregistrées par le biais du Centre d'affaires du ministère du Commerce et de l'Industrie (MOCI) au Koweït, tandis que les entreprises financières et d'investissement réglementées sont autorisées par l'Autorité des marchés financiers (CMA) ou la Banque centrale du Koweït (CBK)."
+      ],
+      "intro_tr": [
+        "BAE veya Katar'dan farklı olarak, Kuveyt büyük bir ticari serbest bölge ağı işletmez - Tarihi Şuaik Özgür Ticaret Bölgesi, yeni ticari lisanslamalar için uzun süredir idari kısıtlamalarla karşı karşıya kalmıştır. Bunun yerine, Kuveyt'in 100% yabancı mülkiyet için ana yolu 2013'teki 116 sayılı Kanunla kurulan Kuveyt Doğrudan Yatırımları Geliştirme Kurumu (KDIPA) 'dır.",
+        "KDIPA aracılığıyla, uygun yabancı şirketler %100 yabancıya ait olan Küveytli bir şirket, doğrudan bir şubesi veya temsilcilik kurup, proje ekonomik değer, teknoloji transfer veya Küveyt'teki iş yaratma gösterdiği sürece 10 yıllık kurumsal gelir vergisi ve sermaye ekipmanları üzerindeki gümrük vergisi indiriminden kurtulabilirler.",
+        "KDIPA dışında, standart karasal şirketler (WLL / LLC) ticaret ve sanayi bakanlığı (MOCI) Kuveyt İş Merkezi aracılığıyla kayıtlıdırken düzenlenmiş finansal ve yatırım firmaları Sermaye Piyasaları Yönetimi (CMA) veya Kuveyt Merkez Bankası (CBK) tarafından lisanslıdır."
+      ],
+      "intro_ckb": [
+        "بە پێچەوانەی ئیمارات و قەتەر، کوەیت تۆڕێکی گەورەی ناوچەی ئازاد بازرگانی نییە - ناوچەی بازرگانی ئازاد مێژووی شوواخیش بەرانبەر بە سنوردارکردنی کارگێڕیی درێژخایەن لە مۆڵەتی بازرگانی نوێ ڕووبەڕووی بووەتەوە. لەبری ئەوە، ڕێڕەوی سەرەکی کوەیت بۆ 100% خاوەندارێتی بیانی دەسەڵاتی گەشەپێدانی وەبەرهێنانی ڕاستەوخۆی کوەیت (KDIPA) یە، کە بە پێی یاسای ژمارە 116ی ساڵی 2013 دامەزراوە.",
+        "لەڕێگەی KDIPA، کۆمپانیاکانی بیانی کە شایەنی کارن دەتوانن کۆمپانیایەکی کوەیتیی بناسێنن کە 100% لە سەر سەر وڵاتەکەی، لقی ڕاستەوخۆ یان نوسینگەی نوێنەرایەتی، و داوای لێخۆشبوون لە باج لە داهات کۆمپانیاکان بۆ ماوەی 10 ساڵ و کەمکردنەوەی باج لە گومرگی سەر ئامێرەکانی سەرمایەداری بکەن - بە مەرجێک پرۆژەکە بەهای ئابووری، گواستنەوەی تەکنەلۆژیا یان دروستکردنی کارەکانی کوەیت نیشان بدات.",
+        "لە دەرەوەی KDIPA، کۆمپانیاکانی ستاندارد (WLL / LLC) لە ڕێگەی سەنتەری بازرگانی و پیشەسازی وەزارەتی بازرگانی و پیشەسازی کوێتەوە تۆمارکراوە، لەکاتێکدا کۆمپانیاکانی دارایی و وەبەرهێنان کە ڕێژیمیان لەسەرە مۆڵەتیان لە لایەن دەسەڵاتی بازاڕەکانی سەرمایە (CMA) یان بانکی ناوەندی کوێتەوە (CBK) وەرگیراوە."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1864,7 +2044,10 @@
             "نەشتەرگەری پلاستیکی، جوانکاری پزیشکی & پێستگۆری",
             "جەبریا، کوێت",
             "نەخۆشخانەی تایبەت بە کەشتییە باڵادەستەکان مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital Royal Hayat - Cosmétique et dermatologie",
+          "name_tr": "Royale Hayat Hastanesi - Kosmetik & Dermatoloji",
+          "name_ckb": "نەخۆشخانەی ڕۆیاڵ حیات - کۆسمەتیک و دەرماتۆلۆژی"
         },
         {
           "name_en": "Dar Al Shifa Hospital — Dermatology & Plastic Surgery",
@@ -1894,7 +2077,10 @@
             "دەرگی دەرمانی، لیزەر و نەشتەرگەری جوانکاری",
             "هاوللی، کوێت",
             "نەخۆشخانەی تایبەتی دامەزراو ( دامەزراو لە ساڵی ١٩٦٣) لەگەڵ مۆڵەتی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Hôpital Dar Al Shifa - Dermatologie et chirurgie plastique",
+          "name_tr": "Dar Al Shifa Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی دار ئەلشیفا - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Al-Seef Hospital — Dermatology & Aesthetics",
@@ -1924,7 +2110,10 @@
             "دەرما، جوانکاری نەشتەرگەری و نەشتەرگەری پلاستیکی",
             "سالمیا (سەری دەریا)",
             "نەخۆشخانەی تایبەتی کەناری ئاو مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital Al-Seef - Dermatologie et esthétique",
+          "name_tr": "Al-Seef Hastanesi - Dermatoloji & Estetik",
+          "name_ckb": "نەخۆشخانەی ئەلسیف - دەرما و جوانکاری"
         },
         {
           "name_en": "New Mowasat Hospital — Dermatology & Laser",
@@ -1954,7 +2143,10 @@
             "دەرمی دەرمانی، لیزەر و چاودێریی بنیاتنانی",
             "سلێمانی، کوێت",
             "نەخۆشخانەی تایبەتی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Nouveau hôpital Mowasat - Dermatologie et laser",
+          "name_tr": "Yeni Mowasat Hastanesi - Dermatoloji & Lazer",
+          "name_ckb": "نەخۆشخانەی نوێی مووسات - دەرماتۆلۆژی و لیزەر"
         },
         {
           "name_en": "Taiba Hospital — Dermatology & Plastic Surgery",
@@ -1984,7 +2176,10 @@
             "دەرما، نەشتەرگەری جوانکاری و دیگنۆستەکانی تەندروستی",
             "ساباح ئەلسەڵەم، کوێت",
             "نەخۆشخانەی تایبەتە تایبەتە تایبەتە و خاوەن مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital de Taiba: dermatologie et chirurgie plastique",
+          "name_tr": "Taiba Hastanesi - Dermatoloji ve Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی تایبا - دەرما و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Al-Salam International Hospital — Dermatology",
@@ -2014,7 +2209,10 @@
             "دەرگی دەرمانی و نەشتەرگەری پلاستیکیی بنیاتنەر",
             "بنەید ئەلقار، کوێت",
             "نەخۆشخانەی تایبەتی دامەزراو بە مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital international d'Al-Salam - Dermatologie",
+          "name_tr": "Al-Salam Uluslararası Hastanesi - Dermatoloji",
+          "name_ckb": "نەخۆشخانەی نێودەوڵەتی ئەلسەڵام - دەرما"
         }
       ],
       "facts_en": [
@@ -2130,6 +2328,21 @@
           "title": "ئامراز و چاودێریی بۆ دانان",
           "text": "بەڕێوەبەرایەتی چاودێری دەرمان و خۆراک لە وەزارەتی تەندروستیی کوردستان، ئامێرە پزیشکییەکان، پڕکەرەوەی پێست و دەرمانەکانی کە بۆ کوێت هاوردەکران، ڕێکدەخات."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït possède un secteur très actif de l'esthétique médicale et de la dermatologie, réglementé par le ministère de la Santé (MOH) Département des licences médicales.",
+        "Plutôt que de rester à l'état de long terme, les soins esthétiques et anti-âge du Koweït sont concentrés dans les hôpitaux privés de luxe et les centres médicaux spécialisés de Jabriya, Hawalli, Salmiya et Bneid Al-Qar - notamment l'hôpital Royale Hayat, l'hôpital Dar Al Shifa, l'hôpital Al-Seef, l'hôpital New Mowasat et l'hôpital Taiba.",
+        "Les patients qui recherchent des procédures esthétiques injectables, laser ou chirurgicales au Koweït doivent vérifier à la fois la licence de HMO de l'hôpital ou de la clinique et la certification du conseil d'administration de chaque spécialiste avant le traitement."
+      ],
+      "intro_tr": [
+        "Kuveyt, Sağlık Bakanlığı (MOH) Tıp Lisanslama Departmanı tarafından düzenlenen, oldukça aktif bir tıbbi estetik ve dermatoloji sektörüne sahiptir.",
+        "Kuveyt'in estetik ve yaşlanma karşıtı bakımı bağımsız uzun ömürlü kurortlar yerine, Jabriya, Hawalli, Salmiya ve Bneid Al-Qar'daki yüksek kaliteli özel hastaneler ve uzman tıbbi merkezler içinde yoğunlaşmaktadır - en önemli olarak Royale Hayat Hastanesi, Dar Al Shifa Hastanesi, Al-Seef Hastanesi, New Mowasat Hastanesi ve Taiba Hastanesi.",
+        "Kuveyt'te enjekte edilebilir, lazerli veya cerrahi estetik prosedürler arayan hastalar, hem hastane veya kliniklerin MOH lisansı hem de tedavi öncesi bireysel uzmanın kurul sertifikasını kontrol etmelidirler."
+      ],
+      "intro_ckb": [
+        "کوێت کەرتی زۆر چالاک لە بواری جوانکاری و پێستگێڕی پزیشکی هەیە، کە لەلایەن وەزارەتی تەندروستی (MOH) وەزارەتی مۆڵەتی پزیشکییەوە ڕێكخراوە. هەموو پزیشکی پێستگێڕی، جراحە پلاستیکییەکان و ناوەندی پزیشکی تایبەت دەبێت مۆڵەتی MOH چالاک هەبێت.",
+        "لەبری ئەوەی کە شوێنی دوورکەوتنەوەی تەمەن سەربەخۆ بێت، چاودێری جوانکاری و دژە پیری کوەیت لە ناو نەخۆشخانەکانی تایبەت و ناوەندە پزیشکییە تایبەتمەندەکانی جەبریە، هەوللی، سلێمانی و بنەید ئەلقار - بەتایبەتی نەخۆشخانەی ڕۆیاڵ حیات، نەخۆشخانەی دار ئەلشیفا، نەخۆشخانەی ئەلسیف، نەخۆشخانەی نوێ مووسات و نەخۆشخانەی تایبا - چڕکراوە.",
+        "نەخۆشانی کە لە کوێتدا داوای کرداری جێژنیی لێنەپێشکراوە، لیزەر یان جراحیانە دەکەن پێویستە پێش چارەسەر هەردوو مۆڵەتی مۆڵەتی تەندروستی نەخۆشخانە یان کلینیک و مۆڵەتی پزیشکی پزیشکیی پزیشکیی پزیشکیی پزیشکیی پزیشکیی پزیشکیی بکەن."
       ]
     },
     "surgeons-hospitals": {
@@ -2188,7 +2401,10 @@
             "گشتی · کۆلێکسی تیۆری و جراحانی باڵا",
             "باشووری سورە، کوێت",
             "کۆلێکسی پزیشکیی ١١٦٨ جێگا لە مۆح؛ یەکێک لە گەورەترین نەخۆشخانەکانی ڕۆژهەڵاتی ناوەڕاست"
-          ]
+          ],
+          "name_fr": "Hôpital Sheikh Jaber Al-Ahmad Al-Sabah",
+          "name_tr": "Şeyh Jaber Al-Ahmad Al-Sabah Hastanesi",
+          "name_ckb": "نەخۆشخانەی شێخ جابر ئەحمەد ئەحمەد ئەحمەد سەباح"
         },
         {
           "name_en": "Dar Al Shifa Hospital",
@@ -2218,7 +2434,10 @@
             "تایبەت · زۆر پسپۆڕی و نەشتەرگەری",
             "هاوللی، کوێت",
             "دامەزراوە لە ساڵی ١٩٦٣، ئەکدیدیتێنسیۆن کەنەدا و نەخۆشخانەی تایبەت ناسراو لە ئاستی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Hôpital de Dar Al Shifa",
+          "name_tr": "Dar Al Shifa Hastanesi",
+          "name_ckb": "نەخۆشخانەی دار ئەلشیفا"
         },
         {
           "name_en": "New Mowasat Hospital",
@@ -2248,7 +2467,10 @@
             "تایبەت · زۆر پسپۆڕی & جراح",
             "سلێمانی، کوێت",
             "نەخۆشخانەی گشتی تایبەتی دامەزراوەی (JCI & Accreditation Canada)"
-          ]
+          ],
+          "name_fr": "L'hôpital de Mowasat",
+          "name_tr": "Yeni Mowasat Hastanesi",
+          "name_ckb": "نەخۆشخانەی نوێی مووسات"
         },
         {
           "name_en": "Royale Hayat Hospital",
@@ -2278,7 +2500,10 @@
             "تایبەت · تەندروستی ژنان، نەشتەرگەری و چەندین پسپۆڕی",
             "جەبریا، کوێت",
             "نەخۆشخانەی تایبەتی و باڵادەست کە مۆڵەتی وەزارەتی تەندروستی هەیە"
-          ]
+          ],
+          "name_fr": "L'hôpital royal Hayat",
+          "name_tr": "Royale Hayat Hastanesi",
+          "name_ckb": "نەخۆشخانەی ڕۆیاڵ حیات"
         },
         {
           "name_en": "Al-Salam International Hospital",
@@ -2308,7 +2533,10 @@
             "تایبەت · گشتی، دڵ و نەشتەرگەری",
             "بنەید ئەلقار، کوێت",
             "نەخۆشخانەی تایبەتی دامەزراو ( دامەزراوە لە ساڵی ١٩٦٤) لەگەڵ مۆڵەتی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Hôpital international d'Al-Salam",
+          "name_tr": "Al-Salam Uluslararası Hastanesi",
+          "name_ckb": "نەخۆشخانەی نێودەوڵەتی ئەلسەڵام"
         },
         {
           "name_en": "Taiba Hospital",
@@ -2338,7 +2566,10 @@
             "تایبەت · زۆر پسپۆڕی & پزیشکی ئاسی",
             "ساباح ئەلسەڵەم، کوێت",
             "نەخۆشخانەی تایبەت بە خزمەتگوزاری تەواو بە مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital de Taiba",
+          "name_tr": "Taiba Hastanesi",
+          "name_ckb": "نەخۆشخانەی تایبا"
         },
         {
           "name_en": "Al-Seef Hospital",
@@ -2368,7 +2599,10 @@
             "تایبەت · زۆر پسپۆڕی و نەشتەرگەری",
             "سلێمانی، کوێت",
             "نەخۆشخانەی تایبەتی دەریا کە خزمەتگوزاری سلێمانی و هاوالی دەکات"
-          ]
+          ],
+          "name_fr": "Hôpital Al-Seef",
+          "name_tr": "Al-Seef Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئەلسیف"
         },
         {
           "name_en": "Mubarak Al-Kabeer Hospital",
@@ -2398,7 +2632,10 @@
             "نەخۆشخانەی گشتیی فێرکردن (زانکۆی کوەیت)",
             "جەبریا، کوێت",
             "نەخۆشخانەی سەرەتایی خوێندن بۆ زانکۆی کوەیت"
-          ]
+          ],
+          "name_fr": "Hôpital Mubarak Al-Kabeer",
+          "name_tr": "Mubarak Al-Kabeer Hastanesi",
+          "name_ckb": "نەخۆشخانەی موبارەک ئەلکابیری"
         }
       ],
       "facts_en": [
@@ -2514,6 +2751,21 @@
           "title": "هێڵی هاوکاریی وەزارەتی تەندروستی",
           "text": "پەیوەندی بکە بە ژمارە 151 بۆ داواکاری پزیشکی و زانیاری تەندروستی گشتی لە کوێت."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït exploite un réseau complet de soins de santé publics sous le ministère de la Santé (MOH) ainsi qu'un secteur hospitalier privé bien développé concentré à Koweït, Hawalli, Salmiya et Jabriya.",
+        "Dans le secteur public, l'hôpital Sheikh Jaber Al-Ahmad Al-Sabah à Surra-Sud - l'un des plus grands complexes hospitaliers du Moyen-Orient - accueille des soins tertiaires et chirurgicaux aux côtés de l'hôpital Mubarak Al-Kabeer et de l'hôpital Al-Amiri.",
+        "Dans le secteur privé, des établissements internationalement accrédités, dont l'hôpital Dar Al Shifa, l'hôpital New Mowasat, l'hôpital Royale Hayat, l'hôpital international Al-Salam, l'hôpital Taiba et l'hôpital Al-Seef, offrent des soins chirurgicaux multi-spécialités, l'obstétrique, la cardiologie et les soins d'urgence."
+      ],
+      "intro_tr": [
+        "Kuveyt, Sağlık Bakanlığı (MOH) altında geniş bir kamu sağlık hizmetleri ağı ile birlikte Kuveyt Şehri, Hawalli, Salmiya ve Jabriya'da yoğunlaşan iyi gelişmiş özel hastane sektörü de işletmektedir.",
+        "Halk sektöründe, Güney Surra'daki Şeyh Jaber Al-Ahmad Al-Sabah Hastanesi - Ortadoğu'daki en büyük tek hastane komplekslerinden biri - Mübarek Al-Kabeer Hastanesi ve Al-Amiri Hastanesi ile birlikte tersiyel ve cerrahi bakımını destekler.",
+        "Özel sektörde, Dar Al Shifa Hastanesi, New Mowasat Hastanesi, Royale Hayat Hastanesi, Al-Salam Uluslararası Hastanesi, Taiba Hastanesi ve Al-Seef Hastanesi gibi uluslararası akredite kurumlar çok özel cerrahi, doğum, kardiyoloji ve acil bakım sunmaktadır."
+      ],
+      "intro_ckb": [
+        "کوێت تۆڕێکی گشتی تەندروستیی لەژێر وەزارەتی تەندروستی (MOH) بەڕێوەدەبات و لە پاڵ کەرتی نەخۆشخانەی تایبەتی گەشەپێدانە کە لە شاری کوێت، هاوالی، سلێمانی و جەبرییە کۆکراوە.",
+        "لە کەرتی گشتی، نەخۆشخانەی شێخ جابر ئەحمەد ئەلسەبە لە باشوری سورە - یەکێک لە گەورەترین کۆمپلێکسەکانی نەخۆشخانە لە ڕۆژهەڵاتی ناوەڕاست - چاودێریی سێهەمی و جراحیانە لەگەڵ نەخۆشخانەی موبارەک ئەحمەد ئەلسەبە و نەخۆشخانەی ئەحمەدی.",
+        "لە کەرتی تایبەتدا، دامەزراوە بەناوبانگەکانی نێودەوڵەتی وەک نەخۆشخانەی دار ئەلشیفا، نەخۆشخانەی نوین مووسات، نەخۆشخانەی ڕۆیاڵ حیات، نەخۆشخانەی نێودەوڵەتی ئەلسەلام، نەخۆشخانەی تایبا و نەخۆشخانەی ئەلسیف، نەشتەرگەری و نەشتەرگەری زۆر تایبەتمەندی، نەشتەرگەری منداڵبوون، نەخۆشی دڵ و چاودێری بەپەلە دابین دەکەن."
       ]
     },
     "old-money-heritage": {
@@ -2572,7 +2824,10 @@
             "بەرگی دیشدەشا و پێستەکانی میراتی",
             "ئەلقیبالە، شاری کوێت",
             "شوێنی سەرەکی کوەیت بۆ پڵاوی جوان و پڵاوی سوئیسی و خشتەرانی دەستە"
-          ]
+          ],
+          "name_fr": "Souq Al-Blokat (Souq du textile et de la taille historique)",
+          "name_tr": "Souq Al-Blokat (Textil ve terzicilik tarihi Souq)",
+          "name_ckb": "سوق ئەلبلاکات (سوقی مێژوویی لە بواری توێکستیل و خشتکاری)"
         },
         {
           "name_en": "Dar al-Athar al-Islamiyyah (Al-Sabah Collection)",
@@ -2602,7 +2857,10 @@
             "پاراستنی هونەری ئیسلامی و کولتووری",
             "شاری کوێت",
             "یەکێک لە گشتگیرترین کۆلێکسیۆنە تایبەتەکانی هونەری ڕازاندنەوەی ئیسلامی لە جیهاندا"
-          ]
+          ],
+          "name_fr": "Le groupe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'équipe de l'",
+          "name_tr": "Dar al-Athar al-Islamiyyah (Al-Sabah Koleksiyonu)",
+          "name_ckb": "دار ئەلتار ئەلسلامییە (کۆلیکەی ئەلبابا)"
         },
         {
           "name_en": "Sadu House (Al Sadu Society)",
@@ -2632,7 +2890,10 @@
             "دەستکاریی دەزگای دەزگای دەزگای",
             "شەقامی عەرەبی کەنداو",
             "پارێزگاری لە پڵاوی دەستی جەومەتی و دەزگای ئەلسەدو دەکات و ڕاهێنەرانی دەزگای نوێکەرانی سەردەمی پێوە دەکات"
-          ]
+          ],
+          "name_fr": "Maison Sadu (Société Al Sadu)",
+          "name_tr": "Sadu Evi (Al Sadu Topluluğu)",
+          "name_ckb": "ماڵی سادو (کۆمەڵەی سادو)"
         },
         {
           "name_en": "Souq Al-Mubarakiya Oud & Perfumery Houses",
@@ -2662,7 +2923,10 @@
             "عەماسی عەرەبی و عەماسی پیر",
             "ناوەندی شاری کوێت",
             "خانووەکانی بۆنەکانی گەلەک نەوەی کەنداو تایبەت بە نەوت و بوخۆر"
-          ]
+          ],
+          "name_fr": "Souq Al-Mubarakiya Oud & Parfumery Houses",
+          "name_tr": "Souq Al-Mubarakiya Oud & Perfumery Evleri",
+          "name_ckb": "سوق ئەلمباراکیا ئۆد و ماڵی عطر"
         },
         {
           "name_en": "Kuwaiti Diwaniya Tradition",
@@ -2692,7 +2956,10 @@
             "میوانداری شارستانی و کۆمەڵایەتی",
             "لە سەرانسەری وڵاتدا",
             "هۆڵەکانی پێشوازی تایبەتی مێژوویی کە میوانداری کوەیتیان، قاوە عەرەبی و گوتارەکانیان بەرجەستە دەکەن"
-          ]
+          ],
+          "name_fr": "Tradition du diwaniya au Koweït",
+          "name_tr": "Kuveyt Diwaniya Gelenesi",
+          "name_ckb": "نەریتەکانی دیوانیای کوێت"
         },
         {
           "name_en": "Hunting & Equestrian Club Kuwait",
@@ -2722,7 +2989,10 @@
             "یانەی Equestrian & Heritage",
             "سابان / شەقامی شەشەم",
             "یانەیەكی دوورودرێژ و كوەیتیی سواریداری پێشوازی لە ڕەسەنەكانی ڕەسەن و عەرەبی دەكات"
-          ]
+          ],
+          "name_fr": "Club de chasse et de chevalerie Koweït",
+          "name_tr": "Avcılık ve Atçılık Kulübü Kuveyt",
+          "name_ckb": "یانەی ڕاوکردن و سواری سوارکردن کوێت"
         }
       ],
       "facts_en": [
@@ -2838,6 +3108,21 @@
           "title": "پاراستنی کولتووری",
           "text": "مۆدێلی بازرگان و هاوكاریی شارستانی كوێت چەندین دەیەی پێش گەشەی میوزیمەكانی ناوچەكە، مۆدێلی تایبەتی و گۆڤاری ئەدەبی دروستكرد."
         }
+      ],
+      "intro_fr": [
+        "Le style du patrimoine koweïtien est célèbre dans tout le Golfe pour sa précision discrète: des dishdashas crisp sur mesure conçues à partir de laine et du coton japonais, suisse ou anglais fin dans des ateliers multigénérationnels à Al-Blokat (le souq textile historique), des bishts cérémoniels classiques et un patronage culturel profondément enraciné.",
+        "Bien avant l'arrivée des centres commerciaux modernes, les familles de marchands koweïtiens ont construit des institutions culturelles durables - de la collection Al-Sabah empruntée à l'échelle internationale à Dar al-Athar al-Islamiyyah au musée Tareq Rajab et à la société Al Sadu.",
+        "Le luxe calme du Koweït réside également dans des divaniyas privées, des maisons traditionnelles oud et bukhoor autour de Souq Al-Mubarakiya et des artisanats maritimes sur mesure."
+      ],
+      "intro_tr": [
+        "Kuveyt miras tarzı, çok düşük hassasiyetine göre Körfez boyunca ünlüdür: Al-Blokat'taki (tarihi tekstil souq) çok nesil işgahlarında ince Japon, İsviçre veya İngiliz yün ve pamuktan yapılmış keskin özel yemekler, klasik tören bishtleri ve derin kökleşmiş kültürel patronluk.",
+        "Modern alışveriş merkezleri gelmeden çok önce Kuveyt tüccar aileleri, uluslararası ödünç alan Dar al-Athar al-Islamiyyah'daki Al-Sabah Koleksiyonu'ndan Tariq Rajab Müzesi'ne ve Al Sadu Topluluğuna kadar kalıcı kültürel kurumlar inşa etmişlerdi.",
+        "Kuveyt'teki sessiz lüks, özel diwaniyalarda, Souq Al-Mubarakiya çevresindeki miras oud ve bukhoor evlerinde ve özel deniz sanatında yaşar."
+      ],
+      "intro_ckb": [
+        "شێوازی میراتەکەی کوەیت بەناوبانگە لە هەموو ناوچەکانی کەنداو بەهۆی وردبینیی کەم و کەمەکەیەوە: دەشڵێکی جوان و ورد کە لە ژەن و پشمێکی جوان ژاپۆنی، سویساری یان ئینگلیزی دروستکراوە لە کارگەکانی چەندین نەوەی لە ئەلبلاکات (سوقی تێکستایلی مێژوویی) ، بەخشە پیرۆزەکانی کلاسیک و پاڵپشتییەکی کلتوری قووڵ.",
+        "پێش ئەوەی مۆڵەکانی مۆدێرن بێنە ئاراوە، خانەوادەی کاسبکاری کوەیت دامەزراوەی کولتووری بەردەوامیان دروستکرد - لە کۆکردنەوەی ئەلسەبە کە لە دارالەتەرعسلامییە وەرگیراوە، تا مۆزەخانەی تارق ڕەجەب و کۆمەڵگای ئەلسەدو.",
+        "لوکسێکی هێمن لە کوێت لە دیوانیای تایبەتدا دەژی، ماڵەکانی ئورد و بوخۆر لە دەوروبەری سوق ئەلمباراکیا، و کاری دەستی دەریایی تایبەت بە کارەکان."
       ]
     },
     "luxury-private-services": {
@@ -2896,7 +3181,10 @@
             "هۆتێلێکی نایاب و ئاڵۆز",
             "ئەلمیرباق، شاری کوێت",
             "نانخستنێکی جوان لە سەربان (سینتۆهو و دای فۆرنی) ، سپا و سویتی کارگێڕی"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Koweït à Burj Alshaya",
+          "name_tr": "Four Seasons Hotel Kuwait Burj Alshaya'da",
+          "name_ckb": "هۆتێلی چوار وەرز کوێت لە بورج ئەلشایا"
         },
         {
           "name_en": "Waldorf Astoria Kuwait",
@@ -2926,7 +3214,10 @@
             "هۆتێلێکی زۆر نایاب و کڕینی تایبەت",
             "شەقامەکان، ئەلرائی",
             "دەستڕاگەیشتنێکی تایبەتی ڕاستەوخۆ بۆ دەروازەکانی پرستیج، وۆڵدۆرف ئەستۆریا سپا و ڕۆکا"
-          ]
+          ],
+          "name_fr": "Waldorf Astoria Koweït",
+          "name_tr": "Waldorf Astoria Kuveyt",
+          "name_ckb": "واڵدۆرف ئەستۆریا کوێت"
         },
         {
           "name_en": "The St. Regis Kuwait",
@@ -2956,7 +3247,10 @@
             "هۆتێل پێنج ئەستێرەی هێرتیج",
             "شاری کوێت",
             "باڵەی نایاب و سەرجەم ژوورەکان بە خزمەتگوزاری سینت رێجیس و ناونیشانی مێژوویی شاری کوێت"
-          ]
+          ],
+          "name_fr": "Le Saint-Régis au Koweït",
+          "name_tr": "Kuveyt'in St. Regis",
+          "name_ckb": "سەنت رێجیس کوێت"
         },
         {
           "name_en": "Jumeirah Messilah Beach Kuwait",
@@ -2986,7 +3280,10 @@
             "Luxury Beachfront Resort & Villas",
             "میسیلا، کوێت",
             "کەنارێکی تایبەت، تالیز سپا و ڤیلە نایابەکانی تایبەت"
-          ]
+          ],
+          "name_fr": "Plage de Jumeirah Messilah Koweït",
+          "name_tr": "Jumeirah Messilah Plajı Kuveyt",
+          "name_ckb": "جومێرا مێسیلا شاری کوێت"
         },
         {
           "name_en": "NBK Private Banking (National Bank of Kuwait)",
@@ -3016,7 +3313,10 @@
             "بانکی تایبەت و سامان و سامانێکی جیهانی",
             "شاری کوەیت (لە پاڵ لەندەن، جنیڤ، پاریس)",
             "گەورەترین بانکی کوێت؛ بەڕێوەبردنی سامانی نێودەوڵەتی، NBK Wealth & Real Estate advisory"
-          ]
+          ],
+          "name_fr": "NBK Private Banking (Banque nationale du Koweït)",
+          "name_tr": "NBK Özel Bankacılık (Kuveyt Ulusal Bankası)",
+          "name_ckb": "بانکی تایبەت NBK (بنکی نیشتمانی کوێت)"
         },
         {
           "name_en": "KFH Private Banking (Kuwait Finance House)",
@@ -3046,7 +3346,10 @@
             "بانکی تایبەتی ئیسلامی و سامانی",
             "شاری کوێت",
             "بانکی تایبەت و ڕاوێژکاری دارایی و بینای نێودەوڵەتی کە پابەندن بە شەرعیەتی ئیسلامی"
-          ]
+          ],
+          "name_fr": "KFH Private Banking (Maison des finances du Koweït)",
+          "name_tr": "KFH Özel Bankacılık (Kuwait Finans Evi)",
+          "name_ckb": "بانکی تایبەت KFH (کەوتی دارایی)"
         },
         {
           "name_en": "Royal Aviation (Kuwait International Airport FBO)",
@@ -3076,7 +3379,10 @@
             "فڕۆکە تایبەتەکانی FBO & بەڕێوەبردنی جێبەجێکاری",
             "فڕۆکەخانەی نێودەوڵەتی کوێت (KWI)",
             "مەرگێکی تایبەت بۆ فڕۆکەخانەی تایبەت، دەرکردنی گومرگی/ کۆچکردن و مامەڵەکردن لەگەڵ فڕۆکەکان"
-          ]
+          ],
+          "name_fr": "L'aéroport international du Koweït",
+          "name_tr": "Royal Aviation (Kuwait Uluslararası Havaalanı FBO)",
+          "name_ckb": "فڕۆکەخانەی شاولی (FBO فڕۆکەخانەی نێودەوڵەتی کوەیت)"
         }
       ],
       "facts_en": [
@@ -3201,6 +3507,21 @@
           "title": "یانەکانی بەلەم سواری و دەریایی",
           "text": "یانەی مارینا یات (سالمیا) و شاری دەریای سابه (الخیران) کۆمەڵگای بەلەمەکانی کوێتیان بەستووە."
         }
+      ],
+      "intro_fr": [
+        "Le secteur du luxe et des services privés du Koweït est compact, discret et ancré par certaines des plus anciennes institutions bancaires et hôtelières du Golfe. L'hôtellerie urbaine cinq étoiles est dirigée par Four Seasons Hotel Kuwait à Burj Alshaya, Waldorf Astoria Kuwait (connectée directement à The Avenues Prestige) et The St. Regis Kuwait.",
+        "La banque privée et la gestion de la richesse des bureaux familiaux sont ancrées par la Banque nationale du Koweït (NBK Private Banking - la plus grande banque du pays, avec des centres de richesse internationaux à Londres, Genève et Paris) et Kuwait Finance House (KFH Private Banking, un leader mondial de la banque islamique), réglementés par la Banque centrale du Koweït.",
+        "L'aviation exécutive opère par le biais d'installations FBO dédiées à des jets privés à l'aéroport international du Koweït, y compris la gestion exécutive de Royal Aviation et Kuwait Airways."
+      ],
+      "intro_tr": [
+        "Kuveyt'in lüks ve özel hizmet sektörü kompakt, gizli ve Körfez'in en eski bankacılık ve misafirperverlik kurumlarından bazıları tarafından bağlanmıştır. Beş yıldızlı şehir misafirperverliği Burj Alshaya'daki Four Seasons Hotel Kuwait, Waldorf Astoria Kuwait (Direct olarak The Avenues Prestige'e bağlı) ve St. Regis Kuwait tarafından yönetilir.",
+        "Özel bankacılık ve aile ofisleri servet yönetimi, Küveyt Ulusal Bankası (NBK Private Banking - ülkenin en büyük bankası, Londra, Cenevre ve Paris'te uluslararası servet merkezleri ile) ve Küveyt Finans Evi (KFH Private Banking, İslam bankacılığında küresel lider), her ikisi de Küveyt Merkez Bankası tarafından düzenlenmektedir.",
+        "Yönetim kurulu havacılığı, Royal Aviation ve Kuwait Airways yönetim kurulu muamelesi dahil olmak üzere Kuveyt Uluslararası Havaalanında özel özel jet FBO tesisleri aracılığıyla faaliyet gösterir."
+      ],
+      "intro_ckb": [
+        "کەرتی خەزێنەیی و خزمەتگوزارییە تایبەتەکانی کوەیت کەمپیکت و ناسک و لە لایەن هەندێک لە کۆنترین دامەزراوە بانکی و میوانپەروەرییەکانی کەنداوەوە بەستراوە. میوانپەروەری شارە پێنج ئەستێرەیەکە لەلایەن فۆر سيزۆن هۆتێل کوەیت لە بورج ئەلشایا، واڵدۆرف ئەستۆریا کوەیت (بە ڕاستەوخۆ بەستراوە بە ئەڤینۆ Prestige) و سینت رێجیس کوەیتەوە بەڕێوەدەبرێت.",
+        "بانکی تایبەت و بەڕێوەبردنی سامانی فەرمانگەی خێزان لە لایەن بانکی نیشتمانی کوێت (NBK Private Banking - گەورەترین بانکی وڵاتەکە، کە ناوەندەکانی سامانی نێودەوڵەتی لە لەندەن و ژەنێڤ و پاریس) و ماڵەی دارایی کوێت (KFH Private Banking، ڕێبەرێکی جیهانی لە بانکی ئیسلامی) دامەزراوە، هەردووکیان لەلایەن بانکی ناوەندی کوێتەوە ڕێكخراون.",
+        "فڕۆکەخانەی جێبەجێکاری لە ڕێگەی دامەزراوە تایبەتەکانی فڕۆکەخانەی تایبەت FBO لە فڕۆکەخانەی نێودەوڵەتی کوێت، لەوانە Royal Aviation و Kuwait Airways."
       ]
     },
     "cities-neighbourhoods": {
@@ -3259,7 +3580,10 @@
             "ئەعسیما (سەرمایە)",
             "ناوەندی دارایی و حکومی و مێژوویی",
             "کۆچی کوەیت، کۆچی ئەلحەمرە، سوق ئەلمبارکیا، جاکس و مزگەوتی گەورە"
-          ]
+          ],
+          "name_fr": "La ville du Koweït (Sharq, Mirqab et Qibla)",
+          "name_tr": "Kuveyt Şehri (Şark, Mirqab & Qibla)",
+          "name_ckb": "شاری کوەیت (شارق، میرقاب و قیبلە)"
         },
         {
           "name_en": "Salmiya",
@@ -3289,7 +3613,10 @@
             "هاوالی",
             "ناوەندی کڕینی، خواردن و خواردن و کۆچبەرانی کەناری دەریا",
             "مارینا وۆرد، سەنتەری زانستی، ئاسکسی و جادەی کەنداوى عەرەبی"
-          ]
+          ],
+          "name_fr": "Salmiya est",
+          "name_tr": "Salmiya",
+          "name_ckb": "سالمیا"
         },
         {
           "name_en": "Al-Rai & Shuwaikh",
@@ -3319,7 +3646,10 @@
             "ئەلفەروانیە / ئەلعەسیمە",
             "مەگاپڕینی، دیزاین و ناوچەی داهێنانی پیشەسازی",
             "مۆڵەکەی ئەڤینۆس، ناوچەی دیزاین شووایخ و زانکۆی کوێت"
-          ]
+          ],
+          "name_fr": "Al-Rai et Shuwaikh",
+          "name_tr": "Al-Rai ve Shuwaikh",
+          "name_ckb": "ئەلرائی و شوعەخی"
         },
         {
           "name_en": "Jabriya & Salwa",
@@ -3349,7 +3679,10 @@
             "هاوالی",
             "پڵتەی نیشتەجێبوون، پزیشکی و قوتابخانەی نێودەوڵەتی دامەزراوە",
             "نەخۆشخانەی موبارەک ئەلکابیر، ڕۆیاڵ حیات، مۆزەخانەی تارق ڕەجەب، BSK & KES"
-          ]
+          ],
+          "name_fr": "Jabriya et Salwa",
+          "name_tr": "Jabriya & Salwa",
+          "name_ckb": "جەبریە و سالوا"
         },
         {
           "name_en": "Mubarak Al-Kabeer (Sabah Al-Salem & Messilah)",
@@ -3379,7 +3712,10 @@
             "موبارەک ئەلقابیر",
             "شارۆچکەی نیشتەجێبوونی مۆدێرن و شوێنی ئارامکردنی کەناراوەکان",
             "جومێرا مێسیلا شاری، نەخۆشخانەی تایبا و تاوەرە نیشتەجێیە مۆدێرنەکان"
-          ]
+          ],
+          "name_fr": "Moubarak Al-Kabeer (Sabah Al-Salem et Messilah)",
+          "name_tr": "Mubarak Al-Kabeer (Sabah Al-Salem & Messilah)",
+          "name_ckb": "موبارەک ئەلکابیر (سەبح ئەلسەلیم و میسیلا)"
         },
         {
           "name_en": "Al-Ahmadi & Al-Khiran",
@@ -3409,7 +3745,10 @@
             "ئەحمەدی",
             "ناوەندی وزە (KOC) و پەنابەرانی دەریاکانی باشوور",
             "سەنتەری نمایشکردنی کۆمپانیای نەوتی کوێت، مۆڵ ئەلکۆت و شاری دەریای ساباح ئەل ئەحمەد"
-          ]
+          ],
+          "name_fr": "Al-Ahmadi et Al-Khiran",
+          "name_tr": "Al-Ahmadi & Al-Khiran",
+          "name_ckb": "ئەحمەدی و ئەحمەدی"
         },
         {
           "name_en": "Al-Jahra & Kabd",
@@ -3439,7 +3778,10 @@
             "ئەلجەھرا",
             "ئۆایسی بیابانی مێژوویی، کشتوکاڵ و پێشبڕکێی میراتی",
             "کۆشکی سوور (القلقصر الاحمر) ، مووتلا ریج و یانەی ڕەسانی کملەکانی کوێت (کابد)"
-          ]
+          ],
+          "name_fr": "Al-Jahra et Kabd",
+          "name_tr": "Al-Jahra & Kabd",
+          "name_ckb": "ئەلجەھرا و کابد"
         }
       ],
       "facts_en": [
@@ -3555,6 +3897,21 @@
           "title": "رێگای شێخ جابر ئەحمەد ئەحمەد ئەحمەد سەباح",
           "text": "یەکێک لە درێژترین پردەکانی دەریایی جیهان (36 کیلۆمەتر لە کەنداوی کوێتدا) ، کە شاری کوێت ڕاستەوخۆ بە سوبیە لە باکوورەوە دەبەستێتەوە."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït est organisé en six gouvernorats: Al-Asimah (capitale), Hawalli, Al-Farwaniya, Mubarak Al-Kabeer, Al-Ahmadi et Al-Jahra. La plupart des groupes d'activités commerciales, diplomatiques et résidentielles se trouvent dans une ceinture métropolitaine côtière compacte qui s'étend de la ville du Koweït à Salmiya jusqu'à Fahaheel.",
+        "Al-Asimah (Cité du Koweït) englobe les quartiers historiques de Sharq, Qibla et Mirqab, où se trouvent l'horizon financier du pays, les ministères, les tours du Koweït et Souq Al-Mubarakiya.",
+        "Plus au sud, la gouvernance d'Al-Ahmadi fonde l'industrie pétrolière du Koweït et les retraites de week-end côtières à Al-Khiran, tandis que Al-Jahra s'étend sur le désert occidental et les zones agricoles du nord."
+      ],
+      "intro_tr": [
+        "Kuveyt altı yönetim bölgesine ayrılmıştır: Al-Asimah (Başkent), Hawalli, Al-Farwaniya, Mubarak Al-Kabeer, Al-Ahmadi ve Al-Jahra. Çoğu ticari, diplomatik ve konut faaliyetleri Kuveyt Şehrinden Salmiya'dan Fahaheel'e kadar uzanan kompakt bir kıyı metropoliten kılıçında toplanır.",
+        "Al-Asimah (Küveyt Şehri), ülkenin finansal gökyüzü, bakanlıkları, Kuveyt Kulesi ve Souq Al-Mubarakiya'nın bulunduğu Sharq, Qibla ve Mirqab'ın tarihi bölgelerini kapsar.",
+        "Daha güneyde, Al-Ahmadi Valiliği Kuveyt'in petrol endüstrisini ve kıyı hafta sonu çekilişlerini Al-Khiran'da pekiştiriyor. Al-Jahra ise batı çölü ve kuzey tarım alanlarını uzanıyor."
+      ],
+      "intro_ckb": [
+        "کوەیت دابەشکراوە بەسەر شەش پارێزگا: عەسیمە (سەرمایە) ، حەوالی، الفاروانیە، موبارەک کابیر، ئەحمەدی و ئەلجاهرا. زۆربەی چالاکییە بازرگانییەکان، دیبلۆماسییەکان و نیشتەجێبوونەکان لە ناو پڵچەیەکی تەنگاوی کەناراوەندی شارۆچکەیی درێژدەبێتەوە لە شاری کوەیتەوە لە سلێمانیەوە بۆ فاخیل.",
+        "ئەعسیما (شاری کوەیت) شارەکانی شارق و قیبلە و میرقاب لەخۆدەگرێت، کە تێیدا ئاسمانی دارایی وڵاتەکە، وەزارەتەکان، تاوەرەکانی کوەیت و سوق ئەلباراکیا وەستەن. ڕاستەوخۆ لە باشوور، پارێزگای هاوالی سلێمانی دەگرێتەوە - ناوەندی خۆراک و خانەخواردنی سەر کەناری دەریا و کوەیت - هەروەها جەبریە و سالوا.",
+        "لە باشووردا، پارێزگای ئەحمەدی پیشەسازی نەوتی کوەیت و حەفتەی هەفتەی کەناراوەکانی کوەیت لە ئەحمەددا بەستووە، لە کاتێکدا ئەحمەد لە بیابانەکانی ڕۆژئاوا و ناوچەکانی کشتوکاڵی باکووردا درێژ دەبێتەوە."
       ]
     },
     "boutiques-shopping": {
@@ -3613,7 +3970,10 @@
             "میگا مال و باڵە فلیگسی",
             "ئەلرائی، کوێت",
             "12 ناوچەی تەوەر (~ 360,000 m2 GLA) ، خانووی پێشەنگ مۆدی لوکس و جوتیار"
-          ]
+          ],
+          "name_fr": "Les Avenues (Prestige et Grand Avenue)",
+          "name_tr": "The Avenues (Prestige ve Grand Avenue)",
+          "name_ckb": "شەقامەکان (پریستج و گراند ڤینیو)"
         },
         {
           "name_en": "360 Kuwait (360 Mall)",
@@ -3643,7 +4003,10 @@
             "مۆڵ و کۆلێکسی ژیان",
             "ئەلزه ھرا (سوورای باشوور)",
             "کەشتییە سەرەکییەکانی کۆمەڵەی تامدین کە تایبەتە بە مۆدی لوکس، گراند هایات کوێت و ئەکادیمیای ڕافا نادال"
-          ]
+          ],
+          "name_fr": "360 Koweït (360 centres commerciaux)",
+          "name_tr": "360 Kuveyt (360 alışveriş merkezi)",
+          "name_ckb": "360 کوێت (360 مۆڵ)"
         },
         {
           "name_en": "Salhia Complex",
@@ -3673,7 +4036,10 @@
             "مۆڵتی \"هیریتج\"",
             "ئەلقیبالە، شاری کوێت",
             "ناونیشانی کلاسیکەکەی کوەیت بۆ کاتژمێرە بەرزەکان، زیوەری جوان و خانەکانی مۆدی ئەوروپی"
-          ]
+          ],
+          "name_fr": "Le complexe de Salhia",
+          "name_tr": "Salhia Kompleksı",
+          "name_ckb": "کۆلێکسەی سالحیا"
         },
         {
           "name_en": "Assima Mall",
@@ -3703,7 +4069,10 @@
             "بازاڕ و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن و خواردن",
             "شارق، شاری کوێت",
             "زیاتر لە ٢٠٠ فرۆشیاری بچوک و جوانی و خواردنەوە هاوچەرخەکان لە ناوەندی شاری کوێت"
-          ]
+          ],
+          "name_fr": "Le centre commercial d'Assima",
+          "name_tr": "Assima Mall",
+          "name_ckb": "بازاڕی ئاسیما"
         },
         {
           "name_en": "Al Hamra Shopping Center",
@@ -3733,7 +4102,10 @@
             "فرۆشتنی بچوک لە تاوەر",
             "شارق، شاری کوێت",
             "بنکەی بەرزترین ئاسمانزاری کوێت (413m) ، بوتیک و سینەما و خواردنەوە"
-          ]
+          ],
+          "name_fr": "Centre commercial Al Hamra",
+          "name_tr": "Al Hamra Alışveriş Merkezi",
+          "name_ckb": "سەنتەری کڕینی ئەل حەمرە"
         },
         {
           "name_en": "Al Kout Mall",
@@ -3763,7 +4135,10 @@
             "مۆڵ و سۆقە دێرینییەکان",
             "فاخهیل، ئه لئه حمه دی",
             "یەکەمین شوێنی کڕینی بازاڕ و دەروازە و سوک لە باشووری کوێت"
-          ]
+          ],
+          "name_fr": "Le centre commercial Al Kout",
+          "name_tr": "Al Kout Mall",
+          "name_ckb": "بازاڕی ئەلقووتی"
         },
         {
           "name_en": "Souq Al-Mubarakiya & Gold Souq",
@@ -3793,7 +4168,10 @@
             "بازاڕی ئەنجوومەنی",
             "شاری کوێت",
             "زێڕ، مرواری سروشتی، ئووود، زەردەخەن، خورما و دەقەکانی نەریتوی کوەیت"
-          ]
+          ],
+          "name_fr": "Souq Al-Mubarakiya et Gold Souq",
+          "name_tr": "Souq Al-Mubarakiya & Gold Souq",
+          "name_ckb": "سوق ئەلباراکیا و سوق زێڕین"
         }
       ],
       "facts_en": [
@@ -3909,6 +4287,21 @@
           "title": "مۆسیۆمی پاراستنی بەکاربەران",
           "text": "نرخی بازرگانی، راستەقایی و گەرەنتییەکان لەلایەن وەزارەتی بازرگانی و پیشەسازییەوە چاودێری دەکرێت (هێڵی گەرم 135)."
         }
+      ],
+      "intro_fr": [
+        "Les Koweïtiens sont parmi les plus grands consommateurs de luxe par habitant au Moyen-Orient, et les destinations commerciales de la ville du Koweït reflètent cet appétit. Gérée par Mabanee Company, The Avenues est l'un des plus grands centres commerciaux au monde - couvrant 12 quartiers thématiques, avec Prestige dédié à la haute couture internationale, aux bijoux et aux maisons de montres.",
+        "Complementant Les Avenues sont 360 Kuwait (le centre commercial de luxe du groupe Tamdeen et le complexe Rafael Nadal Academy / arena), le centre commercial Assima à Kuwait City, le complexe de haute-luxue Salhia et le centre commercial Al Hamra.",
+        "Pour les textiles traditionnels, l'or, l'ouad et les artisanats du Golfe, Souq Al-Mubarakiya et Souq Al-Blokat constituent un contrepoint authentique aux centres commerciaux de luxe modernes."
+      ],
+      "intro_tr": [
+        "Kuveytliler Orta Doğu'da kişi başına en yüksek lüks tüketiciler arasında yer alıyor ve Kuveyt Şehri'nin alışveriş yerleri bu iştahı yansıtıyor. Mabanee Company tarafından yönetilen The Avenues, dünyanın en büyük alışveriş merkezlerinden biridir - Prestige'in uluslararası haute couture, mücevher ve saat evlerine adanmış 12 temalı bölgeyi kapsıyor.",
+        "Avenues'ın tamamı 360 Kuveyt (Tamdeen Group'un lüks alışveriş merkezi ve Rafael Nadal Akademisi / arena kompleksi), Kuveyt Şehri'ndeki merkezi yer alan Assima Mall, uzun süredir süren yüksek lüks Salhia Complex ve Al Hamra Alışveriş Merkezi.",
+        "Geleneksel tekstil, altın, oud ve Körfez el sanatları için Souq Al-Mubarakiya ve Souq Al-Blokat modern lüks alışveriş merkezlerine karşı gerçek bir karşıtlık sunar."
+      ],
+      "intro_ckb": [
+        "كوەیتیان لە نێوان بەرزترین بەرژەوەندییە لە سەر سەر سەر دانیشتووی رۆژهەڵاتی ناوەڕاستدا، و شوێنی کڕینی شاری کوەیت ئەو ئارەزووە دەردەكەوێت. لەلایەن کۆمپانیای Mabaneeەوە بەڕێوەدەبرێت، رێگای ئەڤینۆ یەکێکە لە گەورەترین مۆڵەکانی جیهان - کە 12 ناوچەی تێمی تێدایه ، لەگەڵ Prestige تایبەت بە خەسڵەتی نێودەوڵەتی، زیوەری و خانووی کاتژمێر.",
+        "تەواوکەری شەقامەکان 360 کوێت (کۆمپلۆی لوکسۆی کۆمەڵەی تامدین و کۆلکەی ئەکادیمیای رافایل نادال / ئارینا) ، کۆلکەی ئاسیما لە شاری کوێت، کۆلکەی سالحیا و سەنتەری کڕینی ئەل حەمرە.",
+        "بۆ توێکستیلە تەقلیدیەکان، زێڕ، oud و دەستکارییەکانی کەنداو، سوق ئەلمباراکیا و سوق ئەلبلاکات وەک دژەگشتی ڕاستەقینە بۆ مۆڵەکانی لوکس مۆڵ پێشکەوتوو دەکەن."
       ]
     },
     "city-guidelines": {
@@ -3967,7 +4360,10 @@
             "هاوردەکردنی، خاوەندارێتیکردن، فرۆشتن یان خواردنی خواردنەوەی کحول لە هەر شوێنێکی کوێتدا بە شێوەیەکی تەواو نایاسایی (بە هۆتێلەکانیشەوە)",
             "لێبوردنی سفر بۆ شۆفێری خواردنەوە یان هاوردەکردنی گومرگی؛ سزای یاسایی قورس دەگیرێت",
             "وەزارەتی هاتووچۆ / گومرگی کوەیت"
-          ]
+          ],
+          "name_fr": "Interdiction complète de l'alcool et du porc",
+          "name_tr": "Alkol ve Domuz Etinin Tam Bir Yasaklaması",
+          "name_ckb": "قەدەغەی تەواوەتی خواردنەوەی کحول و گۆشتی بەراز"
         },
         {
           "name_en": "Modest Dress Code",
@@ -3997,7 +4393,10 @@
             "جلوبەرگی کۆنەپەرست کە شان و زانو لە مۆڵەکانی گشتی و سوکان و فەرمانگەکانی حکومەت دەگرێتەوە",
             "جلوبەرگی مەلەوانێتی بۆ مەلەوانگە و کەنارەکانی هۆتێل سنووردارە",
             "پۆرتالی حکومەتی کوێت"
-          ]
+          ],
+          "name_fr": "Des habits modestes",
+          "name_tr": "Haddini bilir Giyim Kuralı",
+          "name_ckb": "شێوازی جلوبەرگکردنی بێ ڕەفتار"
         },
         {
           "name_en": "Photography & Cybercrime / Privacy Laws",
@@ -4027,7 +4426,10 @@
             "هەرگیز بەبێ ڕەزامەندی کەسەکان و دامەزراوە حکومەتییەکان و شاڵەکان و نەوتییەکان و سەربازییەکان وێنە مەگرن",
             "بڵاوکردنەوەی وێنەکان یان لێدوانی ناوزێدەر لە ئینتەرنێت سزای توند لەژێر یاسای تاوانەکانی سایبری کوێتدا هەیە",
             "وەزارەتی تەندروستی کوێت"
-          ]
+          ],
+          "name_fr": "Photographie et cybercriminalité / Loi sur la protection de la vie privée",
+          "name_tr": "Fotoğrafçılık ve Siber Suç / Gizlilik Kanunu",
+          "name_ckb": "وێنەگرتن و تاوانی سایبری / یاسای تایبەتمەندی"
         },
         {
           "name_en": "Ramadan Public Etiquette",
@@ -4057,7 +4459,10 @@
             "لە کاتی ڕەمەزاندا خواردنەوە و خواردنەوە و جگەرە کێشان لە کاتی ڕۆژدا قەدەغەیە",
             "پێشێلکاریەکان لەوانەیە سزا یان دەستبەسەرکردن هەبێت؛ دوای خۆرئاوابوونی مەغریب، چێشتخانەکان بۆ نان خواردن دەکرێتەوە",
             "وەزارەتی تەندروستی کوێت"
-          ]
+          ],
+          "name_fr": "Étiquette publique du Ramadan",
+          "name_tr": "Ramazan Halk Etiketi",
+          "name_ckb": "ڕێسا گشتیی مانگی ڕەمەزان"
         },
         {
           "name_en": "Emergency & Official Helplines",
@@ -4087,7 +4492,10 @@
             "112 (پۆلسی یەکگرتووی، فریاکەوتن و ئاگرکوژێنەوە) ؛ 151 (وزاره ی ته ندروستی) ؛ 135 (پاراستنی به كارهێنه ر)",
             "112 24 / 7 بە زمانی عەرەبی و ئینگلیزی لە سەرتاسەری وڵاتدا کاردەکات",
             "MOI / MOH"
-          ]
+          ],
+          "name_fr": "Les urgences et les lignes d'aide officielles",
+          "name_tr": "Acil Durum ve Resmi Yardım Çubuğu",
+          "name_ckb": "فریاکەوتن و هێڵی هاوکاریی فەرمی"
         },
         {
           "name_en": "Workweek, Weekend & Currency",
@@ -4117,7 +4525,10 @@
             "هەفتەی فەرمی هەینی-شەممە و هەفتەی کار لە یەکشەممە- پێنجشەممە",
             "دیناری کوەیت (KWD، دابەشکراوە بەسەر 1000 filsدا) ؛ کارتی KNET و نێودەوڵەتی بێ پەیوەندی بە شێوەیەکی بەربڵاو قبوڵکرا",
             "بانکی ناوەندی کوێت"
-          ]
+          ],
+          "name_fr": "Semaine de travail, week-end et monnaie",
+          "name_tr": "İş Haftası, Hafta sonu ve Para",
+          "name_ckb": "هەفتەی کار و کۆتایی هەفتە و دراو"
         },
         {
           "name_en": "Electricity & Connectivity",
@@ -4147,7 +4558,10 @@
             "گەڵاڵەی جۆری G (یەکیەتی یەکگرتوو) سێ پێن، 240V / 50Hz",
             "پووری 5G لە ئاستی وڵاتدا لەلایەن زەین، Ooredoo Kuwait و stc Kuwait دابین دەکرێت",
             "CITRA"
-          ]
+          ],
+          "name_fr": "Électricité et connectivité",
+          "name_tr": "Elektrik ve Bağlantı",
+          "name_ckb": "کارەبا و پەیوەندی"
         }
       ],
       "facts_en": [
@@ -4263,6 +4677,21 @@
           "title": "كامێرای شۆفێری و هاتوچۆ",
           "text": "کوێت كامێرای خێرا و خۆڕایی سوور جێبەجێ دەکات؛ مۆڵەتی شۆفێری نێودەوڵەتی پێویستە بۆ سەردانیکەرانی کرێدانی ئۆتۆمبێل."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït combine l'hospitalité chaleureuse du Golfe avec des lois publiques claires et conservatrices. Les visiteurs et les nouveaux résidents devraient accorder une attention particulière à l'interdiction complète de l'alcool et des produits à base de porc, aux attentes modestes du public en matière de tenue de table et aux protections juridiques strictes en matière de vie privée et de communication sur les réseaux sociaux.",
+        "Les services d'urgence sont accessibles dans tout le pays par le 112 et les services publics officiels sont publiés via le portail en ligne du gouvernement du Koweït (e.gov.kw).",
+        "Voici les sept règles fondamentales que chaque visiteur et résident du Koweït devrait connaître."
+      ],
+      "intro_tr": [
+        "Kuveyt, sıcak Körfez misafirperverliği ile net ve muhafazakâr kamu yasalarını birleştirir. Ziyaretçiler ve yeni sakinler Kuveyt'in alkol ve domuz eti ürünlerinin tam yasaklanmasına, halkın kıyafet beklentilerinin ölçülü olmasına ve kişisel gizlilik ve sosyal medya konuşması ile ilgili sıkı yasal korumalara özel dikkat etmeliler.",
+        "Acil servisler 112 üzerinden ülke çapında ulaşılabilir ve resmi kamu hizmetleri Kuveyt Hükümeti Online Portalı (e.gov.kw) üzerinden yayınlanır.",
+        "Aşağıda Kuveyt'teki her ziyaretçi ve sakini bilmesi gereken yedi temel kural bulunmaktadır."
+      ],
+      "intro_ckb": [
+        "کوەیت میوانداری گەرمی کەنداوەکە لەگەڵ یاساکانی گشتی ڕوون و کۆنەپەرست دەکات. سەردانیکەران و دانیشتوانی نوێ پێویستە گرنگییەکی تایبەتی بدەن بە قەدەغەی تەواوەتی کوەیت لەسەر خواردنەوەی ئەلکۆل و گۆشتی خوک، چاوەڕوانییە نەرمەکانی جلوبەرگی گشتی و پاراستنی یاسایی توند لە بارەی تایبەتمەندیی کەسی و وتاری تۆڕە کۆمەڵایەتییەکان.",
+        "خزمەتگوزارییە بەپەلەەکان لە سەرتاسەری وڵاتەکە لە ڕێگەی 112ەوە گەیشتوون و خزمەتگوزارییە گشتییە فەرمییەکان لە ڕێگەی دەروازەی ئۆنلاین حکومەتی کوێت (e.gov.kw) بڵاوکرایەوە.",
+        "لە خوارەوە حەوت یاسای سەرەکی هەیە کە پێویستە هەموو سەردانیکەر و دانیشتووی کوێت بیزانێت."
       ]
     },
     "robotics": {
@@ -4321,7 +4750,10 @@
             "ڕۆبۆتیک ئەکادیمی، مەکاترانکس و ئاید",
             "زانکۆی شاری سه باح سه لام (شادیع)",
             "ڕۆبۆتیک، سیستەمی کۆنترۆڵ، ئۆتۆمبێلی خۆبەڕێوەبەری و توێژینەوەی ئەندازیاری ئەژمارە زیرەکەکان"
-          ]
+          ],
+          "name_fr": "Université du Koweït - Collège d'ingénierie et de pétrole",
+          "name_tr": "Kuveyt Üniversitesi - Mühendislik ve Petrol Koleji",
+          "name_ckb": "زانکۆی کوەیت - کۆلێژی ئەندازیاری و نەوتی"
         },
         {
           "name_en": "Kuwait Institute for Scientific Research (KISR)",
@@ -4351,7 +4783,10 @@
             "توێژینەوە و گەشەپێدانی کاری نیشتمانی و ئۆتۆماتیزمی",
             "شووئیخ، کوێت",
             "توێژینەوەی کاری لە بواری ئۆتۆماتیزاسی وزە، سیستەمی زیرەکی ئاو/ خۆر و ئەندازیاری بیابان"
-          ]
+          ],
+          "name_fr": "Institut de recherche scientifique du Koweït (KISR)",
+          "name_tr": "Kuveyt Bilimsel Araştırma Enstitüsü (KISR)",
+          "name_ckb": "پەیمانگای کوەیت بۆ توێژینەوەی زانستی (KISR)"
         },
         {
           "name_en": "KFAS & Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC)",
@@ -4381,7 +4816,10 @@
             "داهێنان و ڕۆبۆتیکیی لاوانی STEM",
             "شاری کوێت",
             "تاقیگە فابەکان، کێبڕکێیەکی نیشتمانی ڕۆبۆتیک، بەرهەمهێنانی پڕۆتۆتایپ و یاریدەدانی STEM بۆ گەنج"
-          ]
+          ],
+          "name_fr": "KFAS & Sabah Al-Ahmad Centre pour le talent et la créativité (SACGC)",
+          "name_tr": "KFAS & Sabah Al-Ahmad Yetenek ve Yaratıcılık Merkezi (SACGC)",
+          "name_ckb": "سەنتەری KFAS & Sabah Al-Ahmad بۆ بەهرەمەندبوون و داهێنان (SACGC)"
         },
         {
           "name_en": "MOH Kuwait — Robotic Surgery Programmes",
@@ -4411,7 +4849,10 @@
             "ڕۆبۆتیزمی نەشتەرگەری",
             "جابر ئەحمەد و ناوچەی پزیشکی سابه",
             "نەشتەرگەری میزانی و ژنۆلۆژی و کەمە داگیرکەرانەی گشتی بە هاوکاری ڕۆبۆت"
-          ]
+          ],
+          "name_fr": "Le ministère du Travail au Koweït - Programme de chirurgie robotique",
+          "name_tr": "Kuveyt Bakanlığı - Robotik Cerrahi Programları",
+          "name_ckb": "وەزارەتی تەندروستی کوێت - بەرنامەکانی نەشتەرگەری ڕۆبۆتی"
         },
         {
           "name_en": "American University of the Middle East (AUM) — Robotics & AI Center",
@@ -4441,7 +4882,10 @@
             "زانکۆی تایبەت ڕۆبۆتیک و ئەندازیاری",
             "ئیجائلا، کوێت",
             "تاقیگەكانی زانكۆی رۆبۆتیك و ئاین و ئەندازیاری بەشداری لە پێشبڕكێی نێودەوڵەتی دەكەن"
-          ]
+          ],
+          "name_fr": "Université américaine du Moyen-Orient (AUM) - Centre de robotique et d'IA",
+          "name_tr": "Amerikan Ortadoğu Üniversitesi (AUM) - Robotik & AI Merkezi",
+          "name_ckb": "زانکۆی ئەمریکی ڕۆژهەڵاتی ناوەڕاست (AUM) - سەنتەری ڕۆبۆتیک و ئەژمارکردنی ئەژمار"
         }
       ],
       "facts_en": [
@@ -4537,6 +4981,21 @@
           "title": "ئۆتۆماتیزەکردنی کەرتی نەوت",
           "text": "كۆمپانیای نەوتی کوەیت (KPC) و كۆمپانیای كۆیتی كاروباری كارەبا (KOC) تەکنەلۆژیای چاودێری و پشكنینی ئۆتۆماتیكیان لە سەر سەر سەرچاوە پێشڕەوەكان و پاڵاوگاكاندا جێگیر دەكات."
         }
+      ],
+      "intro_fr": [
+        "La robotique au Koweït est principalement axée sur la recherche, l'éducation et les soins de santé plutôt que sur la fabrication industrielle.",
+        "La capacité nationale des STEM et de la robotique des jeunes est défendue par la Fondation du Koweït pour l'avancement des sciences (KFAS) et le Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC), qui forment les étudiants koweïtiens pour des compétitions internationales de robotique.",
+        "Dans le domaine de la santé, les principaux hôpitaux publics et privés - y compris l'hôpital Jaber Al-Ahmad et les centres chirurgicaux de la région de Sabah - exploitent des systèmes chirurgicaux assistés par des robots dans l'urologie et les procédures minimellement invasives."
+      ],
+      "intro_tr": [
+        "Kuveyt'teki robotik, endüstriyel üretim yerine öncelikle araştırma, eğitim ve sağlık hizmetleri ile yönlendirilir. Akademik faaliyetler Kuveyt Üniversitesi Mühendislik ve Petrol Koleji (mekatronik, kontrol sistemleri ve özerk robotik laboratuvarları) ve Kuveyt Bilimsel Araştırma Enstitüsü (KISR) üzerinde merkezlenir.",
+        "Ulusal STEM ve gençler robot kapasitesi, Küveyt'teki öğrencileri uluslararası robot yarışmaları için eğiten Küveyt Bilimleri Geliştirme Vakfı (KFAS) ve Sabah Al-Ahmad Yeteneklilik ve Yaratıcılık Merkezi (SACGC) tarafından savunucu olarak desteklenir.",
+        "Sağlık hizmetlerinde, Jaber Al-Ahmad Hastanesi ve Sabah Bölgesi cerrahi merkezleri de dahil olmak üzere büyük kamu ve özel hastaneler, uroloji ve minimally invaziv prosedürler boyunca robot yardımlı cerrahi sistemleri kullanmaktadır."
+      ],
+      "intro_ckb": [
+        "ڕۆبۆتیک لە کوێت بە شێوەیەکی سەرەکی لە توێژینەوە، پەروەردە و تەندروستییەوە بەڕێوەدەچێت نەک لە بەرهەمهێنانی پیشەسازی. چالاکی ئەکادیمی لە کۆلێژی ئەندازیاری و نەوتی زانکۆی کوێت (مێکاترۆنیک، سیستەمی کۆنترۆڵ و تاقیگە ڕۆبۆتیکەکانی خۆبەڕێوەبەری) و پەیمانگای کوێت بۆ توێژینەوەی زانستی (KISR) دا.",
+        "توانای نەتەوەیی STEM و رۆبۆتیزمی لاوان لەلایەن دامەزراوەی کوێت بۆ پێشخستنی زانستەکان (KFAS) و سەنتەری Sabah Al-Ahmad بۆ بەهرەمەندبوون و داهێنان (SACGC) دا پاڵپشتی دەکرێت، کە خوێندکارانی کوێت بۆ پێشبڕکێی نێودەوڵەتی ڕۆبۆتیزمی ڕاهێنێنرێن.",
+        "لە بواری تەندروستی، نەخۆشخانەکانی گشتی و تایبەت - لەوانە نەخۆشخانەی جابر ئەحمەد و سەنتەرەکانی نەشتەرگەری ناوچەی سابه - سیستمی نەشتەرگەری بە هاوکاری ڕۆبۆت لە سەرووی پزیشکی میز و ڕێوشوێنی کەمدا کاردەکەن."
       ]
     },
     "embodied-ai": {
@@ -4598,7 +5057,10 @@
             "مۆدێرنیزاسیۆنی تۆڕی ئەكتادیمیی ئەژنیار و توێژینەوە",
             "زانکۆی شاری سه باح سه لام",
             "ڕاگەیەندراو مانگی 12ی 2026"
-          ]
+          ],
+          "name_fr": "Université du Koweït - Initiative d'entreprise Google Cloud & Gemini",
+          "name_tr": "Kuveyt Üniversitesi - Google Cloud & Gemini Enterprise Initiative",
+          "name_ckb": "زانکۆی کوەیت - دەستپێشخەری کۆمپانیای Google Cloud & Gemini"
         },
         {
           "name_en": "CITRA (Communication & Information Technology Regulatory Authority)",
@@ -4628,7 +5090,10 @@
             "ڕێكخەری نیشتمانیی كلاود و پەیوەندییە تەلەفۆنییەكان و پۆلێنكردنی زانیارییەكان",
             "شاری کوێت",
             "رێکخەری نیشتمانی چالاک"
-          ]
+          ],
+          "name_fr": "Citra (Autorité de réglementation des technologies de la communication et de l'information)",
+          "name_tr": "CITRA (Communication & Information Technology Regulatory Authority)",
+          "name_ckb": "سیترای (ئیدارەی چاودێریی تەکنەلۆژیای پەیوەندی و زانیاری)"
         },
         {
           "name_en": "Kuwait Institute for Scientific Research (KISR)",
@@ -4658,7 +5123,10 @@
             "توێژینەوە و گەشەپێدانی زانستی و ئەندازیاریی نیشتمانیی",
             "شووئیخ، کوێت",
             "پەیمانگایەکی نیشتمانیی چالاک"
-          ]
+          ],
+          "name_fr": "Institut de recherche scientifique du Koweït (KISR)",
+          "name_tr": "Kuveyt Bilimsel Araştırma Enstitüsü (KISR)",
+          "name_ckb": "پەیمانگای کوەیت بۆ توێژینەوەی زانستی (KISR)"
         },
         {
           "name_en": "KFAS (Kuwait Foundation for the Advancement of Sciences)",
@@ -4688,7 +5156,10 @@
             "دارایی توێژینەوە و بەهێزکردنی تواناکانی STEM",
             "شاری کوێت",
             "دامەزراوەی دارایی چالاک"
-          ]
+          ],
+          "name_fr": "KFAS (Fondation du Koweït pour l'avancement des sciences)",
+          "name_tr": "KFAS (Kuwait Bilimler Değişimi Vakfı)",
+          "name_ckb": "KFAS (زانستەی کوەیت بۆ پێشخستنی زانستەکان)"
         }
       ],
       "facts_en": [
@@ -4787,6 +5258,21 @@
           "title": "چوارچێوەی هەرێم",
           "text": "زانکۆ و کۆمپانیاکانی کوێت سوود لە دەرگای ناوچەیی کۆشکی کەنداو وەردەگرن (وەک لیپ ڕیاد و گیتێکس دوبەی) بۆ ئامێرە فزیکییە دەستکردەکانی تازە دروستکراوە."
         }
+      ],
+      "intro_fr": [
+        "L'IA incarnée et la robotique humanoïde ne sont pas encore commercialisées au pays au Koweït. Contrairement aux initiatives humanoïdes QSS de l'Arabie saoudite ou aux hubs de la zone franche de haute technologie des Émirats arabes unis, les investissements technologiques immédiats du Koweït sont axés sur les infrastructures cloud fondamentales, la numérisation gouvernementale et l'IA d'entreprise.",
+        "Les fondations actives les plus fortes sont le partenariat stratégique de l'Université du Koweït en décembre 2026 avec Google Cloud et Gemini Enterprise pour moderniser les infrastructures de recherche académique et d'IA, le cadre réglementaire national du cloud de CITRA et la recherche en génie appliqué au KISR et au KFAS.",
+        "Alors que la capacité de l'IA dans le cloud souverain et dans les entreprises mûrit dans le cadre de la Vision 2035 du Koweït (Nouveau Koweït), les déploiements d'IA incarnés sont les plus susceptibles d'arriver en premier par l'intermédiaire d'inspections industrielles importées, de systèmes de soins de santé et d'automatisation portuaire."
+      ],
+      "intro_tr": [
+        "Etiyetlendirilmiş AI ve insanüstü robotlar henüz Küveyt'te yerel olarak ticari hale gelmemiştir. Suudi Arabistan'ın QSS insanüstü girişimlerinden veya BAE'nin derin teknoloji serbest bölge merkezlerinden farklı olarak, Küveyt'in derhal teknolojik yatırımları temel bulut altyapısına, hükümet dijitalleşmesine ve kurumsal AI'ye odaklanmıştır.",
+        "En güçlü aktif temeller, Kuveyt Üniversitesi'nin akademik ve AI araştırma altyapısını modernleştirmek için Google Cloud ve Gemini Enterprise ile Aralık 2026'da stratejik ortaklık, CITRA'nın ulusal bulut düzenleme çerçevesini ve KISR ve KFAS'da uygulanan mühendislik araştırmalarını oluşturmaktadır.",
+        "Küveyt'in vizyonu 2035 (Yeni Küveyt) kapsamında egemen bulut ve kurumsal AI kapasitesi olgunlaştıkça, bedenleşmiş AI dağıtımları ilk olarak ithalat endüstriyel denetim, sağlık hizmetleri ve liman otomasyon sistemleri yoluyla gelme olasılığı daha yüksektir."
+      ],
+      "intro_ckb": [
+        "ڕۆبۆتیکی جەستە و مرۆڤایەتی لە وڵاتی کوێت تا ئێستا بازرگانی نەکراوە. بە پێچەوانەی دەستپێشخەرییەکانی QSS مرۆڤایەتی لە سعودیە یان ناوەندەکانی ناوچەی ئازاد لە بواری تەکنەلۆژیایی قووڵ لە ئیمارات، وەبەرهێنانی فەری تەکنەلۆژی کوێت لە ژێرخانی دامەزراوەی هەورام، دیجیتاڵیزاسیۆنی حکومەت و هوشیاری کۆمپانیایە.",
+        "بەهێزترین بنەمای چالاک بریتییە لە هاوبەشی ستراتیژیی زانکۆی کوەیت لە مانگی دوازدەی ٢٠٢٦ لەگەڵ Google Cloud و Gemini Enterprise بۆ مۆدێرنکردنی ژێرخانی توێژینەوەی ئەکادیمی و AI، چوارچێوەی یاسایی نەتەوەیی سیترا لە سیترا، و توێژینەوەی ئەندازیاری کاری لە KISR و KFAS.",
+        "لەگەڵ ئەوەی کە توانای هەورامەگەلیی هەورامەگەلیی و کاری هونەریی خاوەن کۆمپانیاکان لەژێر دیدەی ٢٠٣٥ی کوێتدا (کوێتی نوێ) پێگەیشتووە، زۆر بە ئەگەری هەیە کە دامەزراندنی هوشیاری هونەریی لەڕێی پشکنینی پیشەسازی هاوردەکراو، چاودێری تەندروستی و سیستەمی ئۆتۆماتیزەکردنی بەندەرەکانەوە سەرەتا بگاتە دەرەوە."
       ]
     },
     "lab-grown-diamonds": {
@@ -4848,7 +5334,10 @@
             "پشکنینی فەرمی Hallmarking، Assay & Gemstone",
             "ئەلبارقیا / شاری کوێت",
             "تاقیکردنەوە و دیاریکردنی زێڕ/مێتالی گرانبەها و سەپاندنی ڕاستودروستی بازرگانی لەسەر فرۆشی بەردە گرانبەهاکان"
-          ]
+          ],
+          "name_fr": "MOCI - Département de contrôle et d'évaluation des métaux précieux",
+          "name_tr": "MOCI - Değerli Metaller Kontrol ve Deneme Departmanı",
+          "name_ckb": "مۆسیۆ - بەشی کۆنترۆڵ و پشکنینی فلزیە گرانبەهاکان"
         },
         {
           "name_en": "Kuwait Central Gold Souq (Al-Mubarakiya)",
@@ -4878,7 +5367,10 @@
             "فرۆشی ئاڵتون و ئەڵماسە سروشتییەکان",
             "شاری کوێت",
             "بازاڕی مێژوویی بۆ کۆمەڵی مێردانی زێڕ و ئەڵماسە سروشتییەکان بە هێڵی 18K/21K/22K"
-          ]
+          ],
+          "name_fr": "Souq d'or central du Koweït (Al-Mubarakiya)",
+          "name_tr": "Kuveyt Merkez Altın Souq (Al-Mubarakiya)",
+          "name_ckb": "سوق زێڕینی ناوەندی کوێت (المباركیا)"
         },
         {
           "name_en": "GIA & IGI Certification (Consumer Standard)",
@@ -4908,7 +5400,10 @@
             "پشکنینی سەربەخۆی سروشتی بەرامبەر تاقیگەی",
             "جیهانی / لەلایەن جوهەرگەرانی کوێتەوە پەسەندکرا",
             "هەمیشە پشتڕاستکردنەوەی ڕاپۆرتی دەستەواژەیی (GIA/IGI) ی بنەڕەتی کە ئاماژە بەوە دەکات ئەڵماسەکە سروشتییە یان لە تاقیگەیەکی بەرهەمهێنراوە"
-          ]
+          ],
+          "name_fr": "Certification GIA et IGI (norme de consommation)",
+          "name_tr": "GIA ve IGI Sertifikasyonu (Tüketiciler Standartı)",
+          "name_ckb": "بڕوانامەی GIA و IGI (ستانداردی بەکاربەر)"
         }
       ],
       "facts_en": [
@@ -5007,6 +5502,21 @@
           "title": "ئاشکراکردنی فاکۆرتەکان",
           "text": "یاسای ساختەکاری بازرگانی قەدەغەی فرۆشتنی ئەڵماسەکانی تاقیگەیی کردووە بەبێ ئاشکراکردنی نووسراو لەسەر رەزامەندی."
         }
+      ],
+      "intro_fr": [
+        "Le Koweït possède un marché riche et traditionnel de bijoux fin, ancré par Al-Mubarakiya Gold Souq, Salhia Complex et The Avenues Prestige.",
+        "Les diamants cultivés en laboratoire restent une niche mineure au Koweït - parfois disponibles via des étiquettes de bijoux de mode internationales ou des commandes en ligne plutôt que par des chaînes de vente au détail nationales dédiées.",
+        "Le commerce des métaux précieux et des pierres précieuses au Koweït est strictement réglementé par le Département du contrôle et de l'évaluation des métaux précieux du ministère du Commerce et de l'Industrie (MOCI), qui exige une marque officielle du Koweït sur l'or et une divulgation écrite précise de toutes les factures de pierre précieuse."
+      ],
+      "intro_tr": [
+        "Kuveyt'in zengin, geleneksel güzel mücevher pazarı vardır. Bu pazarın temelinde Al-Mubarakiya Gold Souq, Salhia Complex ve The Avenues Prestige bulunur. Kuveyt tüketicileri doğal elmasları, yüksek karatlı altın ve güzel saatleri kalıcı aile hediyeleri ve değerli mallar olarak tercih ederler.",
+        "Laboratuvarda yetiştirilen elmaslar Kuveyt'te küçük bir yer olarak kalıyor. Bazen özel yerli perakende zincirleri yerine uluslararası moda mücevher etiketleri veya çevrimiçi siparişler üzerinden kullanılabilir.",
+        "Kuveyt'teki değerli metaller ve taş ticareti, Ticaret ve Sanayi Bakanlığı'nın (MOCI) değerli metal kontrol ve değerlendirme departmanı tarafından sıkı bir şekilde düzenlenir. Bu departman altın üzerinde resmi Kuveyt hallmarkingini ve tüm değerli taş faturalarında doğru bir yazılı açıklama gerektirir."
+      ],
+      "intro_ckb": [
+        "کوێت بازاڕی جوتارییە جوانە دەوڵەمەند و نەرمەییەکانی هەیە کە لە لایەن ئال-موبارقیە گولد سوک، کۆلێکس سالحیە و دی ڤینۆز پرستیجەوە بەستراوە.",
+        "ئەڵماسەکانی تاقیگەی بەرهەمهێنانی هێشتا کەمترین شوێنن لە کوێت - هەندێک جار لە ڕێگەی لیبلەکانی زێڕە جیهانیی یان فەرمانەکانی ئۆنلاینەوە بەری لە زنجیرە خەسڵەتی تایبەتەکانی ناوخۆیی.",
+        "بازرگانیی مێتالە گرانبەها و بەردە گرانبەها لە کوێت لەلایەن وەزارەتی بازرگانی و پیشەسازی (MOCI) وەزارەتی کۆنترۆڵ و پشکنینی مێتالە گرانبەها ڕێكخراوێکی توندەوەو پێویستی بە پێناسەی فەرمی کوێتیە لەسەر زێڕ و ئاشکراکردنی نووسراوێکی ورد لەسەر هەموو فاکۆتەرە گرانبەهاکان هەیە."
       ]
     },
     "sovereign-ai": {
@@ -5065,7 +5575,10 @@
             "یاسای نیشتمانیی هەور و سەروەریی زانیاری",
             "سیترای کوێت",
             "مۆڵەتی دابینکردنی خزمەتگوزاری هەوری بەرۆنز/چاندی/زیل و نیشتەجێبوونی وڵات بۆ داتاکانی هەستیار دیاری دەکات"
-          ]
+          ],
+          "name_fr": "CITRA - Système de licence en nuage et politique de classification des données",
+          "name_tr": "CITRA - Bulut Lisanslama Rejimleri ve Verilerin Sınıflandırılması Politikası",
+          "name_ckb": "سیترای (CITRA) - ڕێژیمی مۆڵەتی پێدانی مۆڵەتی بۆ هەور و سیاسەتی پۆلێنکردنی زانیاری"
         },
         {
           "name_en": "Google Cloud Kuwait Strategic Partnership",
@@ -5095,7 +5608,10 @@
             "هەور و هوشیاری ئای لە وڵاتدا",
             "كۆمڵی گووگڵ / حکومەتی کوێت",
             "گۆڕانكاریی دیجیتاڵی نیشتمانی، ژێرخانی هەورامیی ناوخۆی وڵات و تواناكردنی هوشیاری ئەهلیی لە کەرتی گشتی"
-          ]
+          ],
+          "name_fr": "Partenariat stratégique avec Google Cloud au Koweït",
+          "name_tr": "Google Cloud Kuveyt Stratejik Ortaklık",
+          "name_ckb": "هاوبەشی ستراتیژی Google Cloud Kuwait"
         },
         {
           "name_en": "Central Agency for Information Technology (CAIT)",
@@ -5125,7 +5641,10 @@
             "دیجیتاڵیزاسیۆنی حکومەت و وەرگرتنی ئەژمارە زیرەکەکان",
             "حکومەتی کوێت",
             "هەماهەنگیکردنی ستانداردی ئایتی حکومەتی، پورتاڵی حکومەتی ئەلیکترۆنی و دەستپێشخەرییە دیجیتاڵییە نیشتمانییەکان"
-          ]
+          ],
+          "name_fr": "L'Agence centrale pour les technologies de l'information (CAIT)",
+          "name_tr": "Merkez Bilgi Teknolojisi Ajansı (CAIT)",
+          "name_ckb": "ئاژانسی ناوەندی تەکنەلۆژیای زانیاری (CAIT)"
         },
         {
           "name_en": "National Cyber Security Center (NCSC Kuwait)",
@@ -5155,7 +5674,10 @@
             "ئاسایشی سایبری نیشتمانی و ژێرخانی هەستیار",
             "کۆمەڵی نیشتمانی کوێت",
             "چاودێریکردنی ستانداردی سیکورەتی سایبری نیشتمانی، وەڵامدانەوەی مەترسی و خۆڕاگریی دیجیتاڵی سەربەخۆیی"
-          ]
+          ],
+          "name_fr": "Centre national de cybersécurité (CNCK Koweït)",
+          "name_tr": "Ulusal Siber Güvenlik Merkezi (NCSC Kuveyt)",
+          "name_ckb": "سەنتەری نیشتمانیی ئەمنییەتی سایبری (NCSC کوێت)"
         },
         {
           "name_en": "Kuwait University — Google Cloud & Gemini Enterprise",
@@ -5185,7 +5707,10 @@
             "توێژینەوەیەکی ئەکادیمی سەروەریی ئیتلاعاتی",
             "زانکۆی کوێت",
             "ڕێککەوتننامەی کانوونی یەکەمی 2026 نوێکردنەوەی تواناکانی توێژینەوەی AI و هەورامی زانکۆکان"
-          ]
+          ],
+          "name_fr": "Université du Koweït - Google Cloud & Gemini Enterprise",
+          "name_tr": "Kuveyt Üniversitesi - Google Cloud & Gemini Enterprise",
+          "name_ckb": "زانکۆی کوەیت - کۆمپانیای Google Cloud & Gemini Enterprise"
         }
       ],
       "facts_en": [
@@ -5290,6 +5815,21 @@
           "title": "هێشتا هیچ بڕوانامەیەکی یاسایی نیشتمانی سەربەخۆ نییە",
           "text": "بە پێچەوانەی ئیمارات (فاکۆن/جەیس) ، قەتەر (فانار) یان عەرەبستانی سعودیە (ALLaM) ، کوێت هێشتا مۆدێلی دامەزراوەی نەتەوەیی سەربەخۆیی دەستپێکردووە، لەبری ئەوە گرنگی بە ژێرخانی هەورامی سەربەخۆیی و وەرگرتنی ئەعتیرافە دەستکردییە."
         }
+      ],
+      "intro_fr": [
+        "La stratégie souveraine de l'IA du Koweït est basée sur une gouvernance nationale stricte en matière de cloud et de classification des données supervisée par l'Autorité de réglementation des technologies de la communication et de l'information (CITRA) et l'Agence centrale des technologies de l'information (CAIT).",
+        "En vertu du régime de licence en nuage de CITRA (structuré en niveaux de bronze, d'argent et d'or en plus de sa politique de classification des données à quatre niveaux), les données gouvernementales sensibles de niveau 3 et de niveau 4 et les données réglementées doivent rester hébergées sur le territoire koweïtien. Pour répondre à cette exigence, le Koweït a signé un cadre stratégique national historique avec Google Cloud pour établir une région cloud et un programme de transformation numérique dans le pays.",
+        "En décembre 2026, l'Université du Koweït a étendu cette dynamique en s'associant à Google Cloud et Gemini Enterprise pour moderniser l'infrastructure nationale de recherche académique et d'IA."
+      ],
+      "intro_tr": [
+        "Kuveyt'in egemen AI stratejisi, İletişim ve Bilgi Teknolojisi Yönetim Kurulu (CITRA) ve Bilgi Teknolojisi Merkez Ajansı (CAIT) tarafından denetlenen sıkı bir ulusal bulut ve veri sınıflandırma yönetimi etrafında kurulmuştur.",
+        "CITRA'nın Bulut Lisanslama Rejimine göre (dört katlı Veriler Sınıflandırma Politikası ile birlikte Bronz, Gümüş ve Altın katmanlara yapılandırılmış), Tier 3 ve Tier 4 hassas hükümet ve düzenlenmiş veriler Kuveyt topraklarında barındırılmalıdır. Bu gereksinimleri karşılamak için Kuveyt, Google Cloud ile ülkedeki bir bulut bölgesinin ve dijital dönüşüm programının kurulması için önemli bir ulusal stratejik çerçeve imzaladı.",
+        "Aralık 2026'da Kuveyt Üniversitesi, ulusal akademik ve AI araştırma altyapısını modernleştirmek için Google Cloud ve Gemini Enterprise ile ortaklık kurarak bu momentumu genişletti."
+      ],
+      "intro_ckb": [
+        "ستراتیژی سەربەخۆیی هوشیاریی کوەیت لەسەر سیستمی سەخت و سەختی حکومڕانیی تۆڕی نەتەوەیی و پۆلێنکردنی داتاکان دروستکراوە کە لەلایەن دەسەڵاتی چاودێریی تەکنەلۆژیای پەیوەندی و زانیاری (CITRA) و ئاژانسی ناوەندی تەکنەلۆژیای زانیاری (CAIT) چاودێری دەکرێت.",
+        "لەژێر ڕێژیمی مۆڵەتی هەورامی سیترای (لە ئاستی بەرۆنز، زیو و زێڕ پێکهاتووە لەگەڵ سیاسەتی چوار چینایەتی پۆلێنکردنی داتاکان) ، پێویستە داتاکانی حیسابی حکومەتی پلەی 3 و پلەی 4 و ڕێكخراو لە ناو خاکی کوێتدا جێگیر بکرێن. بۆ دابینکردنی ئەم پێویستییە، کوێت چوارچێوەیەکی ستراتیژیی نیشتمانیی بە گووگڵ کلاودەوە واژۆکرد بۆ دامەزراندنی ناوچەیەکی هەورام و بەرنامەیەکی گۆڕانی دیجیتاڵی لە ناو وڵاتەکەدا.",
+        "لە مانگی 12ی 2026, زانکۆی کوەیت بەمەبەستی هاوبەشی لەگەڵ Google Cloud و Gemini Enterprise بۆ مۆدێرنکردنی ژێرخانی توێژینەوەی ئەکادیمی و AI ی نیشتمانی، ئەم بزووتنەوەیە فراوانکرد."
       ]
     },
     "camel-racing": {
@@ -5348,7 +5888,10 @@
             "یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یانەی یان",
             "کابد (بە رۆژئاوای شاری کوێت)",
             "پێشوازی لە پێشبڕکێی زستانەی هەفتانە (ئۆکتۆبەر-ئاپریل) ، دەرچوون بۆ شانۆی گشتی بەخۆڕایی & 93.1 FM لێدوان"
-          ]
+          ],
+          "name_fr": "Club de course de chameaux du Koweït - Kabd Racetrack",
+          "name_tr": "Kuveyt Kamel Yarış Kulübü - Kabd Yarış Yolu",
+          "name_ckb": "یانەی ڕەسەنی تۆڕەکانی کوەیت - Kabd Racetrack"
         },
         {
           "name_en": "H.H. the Amir Annual International Camel Racing Festival",
@@ -5378,7 +5921,10 @@
             "پاڵەوانێتی ساڵانەی فڕۆکە",
             "ریزەکانی کابد · زستان/ بەهار",
             "فێستیڤاڵی سەرەکیی ساڵانەی کامیل لە کوێت کە خاوەنی وڵاتانی کۆمەڵی کەنداو و جامی پاڵەوانێتی ڕاکێشێت"
-          ]
+          ],
+          "name_fr": "S.H. le festival annuel international de course de chameaux Amir",
+          "name_tr": "Yüksek Vali Amir Uluslararası Geyik Yarışı Festivali",
+          "name_ckb": "بەڕێزیان، فێستیڤاڵی ساڵانەی ڕەسەنی شەمای نێودەوڵەتی ئەمیر"
         },
         {
           "name_en": "Al-Wafra & Kabd Camel Enclosures (Jawakheer)",
@@ -5408,7 +5954,10 @@
             "میراتی هاوسەرگیری و ڕاهێنان",
             "کابد و ئەلوەفرا",
             "ڕەنچەکانی بیابانەی ئەنماوە کە خاوەنانی کوێت لە وێ تۆمەتەکانی ڕەسەنیدا هەڵدەستن و هەڵدەشن و زستان دەکەن"
-          ]
+          ],
+          "name_fr": "Les enclos de chameaux d'Al-Wafra et de Kabd (Jawakheer)",
+          "name_tr": "Al-Wafra & Kabd Kamel Çevreleri (Jawakheer)",
+          "name_ckb": "حەوشەکانی ئەلفەفرە و کابد (جاوەکیر)"
         },
         {
           "name_en": "Robot Jockey Standard",
@@ -5438,7 +5987,10 @@
             "ستانداردی ئەمنییەتی سەردەم",
             "هەموو ڕەسەنەکانی کوێت کە قەدەغە کراون",
             "یاریزانانی ڕۆبۆتی سووك و بە کۆنتڕۆڵ لە دوورەوە، لەلایەن ڕاهێنەرانەوە لە تەنیشت پارتەکە بەڕێوەدەچن"
-          ]
+          ],
+          "name_fr": "Standard de jeu de robots",
+          "name_tr": "Robot Jockey Standartı",
+          "name_ckb": "ستاندارد ڕۆبۆتی جۆکی"
         }
       ],
       "facts_en": [
@@ -5534,19 +6086,40 @@
           "title": "بەراوردی فەرمی",
           "text": "ئاژانسی هەواڵدەریی کوەیت (KUNA - kuna.net.kw) ئەنجامی فەرمی و خشتەی ساڵانەی فێستیڤاڵی ئەمیر و کۆبوونەوەکانی سەرەکی بڵاودەکاتەوە."
         }
+      ],
+      "intro_fr": [
+        "La course aux chameaux au Koweït est un sport d'hiver animé organisé par le Kuwait Camel Racing Club sur sa piste désertique spécialement construite à Kabd, au sud-ouest de la ville du Koweït. Les courses se déroulent d'environ octobre/novembre à avril, se déroulant principalement le samedi matin et l'après-midi, lorsque les températures sont douces.",
+        "Le point culminant de la saison koweïtienne est le festival annuel de course de chameaux de l'Amir, qui attire les meilleurs chameaux de course et propriétaires du Koweït, de l'Arabie saoudite, du Qatar, des Émirats arabes unis, de Bahreïn et d'Oman.",
+        "L'entrée des spectateurs au grand podium de Kabd est gratuite, et - comme dans le reste du CCG - les courses de chameaux koweïtiennes utilisent des jockeys robotiques légers contrôlés à distance avec des commentaires arabes en direct diffusés sur 93.1 FM."
+      ],
+      "intro_tr": [
+        "Kuveyt'teki deve yarışları, Kuveyt'teki deve yarışları tarafından Kuveyt'teki devasa yarışları düzenlenen canlı bir kış tarihi sporudur.",
+        "Kuveyt sezonunun zirvesi, Kuveyt, Suudi Arabistan, Katar, BAE, Bahreyn ve Omandan gelen en iyi yarış develerini ve sahiplerini çeken Her Majesteleri Uluslararası Kamel Yarış Festivali'dir.",
+        "Kabd tribününe seyirci giriş ücretsizdir ve GCC'nin diğer bölgelerinde olduğu gibi Kuveyt deve yarışları da 93.1 FM'de canlı Arap yarış yorumları ile birlikte hafif uzaktan kontrol edilen robot jockeys kullanmaktadır."
+      ],
+      "intro_ckb": [
+        "پێشبڕکێی تۆڕ لە کوەیت وەرزشێکی زستانە کە لەلایەن یانەی تۆڕەکانی تۆڕ لە کوەیتەوە لە پۆڵەتیکەکەی کە لە کابد، باشووری ڕۆژئاوای شاری کوەیت دروستکراوە، بەڕێوەدەچێت. پێشبڕکێیەکان لە نزیکەی ئۆکتۆبەر/نۆڤەمبەر تا نیسان بەڕێوەدەچن، بە شێوەیەکی سەرەکی لە بەیانییەکانی شەممە و دوانیوەڕۆی کاتی کە پلەکانی گەرما نەرمەکانن.",
+        "گرنگترین خاڵەکانی وەرزی کوەیت، فێستیڤاڵی ساڵانەی پێشبڕکێی باڵادەستی نێودەوڵەتی تۆڕەکانی تۆڕەکانی ئەمیرە، کە تۆڕەکانی پێشبڕکێی تۆڕەکان و خاوەنەکانی کوەیت، عەرەبستانی سعودی، قەتەر، ئیمارات، بەحرەین و عومەن دەکێشێت.",
+        "هاتنی بینەران بۆ گۆڕەپانی کابد بەخۆڕاییە، هەروەها - وەک لە ناوچەکانی دیکەی وڵاتانی کەنداو - ڕەسەسەندنەکانی کوائیتی تۆڕی تۆڕەکان بە بەکارهێنانی یاریزانە ڕۆبۆتییە سووک و کۆنترۆڵکراوەکان بە دوورەوە لەگەڵ ڕاگەیاندنی ڕاستەوخۆی ڕەسەندنەکانی عەرەبی لە 93.1 FM."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Koweït",
-    "capital": "Koweït"
+    "capital": "Koweït",
+    "intro": "Le Koweït se trouve à l'extrémité nord-ouest du golfe d'Arabie, et sa capitale est la ville du Koweït.",
+    "photo": "L'horizon de la ville du Koweït"
   },
   "country_meta_tr": {
     "name": "Kuveyt",
-    "capital": "Kuveyt"
+    "capital": "Kuveyt",
+    "intro": "Kuveyt, Arap Körfezi'nin kuzeybatı ucunda yer alır ve başkenti Kuveyt Şehiridir. Kuveyt Kuleler şehrin deniz kenarında bilinen bir simge.",
+    "photo": "Kuveyt Şehri Gökyüzü"
   },
   "country_meta_ckb": {
     "name": "کوێت",
-    "capital": "شاری کوێت"
+    "capital": "شاری کوێت",
+    "intro": "کوێت لە کۆتایی باکووری ڕۆژئاوای کەنداوی عەرەبی دەکەوێتە سەر پایتەختی شاری کوێت. تاوەرەکانی کوێت شوێنەوارێکی بەناوبانگن لە کەناری دەریای شارەکە.",
+    "photo": "ئاسۆی شاری کوەیت"
   }
 }

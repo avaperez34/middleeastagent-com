@@ -58,7 +58,10 @@
             "میراتی جیهانیی یونیسکۆ (1987)",
             "ئەل دەخیلییە",
             "مۆنتۆماتیکی ئۆاسی خاوی خەبات و خێوەی بنو نێبان و خەوکاریی ئەنماڵی"
-          ]
+          ],
+          "name_fr": "Fort de Bahla",
+          "name_tr": "Bahla Kalesi",
+          "name_ckb": "قەڵای بەلا"
         },
         {
           "name_en": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
@@ -88,7 +91,10 @@
             "میراتی جیهانیی یونیسکۆ (1988)",
             "ئەلدەحەیرە",
             "کۆلێکسیۆنی تەواوترین گۆڕ و تاوەرەکانی کۆشکەکانی زەمینەی سێیەمی پێش زایینی بەرۆنز"
-          ]
+          ],
+          "name_fr": "Les sites archéologiques de Bat, Al-Khutm et Al-Ayn",
+          "name_tr": "Bat, Al-Khutm ve Al-Ayn'in arkeolojik yerleri",
+          "name_ckb": "شوێنەوارەکانی باط، ئەلخوم و ئەلعین"
         },
         {
           "name_en": "Land of Frankincense (Dhofar)",
@@ -118,7 +124,10 @@
             "میراتی جیهانیی یونیسکۆ (2000)",
             "ده فڕ (سەلەح)",
             "دارەکانی بۆنەی وادی داوک، دەروازەکانی کۆنی بازرگانی ئەلبەلید و خور روری (سمخورام)"
-          ]
+          ],
+          "name_fr": "Terre de l'encens (Dhofar)",
+          "name_tr": "Frankincense Toprakları (Dhofar)",
+          "name_ckb": "خاکی بۆنەی (دۆفار)"
         },
         {
           "name_en": "Aflaj Irrigation Systems of Oman",
@@ -148,7 +157,10 @@
             "میراتی جیهانیی یونیسکۆ (2006)",
             "ئەلباتیناح و ئەلباتیناح",
             "پێنج کەناڵی ئاوی کۆن کە بە هێزی کێشەوە بەکاردەهێنرێن هێشتا لە بواری کشتوکاڵدا بەکاردەهێنرێن"
-          ]
+          ],
+          "name_fr": "Systèmes d'irrigation d'Aflj d'Oman",
+          "name_tr": "Oman'ın Aflaj Irrigation Systems",
+          "name_ckb": "سیستەمی ئاودێری عەفلاج لە عومەن"
         },
         {
           "name_en": "Ancient City of Qalhat",
@@ -178,7 +190,10 @@
             "میراتی جیهانیی یونیسکۆ (2018)",
             "باشووری ئەل شارقیە (نزیک سوور)",
             "سەدەی ١١-١٥ مەرزی بازرگانی ئاهەنگی هیندستان و بیبی مریەم مەزار"
-          ]
+          ],
+          "name_fr": "La ville antique de Qalhat",
+          "name_tr": "Qalhat Eski Şehri",
+          "name_ckb": "شاری کۆن قەڵحات"
         },
         {
           "name_en": "National Museum of Oman",
@@ -208,7 +223,10 @@
             "مۆزەخانەی نیشتمانیی باڵا",
             "موسکاتی کۆن",
             "2016 کرایەوە؛ 14 گالرییە هەمیشەیی کە بەسەر میراتی دەریایی، عەفلاج، زیو و ئیسلامی عومەندا تێدەپەڕێت"
-          ]
+          ],
+          "name_fr": "Musée national de l'Oman",
+          "name_tr": "Oman Ulusal Müzesi",
+          "name_ckb": "مۆزەخانەی نیشتمانی عومەن"
         },
         {
           "name_en": "Royal Opera House Muscat (ROHM)",
@@ -238,7 +256,10 @@
             "پێشمەرگەی نەتەوەیی هونەری شانۆیی",
             "شاتی ئەلقورم، موسکات",
             "2011 کرایەوە؛ یەکەم ئۆپەرە لە نیمچە دوورگەی عەرەبی کە ئەندازیاری عومانی نمایش دەکات"
-          ]
+          ],
+          "name_fr": "La maison d'opéra royale de Muscat (ROHM)",
+          "name_tr": "Royal Opera House Muscat (ROHM)",
+          "name_ckb": "ئۆپەرە شاولییەکەی مۆسکات (ROHM)"
         },
         {
           "name_en": "Nizwa Fort & Traditional Souq",
@@ -268,7 +289,10 @@
             "قەڵای مێژوویی سەدەی ١٧",
             "نیزوا، ئەل دەخیلییە",
             "کۆنگە گولەیەکە، مزگەوتێکی مێژوویی ئاژەڵی هەینی و سوقێکی زیو و خەو"
-          ]
+          ],
+          "name_fr": "Fort de Nizwa et Souq traditionnel",
+          "name_tr": "Nizwa Kalesi & Geleneksel Souq",
+          "name_ckb": "قەڵای نیزوا و سۆقە نەریتیە"
         },
         {
           "name_en": "Sultan Qaboos Grand Mosque",
@@ -298,7 +322,10 @@
             "شوێنەوارێکی نیشتمانیی بیناسازی",
             "باواشاری، موسکات",
             "2001 کرایەوە؛ بەرگێکی فارسی دەستی دروستکرا، شەمشەری سوارۆڤسکی و سەردانی بەیانیی کراوەکان"
-          ]
+          ],
+          "name_fr": "La grande mosquée du sultan Qaboos",
+          "name_tr": "Sultan Qaboos Büyük Cami",
+          "name_ckb": "مزگەوتی گەورەی سوڵتان قابوس"
         }
       ],
       "facts_en": [
@@ -403,6 +430,21 @@
           "title": "وەزارەتی میراتی و گەشتوگوزار",
           "text": "سەرپەرشتی چاکسازی قەڵا و پارکی شوێنەواری و ئەزموونی عومانی دەکات (experienceoman.om)."
         }
+      ],
+      "intro_fr": [
+        "Oman préserve l'un des plus intacts du monde arabe des patrimoines architecturaux, maritimes et agricoles. Cinq propriétés omaniennes figurent sur la liste du patrimoine mondial de l'UNESCO: les tombes de l'âge du bronze à Bat, la citadelle en briques de boue du fort de Bahla, les anciens canaux d'irrigation gravitationnelle d'Aflaj qui arrosent encore les oasis de montagne, la terre de l'encens de Dhofar et le port médiéval de Qalhat.",
+        "La gestion du patrimoine est dirigée par le ministère du patrimoine et du tourisme, aux côtés des institutions phares de Muscat, notamment le Musée national d'Oman (en face du palais d'Al Alam), l'Opéra royal de Muscat et la Grande mosquée du Sultan Qaboos.",
+        "Contrairement aux voisins de grande hauteur, Oman impose des normes architecturales strictes en basse altitude blanchies à travers Muscat et les villes historiques intérieures telles que Nizwa et Misfat Al Abriyeen."
+      ],
+      "intro_tr": [
+        "Oman, Arap dünyasının en sağlam mimari, denizcilik ve tarım mirası olan bir mirasını koruyor. Beş Omani mülkiyeti UNESCO Dünya Mirası Listesi'ne yer almaktadır. Bat'daki Bronz Çağı mezarlarını, Bahla Kalesinin çamurdan yapılmış kalelerini, hala dağ oazlarını sulayan eski Aflaj yerçekimi sulama kanallarını, Dhofar'ın Buhar Topraklarını ve Ortaçağ'ın Qalhat limanını kapsıyor.",
+        "Miras yönetimi, Muscat'taki Ulusal Müzeyi (Al Alam Sarayı'nın karşısında), Kraliyet Opera Binası Muscat ve Sultan Qaboos Büyük Cami de dahil olmak üzere başlıca kurumlarla birlikte Miras ve Turizm Bakanlığı tarafından yönetilir.",
+        "Yüksek binalı komşu ülkelerinden farklı olarak, Oman, Muscat ve Nizwa ve Misfat Al Abriyeen gibi tarihi iç şehirlerde sıkı düşük binalı beyazlatılmış mimari standartları uyguluyor."
+      ],
+      "intro_ckb": [
+        "عومەن یەکێک لە ئاسەوارە بینایی و دەریایی و کشتوکاڵییە هەرە نەسەبەکانی جیهانی عەرەبی پاراستووە. پێنج خانووی عومانی لە لیستی میراتی جیهانیی یونیسکۆدا تۆمارکراوە - گۆڕەکانی سەردەمی کانزەی لە بات، قەڵای خەباتی خەباتی بەلا، کەناڵە گرانبەختییەکانی ئەفلاجی کۆن کە هێشتا ئاوی ئۆازەکانی شاخ دەدەن، خاکی بۆنەکانی دۆفەر و بەندەری ناوەڕاستی قەڵات.",
+        "بەڕێوەبردنی میراتی لەلایەن وەزارەتی میراتی و گەشتوگوزارەوە بەڕێوەدەبرێت، لەگەڵ دامەزراوە سەرەکییەکان لە مسقطدا لەوانە مۆسیۆمی نیشتمانی عومەن (بە ڕووبەڕووی کۆشکی ئەلعالم) ، ئۆپەرە شاڵی مسقط و مزگەوتی گەورەی سوڵتان قابوس.",
+        "بە پێچەوانەی دراوسێی باڵا، عومەن ستانداردی تەلارسازیی باڵا سپیکراو لە مووسکات و شارۆچکەکانی ناوخۆی مێژوویی وەک نیزوا و میسفات ئەبرییەن جێبەجێ دەکات."
       ]
     },
     "international-schools": {
@@ -461,7 +503,10 @@
             "بەریتانی (EYFS بۆ ئاستی A · بۆ قازانج)",
             "BSO Outstanding، COBIS · دامەزراوە لە ساڵی ١٩٧١",
             "مەدینات ئەل سوڵتان قابوس، موسکات"
-          ]
+          ],
+          "name_fr": "École britannique de Muscat (BSM)",
+          "name_tr": "British School Muscat (BSM)",
+          "name_ckb": "قوتابخانەی بەریتانی موسكات (BSM)"
         },
         {
           "name_en": "ABA Oman International School",
@@ -491,7 +536,10 @@
             "IB Continuum (PYP، MYP، DP · بێ قازانج)",
             "ئیبۆ، CIS، NEASC · دامەزراوە لە ساڵی ١٩٨٧",
             "مەدینات ئەل ئیرفان، موسکات"
-          ]
+          ],
+          "name_fr": "École internationale d'Oman",
+          "name_tr": "ABA Oman Uluslararası Okulu",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی عومانی ABA"
         },
         {
           "name_en": "The American International School of Muscat (TAISM)",
@@ -521,7 +569,10 @@
             "ئەمریکی (AP · بۆ قازانج)",
             "NEASC · دامەزراوە لە ساڵی 1998",
             "ئەل گوبرا، موسکات"
-          ]
+          ],
+          "name_fr": "L'École internationale américaine de Muscat (TAISM)",
+          "name_tr": "American International School of Muscat (TAISM)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی ئەمریکی موسکات (TAISM)"
         },
         {
           "name_en": "The Sultan's School",
@@ -551,7 +602,10 @@
             "دوو زمان (MOE عومانی، IGCSE و IB Diploma)",
             "ئیبۆ، CIS · دامەزراوە لە ساڵی 1977",
             "ئەل هیل باشوور، موسکات"
-          ]
+          ],
+          "name_fr": "L'école du sultan",
+          "name_tr": "Sultan Okulu",
+          "name_ckb": "قوتابخانەی سوڵتان"
         },
         {
           "name_en": "Cheltenham Muscat",
@@ -581,7 +635,10 @@
             "بەریتانی (شەریکەی قوتابخانەی سەربەخۆی بەریتانیا)",
             "مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆل",
             "ئەلباندر / سیب، موسکات"
-          ]
+          ],
+          "name_fr": "Muscat de Cheltenham",
+          "name_tr": "Cheltenham Muscat",
+          "name_ckb": "مۆسکات چیلتنهام"
         },
         {
           "name_en": "Downe House Muscat",
@@ -611,7 +668,10 @@
             "بەریتانی (پڕینی باڵای کچان و ئامادەکاری هاوبەشی)",
             "مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆلەتی مۆلەتی مۆل",
             "ئەلباندر / سیب، موسکات"
-          ]
+          ],
+          "name_fr": "Maison du bas Muscat",
+          "name_tr": "Downe House Muscat",
+          "name_ckb": "ماڵی داون موسکات"
         },
         {
           "name_en": "Lycée Français de Mascate (LFM)",
@@ -641,7 +701,10 @@
             "پرۆگرامی نیشتمانی فەرەنسی (باکالۆری)",
             "مۆڵەتی AEFE",
             "فڕۆکەخانەی هاچز، موسکات"
-          ]
+          ],
+          "name_fr": "Lycée français de Mascate (LFM)",
+          "name_tr": "Lycée Français de Mascate (LFM)",
+          "name_ckb": "لیكسیۆ فەڕەنسی دی ماسكات (LFM)"
         }
       ],
       "facts_en": [
@@ -746,6 +809,21 @@
           "title": "کەشتییە سەرەکییەکانی بێ قازانج",
           "text": "BSM، TAISM، و ABA قوتابخانەکانی کۆمەڵگە و ڕێکخراوێکی قازانج نەکراون کە چەندین دەیەی تۆمارکردنی خوێندنی زانکۆیان هەیە."
         }
+      ],
+      "intro_fr": [
+        "Le secteur scolaire international d'Oman est concentré à Muscat - principalement à travers Madinat Al Sultan Qaboos, Al Ghubrah, Al Hail et Al Bandar - et est agréé par le ministère de l'Éducation (MOE).",
+        "Les écoles à but non lucratif de longue date comprennent la British School Muscat (BSM, fondée en 1971, classée Outstanding par BSO), l'American International School of Muscat (TAISM) et l'ABA Oman International School (une école continue IB complète), ainsi que des élèves bilingues et indépendants du Royaume-Uni respectés comme The Sultan's School, Cheltenham Muscat et Downe House Muscat.",
+        "Les familles doivent confirmer les accréditations internationales actuelles (BSO, CIS, NEASC, IBO ou AEFE) et les délais d'admission directement auprès de chaque école."
+      ],
+      "intro_tr": [
+        "Oman'ın uluslararası okul sektörü Muscat'ta yoğunlaşmaktadır - öncelikle Madinat Al Sultan Qaboos, Al Ghubrah, Al Hail ve Al Bandar'da - ve Eğitim Bakanlığı (MOE) tarafından lisanslıdır.",
+        "Uzun zamandır var olan nişanlı kâr amacı gütmeyen okullar arasında British School Muscat (BSM, 1971 yılında kurulmuştur), American International School of Muscat (TAISM) ve ABA Oman International School (tam bir IB Continuum okul) yer almaktadır.",
+        "Aileler mevcut uluslararası akreditasyonları (BSO, CIS, NEASC, IBO veya AEFE) ve kabul zaman çizelgeleri ile doğrudan her okulla onaylamalıdır."
+      ],
+      "intro_ckb": [
+        "کەرتی خوێندنی نێودەوڵەتی عومەن لە مسقط - بە شێوەیەکی سەرەکی لە مەدینات ئەل سوڵتان قابوس، ئەل گوبرا، ئەل هیل و ئەل بندەر - چڕکراوە و لەلایەن وەزارەتی پەروەردە (MOE) وە مۆڵەت پێدراوە.",
+        "قوتابخانەکانی دوور لە قازانج بریتین لە British School Muscat (BSM، دامەزراوە لە ساڵی ١٩٧١، لەلایەن BSOەوە هەڵسەنگێندراوە، دەرچووە) ، American International School of Muscat (TAISM) ، و ABA Oman International School ( قوتابخانەی تەواوەتی IB Continuum) ، لەگەڵ بەشداربووانی خوێندنی دوو زمانە و سەربەخۆی بەریتانیا وەک قوتابخانەی سوڵتان، چێڵتنھام Muscat و داون هاوس Muscat.",
+        "خێزانەکان پێویستە ڕاستەوخۆ لەگەڵ هەر قوتابخانەیەکدا بڕوانامەی نێودەوڵەتیی ئێستایان (BSO، CIS، NEASC، IBO، یان AEFE) و کاتەکانی وەرگرتن پشتڕاست بکەنەوە."
       ]
     },
     "property-communities": {
@@ -804,7 +882,10 @@
             "ITC سەربەخۆ (100%)",
             "کەناری سیب / موسکات",
             "کۆمەڵگای دەریاکانی عومانی: دەروازەی 400 شوێنی نیشتەجێبوون، یاریگای گۆڵفی گرێگ نورمان، ڤیلە و شوقە"
-          ]
+          ],
+          "name_fr": "Al Mouj Muscat",
+          "name_tr": "Al Mouj Muscat",
+          "name_ckb": "ئەل موج موسکات"
         },
         {
           "name_en": "Muscat Bay",
@@ -834,7 +915,10 @@
             "ITC سەربەخۆ (100%)",
             "قانتاب، موسکات",
             "کەفەیەکی دابڕاو کە سنووری شاخەکانی ئەلحاجار و کەنداوی عومەن؛ کۆڕۆژۆتی جومێرا و ڤیلای کەنداوی موسکات"
-          ]
+          ],
+          "name_fr": "Baie de Muscat",
+          "name_tr": "Muscat Körfezi",
+          "name_ckb": "خای ماسکات"
         },
         {
           "name_en": "Muscat Hills",
@@ -864,7 +948,10 @@
             "ITC سەربەخۆ (100%)",
             "فڕۆکەخانەی هاچز، موسکات",
             "یەکەمین گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵف گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵف گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ گۆڵفۆڵ"
-          ]
+          ],
+          "name_fr": "Les collines de Muscat",
+          "name_tr": "Muscat Dağları",
+          "name_ckb": "گردەکانی موسکات"
         },
         {
           "name_en": "Jebel Sifah",
@@ -894,7 +981,10 @@
             "ITC سەربەخۆ (100%)",
             "45 خولەک SE لە موسکات",
             "مەرینا دەریا، گۆڵفگەلەی هارادین، ڤیلای کەناراو و نیشتەجێبوونەکانی کۆتایی هەفتە"
-          ]
+          ],
+          "name_fr": "Jebel Sifah",
+          "name_tr": "Jebel Sifah",
+          "name_ckb": "جەبڵ سیفاح"
         },
         {
           "name_en": "Hawana Salalah",
@@ -924,7 +1014,10 @@
             "ITC سەربەخۆ (100%)",
             "سەلاح، دۆفەر",
             "گەورەترین شوێنی ئارامگەی باشوری عومەن و کۆمەڵگای لاگۆنێکی سەربەخۆ کە سوود لە مۆسنۆی خەریف وەردەگرێت"
-          ]
+          ],
+          "name_fr": "Hawana Salalah",
+          "name_tr": "Hawana Salalah",
+          "name_ckb": "هاوانا سالا"
         },
         {
           "name_en": "The Sustainable City – Yiti",
@@ -954,7 +1047,10 @@
             "ITC سەربەخۆ (100%)",
             "یتی، کەناری موسکات",
             "کۆمەڵگەی کەناراوەکانی کاربنێکی خاوێن لەگەڵ ئۆمران و دیامۆنت دیڤڵپرز"
-          ]
+          ],
+          "name_fr": "La ville durable - Yiti",
+          "name_tr": "Kalıcı Şehir - Yiti",
+          "name_ckb": "شاری بەردەوام - یتی"
         },
         {
           "name_en": "Sultan Haitham City",
@@ -984,7 +1080,10 @@
             "شارێکی زیرەکی نەخشەڕێگای سەرکردەیی",
             "سیب، موسکاتێکی گەورە",
             "عومانی ویژن ٢٠٤٠ شارێکی داهاتوو بۆ ١٠٠ هەزار دانیشتوو بە ناوچەکانی تایبەت بە خاوەن خاوەنکارێتی و بەکارھێنانی تێکەڵ"
-          ]
+          ],
+          "name_fr": "Ville de Sultan Haitham",
+          "name_tr": "Sultan Haitham Şehri",
+          "name_ckb": "شاری سوڵتان حەیدەم"
         }
       ],
       "facts_en": [
@@ -1080,6 +1179,21 @@
           "title": "وەزارەتی نیشتەجێبوون و پلاندانانی شار",
           "text": "بەڵگەنامەی سەرمایەیی (Mulkiya) لەلایەن وەزارەتی نیشتەجێبوون و پلاندانانی شارەوە (housing.gov.om) دەردەخرێن و تۆمار دەكرێن."
         }
+      ],
+      "intro_fr": [
+        "La propriété étrangère en propriété privée à Oman est structurée par le biais de complexes touristiques intégrés (CIT) désignés par le gouvernement, créés en vertu du décret royal no 12 de 2006 et réglementés par le ministère du Logement et de l'Urbanisme (MHUP) et le ministère du Patrimoine et du Tourisme.",
+        "À l'intérieur des CTI agréés - dirigés par Al Mouj Muscat (une communauté de golf et de marina de plage phare), Muscat Bay, Muscat Hills, Jebel Sifah, The Sustainable City - Yiti et Hawana Salalah - les acheteurs non omanais de toute nationalité peuvent acheter des logements à 100% en propriété indépendante et se qualifier pour des permis de séjour familiaux renouvelables à la remise.",
+        "En vue de l'avenir, Oman développe également la ville de Sultan Haitham à l'ouest de Muscat comme son nouveau centre urbain intelligent et durable sous la vision Oman 2040."
+      ],
+      "intro_tr": [
+        "Oman'daki yabancı mülkiyet mülkiyeti, 2006'daki 12 numaralı Kraliyet Kuralı ile kurulan ve Konut ve Şehir Planlama Bakanlığı (MHUP) ve Miras ve Turizm Bakanlığı tarafından düzenlenen hükümet tarafından atanan Entegre Turizm Kompleksleri (ITC) aracılığıyla yapılandırılır.",
+        "Al Mouj Muscat (bir deniz limanı ve golf topluluğu), Muscat Bay, Muscat Hills, Jebel Sifah, The Sustainable City - Yiti ve Hawana Salalah tarafından yönetilen lisanslı ITC'ler içinde, herhangi bir uluslu olan Omani olmayan alıcılar, %100 serbest mülkiyetli konutlar satın alabilir ve teslimat sonrasında yenilenebilir aile ikamet izinleri için uygun olabilir.",
+        "Gelecekte Oman, aynı zamanda, Muscat'ın batısında Sultan Haitham Şehri'ni Oman vizyonu 2040 çerçevesinde yeni akıllı ve sürdürülebilir şehir merkezi olarak geliştirmektedir."
+      ],
+      "intro_ckb": [
+        "خاوەندارێتی موڵکێکی سەربەخۆیی بیانی لە عومەن لەڕێگەی کۆلێکسەکانی گەشتوگوزاری یەکگرتو (ITC) ی دیاریکراوی حکومەت پێکهاتووە، کە لەژێر بڕیاری شاڵایی ژمارە 12 ی ساڵی 2006 دامەزراوە و لەلایەن وەزارەتی نیشتەجێبوون و پلاندانانی شارەوانی (MHUP) و وەزارەتی میراتی و گەشتوگوزارەوە ڕێکخرێت.",
+        "لە ناو کۆڕەکانی ITC-ی مۆڵەتداردا - بە سەرۆکایەتی Al Mouj Muscat (کۆمەڵگەیەکی دەریاچۆی دەریا و گۆڵف) ، Muscat Bay، Muscat Hills، Jebel Sifah، The Sustainable City - Yiti، و Hawana Salalah - کڕیارانی غەیری عومانی هەر نەتەوەیەک دەتوانن یەکینەکانی نیشتەجێبوون بە 100% سەربەخۆ بکڕن و لە کاتی ڕادەستکردندا مافی مۆڵەتی نیشتەجێبوونی نوێکراوەی خێزانیان وەربگرن.",
+        "لەپێشەوە، عومەن شارى سوڵتان حەثەمى ڕۆژئاواى مسقطى وەک سەنتەرێکى شارستانیى زیرەک و بەردەوامى خۆی لەژێر رووی دیدارى عومەن ٢٠٤٠ دا گەشە دەکات."
       ]
     },
     "fine-dining": {
@@ -1138,7 +1252,10 @@
             "مێنووى تامى جوانى هاوچەرخ",
             "شەش هەست زێگی بای، موساندام",
             "خواردنەوەیەکی جوان لە سەر سەر سەر تەڕەکە 293 مەتر لە سەر ئاستی کەنداوی عومەن؛ ڕێبەری گەشتەکانی فۆربس ریزورتێکی لیستکردووە"
-          ]
+          ],
+          "name_fr": "Le sens est à l'abri",
+          "name_tr": "Anlayışın Kısası",
+          "name_ckb": "هەستکردن لە سنور"
         },
         {
           "name_en": "The Restaurant & The Beach Restaurant",
@@ -1168,7 +1285,10 @@
             "دەریای، ناوەندی ناوەڕاست، ئاسیا و عومانی",
             "چیدی موسکات، ئەل گوبرا",
             "بیناسازیی ئایکۆنی ژان میچێل گاتی، چێشتخانەکانی کراوەو خواردنەوەیەکی جوان لە کەنار دەریا"
-          ]
+          ],
+          "name_fr": "Le restaurant et le restaurant de la plage",
+          "name_tr": "Restoran & Plaj Restoranı",
+          "name_ckb": "ڕیستۆرانت و ڕیستۆرانتەکەی کەناراو"
         },
         {
           "name_en": "Essenza",
@@ -1198,7 +1318,10 @@
             "ئیتالیایی جوان",
             "ماندێرین اورینتال، موسکات (شاتی القرم)",
             "نانخواردنی باڵا ئیتالیایی لە نوێترین کەنار دەریاکانی مۆسکات ماندارین اورینتال"
-          ]
+          ],
+          "name_fr": "La première",
+          "name_tr": "Essenza",
+          "name_ckb": "ئێکسنزا"
         },
         {
           "name_en": "Al Angham",
@@ -1228,7 +1351,10 @@
             "پختە و پختە و پختە و پختە",
             "ئۆپەرە شاولییەکەی مۆسکات",
             "ئاشوبازایی جوان و جوان لە ئۆپەرە گالریادا"
-          ]
+          ],
+          "name_fr": "Al Angham",
+          "name_tr": "Al Angham",
+          "name_ckb": "ئەل ئەنگھام"
         },
         {
           "name_en": "Bait Al Luban",
@@ -1258,7 +1384,10 @@
             "ئومانییە نەریتیە",
             "مۆترا کۆرنش، موسکات",
             "ماڵی شوێنەواری چاککراو کە شوا و ئاوی بۆن و خواردنەوەی عومانی راستەقینە پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "Le Bait Al Luban",
+          "name_tr": "Bait Al Luban",
+          "name_ckb": "بایت ئەل لوبان"
         },
         {
           "name_en": "Al Qalaa",
@@ -1288,7 +1417,10 @@
             "گرلێکی بەرز لە ڕۆژهەڵاتی ناوەڕاست و عومانی",
             "Anantara Al Jabal Al Akhdar Resort",
             "نانخواردنی جوان لە لوتکەی شاخ لە بەرزایی ٢٠٠٠ مەتر و سەرووی کانیۆنی هاژار"
-          ]
+          ],
+          "name_fr": "Al Qalaa",
+          "name_tr": "Al Qalaa",
+          "name_ckb": "قەڵا"
         },
         {
           "name_en": "China Mood",
@@ -1318,7 +1450,10 @@
             "چینی باش",
             "کۆشکی ئەل بوستان، هۆتێلێکی ڕیتز کارلتون",
             "دامەزراوەیەکی درێژخایەنی ماسکات کە بە چێشتخانەی چینای ناوچەیی ناسراوە"
-          ]
+          ],
+          "name_fr": "L'humeur de la Chine",
+          "name_tr": "Çin Ruh Halisi",
+          "name_ckb": "ڕەوشی چین"
         }
       ],
       "facts_en": [
@@ -1423,6 +1558,21 @@
           "title": "ئیمزای چێشتلێنانەکانی عومانی",
           "text": "شووا (شێوەی بەردە بە تەمە و بە هێواشی لە ژێر زەوی پەپوەڵە پەپوەڵەکان پەپوەڵەکراوە) ، هالوای عومانی و کاوای کاردامۆمی لە ناوەندی میوانداری عومانییە."
         }
+      ],
+      "intro_fr": [
+        "La scène gastronomique d'Oman est définie par des lieux naturels spectaculaires - des terrasses sur des falaises à Musandam et Jabal Akhdar, des pavillons minimalistes au bord de la plage à Muscat et des maisons omaniennes traditionnelles le long de la corniche Mutrah - plutôt que par des lieux de clubs de nuit bondés.",
+        "La restauration de l'hôtel de destination est dirigée par The Chedi Muscat (Le restaurant et le restaurant de plage), Six Senses Zighy Bay's clifftop Sense on the Edge (293 mètres au-dessus du niveau de la mer), Mandarin Oriental, Muscat (ouverte sur la plage de Shatti Al-Qurm en 2024 avec Essenza) et Al Bustan Palace, un hôtel Ritz-Carlton.",
+        "Pour la cuisine omane authentique et élevée - y compris le shuwa lentement cuit, le mashuai du poisson-roi et les desserts à l'encens - Bait Al Luban à Mutrah et Ubhar à Muscat sont les ambassadeurs culinaires les plus respectés du pays."
+      ],
+      "intro_tr": [
+        "Oman'ın güzel yemek sahnesinin karakteri dramatik doğal ortamlar - Musandam ve Jabal Akhdar'daki uçurum üstü teraslar, Muscat'taki minimalist plaj kenarındaki pavilyonlar ve Mutrah Corniche boyunca miras Omani evler - kalabalık gece kulübü tarzı mekanlar yerine.",
+        "Destination Hotel yemekleri The Chedi Muscat (The Restaurant & The Beach Restaurant), Six Senses Zighy Bay'ın uçurumda Sense on the Edge (293 metre deniz seviyesinden) , Mandarin Oriental, Muscat (Shatti Al-Qurm plajında 2024 yılında Essenza ile açılan) ve Al Bustan Palace, bir Ritz-Carlton Oteli tarafından yönetilir.",
+        "Otantik, yüksek seviyede olan Omani mutfağı için - yavaş pişirilmiş shuwa, krallık mashuai ve frankincen-infused tatlılar da dahil olmak üzere - Mutrah'daki Bait Al Luban ve Muscat'taki Ubhar ülkenin en saygın mutfak elçileri."
+      ],
+      "intro_ckb": [
+        "دیمەنی خواردنەوەی جوان لە عومەن بە شێوەی سروشتیی سەرنجڕاکێش دیاری دەکرێت - تەراسەکانی سەر سەر سەر چیاکان لە موساندام و جەبال ئەحدار، باڵەخانەی کەمترین شێوە لە کەنار دەریاکان لە موسکات و خانوویە مۆراجییەکانی عومانییەکان لە درێژایی مۆترا کۆرنش - نەک شوێنی شەوانەکاڵە پڕکراوەکان.",
+        "خواردنەوەی هۆتێلەکانی مەبەست لەلایەن The Chedi Muscat (ڕستۆرانتەکە و هۆتێلەکەی کەنارەکە) ، Six Senses Zighy Bay's clifftop Sense on the Edge (293 مەتر لە سەر ئاستی دەریا) ، Mandarin Oriental ، Muscat (کە لە شاری شاتی ئەلقرم لە ساڵی 2024 لەگەڵ Essenza کراوەتەوە) و Al Bustan Palace ، Hotell Ritz-Carlton بەڕێوەدەچێت.",
+        "بۆ خۆراکێکی راستەقینە و بەرز لە عومانی - لەوانە شووا خاو پەپڕکراو، مەشواوی ماسی پاشا، و شیرینی پڕ لە بۆن - بەیت ئەل لوبان لە موترە و ئوبار لە موسکات ڕێزی زۆرترین باڵیۆزی خۆراکداری وڵاتن."
       ]
     },
     "free-zones": {
@@ -1481,7 +1631,10 @@
             "هیدروژنی سەوز، وزەی نوێ، دەروازە وشک، پیتروشیمی و لۆجستی",
             "100% خاوەندارێتی بیانی؛ تا 30 ساڵ لێخۆشبوون لە باج لە سەر کۆمپانیاکان؛ کرێدانی زەوی بە سودێکی درێژخایەن",
             "دوکم، ئەل وستە (بحەری عەرەبی)"
-          ]
+          ],
+          "name_fr": "Zone économique spéciale à Duqm (SEZAD)",
+          "name_tr": "Duqm'deki Özel Ekonomik Bölge (SEZAD)",
+          "name_ckb": "ناوچەی ئابووری تایبەت لە دوقم (SEZAD)"
         },
         {
           "name_en": "SOHAR Port and Freezone",
@@ -1511,7 +1664,10 @@
             "مەتالەکان، کاراکردن لە خۆراک، لۆجستیکی ئۆتۆمبیل و بەرهەمهێنان",
             "100% خاوەندارێتی بیانی؛ مۆڵەتی باج تا 25 ساڵ؛ 0% گومرگ لەسەر هاوردە/بازەوردە",
             "سوهار، باکووری ئەل باتینا"
-          ]
+          ],
+          "name_fr": "Port et zone franche de SOHAR",
+          "name_tr": "SOHAR Limanı ve Serbest Bölge",
+          "name_ckb": "دەروازەی سوخار و ناوچەی فری"
         },
         {
           "name_en": "Salalah Free Zone (SFZ)",
@@ -1541,7 +1697,10 @@
             "کیمیایی، دەرمان، خۆراک و گواستنەوەی کەنداوەکانی ھیند",
             "100% خاوەندارێتی بیانی؛ تا 30 ساڵ پشووی باج لە سەر کۆمپانیاکان؛ لە نزیک بەندەری سەلاح",
             "سەلاح، دۆفەر"
-          ]
+          ],
+          "name_fr": "Zone libre de Salalah (ZFS)",
+          "name_tr": "Salalah Serbest Bölgesi (SFZ)",
+          "name_ckb": "ناوچەی ئازاد لە سەلاح (SFZ)"
         },
         {
           "name_en": "Al Mazunah Free Zone",
@@ -1571,7 +1730,10 @@
             "بازرگانی سنووری و کۆگاکان و کۆکردنەوەی سووک (بە دەروازەی یەمەن/قرنووسی ئەفریقا)",
             "100% خاوەندارێتی بیانی؛ تا 30 ساڵ لێخۆشبوون لە باج؛ گواستنەوەی بێ گومرگی",
             "ئەل مەزونا، ده فەر"
-          ]
+          ],
+          "name_fr": "Zone libre d'Al Mazunah",
+          "name_tr": "Al Mazunah Serbest Bölgesi",
+          "name_ckb": "ناوچەی ئازاد ئەل مەزونا"
         },
         {
           "name_en": "OPAZ (Public Authority for Special Economic Zones & Free Zones)",
@@ -1601,7 +1763,10 @@
             "رێکخەری یەکگرتووی و کۆگای یەکتا بۆ هەموو ناوچەکانی تایبەت و ئازادەکانی عومانی",
             "بە فەرمانی پاشایەتی 105/2020 دامەزراوە؛ مۆڵەتی یەکگرتووی دیجیتاڵی و خزمەتگوزارییەکانی سەرمایەدار",
             "موسکات (سەرکەوتی)"
-          ]
+          ],
+          "name_fr": "OPAZ (Autorité publique pour les zones économiques spéciales et les zones libres)",
+          "name_tr": "OPAZ (Özel Ekonomik Bölgeler ve Serbest Bölgeler için Kamu Yönetimi)",
+          "name_ckb": "ئۆپاز (ئیدارەی گشتی بۆ ناوچەی ئابووری تایبەت و ناوچەی ئازاد)"
         },
         {
           "name_en": "Invest Oman & Oman Business Platform (MOCIIP Mainland)",
@@ -1631,7 +1796,10 @@
             "100% خاوەندارێتی بیانی لە زۆربەی چالاکییە بازرگانی و خزمەتگوزارییەکانی ناوچە براوەزیرین",
             "15% باجێکی ستاندارد لەسەر کۆمپانیاکان؛ 5% ڤاتیش؛ دەستکەوتنی ڕێککەوتننامەی بازرگانی ئازاد ئەمریکا- عومەن",
             "لە ئاستی وڵاتدا (لە ئینتەرنێت)"
-          ]
+          ],
+          "name_fr": "Invest Oman & Oman Business Platform (MOCIIP Continent)",
+          "name_tr": "Invest Oman & Oman İş Platformu (MOCIIP Ana Bölge)",
+          "name_ckb": "پلتفۆرمی بازرگانیی (MOCIIP Mainland)"
         }
       ],
       "facts_en": [
@@ -1727,6 +1895,21 @@
           "title": "بنەڕەتی باج",
           "text": "باجێکی ستاندارد لەسەر داهات کۆمپانیاکان لە خاکی ناوەڕاستدا 15% و باجەکەی لەخەساردا 5%ە؛ ناوچەکانی ئازاد لە OPAZ چەندین دەیەی پشووی باج لە سەر کۆمپانیاکان پێشکەش دەکەن کە بەپێی یاساکانی عومانیکردن و ماددە."
         }
+      ],
+      "intro_fr": [
+        "Les zones économiques spéciales et franches d'Oman sont consolidées sous un seul régulateur unifié: l'Autorité publique pour les zones économiques spéciales et zones franches (OPAZ), créée par le décret royal no 105 de 2020.",
+        "L'OPAZ supervise la zone économique spéciale massive de Duqm (SEZAD - couvrant environ 2 000 km2, se concentrant sur l'hydrogène vert, la marine, la logistique et l'industrie lourde), la zone franche de Sohar (lignée au port de Sohar), la zone franche de Salalah (sur les principales voies maritimes Est-Ouest) et la zone franche d'Al Mazunah.",
+        "Sur le continent, la loi sur les investissements en capital étranger (décret royal no 50 de 2019) autorise la propriété étrangère à 100% dans la plupart des secteurs commerciaux par l'intermédiaire de la plateforme commerciale Oman du MOCIIP et Invest Oman."
+      ],
+      "intro_tr": [
+        "Oman'ın özel ekonomik ve serbest bölgeleri tek bir tek düzenleyici düzenleyicisi altında birleştirilmiştir: 2020'nin 105 nömrəli Kraliyet Farkıyla kurulan Özel Ekonomik Bölgeler ve Özgür Bölgeler Kamu Kurumu (OPAZ).",
+        "OPAZ, Duqm'deki devasa Özel Ekonomik Bölgeyi (SEZAD - yaklaşık 2.000 km2'yi kapsayan), yeşil hidrojen, denizcilik, lojistik ve ağır endüstri, Sohar Free Zone (Sohar Limanına bağlı), Salalah Free Zone (en büyük Doğu-Batı gemi yollarında) ve Al Mazunah Free Zone'i izler.",
+        "Kıta üzerinde, Oman'ın Yabancı Sermaye Yatırım Yasası (2019'daki 50 numaralı Kraliyet Kuralı) MOCIIP'nin Oman İş Platformu ve Invest Oman aracılığıyla çoğu ticari sektörde %100 yabancı mülkiyetin olmasına izin verir."
+      ],
+      "intro_ckb": [
+        "ناوچەی ئابووری و ئازادەی تایبەت لە عومەن لەژێر یەک ڕێژیمی یەکگرتوویەوە یەکدەگرنەوە: دەسەڵاتی گشتی بۆ ناوچەی ئابووری و ئازاد (OPAZ) ، کە بە فەرمانی شاهی ژمارە 105 لە ساڵی 2020 دامەزراوە.",
+        "ئۆپاز چاودێری ناوچەی ئابووری تایبەت لە دوقم دەکات (SEZAD - کە نزیکەی 2000 کیلۆمەتر دووبەرد دەخاتە ڕووەوە، کە گرنگی بە هیدروژنی سەوز، دەریایی، لۆجستیک و پیشەسازی قورس دەدات) ، ناوچەی سوخاری سوخاری (لێکراوە بە بەندەری سوخاری سوخاری) ، ناوچەی سوخاری سەڵاح (لە رێگاکانی گەورەی گواستنەوەی ڕۆژهەڵات و ڕۆژئاوا) و ناوچەی سوخاری ئەلمازونا.",
+        "لە ناوچە سەرەکییەکاندا، یاسای وەبەرهێنانی سەرمایەی بیانی عومەن (فەرمانی شاڵەی ژمارە 50 لە ساڵی 2019) ڕێگە دەدات 100% خاوەندارێتی بیانی لە زۆربەی کەرتە بازرگانییەکاندا لەڕێگەی پلاتفۆرمی بازرگانی عومەن و ئینڤێست عومەن."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1785,7 +1968,10 @@
             "درێژە تەمەنی هەمەلایەن، پشکنینی تەندروستی و بایۆهاکنگ",
             "دیبا، نیمچە دوورگەی موساندام",
             "پەناگەیەکی باش و باش لە شاخ و دەریا"
-          ]
+          ],
+          "name_fr": "Six senses Zighy Bay - Spa de bien-être et de longévité",
+          "name_tr": "Six Senses Zighy Bay - Wellness & Longevity Spa",
+          "name_ckb": "شەش هەست زایجی - باشبوون و درێژخایەنبوون"
         },
         {
           "name_en": "Muscat Private Hospital — Dermatology & Plastic Surgery",
@@ -1815,7 +2001,10 @@
             "دەرگی دەرمانی، لیزەر و نەشتەرگەری جوانکاری",
             "باواشاری، موسکات",
             "نەخۆشخانەی تایبەتی سەرەكی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی مۆڵەتی وەرگرتنی"
-          ]
+          ],
+          "name_fr": "Hôpital privé de Muscat - Dermatologie et chirurgie plastique",
+          "name_tr": "Muscat Özel Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی تایبەتی ماسکات - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Aster Royal Al Raffah Hospital — Dermatology & Cosmetology",
@@ -1845,7 +2034,10 @@
             "دەرمی دەرمانی، لیزەر و چاودێریی بنیاتنانی",
             "ئەل گوبرا، موسکات",
             "نەخۆشخانەی تایبەتی سێهەمی مۆڵەتی وەزارەتی تەندروستی (Aster DM Healthcare)"
-          ]
+          ],
+          "name_fr": "Hôpital Aster Royal Al Raffah - Dermatologie et cosmétologie",
+          "name_tr": "Aster Royal Al Raffah Hastanesi - Dermatoloji & Kosmetoloji",
+          "name_ckb": "نەخۆشخانەی (Aster Royal Al Raffah) - دەرما و جوانکاری"
         },
         {
           "name_en": "Burjeel Hospital Muscat — Dermatology & Aesthetics",
@@ -1875,7 +2067,10 @@
             "دەرما، نەشتەرگەری جوانکاری و نەشتەرگەری پلاستیکی",
             "ئەلخواعیر، موسکات",
             "نەخۆشخانەی تایبەتە تایبەتە تایبەتە و خاوەن مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital Burjeel Muscat - Dermatologie et esthétique",
+          "name_tr": "Burjeel Hastanesi Muscat - Dermatoloji & Estetik",
+          "name_ckb": "نەخۆشخانەی بورجێل موسکات - دەرما و جوانکاری"
         },
         {
           "name_en": "Anantara Spa at Al Jabal Al Akhdar",
@@ -1905,7 +2100,10 @@
             "تەندروستی بەرزایی، حەمام و چارەسەری ئاوی گوڵ",
             "بەرزایی سەئیق، جەبال ئەحدار",
             "سپای چاکسازی لەسەر لوتکەی شاخ بە بەکارهێنانی جەبال ئەحدار دیمەشق"
-          ]
+          ],
+          "name_fr": "Spa Anantara à Al Jabal Al Akhdar",
+          "name_tr": "Anantara Spa, Al Jabal Al Akhdar",
+          "name_ckb": "Anantara Spa لە ئەلبال ئەحدار"
         }
       ],
       "facts_en": [
@@ -1981,6 +2179,21 @@
           "title": "مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی",
           "text": "هەموو کلینیکی پێست و جوانکاری لە عومەن دەبێت مۆڵەتی چالاک لە وەزارەتی تەندروستی (moh.gov.om) هەبێت."
         }
+      ],
+      "intro_fr": [
+        "L'esthétique médicale et la dermatologie en Oman sont réglementées par la Direction générale des établissements de santé privés du ministère de la Santé (MOH), qui autorise toutes les cliniques privées, les hôpitaux, les dermatologues et les chirurgiens plasticiens.",
+        "La dermatologie clinique et l'esthétique reconstructive sont concentrées dans les principaux hôpitaux privés de Muscat - y compris l'hôpital privé de Muscat, l'hôpital Aster Royal Al Raffah, l'hôpital Burjeel de Muscat et l'hôpital Starcare.",
+        "Sur le plan du bien-être et de la longévité, Oman se distingue sur le plan régional par ses retraites de nature sereines - notamment Six Senses Zighy Bay à Musandam (qui propose des programmes de dépistage et de longévité du bien-être Six Senses) et Anantara Al Jabal Al Akhdar Resort."
+      ],
+      "intro_tr": [
+        "Omanda tıbbi estetik ve dermatoloji, tüm özel kliniklere, hastanelere, dermatologlara ve plastik cerrahlara lisans veren Sağlık Bakanlığı (MOH) Özel Sağlık Kurumları Genel Müdürlüğü tarafından düzenlenir.",
+        "Klinik dermatoloji ve rekonstrüksiyon estetik, Muscat'taki büyük özel hastaneler - Muscat Özel Hastanesi, Aster Royal Al Raffah Hastanesi, Burjeel Hastanesi Muscat ve Starcare Hastanesi de dahil olmak üzere - içinde yoğunlaşmıştır.",
+        "Genel sağlık ve uzun ömür bakımından, Oman, bölgesel olarak serin doğa öncüleri çekiliş yerleri ile öne çıkıyor - özellikle Musandam'daki Six Senses Zighy Bay (Six Senses Wellness Screening & uzun ömür programları sunmaktadır) ve Anantara Al Jabal Al Akhdar Resort."
+      ],
+      "intro_ckb": [
+        "جوانکاری پزیشکی و پێستگۆری لە عومەن لەلایەن بەڕێوەبەرایەتی گشتی دامەزراوە تەندروستییە تایبەتەکانی وەزارەتی تەندروستی (MOH)ەوە ڕێژیم دەکرێت، کە مۆڵەت بە هەموو کلینیک و نەخۆشخانەکان و پزیشکانی پێستگۆری و نەشتەرگەری پلاستیکی دەدات.",
+        "پزیشکی دەرگی و جوانکاریی بنیاتنانەوەی پزیشکی لە نەخۆشخانە تایبەتەکانی سەرەکی موسکاتدا کۆکراوە - لەوانە نەخۆشخانەی تایبەتی موسکات، نەخۆشخانەی ئەستەر شاڵ ئەل رفاح، نەخۆشخانەی بورجێل موسکات و نەخۆشخانەی ستارکەر.",
+        "لە لایەنی تەندروستی و تەمەن درێژ، عومەن لە ئاستی ناوچەکە بە پەنابەرانی ئارام لە سروشتدا دەردەکەوێت - بەتایبەتی Six Senses Zighy Bay لە موساندام (بە پێشکەشکردنی بەرنامەی پشکنینی تەندروستی و تەمەن درێژ) و Anantara Al Jabal Al Akhdar Resort."
       ]
     },
     "surgeons-hospitals": {
@@ -2039,7 +2252,10 @@
             "گشتی · نیشتمانی تەرتیاری، دڵ و ئۆنکۆلۆژی",
             "باواشاری، موسکات",
             "نەخۆشخانەی نیشتمانیی موسوڵمانان و سەنتەری نیشتمانیی ئۆنكۆلۆژی"
-          ]
+          ],
+          "name_fr": "L'hôpital royal",
+          "name_tr": "Kraliyet Hastanesi",
+          "name_ckb": "نەخۆشخانەی شاڵ"
         },
         {
           "name_en": "Sultan Qaboos University Hospital (SQUH)",
@@ -2069,7 +2285,10 @@
             "ئەکادیمیای گشتی · فێرکردن & چاودێریی سێدارەیی",
             "ئەلخود، موسکات",
             "ڕەسەندن کەنەدا نەخۆشخانەی مامۆستای ڕەسەندن بە ئەڵماس"
-          ]
+          ],
+          "name_fr": "Hôpital universitaire Sultan Qaboos (SQUH)",
+          "name_tr": "Sultan Qaboos Üniversitesi Hastanesi (SQUH)",
+          "name_ckb": "نەخۆشخانەی زانکۆی سوڵتان قابوس (SQUH)"
         },
         {
           "name_en": "Khoula Hospital",
@@ -2099,7 +2318,10 @@
             "گشتی · توڕما نیشتمانی، ئۆرتۆپیدیا، سوتاندن و نەشتەرگەری دەمار",
             "واتاتیا، موسکات",
             "سەنتەری سەرەکیی نیشتمانیی بۆ توڕەیی و نەشتەرگەری بنیاتنانی عومەن"
-          ]
+          ],
+          "name_fr": "Hôpital de Khoula",
+          "name_tr": "Khoula Hastanesi",
+          "name_ckb": "نەخۆشخانەی خوولا"
         },
         {
           "name_en": "Muscat Private Hospital",
@@ -2129,7 +2351,10 @@
             "تایبەت · زۆر پسپۆڕی و نەشتەرگەری",
             "باواشاری، موسکات",
             "نەخۆشخانەی تایبەتی ترییۆری (بە هاوکاری هاوپەیمانی پزیشکی)"
-          ]
+          ],
+          "name_fr": "Hôpital privé de Muscat",
+          "name_tr": "Muscat Özel Hastanesi",
+          "name_ckb": "نەخۆشخانەی تایبەتی موسکات"
         },
         {
           "name_en": "Aster Royal Al Raffah Hospital",
@@ -2159,7 +2384,10 @@
             "تایبەت · سێدارەیی، دڵ و چەندین تایبەتمەندی",
             "ئەل گوبرا، موسکات",
             "نەخۆشخانەی تایبەت لە ئاستەر دی.م. تەندروستی لە عومەن"
-          ]
+          ],
+          "name_fr": "L'hôpital Aster Royal Al Raffah",
+          "name_tr": "Aster Royal Al Raffah Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئستر شاڵ ئەل ڕافەح"
         },
         {
           "name_en": "Burjeel Hospital Muscat",
@@ -2189,7 +2417,10 @@
             "تایبەت · زۆر پسپۆڕی & جراح",
             "ئەلخواعیر، موسکات",
             "نەخۆشخانەی تایبەت بە مۆڵەتی وەزارەتی تەندروستی کە ئۆرتۆپیدیا، نەشتەرگەری و پزیشکی ناوخۆ پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "Hôpital Burjeel à Muscat",
+          "name_tr": "Burjeel Hastanesi Muscat",
+          "name_ckb": "نەخۆشخانەی بورجێل موسکات"
         },
         {
           "name_en": "Starcare Hospital Muscat",
@@ -2219,7 +2450,10 @@
             "تایبەت · گشتی، پزیشکی ئاسایش و دایکبوون",
             "ئەل سیب، موسکات",
             "نەخۆشخانەی تایبەتی مۆڵەتی جەی سیی کە خزمەتگوزاری موسکات و ئەل باتینا دەکات"
-          ]
+          ],
+          "name_fr": "Hôpital Starcare à Muscat",
+          "name_tr": "Starcare Hastanesi Muscat",
+          "name_ckb": "نەخۆشخانەی ئەستێرە چاودێری موسكات"
         }
       ],
       "facts_en": [
@@ -2315,6 +2549,21 @@
           "title": "نەخۆشخانەکانی ناوچەیی",
           "text": "لە دەرەوەی موسکات، وەزارەتی تەندروستیی هەرێم نەخۆشخانەی گشتی گەورەی لە سەلاح ( نەخۆشخانەی سوڵتان قابوس) ، سوهار و نیزوا بەڕێوەدەبات."
         }
+      ],
+      "intro_fr": [
+        "Le système de santé omanien est dirigé par le ministère de la Santé (MOH) et est reconnu internationalement pour son large accès clinique et ses centres de référence publics tertiaires à Muscat. L'hôpital royal (Bawshar) est le centre national de référence phare d'Oman pour la cardiologie, l'oncologie et la chirurgie complexe, aux côtés de l'hôpital Khoula (traumatisme national, neurochirurgie et orthopédie) et de l'hôpital universitaire Sultan Qaboos (SQUH).",
+        "Dans le secteur privé, l'hôpital privé de Muscat (accrédité par la JCI), l'hôpital Aster Royal Al Raffah, l'hôpital Burjeel Muscat et l'hôpital Starcare offrent des soins chirurgicaux, maternitaires et ambulatoriaux multi-spécialités aux résidents et aux visiteurs.",
+        "En dehors de Muscat, les soins de référence régionaux sont fournis par l'hôpital Sohar, l'hôpital Nizwa et l'hôpital Sultan Qaboos à Salalah."
+      ],
+      "intro_tr": [
+        "Omân'ın sağlık sistemi Sağlık Bakanlığı'nın (HK) önderliğinde ve uluslararası düzeyde geniş klinik erişim ve güçlü kamu terciyel referans merkezleri ile tanınmaktadır. Kraliyet Hastanesi (Bawshar) , Kürdoloji, Onkoloji ve Karmaşık Cerrahiyat için Oman'ın en önemli ulusal referans merkezi olarak hizmet vermektedir.",
+        "Özel sektörde, Muscat Özel Hastanesi (JCI akredite), Aster Royal Al Raffah Hastanesi, Burjeel Hastanesi Muscat ve Starcare Hastanesi sakinler ve ziyaretçiler için çok özel cerrahi, doğum ve ambulans bakımı sağlar.",
+        "Muscat dışında, bölgesel referans bakımı Sohar Hastanesi, Nizwa Hastanesi ve Salalah'daki Sultan Qaboos Hastanesi tarafından desteklenmektedir."
+      ],
+      "intro_ckb": [
+        "سیستەمی تەندروستی عومەن لەلایەن وەزارەتی تەندروستییەوە بەڕێوەدەبرێت و لە ئاستی نێودەوڵەتیشدا بە هۆی گەیشتن بە پزیشکی فراوان و سەنتەرە بەهێزەکانی ناردنی پزیشکی گشتی لە موسکات ناسراوە. نەخۆشخانەی شاڵ (باوشار) وەک سەنتەری سەرەکی نیشتمانیی عومانی بۆ نەخۆشییەکانی دڵ، ئۆنکۆلۆژی و نەشتەرگەری ئاڵۆز، لە پاڵ نەخۆشخانەی خواولا (تڕامای نیشتمانی، نەشتەرگەری دەمار و نەشتەرگەری دەستپۆش) و نەخۆشخانەی زانکۆی سوڵتان قابوس (SQUH) ، کاردەکات.",
+        "لە کەرتی تایبەتدا، نەخۆشخانەی تایبەتی موسقات (JCI) ، نەخۆشخانەی ئاستەر شاڵ ئەل ڕافەح، نەخۆشخانەی بورجێل موسقات، و نەخۆشخانەی ستارکەر خزمەتگوزاری جراحاتی و منداڵبوون و چاودێری دەرەکی تایبەت بە دانیشتوان و سەردانیکاران دابین دەکەن.",
+        "لە دەرەوەی موسکات، چاودێریی رەوانەی هەرێم لە نەخۆشخانەی سوهار، نەخۆشخانەی نیزوا و نەخۆشخانەی سوڵتان قابوس لە سەلاحەوە بەستراوە."
       ]
     },
     "old-money-heritage": {
@@ -2373,7 +2622,10 @@
             "عومانی هاوتە پارفومەریا",
             "ئەل سیب، موسکات",
             "دامەزراوە لە ساڵی ١٩٨٣، ماڵی بۆنەی جیهان بەدرێژایی دروستکرا لە دەوری بۆنەی دوفاری و گوڵەی عومانی"
-          ]
+          ],
+          "name_fr": "Amouage - Maison de haute parfumerie et centre de visite",
+          "name_tr": "Amouage - Yüksek Parfümler Evi & Ziyaretçiler Merkezi",
+          "name_ckb": "Amouage - خانووی باڵای بۆن و ناوەندی سەردانیکەران"
         },
         {
           "name_en": "Omani Khanjar Silvercraft (UNESCO 2022)",
@@ -2403,7 +2655,10 @@
             "ماستەر فڵەرسمیتی & ئاڵای نیشتمانی",
             "نیزوا و موترای سوق",
             "لە لیستی میراتی کەلتوری نامەردیی یونیسکۆدا تۆمارکراوە؛ خەنجەری مەراسیمی زیوەی دەستی هەڵکەندراو"
-          ]
+          ],
+          "name_fr": "Le projet de loi sur les droits de l'homme (UNESCO 2022)",
+          "name_tr": "Omani Khanjar Silvercraft (UNESCO 2022)",
+          "name_ckb": "عومانی خانجاری سیمڤێرکرفت (یۆنێسکۆ 2022)"
         },
         {
           "name_en": "Dhofar Hojari Frankincense Harvest (Wadi Dawkah)",
@@ -2433,7 +2688,10 @@
             "میراتی کۆن لە ڕیشنی ئارۆماسی",
             "ده فڕ (سەلەح)",
             "بەرزترین رەزای بۆسویلیای پیرۆز لە جیهاندا لە درێژایی خاکی بۆسەی یونسکۆ کۆکراوەتەوە"
-          ]
+          ],
+          "name_fr": "Récolte de l'encens Dhofar Hojari (Wadi Dawkah)",
+          "name_tr": "Dhofar Hojari Buhur Hasat (Wadi Dawkah)",
+          "name_ckb": "دروخی بۆنی بۆنی دۆڕ هۆزاری (وادی داوک)"
         },
         {
           "name_en": "Jabal Akhdar Damask Rose Distillation",
@@ -2463,7 +2721,10 @@
             "کەشتییەکی شاخەوان",
             "ئەلبابال ئەلبەخدار (مارس-مائی)",
             "گوندەکانی شاخەی سەربەرزی کە ئاوی گوڵان کاری هونەری لە مۆکانە تەقلیدییەکاندا دەفرۆشن (الدهجان)"
-          ]
+          ],
+          "name_fr": "Destillation de roses de Damas à Jabal Akhdar",
+          "name_tr": "Jabal Akhdar Damask Gül Destilasyonu",
+          "name_ckb": "جەبال ئەحدار دیمەشق رز لێقاندن"
         },
         {
           "name_en": "Sur Traditional Dhow Shipyard",
@@ -2493,7 +2754,10 @@
             "کەشتیی دەریایی",
             "سور، باشوری شارقیه",
             "دوایین کارگەی دروستکردنی بەلەم لە دارە (Ghanjah & Sambuk) لە نیمچە دوورگەی عەرەبی"
-          ]
+          ],
+          "name_fr": "Sur chantier naval traditionnel de Dhow",
+          "name_tr": "Sur Geleneksel Dhow Gemisi Dükkanı",
+          "name_ckb": "Sur ناوچەى دەریاییى دۆى"
         },
         {
           "name_en": "Royal Opera House Muscat — Cultural Patronage",
@@ -2523,7 +2787,10 @@
             "مۆسیقای کلاسیک، ئۆپەرا و کاری هونەری",
             "شاتی ئەلقورم، موسکات",
             "سیمفۆنیی نێودەوڵەتی، ئۆپەرا و وەرزی مۆسیقای نەریتداری عومانی لە کۆشکی مارمۆر و تیک"
-          ]
+          ],
+          "name_fr": "La salle d'opéra royale de Muscat - Patronage culturel",
+          "name_tr": "Kraliyet Opera Binası Muscat - Kültürel Patronluk",
+          "name_ckb": "ئۆپەرە شاولییەکەی مۆسکات - پاڵپشتیی کولتووری"
         }
       ],
       "facts_en": [
@@ -2619,6 +2886,21 @@
           "title": "سەردانی کارگەی بەرهەمهێنانی ئامۆج",
           "text": "مۆسکات Manufactory & Visitor's Centre لە ئامۆج سەردانی سەرکردایەتی دەکات بۆ میراتە ماسیراسیۆنەکان و بوتڵکردن و بۆنەکان."
         }
+      ],
+      "intro_fr": [
+        "Oman est sans doute l'expression la plus pure du luxe du patrimoine calme et sans précipitation de la péninsule arabique. Son ambassadeur mondial le plus célèbre est Amouage - fondé à Muscat en 1983 sous le nom de \"The Gift of Kings\" pour raviver la haute parfumerie arabe en utilisant de rares parfums Dhofari Sacra, de la myrrhe et de la rose Jabal Akhdar Damasc.",
+        "La robe officielle omanienne porte une profondeur artisanale extraordinaire: le dishdasha omani brodé, le mussar de laine du Cachemire finement brodé à la main (turban) et le khanjar d'argent fabriqué à la main (daigne courbe traditionnelle inscrite sur la liste du patrimoine culturel immatériel de l'UNESCO en 2022), fabriqué par des maîtres d'argent à Nizwa et Mutrah.",
+        "Ce même raffinement discrète définit l'architecture omane, la construction de navires dhow à Sur et les concerts classiques à l'Opéra Royal de Muscat."
+      ],
+      "intro_tr": [
+        "Oman, Arap Yarımadasında sessiz, acelesiz miras lüksünün en saf ifadesidir. En ünlü küresel elçisi 1983 yılında 'Kralların Hediyesi' olarak Muscat'ta nadir Dhofari Sacra buhar, mirra ve Jabal Akhdar Damask gülünü kullanarak Arap haute parfumeri'sini canlandırmak için kurulmuştur.",
+        "Omani resmi elbise olağanüstü bir zanaat derinliği taşır: broderi Omani dishdasha, ince el örgü Kashmiri yün mussar (turban), ve el yapımı gümüş khanjar (UNESCO'nun Maddi Maddi Kültür Mirası listesine 2022 yılında yazılmış geleneksel eğri hançer), Nizwa ve Mutrah'daki usta gümüşçüler tarafından yapılmıştır.",
+        "Aynı hafif bir incelik Omani mimarisini, Sur'da dhow tekne yapımını ve Muscat Kraliyet Opera Evi'ndeki klasik konserleri tanımlıyor."
+      ],
+      "intro_ckb": [
+        "عومەن بە دیارە پاکترین دەربڕینی ئاسوودەیی و ئاسوودەیی و ئاسوودەیی لە نیمچە دوورگەی عەرەبییە. بەناوبانگترین باڵیۆزی جیهانیی ئەموەیە - لە ساڵی 1983 لە مسقط دامەزراوە وەک \" دیاری پاشاکان \" بۆ زیندووکردنەوەی عومانی بەرز بە بەکارهێنانی بۆنەی سەقەرە دۆڕی، مۆر و جەبال ئەحدار دماشق.",
+        "جلوبەرگی فەرمی عومانی قووڵاییەکی نایاب لە دەستی هەیە: دیشدەشا عومانییە دەستکاریکراوەکەی، مووسارێکی پڵاوی کشمیرییە (توربان) کە بە دەستی دەستکاری کراوە و خەنجەری زیوی دەستی (خەنجەری نەرمییە چەماوەی کە لە ساڵی 2022دا لە لیستی میراتی کەلتورییە نامەرجەستییەکانی یونیسکۆ تۆمارکراوە) کە لەلایەن کاری زێڕچەکەرانی نەژوا و مووتراوە دروستکراوە.",
+        "هەمان جوانکاریی کەمتەرخەم، تەلارسازی عومانی، دروستکردنی بەلەم لە سور و کۆنسێرتە کلاسیکەکانی ئۆپەرای شاڵ لە مسکات دیاری دەکات."
       ]
     },
     "luxury-private-services": {
@@ -2677,7 +2959,10 @@
             "کۆڕۆرتێکی فۆردی فۆردی (Ultra-Luxury Fjord Pool-Villa Resort)",
             "نیمچە دوورگەی موساندام",
             "ڤیلای تایبەت بۆ مەلەوانگە، بژاردەی هاتنی پارادلاید، نانخواردنی Sense on the Edge و گەشتەکانی دەریاگای تایبەت بۆ دەریا"
-          ]
+          ],
+          "name_fr": "Six senses , Zighy Bay",
+          "name_tr": "Altı Duygu Zighy Bay",
+          "name_ckb": "شەش هەست زێگی Bay"
         },
         {
           "name_en": "The Chedi Muscat",
@@ -2707,7 +2992,10 @@
             "کۆڕۆرتێکی تەلارسازیی ناسراو",
             "ئەل گوبرا، موسکات",
             "مەلەوانگەیەکی درێژ 103م، باخچەی زێن، کەناری تایبەت و گەرمیان"
-          ]
+          ],
+          "name_fr": "Le chedi muscat",
+          "name_tr": "Chedi Muscat",
+          "name_ckb": "چیدی ماسکت"
         },
         {
           "name_en": "Mandarin Oriental, Muscat",
@@ -2737,7 +3025,10 @@
             "فلیگشپی شەریکی فلیگشپی فلیگشپی شەریکی فلیگشپی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی شەریکی فلیگشپی",
             "شاتی ئەلقورم، موسکات",
             "ساڵی 2024 کراوەتەوە؛ سویتی دەریا، سپای ماندارین ئۆریانتال و نیشتەجێبوونە بەرھەمەکان"
-          ]
+          ],
+          "name_fr": "Mandarin Oriental, Muscat",
+          "name_tr": "Mandarin Oriental, Muscat",
+          "name_ckb": "ماندارین اورینتال، موسکات"
         },
         {
           "name_en": "Al Bustan Palace, a Ritz-Carlton Hotel",
@@ -2767,7 +3058,10 @@
             "کۆشکی دەریا",
             "ئەل بوستان، موسکات",
             "1 کلومێتر کەناری تایبەت لەنێوان بەردە کانی حەجار و کەنداوی عومەن؛ 38m atrium"
-          ]
+          ],
+          "name_fr": "Palais Al Bustan, hôtel Ritz-Carlton",
+          "name_tr": "Al Bustan Palace, Ritz-Carlton Oteli",
+          "name_ckb": "کۆشکی ئەل بوستان، هۆتێلێکی ڕیتز کارلتون"
         },
         {
           "name_en": "Anantara Al Jabal Al Akhdar Resort",
@@ -2797,7 +3091,10 @@
             "کۆڕۆرتێکی لوکسۆری Cliff-Edge",
             "جەبال ئەحدار (2,000m)",
             "یەکێک لە بەرزترین شوێنی پەنجا ئەستێرەی ڕۆژهەڵاتی ناوەڕاست؛ ڤیلای تایبەت بۆ مەلەوانگە لە لێواری چیاکان"
-          ]
+          ],
+          "name_fr": "Le complexe Anantara Al Jabal Al Akhdar",
+          "name_tr": "Anantara Al Jabal Al Akhdar Resort",
+          "name_ckb": "Anantara Al Jabal Al Akhdar Resort"
         },
         {
           "name_en": "Bank Muscat Private Banking",
@@ -2827,7 +3124,10 @@
             "بانکی تایبەت و بەڕێوەبردنی سامانی",
             "موسکات",
             "گەورەترین بانکی عومەن؛ بانکی تایبەت، ڕاوێژکاری دارایی و بینای نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Banque Muscat Banque privée",
+          "name_tr": "Bank Muscat Özel Bankacılık",
+          "name_ckb": "بانکی موسکات بانکی تایبەت"
         },
         {
           "name_en": "Muscat International Airport — Private Aviation / Jetex FBO",
@@ -2857,7 +3157,10 @@
             "فڕۆکە تایبەتەکان FBO & VIP Handling",
             "فڕۆکەخانەی نێودەوڵەتی موسکات (MCT)",
             "خانەقینێکی تایبەت بە VIP، دەرکردنی گومرگی/ کۆچکردن و پاڵپشتیی زەوی بۆ فڕۆکە تایبەتەکان"
-          ]
+          ],
+          "name_fr": "Aéroport international de Muscat - Aéronautique privée / Jetex FBO",
+          "name_tr": "Muscat Uluslararası Havaalanı - Özel Havacılık / Jetex FBO",
+          "name_ckb": "فڕۆکەخانەی نێودەوڵەتی موسکات - فڕۆکەخانەی تایبەت / Jetex FBO"
         }
       ],
       "facts_en": [
@@ -2962,6 +3265,21 @@
           "title": "یاسای بانکی ناوەندی عومەن",
           "text": "هەموو بانکە تایبەتەکانی عومەن لەلایەن بانکی ناوەندی عومەنەوە چاودێری دەکرێت (cbo.gov.om)."
         }
+      ],
+      "intro_fr": [
+        "Oman est célèbre dans le monde entier pour certaines des stations de luxe les plus distinctes du Moyen-Orient, où la nature est immergée - qui combinent des canyons de montagne, des fjords isolés et des plages tranquilles avec une hospitalité omane chaleureuse et discrète.",
+        "Les sanctuaires phares incluent Six Senses Zighy Bay (Musandam), le Chedi Muscat, Mandarin Oriental, Muscat, Al Bustan Palace (un hôtel Ritz-Carlton), Anantara Al Jabal Al Akhdar Resort (à une altitude de 2000 m) et Alila Jabal Akhdar.",
+        "La banque privée est ancrée par Bank Muscat Private Banking (Al Jawhar / Private), la Banque nationale d'Oman (NBO Sadara) et la Banque Dhofar, tandis que l'aviation privée utilise le terminal exécutif / VIP dédié à l'aéroport international de Muscat (MCT)."
+      ],
+      "intro_tr": [
+        "Oman, Orta Doğu'daki en belirgin doğa içindeki lüks tatil merkezlerinden biriyle dünya çapında ünlüdür. Dağ kanyonları, gizlice dağlı fiyordlar ve sakin plajlar, sıcak, az sayılan Omani misafirperverliği ile birleştirir.",
+        "Bayrakları arasında Six Senses Zighy Bay (Musandam), The Chedi Muscat, Mandarin Oriental, Muscat, Al Bustan Palace (Ritz-Carlton Oteli), Anantara Al Jabal Al Akhdar Resort (2000 m yüksekliğinde) ve Alila Jabal Akhdar bulunmaktadır.",
+        "Özel bankacılık Bank Muscat Private Banking (Al Jawhar / Private), National Bank of Oman (NBO Sadara) ve Bank Dhofar tarafından desteklenirken, özel havacılık Muscat Uluslararası Havaalanı (MCT) ' deki özel İcracı / VIP Terminal kullanır."
+      ],
+      "intro_ckb": [
+        "عومەن لە جیهاندا بەناوبانگە بۆ هەندێک لە تایبەتترین شوێنی نیشتەجێبوونی نایاب لە ڕۆژهەڵاتی ناوەڕاستدا کە بە سروشتییەوە تێدابووە - کە کەڵی شاخەکان، فیۆردە دابڕاوەکان و کەنارەکانی ئارام لەگەڵ میوانداری گەرم و کەموکوڕی عومانی پێکەوە دەبەستێت.",
+        "ناوبانگەکانی سەرەکی بریتین لە: Six Senses Zighy Bay (Musandam) ، The Chedi Muscat، Mandarin Oriental، Muscat، Al Bustan Palace (وتێلێکی Ritz-Carlton) ، Anantara Al Jabal Al Akhdar Resort (لە بەرزایی ٢٠٠٠ مەتر) و Alila Jabal Akhdar.",
+        "بانکی تایبەت لە لایەن بانکی موسەکات بانکی تایبەت (ال جواهر / تایبەت) ، بانکی نیشتمانی عومەن (NBO Sadara) و بانکی دھوفەرەوە بەستراوە، هاوکات فڕۆکەخانەی تایبەت لە مەرکەخانەی نێودەوڵەتی موسەکات (MCT) لە تایبەت بە کارگێڕی / VIP بەکاردەهێنێت."
       ]
     },
     "cities-neighbourhoods": {
@@ -3020,7 +3338,10 @@
             "موسکات",
             "سەرمایەی کەناراوەی سپیکراو لە بەرزایی کەم",
             "کۆشکی ئەلعالم، موترە کۆرنش و سوق، ئۆپەرای شاڵ، مزگەوتی گەورە و ئەل موج"
-          ]
+          ],
+          "name_fr": "Muscat (Ancien Muscat, Mutrah, Qurum et Al Mouj)",
+          "name_tr": "Muscat (Old Muscat, Mutrah, Qurum & Al Mouj)",
+          "name_ckb": "موسکات (موسکات کۆن، موترا، قوروم و ئەل موج)"
         },
         {
           "name_en": "Salalah & Dhofar Coast",
@@ -3050,7 +3371,10 @@
             "ده فڕ",
             "پایتەختی سەوزی مۆنسۆنی باشوور",
             "خاكی بۆن (یۆنێسكۆ) ، وادەی دەرباتی، وەرزی ئەل موغسال و خەریف"
-          ]
+          ],
+          "name_fr": "Salalah et Dhofar Coast",
+          "name_tr": "Salalah & Dhofar Kıyısı",
+          "name_ckb": "سەلاح و کەناری دهوفەر"
         },
         {
           "name_en": "Nizwa & Al Jabal Al Akhdar",
@@ -3080,7 +3404,10 @@
             "ئەل دەخیلییە",
             "پایتەختی ناوخۆی مێژوویی و بەرزایییەکی شاخاوی 2000 مەتری سارد",
             "قەڵای نیزوا و سوق، قەڵای به لا (یۆنێسکۆ) ، گوندەکانی گوڵ و جەبال شام"
-          ]
+          ],
+          "name_fr": "Nizwa et Al Jabal Al Akhdar",
+          "name_tr": "Nizwa & Al Jabal Al Akhdar",
+          "name_ckb": "نیزوا و ئەلبابال ئەلبەخدار"
         },
         {
           "name_en": "Sohar",
@@ -3110,7 +3437,10 @@
             "باکووری ئەل باتینا",
             "شارێکی مێژوویی دەریایی و ناوەندی پیشەسازی/ بەندەری باکوور",
             "بەندەری سوخار، ناوچەی سوخار ئازاد و قەڵای سوخار"
-          ]
+          ],
+          "name_fr": "Sohar",
+          "name_tr": "Sohar",
+          "name_ckb": "سوهار"
         },
         {
           "name_en": "Sur & Ras Al Jinz",
@@ -3140,7 +3470,10 @@
             "باشوری ئەل شارقیە",
             "شارۆچکەی دابۆ و پارێزگای کوریلەی سەوز",
             "باخچەی سور دوو، شاری کۆنی قەڵات (یۆنێسکۆ) و ئاسایشی کوریلەکانی ڕاس ئەل جینز"
-          ]
+          ],
+          "name_fr": "Sur & Ras Al Jinz",
+          "name_tr": "Sur & Ras Al Jinz",
+          "name_ckb": "سور و ڕاس ئەل جینز"
         },
         {
           "name_en": "Khasab & Musandam Peninsula",
@@ -3170,7 +3503,10 @@
             "موساندام",
             "فیۆردە کەناراوەکانی باکووریی ڕاماتیک (خۆرس) لە گەرووی هورمز",
             "گەشتەکانی خور شام دۆی، قەڵای خەساب و شەش سینس زێگی"
-          ]
+          ],
+          "name_fr": "Khasab et la péninsule de Musandam",
+          "name_tr": "Khasab & Musandam Yarımadası",
+          "name_ckb": "خەساب و نیوزیری موساندام"
         },
         {
           "name_en": "Duqm",
@@ -3200,7 +3536,10 @@
             "ئەل وۆستا",
             "شاری پیشەسازی و لۆجستی و هایدرۆجی سەوز لە دەریای عەرەبی پلاندانراوە",
             "سێزاد، دەروازەی دوقم و باخچەی بەردەی دوقم"
-          ]
+          ],
+          "name_fr": "Duqm",
+          "name_tr": "Duqm",
+          "name_ckb": "دوقم"
         },
         {
           "name_en": "Bidiyah & Sharqiyah Sands",
@@ -3230,7 +3569,10 @@
             "باکووری ئەل شارقیە",
             "دۆناکانی چۆڵەوانی زێڕین و کەمپەکانی چۆڵەوانی بێدووین",
             "کەمپەکانی بیابان، گەڕانەوەی دۆنا و ئاوەدانی وادی بانی خالید"
-          ]
+          ],
+          "name_fr": "Les sables de Bidiyah et Sharqiyah",
+          "name_tr": "Bidiyah & Sharqiyah Sands",
+          "name_ckb": "تۆری بیدییا و شارکییا"
         }
       ],
       "facts_en": [
@@ -3317,6 +3659,21 @@
           "title": "وەرزی خەریف (سەڵاح)",
           "text": "لە کۆتایی مانگی حوزەیرانەوە تا سەرەتای مانگی ئەیلول، مۆسنۆی خوارووی خۆرئاوای خەریف، هەورێکی سارد، ئاوەڕۆ و سەوزەی پڕ لە سەروەت بۆ سەلاح و دۆفەر دەهێنێت."
         }
+      ],
+      "intro_fr": [
+        "L'Oman est divisé en onze gouvernoratés qui englobent la plus grande diversité géographique de la péninsule arabe: des falaises de type fjord à Musandam, une côte blanchie de Muscat, la chaîne de montagnes d'Al Hajar de 3000 mètres, les dunes dorées des sables de Sharqiyah et les montagnes du sud de Dhofar.",
+        "Muscat s'étend le long de 50 km de côte de l'ancien Muscat et Mutrah historique à travers Qurum, Shatti Al-Qurm et Al Khuwair jusqu'à l'actuel Al Mouj et Seeb.",
+        "Au sud, Salalah se transforme pendant la mousson Khareef de juin à septembre en une retraite de plateau vert brumeux unique dans le golfe, tandis que Sohar et Duqm ancrent les couloirs industriels et maritimes d'Oman."
+      ],
+      "intro_tr": [
+        "Oman, Arap Yarımadasında en dramatik coğrafi çeşitliliği kapsayan on bir yönetime ayrılmıştır: Musandam'daki dramatik fiyord benzeri uçurumlar, beyazlatılmış kıyı Muscat, 3.000 metrelik Al Hajar dağ zinciri, Sharqiyah Kumlarının altın dünyeleri ve musonlu yeşil güney dağları Dhofar.",
+        "Muscat, tarihi Eski Muscat ve Mutrah'dan Kurum, Shatti Al-Qurm ve Al Khuwair'e doğru modern Al Mouj ve Seeb'e kadar 50 km kıyı şeridi boyunca uzanır.",
+        "Güneyde, Salalah Haziran-Eylül Khareef musonu sırasında Körfez'de benzersiz bir sisli yeşil dağlık bir çekilgiye dönüşürken, Sohar ve Duqm Omandanın endüstriyel ve deniz koridorlarını demirleştiriyor."
+      ],
+      "intro_ckb": [
+        "عومەن دابەشکراوە بەسەر یەکدە پارێزگا کە زۆرترین جیاوازی جوگرافیی لە نیمچە دوورگەی عەرەبی گرتووەتەوە: چڕکاوەکانی دەروازەی فیۆرد لە موساندام، مەسکات کەناراوەی سپی کراو، زنجیرە چیای 3000 مەتری ئەلحاجار، دۆونە زێڕینەکانی شاریقیە و شاخەکانی باشووری دۆفەر کە بە رەشەی مۆنسۆنەوە سەوزراون.",
+        "مسقط لە درێژەی 50 کیلۆمەتری کەناراوێژدا لە مسقطی کۆن و موترە لە ڕێگەی کوروم، شاتی ئەلکورم و ئەلخواعیرەوە تا مۆدێرن ئەل موج و سیب درێژە دەدات. ناوخۆی نیزوا وەک پایتەختی فەرهەنگی ئەلدەخلییە و دەروازەی جەبال ئەخدار و جەبال شامس خزمەت دەکات.",
+        "لە باشووردا، سەلاح لە ماوەی مانسیۆنی خەریف لە مانگی حوزەیران و ئەیلولی ساڵدا دەگۆڕێت بۆ پەنابەری بەرزایی سەوزی کە تایبەتە بە کەنداو، لە کاتێکدا سوهار و دوقم لە کۆریۆری پیشەسازی و دەریایی عومەندا بەستەریان گرتووە."
       ]
     },
     "boutiques-shopping": {
@@ -3375,7 +3732,10 @@
             "گالری بوتیک لوکسوری",
             "شاتی ئەلقورم، موسکات",
             "٥٠+ بوتیکێکی لوکس، ئامۆج، زیوەری جوان، هونەری عومانی و خواردنەوەی ئەل ئەنگھام"
-          ]
+          ],
+          "name_fr": "Galerie de l'Opéra (Royal Opera House Muscat)",
+          "name_tr": "Opera Galerisi (Muskati Kraliyet Opera Binası)",
+          "name_ckb": "گالری ئۆپەرا (ئۆپەرای شاولی مۆسکات)"
         },
         {
           "name_en": "Mall of Oman",
@@ -3405,7 +3765,10 @@
             "میگا مۆڵی باڵکان",
             "باواشاری، موسکات",
             "گەورەترین مۆڵی عومانی (~ 350 دوکان) ، ناوەندە سەرەکییەکانی مۆدی نێودەوڵەتی، خواردن و سەفر عومانی"
-          ]
+          ],
+          "name_fr": "Centre commercial d'Oman",
+          "name_tr": "Oman'ın alışveriş merkezi",
+          "name_ckb": "مۆڵ لە عومەن"
         },
         {
           "name_en": "The Walk — Al Mouj Muscat",
@@ -3435,7 +3798,10 @@
             "دەریا دەریا دەریا دەریا",
             "ئەل مۆج، سیب",
             "بوتیک و کافێ تایبەت و ڕێستۆرانتەکانی کەناری دەریا"
-          ]
+          ],
+          "name_fr": "La marche à Al Mouj Muscat",
+          "name_tr": "Yürüyüş - Al Mouj Muscat",
+          "name_ckb": "ڕێپێوان - ئەل موج موسکات"
         },
         {
           "name_en": "Oman Avenues Mall",
@@ -3465,7 +3831,10 @@
             "بازاڕی بچوک و شێوازی ژیان",
             "باواشاری، موسکات",
             "مۆدی نێودەوڵەتی، ئەلکترۆنی، جوانی و خواردنی خێزان لە ناوەندی موسکات"
-          ]
+          ],
+          "name_fr": "Le centre commercial Oman Avenues",
+          "name_tr": "Oman Avenues Mall",
+          "name_ckb": "مۆڵگای عومانی"
         },
         {
           "name_en": "Mutrah Souq",
@@ -3495,7 +3864,10 @@
             "سۆقێکی مێژوویی و دابونەریتی",
             "مۆترا کۆرنش، موسکات",
             "یەکێک لە کۆنترین بازاڕەکانی عەرەبستان: بۆن، زێڕ، خەنجەرەکانی زیو، توێکڵ و مێرمۆز"
-          ]
+          ],
+          "name_fr": "Mutrah Souq",
+          "name_tr": "Mutrah Souq",
+          "name_ckb": "موترای سوق"
         },
         {
           "name_en": "Nizwa Souq",
@@ -3525,7 +3897,10 @@
             "بازاڕی ناوخۆی مێژوویی",
             "نیزوا، ئەل دەخیلییە",
             "ناسراوە بۆ هەلوا عومانی، گڵۆپکاری بەلا، خورما، زیو و نیجارەی بەیانی هەینی"
-          ]
+          ],
+          "name_fr": "Nizwa Souq",
+          "name_tr": "Nizwa Souq",
+          "name_ckb": "نیزوا سوق"
         }
       ],
       "facts_en": [
@@ -3621,6 +3996,21 @@
           "title": "دەستەی پاراستنی بەکاربەران",
           "text": "نرخی خرده وه و دروستیی بەرهەمەکان لەلایەن دەزگای پاراستنی کڕیارەوە چاودێری دەکرێت (cpa.gov.om، بێ باج 80077997)."
         }
+      ],
+      "intro_fr": [
+        "Les boutiques d'Oman équilibrent les centres commerciaux modernes contemporains de Muscat avec deux des soucs traditionnels les plus atmosphériques de la péninsule arabique.",
+        "Le centre commercial international à grande échelle est ancré par le Mall of Oman (le navire phare de Majid Al Futtaim à Bawshar, avec plus de 350 magasins et Snow Oman), Oman Avenues Mall, City Centre Muscat et la promenade au bord de l'eau de The Walk à Al Mouj Muscat.",
+        "Pour l'encens authentique, les khanjars d'argent, les halwa omani, les mussars de pashmina et l'or 21K, Mutrah Souq sur le bord de mer de Muscat et Nizwa Souq à l'intérieur restent indispensables."
+      ],
+      "intro_tr": [
+        "Oman'da alışveriş yapmak, Muscat'taki çağdaş modern alışveriş merkezlerini Arap Yarımadasının en atmosferik geleneksel iki souq ile dengelemiştir.",
+        "Büyük ölçekli uluslararası perakende, Oman Mall'i (Bawshar'daki Majid Al Futtaim'in 350+ mağazası ve Kar Oman'ı) , Oman Avenues Mall, City Centre Muscat ve Al Mouj Muscat'taki The Walk'ın deniz kenarında bir promenada yer almaktadır.",
+        "Gerçek buhur, gümüş khanjar, Omani halwa, pashmina mussars ve 21K altın için, Muscat kenarındaki Mutrah Souq ve içindeki Nizwa Souq kaçırılmamalıdır."
+      ],
+      "intro_ckb": [
+        "بازاڕکردن لە عومەن هاوسەنگیی لەگەڵ دوو مۆڵ مۆدێرن و مۆڵ لە مسقط لەگەڵ دوو لە سۆکیە نەرمەتییە کەش و هەواییەکانی نیمچە دوورگەی عەرەبی. بۆ بوتیکەکانی لوکس، عومانی هاوت پرۆمفێرینی (اموژ) ، کاتژمێرە جوانەکان و دەستکاریی تایبەت، ئۆپەرا گالریای ئۆپەرای شاڵ لە ئۆپەرا هاوس مۆسکات باشترین ناونیشانی پایتەختە.",
+        "بازاڕی بازرگانی نێودەوڵەتی گەورە لە مۆڵ ئۆمان (شەمەندەفەری سەرەکی مەجید الفوتیم لە باوشار، کە 350+ دوکان و بەفر ئۆمان) ، مۆڵ ئۆمان ئەڤینۆس، سەنتەری شاری موسکت و دەریاچەمەی دەریاچەمەی (دۆچکە لە ئەل موج موسکت) بەستراوە.",
+        "بۆ بۆنی ڕاستەقینە، خانجاری چەکی، هەلوا عومانی، موشاری پەشمینا، و زێڕە 21K، موترای سوق لە کەناری دەریا و نیزوا سوق لە ناوخۆدا، جێگەی دەستکەوتنین."
       ]
     },
     "city-guidelines": {
@@ -3679,7 +4069,10 @@
             "جلوبەرگێکی بێبەردەوش کە شان و زانوانی لە مۆڵ و سوکان و گوندەکان دەگرێتەوە",
             "تەنانەت لە شوێنی مەلەوانی گشتی (بۆ نموونە (وادی شاب) ، کاتێک بە ڕێزییەوە دەڕوات لە گوندەکاندا، بپۆشە؛ ژنان پێویستیان بە بەرگێکی سەر و بازنەیەکی درێژ هەیە لە نێو مزگەوتی گەورەی سوڵتان قابوسدا",
             "وەزارەتی دەرەوەی وڵات / ئەزموون عومەن"
-          ]
+          ],
+          "name_fr": "La tenue et la modestie",
+          "name_tr": "Giyim Kuralı ve Köy Haddinibilme",
+          "name_ckb": "شێوازی جلوبەرگ و بێگەردەیی"
         },
         {
           "name_en": "Alcohol & Zero-Tolerance Driving",
@@ -3709,7 +4102,10 @@
             "تەنها لە هۆتێل و ڕێستۆرانتەکانی مۆڵەتی پێ دراوە (لە تەمەنی 21 ساڵ زیاتر) ؛ لێبوردنی سفر بۆ شۆفێری خواردنەوە",
             "سەکرێدانی گشتی تاوانێکە؛ دانیشتوانی موسوڵمان پێویستیان بە مۆڵەت هەیە بۆ کڕینی خانوو",
             "ROP / وەزارەتی دەرەوەی"
-          ]
+          ],
+          "name_fr": "Alcool et conduite sans tolérance",
+          "name_tr": "Alkol ve sıfır toleranslı araba kullanmak",
+          "name_ckb": "شۆفێری خواردنەوەی کحول و خۆڕاگریی سڕین"
         },
         {
           "name_en": "Photography & Drone Restrictions",
@@ -3739,7 +4135,10 @@
             "هەمیشە پێش وێنەگرتنی دانیشتوانی ناوچەکە پرسیار بکە؛ هەرگیز وێنە مەدە لە کۆشکی شاڵەتی، سەربازی، پۆلیس یان بینای ئەمنی",
             "هاوردەکردنی فڕۆکە بێ فڕۆکەوانەکان یان فڕۆکەوانیکردنیان بەبێ مۆڵەتی پێشووی دەستەی فڕۆکەخانەی مەدەنی (CAA) عومەن بە توندی قەدەغەیە",
             "CAA / ROP"
-          ]
+          ],
+          "name_fr": "Photographie et restrictions sur les drones",
+          "name_tr": "Fotoğrafçılık ve Drone Sınırları",
+          "name_ckb": "وێنەگرتن و ڕێگریکردن لە فڕۆکە بێ فڕۆکەوانەکان"
         },
         {
           "name_en": "Emergency Number 9999",
@@ -3769,7 +4168,10 @@
             "9999 بۆ پۆلیسی شاڵانی عومەن، فریاکەوتن و بەرگری شارستانی لە سەرتاسەری وڵات",
             "24 / 7 بە زمانی عەرەبی و ئینگلیزی کاردەکات؛ 1444 بۆ وەزارەتی تەندروستی",
             "حکومەتی"
-          ]
+          ],
+          "name_fr": "Numéro d'urgence 9999",
+          "name_tr": "Acil durum numarası 9999",
+          "name_ckb": "ژمارەی فریاکەوتن 9999"
         },
         {
           "name_en": "Wadi Flash-Flood & Mountain Driving Safety",
@@ -3799,7 +4201,10 @@
             "هەرگیز هەوڵ مەدە کە لە وادی ژێرئاودا تێپەڕیت (نا یاسایی و مەترسیدارە) ؛ 4WD بۆ خاڵى پشکنینی پۆلیسی جەبال ئەحدار زۆرەملەیە",
             "ئاگادارییەکانی کەشناسی عومەن (met.gov.om) پێش گەشتکردن بۆ بیابان یان شاخەکان پشکنین بکە",
             "ROP / CAA"
-          ]
+          ],
+          "name_fr": "Sécurité de la conduite en montagne et des inondations de Wadi",
+          "name_tr": "Wadi Flaş Tufan ve Dağ Sürüşü Güvenliği",
+          "name_ckb": "سەلامەتی شۆفێری شاخ و ئاو و ئاو"
         },
         {
           "name_en": "Ramadan Etiquette",
@@ -3829,7 +4234,10 @@
             "لە کاتی ڕۆژوو خواردنەوە و خواردنەوە و جگەرەکێشان لە خەڵکدا قەدەغە نەکرێت",
             "پێشێلکارییەکان سزا یاساییان پێدەکەوێتەوە؛ هۆتێلەکان بە شێوەیەکی نهێنی لە ژوورەوە خزمەتیان بە میوانانی نەخواردن دەکات",
             "ئەزموونی عومەن"
-          ]
+          ],
+          "name_fr": "Étiquette du Ramadan",
+          "name_tr": "Ramazan Etiketi",
+          "name_ckb": "ڕێژەی ڕەمەزان"
         },
         {
           "name_en": "Currency, Workweek & Electricity",
@@ -3859,7 +4267,10 @@
             "ریالەکەی عومانی (OMR، بە OMR 0.385 = USD 1؛ 1000 baisa) ؛ کۆتایی هەفتەی فەرمی هەینی-شەممە",
             "سۆکتەکانی جۆری G (یەکیەتی یەکگرتوو لە سێ پێن) ، 240V / 50Hz؛ Omantel, Ooredoo Oman & Vodafone Oman 5G",
             "CBO"
-          ]
+          ],
+          "name_fr": "La monnaie, la semaine de travail et l'électricité",
+          "name_tr": "Para, İş Haftası ve Elektrik",
+          "name_ckb": "دراو، هەفتەی کار و کارەبا"
         }
       ],
       "facts_en": [
@@ -3955,6 +4366,21 @@
           "title": "ڕیشەیی و شۆردنی ئۆتۆمبێل",
           "text": "عومەن شانازییە شارستانییەکان بە شەقامە پاکەکان دەکات - و ROP دەتوانێت ئۆتۆمبێلەکانی شۆفێری لە موسکاتدا بە گڵ و خۆڵێکی قورس و خۆڵکەوە هەڵبگرێت."
         }
+      ],
+      "intro_fr": [
+        "L'Oman est largement considéré comme l'un des pays les plus sûrs, les plus polis et les plus accueillants du monde.",
+        "Les directives officielles sur les voyages et les situations d'urgence sont publiées par le ministère des Affaires étrangères d'Oman (fm.gov.om) et le portail du gouvernement d'Oman (gov.om).",
+        "Voici les sept règles pratiques essentielles pour les résidents et les visiteurs d'Oman."
+      ],
+      "intro_tr": [
+        "Oman, dünyanın en güvenli, kibar ve en konuksever ülkelerinden biri olarak kabul edilir. Kamu etiketi, sakin bir kibarlık, özellikle plaj istasyonlarının dışında ve dağ veya kırsal köylerdeki mütevazı giyim ve Omani geleneklerine ve doğal ortamlara derin saygı göstermeyi vurguluyor.",
+        "Oman Dışişleri Bakanlığı (fm.gov.om) ve Oman Hükümet Portalı (gov.om) tarafından resmi seyahat ve acil durum rehberliği yayınlanır. Her ziyaretçinin dikkat etmesi gereken pratik yerel bir kural, yağmur fırtınası sırasında akıcı vadileri asla geçmemektir.",
+        "Aşağıda Oman'da yaşayanlar ve ziyaretçiler için yedi temel pratik kural belirtildi."
+      ],
+      "intro_ckb": [
+        "عومەن بە شێوەیەکی بەربڵاو بە یەکێک لە سەلامەتترین و ئەدەب و میوانداریترین وڵاتانی جیهان دادەنرێت. ڕەفتاری گشتی جەخت لەسەر نەرمەتی ئارام و جلوبەرگی بێگەرد دەکاتەوە - بەتایبەت لە دەرەوەی شوێنی کەناراو و گوندەکانی شاخ و گوندەکان - و ڕێزێکی قووڵ لە نەریت و ژینگەی سروشتی عومەن دەدات.",
+        "ڕێنمایی فەرمی گەشت و فریاکەوتن لەلایەن وەزارەتی دەرەوەی عومەن (fm.gov.om) و دەروازەی حکومەتی عومەن (gov.om) بڵاوکراوەتەوە. یاسایەکی کارپێکراوی ناوخۆیی کە پێویستە هەموو سەردانیکەرێک گوێ لەبگرێت، سەلامەتی وادییە لە کاتی شەپۆل: لە کاتی شەپۆلەکاندا هەرگیز لە وادییەکاندا تێپەڕن، چونکە سزای قورس و مەترسییەکی قورس جێبەجێ دەکرێت.",
+        "لە خوارەوە حەوت یاسای سەرەکیی کرداری بۆ دانیشتوان و سەردانیکەرانی عومەن دانراوە."
       ]
     },
     "robotics": {
@@ -4013,7 +4439,10 @@
             "مەکاترانکس، کۆنترۆڵ و ڕۆبۆتیکی خۆبەڕێوەبەری ئەکادیمی",
             "ئەلخود، موسکات",
             "پێشەنگترین توێژینەوەی عومانی لە بواری ڕۆبۆتیک، سیستەمی خۆبەڕێوەبەری، بینینی کۆمپیوتەر و کشتوکاڵی زیرەک"
-          ]
+          ],
+          "name_fr": "Université Sultan Qaboos (SQU) - Collège d'ingénierie",
+          "name_tr": "Sultan Qaboos Üniversitesi (SQU) - Mühendislik Koleji",
+          "name_ckb": "زانکۆی سوڵتان قابوس (SQU) - کۆلێژی ئەندازیاری"
         },
         {
           "name_en": "MTCIT — National Program for AI & Advanced Digital Technologies",
@@ -4043,7 +4472,10 @@
             "سیاسەتی نیشتمانی، ئیتلاعاتی ئەعلی و پەناگەیاندنی پێشکەوتوو (2024-2026)",
             "موسکات",
             "هەماهەنگیی ئیتلاعاتی نیشتمانی، فڕۆکەوانی ڕۆبۆتیک، تەکنەلۆژیای ئاسمانی و خێرای ئابووری دیجیتاڵی"
-          ]
+          ],
+          "name_fr": "MTCIT - Programme national pour l'IA et les technologies numériques avancées",
+          "name_tr": "MTCIT - Ulusal Yapay zeka ve Gelişmiş Dijital Teknolojiler Programı",
+          "name_ckb": "MTCIT - بەرنامەی نیشتمانی بۆ ئاین ئای و تەکنەلۆژیای دیجیتاڵی پێشکەوتوو"
         },
         {
           "name_en": "Innovation Park Muscat (MOHERI)",
@@ -4073,7 +4505,10 @@
             "پارکی توێژینەوە و گەشەپێدان و ئینکوباسیۆنی تەکنەلۆژیای قووڵ",
             "ئەلخود (لە نزیک SQU) ، موسکات",
             "ناوەندی نیشتمانی توێژینەوە و گەشەپێدان کە تایبەتە بە وزە و خۆراک/بایۆ تەکنۆلۆژیا و تەندروستی و داهێنانی ئەندازیاری"
-          ]
+          ],
+          "name_fr": "Parque de l'innovation de Muscat (MOHERI)",
+          "name_tr": "Müslüman Yenilik Parkı (MOHERI)",
+          "name_ckb": "پارکی داهێنان موسکات (MOHERI)"
         },
         {
           "name_en": "University of Technology and Applied Sciences (UTAS)",
@@ -4103,7 +4538,10 @@
             "ئەندازیاری کاری & ڕۆبۆتی گەنج",
             "مۆسکات و کەمپۆزەکانی وڵات",
             "زانکۆی نیشتمانی ئەندازیاری کاری کە کارگەکانی ڕۆبۆتیک بەڕێوە دەبات و کێبڕکێی نیشتمانی"
-          ]
+          ],
+          "name_fr": "Université de technologie et des sciences appliquées (UTAS)",
+          "name_tr": "Teknoloji ve Uygulamalı Bilimler Üniversitesi (UTAS)",
+          "name_ckb": "زانکۆی تەکنەلۆژیا و زانستیە بەرێنراوەکان (UTAS)"
         },
         {
           "name_en": "Petroleum Development Oman (PDO) — Industrial Automation & Drones",
@@ -4133,7 +4571,10 @@
             "ڕۆبۆتیزمی بواری وزە و پشکنینی خۆبەڕێوەبەری",
             "مۆسکات و مۆڵەتی ناوخۆ",
             "بڵاوکردنەوەی پشکنینی بێ فڕۆکەوانی و ڕۆبۆتی لە سەروو بۆریەکانی کێڵگەی نەوت و وێستگە سەربازییەکانی خۆر"
-          ]
+          ],
+          "name_fr": "Développement pétrolier Oman (ODP) - Automatisation industrielle et drones",
+          "name_tr": "Petrol Geliştirme Oman (PDO) - Endüstriyel Otomasyon & Drones",
+          "name_ckb": "گەشەپێدانی نەوتی عومەن (PDO) - ئۆتۆماتیزمی پیشەسازی و فڕۆکە بێفڕۆکەوانەکان"
         }
       ],
       "facts_en": [
@@ -4209,6 +4650,21 @@
           "title": "MTCIT 2024-2026 خولی جێبەجێکردنی",
           "text": "بەرنامەی نیشتمانی MTCIT بۆ AI و تەکنەلۆژیای دیجیتاڵی پێشکەوتوو تا کۆتایی ساڵی 2026 بەڕێوەدەچێت، کە ئامانج لە ئۆتۆماتیزمی کاری لە لۆجستیک، بەندەر و تەندروستی و وزەیە."
         }
+      ],
+      "intro_fr": [
+        "La robotique en Oman est ancrée dans les laboratoires d'ingénierie universitaires, les programmes nationaux STEM du ministère des Transports, des Communications et des Technologies de l'Information (MTCIT) et l'automatisation industrielle dans les secteurs de l'énergie et des ports du Sultanat.",
+        "L'Université Sultan Qaboos (SQU) et l'Université de technologie et des sciences appliquées (UTAS) mènent la mécatronique académique, les systèmes autonomes et la recherche en robotique agricole/marine, tandis que le parc d'innovation d'Oman (Innovation Park Muscat) soutient les startups technologiques appliquées.",
+        "Dans l'industrie, le développement pétrolier Oman (DPO) et OQ déploient des drones d'inspection autonomes et des robots de surveillance sur le terrain sur les actifs pétroliers, gaziers et solaires."
+      ],
+      "intro_tr": [
+        "Oman'daki robotlar üniversite mühendislik laboratuvarlarında, ulaşım, iletişim ve bilgi teknolojisi bakanlığı (MTCIT) altında ulusal STEM programlarında ve Sultanat'ın enerji ve liman sektörlerinde endüstriyel otomasyonda yer almaktadır.",
+        "Sultan Qaboos Üniversitesi (SQU) ve Teknoloji ve UTM Üniversitesi (UTAS) akademik mekatronik, otonom sistemler ve tarım/deniz robotu araştırmalarını yönetiyorken, Oman İnovasyon Parkı (İnovasyon Parkı Muscat) uygulanan derin teknoloji başlangıçlarını destekliyor.",
+        "Sanayi sektöründe Petrol Geliştirme Oman (PDO) ve OQ, petrol, gaz ve güneş varlıklarında özerk denetim dronları ve alan izleme robotlarını kullanmaktadır."
+      ],
+      "intro_ckb": [
+        "ڕۆبۆتیک لە عومەن لە تاقیگەکانی ئەندازیاری زانکۆ، بەرنامە نیشتمانییەکانی STEM لەژێر وەزارەتی گواستنەوە و پەیوەندی و تەکنەلۆژیای زانیاری (MTCIT) و ئۆتۆماتیزەکردنی پیشەسازی لە کەرتی وزە و بەندەرەکانی سوڵتاناتدا جێگیرە.",
+        "زانکۆی سوڵتان قابوس (SQU) و زانکۆی تەکنەلۆژیا و زانستە بەکارهێنراوەکان (UTAS) پێشەنگ لە لێکۆڵینەوەى میکاترانکسى ئەکادیمی، سیستەمە خۆبەڕێوەبەرییەکان و ڕۆبۆتیکى کشتوکاڵ و دەریایی، لەکاتێکدا پارکی داهێنانى عومان (پارکی داهێنانى موسکات) پشتگیری لە دەستپێکردنى تەکنەلۆژیای قووڵ دەکات.",
+        "لە پیشەسازی دا، ئۆمان و ئۆقۆ لە بواری گەشەپێدانی نەوتی و گاز و سامانی خۆردا فڕۆکە بێفڕۆکەوانەکانی پشکنین و ڕۆبۆتیکی چاودێریی مەیدانی بەخۆڕایی بەکاردەهێنن."
       ]
     },
     "embodied-ai": {
@@ -4270,7 +4726,10 @@
             "جێبەجێکردنی نەتەوەیی هوشیاری، حوکمڕانی و فڕۆکەکانی کەرت",
             "موسکات",
             "بەرنامەی نیشتمانی چالاک (2024-2026)"
-          ]
+          ],
+          "name_fr": "MTCIT - Programme Oman pour l'IA et l'avenir numérique (2024-2026)",
+          "name_tr": "MTCIT - Oman AI & Dijital Gelecek Programı (2024-2026)",
+          "name_ckb": "MTCIT - بەرنامەی عومانی ئای ئای و ئایندەی دیجیتاڵی (2024-2026)"
         },
         {
           "name_en": "Sultan Qaboos University (SQU) — AI & Robotics Research",
@@ -4300,7 +4759,10 @@
             "بینینی کۆمپیوتەری ئەکادیمی، ڕۆبۆتیک و سیستەمی خۆبەڕێوەبەری",
             "موسکات",
             "توێژینەوەی زانکۆی نیشتمانی چالاک"
-          ]
+          ],
+          "name_fr": "Université Sultan Qaboos (SQU) - recherche sur l'IA et la robotique",
+          "name_tr": "Sultan Qaboos Üniversitesi (SQU) - AI & Robotik Araştırmaları",
+          "name_ckb": "زانکۆی سوڵتان قابوس (SQU) - توێژینەوەی ئیتلاعاتی و ڕۆبۆتیک"
         },
         {
           "name_en": "Oman Data Park (ODP)",
@@ -4330,7 +4792,10 @@
             "هەورە ناوخۆییەکان، میزانی GPU و سەنتەری داتای سەربەخۆی",
             "ئۆاسی زانیاری موسکت و دوقم",
             "دابینکەری ژێرخانی هەوری و هوشیاری ئەهلی نیشتمانی چالاک"
-          ]
+          ],
+          "name_fr": "Parque de données d'Oman (PDO)",
+          "name_tr": "Oman Veri Parkı (ODP)",
+          "name_ckb": "پارکی داتای عومەن (ODP)"
         }
       ],
       "facts_en": [
@@ -4400,6 +4865,21 @@
           "title": "گرنگی دان بە کەرتی کردەیی",
           "text": "عومەن لە بواری لۆجستیکی دەریایی، وزەی نوێدەکرێتەوە و خزمەتگوزاری گشتی، ئەژمارکردنی ئەژمارە هونەرییە بەرزیەکان لە سەر شاشەی مرۆڤایەنە بەکارھێنەرەکان دەکات."
         }
+      ],
+      "intro_fr": [
+        "L'IA incarnée et la robotique humanoïde restent à un stade exploratoire précoce en Oman, sans OEM de matériel humanoïde domestique. Au lieu de cela, la feuille de route technologique nationale de l'Oman - le programme national de l'IA et des technologies numériques avancées du MTCIT (2024-2026) - donne la priorité à l'adoption pratique de l'IA dans la logistique, les ports (Duqm, Sohar, Salalah), l'énergie, l'agriculture et les soins de santé.",
+        "La perception fondamental et la recherche sur les systèmes autonomes sont menées à l'Université Sultan Qaboos (SQU) et au parc d'innovation de Muscat, tandis que le cloud d'entreprise et le calcul de l'IA sont hébergés à l'intérieur du pays par des fournisseurs tels que Oman Data Park.",
+        "Alors que l'IA physique mûrit à l'échelle régionale, les voies d'adoption à court terme les plus naturelles d'Oman se trouvent dans la logistique portuaire autonome, l'inspection des centrales solaires à hydrogène vert à Duqm et l'agriculture de précision pour le climat aride."
+      ],
+      "intro_tr": [
+        "İnsanüstü zekâ ve insanüstü robotlar, Oman'da erken bir keşif aşamasında kalıyor, yerel insanüstü donanım OEM'leri yok. Bunun yerine, Oman'ın ulusal teknoloji yol haritası - MTCIT'in Ulusal AI ve Gelişmiş Dijital Teknolojiler Programı (2024-2026) - lojistik, limanlar (Duqm, Sohar, Salalah), enerji, tarım ve sağlık hizmetlerinde pratik AI benimsemesine öncelik veriyor.",
+        "Temel algılama ve özerk sistem araştırmaları Sultan Qaboos Üniversitesi (SQU) ve İnnovasyon Park Muscat'ta yürütülürken, kurumsal bulut ve AI hesaplama Oman Veri Parkı gibi sağlayıcılar aracılığıyla yerel olarak barındırılır.",
+        "Fiziksel AI bölgesel olarak olgunlaştıkça, Oman'ın en doğal kısa vadeli benimsemiş yolları otonom liman lojistik, Duqm'daki yeşil hidrojen/güneş bitkisi incelemesi ve kuru iklimsel hassas tarımdır."
+      ],
+      "intro_ckb": [
+        "ڕۆبۆتیکی ئینساندرا ئی و ڕۆبۆتیکی مرۆڤایەت لە قۆناغی سەرەتای لێکۆڵینەوەدا لە عومەندا ماوەتەوە، بەبێ هیچ بەرهەمهێنەری ئامێرێکی ئەندازیاری مرۆڤایەتیە ناوخۆیی. لەبری ئەوە، نەخشەی ڕێگای تەکنەلۆژیای نیشتمانی عومەن - بەرنامەی نیشتمانی MTCIT بۆ ئای و تەکنەلۆژیای دیجیتاڵی پێشکەوتوو (2024-2026) - پێشەنگایەتی بە وەرگرتنی کاریکردووی ئای لە لۆجستیک، بەندەرەکان (دوقم، سوهار، سالا) ، وزە، کشتوکاڵ و تەندروستی دەکات.",
+        "لێكۆڵینەوەی لەسەر تێگەیشتن و سیستەمی خۆبەڕێوەبەری لە زانكۆی سوڵتان قابوس (SQU) و پاركی داهێنان موسكات ئەنجام دەدرێت، لەكاتێكدا كۆمپیوتەری كۆمەڵایەتی و ئەلیكترۆنیی هوشیاری لە ناوخۆی وڵاتدا لە رێگەی دابینكەری وەك پاركی داتای عومەن بەڕێوەدەچێت.",
+        "لەگەڵ ئەوەی کە هوشیاری فیزکی لە ئاستی ناوچەیی پێگەیشتووە، سروشتیترین ڕێگاکانی وەرگرتنی ماوەیەکی نزیک لە عومەن لە لۆجستیکی دەروازەی خۆبەڕێوەبەری، پشکنینی ھایدرۆجنی سەوز/زەمەنی لە دوکم و کشتوکاڵی وردەکاری کەشوهەوای وشكدا دانەبەزێت."
       ]
     },
     "lab-grown-diamonds": {
@@ -4461,7 +4941,10 @@
             "پشکنینی فەرمی، نیشانە دانانی هۆڵ و کۆنترۆڵکردنی فلزیە گرانبەهاکان",
             "موسکات",
             "ڕێكخراوی پێناسەی خاوێنییەكانی مەتالە گرانبەهاكان و پابەندبوون بە یاسا بازرگانییەكان لە سەرانسەری عومەن"
-          ]
+          ],
+          "name_fr": "MOCIIP - Direction générale des normes et des mesures (marquage des halls)",
+          "name_tr": "MOCIIP - Standartlar ve Metroloji Genel Müdürlüğü (Hallmarking)",
+          "name_ckb": "مۆکیپ - بەڕێوەبەرایەتی گشتیی پێوەر و پێوانە (هەلمارکنگ)"
         },
         {
           "name_en": "Mutrah Gold Souq & Ruwi Jewellery District",
@@ -4491,7 +4974,10 @@
             "ناوەندی ئاڵتون و زیو و ئەڵماسە سروشتییەکان",
             "موسکات",
             "ناوەندەکانی خڕینی خەسڵەت بە کۆڕی بۆ زێڕ و زیوەی عومانی و ئەڵماسە سروشتییەکانی خاوەن مۆری 21K/22K"
-          ]
+          ],
+          "name_fr": "Mutrah Gold Souq & Ruwi Jewellery District",
+          "name_tr": "Mutrah Gold Souq & Ruwi Jewellery Bölgesi",
+          "name_ckb": "ناوچەی جواهرەکانی Mutrah Gold Souq & Ruwi"
         },
         {
           "name_en": "GIA & IGI Certification (Consumer Standard)",
@@ -4521,7 +5007,10 @@
             "پۆلێنکردنی سەربەخۆ سروشتی بەرامبەر تاقیگەی",
             "جیهانی / لە عومەن پەسەندکرا",
             "پێداگری لەسەر راپۆرتێکی سەرەکیی GIA یان IGI کە بە ڕوونی ئاماژە بە سەرچاوەی سروشتی یان تاقیگەیی بەرهەمهێنراوە بکات"
-          ]
+          ],
+          "name_fr": "Certification GIA et IGI (norme de consommation)",
+          "name_tr": "GIA ve IGI Sertifikasyonu (Tüketiciler Standartı)",
+          "name_ckb": "بڕوانامەی GIA و IGI (ستانداردی بەکاربەر)"
         }
       ],
       "facts_en": [
@@ -4600,6 +5089,21 @@
           "title": "ئاشکراکردنی فاکتەرەکان",
           "text": "بەپێی یاسای پاراستنی بەکارهێنەرانی عومانی، جواهەران دەبێت بە وردی کێش و خاوێنیی کانزەکان و ئەوەی ئەڵماسێکی سروشتی یان دەستکردە، بناسێنن."
         }
+      ],
+      "intro_fr": [
+        "L'Oman possède une culture traditionnelle des métaux précieux, définie par 21K et 22K de bijoux d'or de mariée vendus à Mutrah Gold Souq et Ruwi, aux côtés de l'argent omanien séculaire (khanjars, bracelets lourds et colliers bédouins).",
+        "Les diamants cultivés en laboratoire restent une niche très petite en Oman, rencontrée principalement par des bijoutiers de mode internationaux ou par le commerce électronique transfrontalier plutôt que par des boutiques nationales dédiées.",
+        "La marquage des métaux précieux et la conformité au commerce des pierres précieuses sont supervisés par la Direction générale des normes et de la métrologie du ministère du Commerce, de l'Industrie et de la Promotion des Investissements (MOCIIP), ainsi que par les règles de l'Autorité de protection des consommateurs (CPA) qui exigent la divulgation de factures véridiques."
+      ],
+      "intro_tr": [
+        "Oman'da, yüzyıllar süren Omani gümüş işlerinin (khanjarlar, ağır bilezikler ve bedüin koltukları) yanı sıra Mutrah Gold Souq ve Ruwi'de satılan 21K ve 22K altın gelin mücevherleri ile tanımlanan derin bir geleneksel değerli metal kültürü vardır. Doğa elmasları Muscat alışveriş merkezlerinde ve lüks butiklerde kurulmuş ince mücevherlik seviyesini temsil eder.",
+        "Laboratuvarda yetiştirilen elmaslar Omanda çok küçük bir niş olarak kalıyor. Özellikle uluslararası moda mücevherleri veya sınır öteki e-ticaret aracılığıyla, özel yerli butikler aracılığıyla bulunmaktadır.",
+        "Değerli metallerin hallmarking ve değerli taş ticaretinin uygulanması, Tüketici Koruma Kuruluşu (CPA) kurallarıyla birlikte, Ticaret, Sanayi ve Yatırım Geliştirme Bakanlığı (MOCIIP) Standartlar ve Metroloji Genel Müdürlüğü tarafından gerçek faktür açıklaması gerektirir."
+      ],
+      "intro_ckb": [
+        "عومەن خاوەنی کولتووریەکی بەدرێژایی بەرزەکارییە، کە بە جۆرێک لە زیوەری زێڕ و 22K زێڕ کە لە Mutrah Gold Souq و Ruwi فرۆشراوە، لەگەڵ زیوەی سەدە ساڵەی عومانی (khanjars، bracelets قورس و necklaces Bedouin) پێناسە دەکرێت. الماسە سروشتییەکان نوێنەرایەتی ئاستێکی دیاری زێڕە جوانەکانی مۆڵەکانی موسکات و بوتیکەکانی لوکس دەکەن.",
+        "ئەڵماسەکانی تاقیگەی بەرهەمهێنانی هێشتا کەمن لە عومەن، کە بە شێوەیەکی سەرەکی لە ڕێگەی جواهردارانی مۆدی نێودەوڵەتی یان بازرگانی ئەلیکترۆنی سنوورییەوە دۆزرایەوە نەک لە ڕێگەی بوتیکەکانی تایبەت بە ناوخۆیی.",
+        "پێناسەی مۆڵەتی زێڕە گرانبەهاکان و پابەندبوون بە بازرگانی بەردەکان لەلایەن بەڕێوەبەرایەتی گشتیی ستاندارد و مترۆلۆژی وەزارەتی بازرگانی و پیشەسازی و گەشەپێدانی وەبەرهێنانەوە چاودێری دەکرێت، هاوکات لەگەڵ یاساکانی دەستەی پاراستنی بەکاربەران (CPA) کە پێویستی بە ئاشکراکردنی فاکۆرتەکان بە ڕاستی هەیە."
       ]
     },
     "sovereign-ai": {
@@ -4658,7 +5162,10 @@
             "ستراتیژی نیشتمانیی ئاین، ئەخلاق و جێبەجێکردنی (2024-2026)",
             "MTCIT عومەن",
             "بەڕێوەبردنی بواری هوشیاریی هونەریی گشتی، سیاسەتی نەتەوەیی و بڵاوکردنەوەی سێکتەریی"
-          ]
+          ],
+          "name_fr": "MTCIT - Programme national pour l'IA et les technologies numériques avancées",
+          "name_tr": "MTCIT - Ulusal Yapay zeka ve Gelişmiş Dijital Teknolojiler Programı",
+          "name_ckb": "MTCIT - بەرنامەی نیشتمانی بۆ ئاین ئای و تەکنەلۆژیای دیجیتاڵی پێشکەوتوو"
         },
         {
           "name_en": "Personal Data Protection Law (Royal Decree No. 6 of 2022)",
@@ -4688,7 +5195,10 @@
             "یاسای تایبەتمەندیی زانیاریی نیشتمانی و سەروەریی",
             "MTCIT عومەن",
             "ڕێكخراوی مافی پێدانی رازیبوون لە زانیارییە تایبەتەكان، گواستنەوەی سنوورییەكان و پاراستنی زانیارییە هەستیارەكان"
-          ]
+          ],
+          "name_fr": "Loi sur la protection des données personnelles (décret royal no 6 de 2022)",
+          "name_tr": "Kişisel Veriler Koruma Yasası (Royal Decree No. 6 of 2022)",
+          "name_ckb": "یاسای پاراستنی زانیارییە کەسییەکان (فەرمانی پاشایەتی ژمارە 6ی 2022)"
         },
         {
           "name_en": "Oman Data Park (ODP) — Sovereign Cloud & AI Hosting",
@@ -4718,7 +5228,10 @@
             "ناوەندەکانی داتای هەور و گپاو لە وڵاتەکەدا",
             "پارکی داتای عومەن",
             "پێشەنگی كۆڵای خاوەن دەسەڵات و دابینكەری سیستەمی پاراستنی سایبری لە عومەن لە موسكات و دوقم"
-          ]
+          ],
+          "name_fr": "Oman Data Park (ODP) - hébergement en nuage souverain et en IA",
+          "name_tr": "Oman Veri Parkı (ODP) - Sovereign Cloud & AI Hosting",
+          "name_ckb": "پارکی داتای عومەن (ODP) - کۆمەڵی هەورامی سەروەری و ئاید"
         },
         {
           "name_en": "Oman National CERT (OCERT)",
@@ -4748,7 +5261,10 @@
             "ئاسایشی سایبری نیشتمانی و ژێرخانی هەستیار",
             "MTCIT / OCERT",
             "چاودێریکردنی خۆڕاگریی سایبری نیشتمانی، ئاسایشی هەور و کاردانەوەی رووداو لە سەرانسەری عومەن"
-          ]
+          ],
+          "name_fr": "CERT national de l'Oman (OCERT)",
+          "name_tr": "Oman Ulusal CERT (OCERT)",
+          "name_ckb": "CERT نیشتمانی عومانی (OCERT)"
         },
         {
           "name_en": "Omantel & Equinix — MC1 Carrier-Neutral Data Centre",
@@ -4778,7 +5294,10 @@
             "كابلە ژێر دەریاكان و ناوەندی پێوەندییە سەربەخۆییەكان",
             "بارکا / موسکات",
             "20+ كابلەی ژێر دەریای نێودەوڵەتی دەبەستێتەوە لە ئاسیا، ئەوروپا، ئەفریقا و کەنداو"
-          ]
+          ],
+          "name_fr": "Omantel & Equinix - Centre de données neutre pour les transporteurs MC1",
+          "name_tr": "Omantel & Equinix - MC1 Geçici-Uygursuz Veri Merkezi",
+          "name_ckb": "Omantel & Equinix - MC1 ناوەندی داتای بێلایەن بۆ هەڵگر"
         }
       ],
       "facts_en": [
@@ -4883,6 +5402,21 @@
           "title": "فەرمانڕەوایی پیدپڵ 6/2022",
           "text": "یاسای پاراستنی زانیارییە کەسییەکان لە عومەن و یاسای جێبەجێکردنی یاساکان ڕێک دەخەنە سەر ڕەزامەندی، ئاگادارکردنەوەی پێشێلکاری و گواستنەوەی زانیارییە سنوورییەکان."
         }
+      ],
+      "intro_fr": [
+        "Le cadre souverain d'IA d'Oman est dirigé par le ministère des Transports, des Communications et des Technologies de l'Information (MTCIT) par le biais du Programme national pour l'intelligence artificielle et les technologies numériques avancées (2024-2026) dans le cadre de la Vision 2040 d'Oman.",
+        "La souveraineté des données est ancrée par la loi omanienne sur la protection des données personnelles (décret royal no 6 de 2022), appliquée par le MTCIT, ainsi que par la politique nationale de cloud first et les normes de cybersécurité supervisées par le CERT national omanien (OCERT).",
+        "Le cloud souverain et l'hébergement de l'IA dans le pays sont dirigés par Oman Data Park (qui exploite des centres de données de niveau 3 à Knowledge Oasis Muscat et à Duqm) et les plateformes de cloud de télécommunications omani (Omantel & Ooredoo Oman), complétées par des investissements croissants dans les centres de données d'énergie verte à Duqm et Salalah."
+      ],
+      "intro_tr": [
+        "Oman'ın egemen AI çerçevesine, Oman vizyonu 2040 çerçevesinde Sanal zeka ve Gelişmiş Dijital Teknolojiler Ulusal Programı (2024-2026) aracılığıyla ulaşım, iletişim ve bilgi teknolojisi Bakanlığı (MTCIT) tarafından yönlendirilir.",
+        "Verilerin egemenliği, Oman'ın Kişisel Veriler Koruma Yasası (Royal Decree No. 6 of 2022) ile birlikte, Oman Ulusal CERT (OCERT) tarafından denetlenen ulusal Bulut İlk Politikasının ve siber güvenlik standartlarının yanı sıra MTCIT tarafından uygulanmaktadır.",
+        "Ülkenin egemen bulut ve AI hesaplama barındırma alanı, Oman Data Park (bilgi Oasis Muscat ve Duqm'da Tier-3 veri merkezlerini işleten) ve Omani telekom bulut platformları (Omantel & Ooredoo Oman) tarafından yönetilir."
+      ],
+      "intro_ckb": [
+        "چوارچێوەی سەربەخۆیی عومانیی لە بواری ئاید لەلایەن وەزارەتی گواستنەوە و پەیوەندییەکان و تەکنەلۆژیای زانیارییەوە (MTCIT) لەڕێگەی بەرنامەی نیشتمانیی بۆ زیرەکی دەستکرد و تەکنەلۆژیای دیجیتاڵی پێشکەوتوو (2024-2026) لەژێر دیدەی عومانی 2040 بەڕێوەدەچێت.",
+        "سەروەریی زانیاری لە لایەن یاسای پاراستنی زانیارییە کەسییەکانی عومەن (فەرمانی شاڵ ژمارە 6ی ساڵی 2022) ، کە لەلایەن MTCITەوە جێبەجێ دەکرێت، لەگەڵ سیاسەتی نەتەوەیی هەورە یەکەم و ستانداردی سەلامەتی سایبری کە لەلایەن CERT نیشتمانی عومەن (OCERT)ەوە چاودێری دەکرێت، بەستراوە.",
+        "لە ناوخۆی وڵاتدا هەورامانی سەربەخۆی و کۆمپیوتەری ئەژیرنی دەستکرد لەلایەن پارکی داتای عومانی (کە ناوەندی داتای قۆناغی سێیەمی Knowledge Oasis لە مسقط و دوقمە کاردەکات) و پلاتفۆرمی هەورامانی پەیوەندییەکانی عومانی (Omantel & Ooredoo Oman) بەڕێوەدەچێت، کە بە گەشەکردنی وەبەرهێنانی ناوەندی داتای وزەی سەوز لە دوقمە و سەلاحدا تەواوکراوە."
       ]
     },
     "camel-racing": {
@@ -4941,7 +5475,10 @@
             "ریزەکانی پێشبڕکێی نیشتمانیی",
             "بارکا (50 خولەک لە ڕۆژئاوای موسکات)",
             "پێشبڕکێی پاڵەوانێتی OCRF پێشوازی لە فێستیڤاڵی ساڵانەی & H.M. The Sultan's Cup"
-          ]
+          ],
+          "name_fr": "Rallye de chameaux Al Fulaij (Barka)",
+          "name_tr": "Al Fulaij Kamel Yarış pistü (Barka)",
+          "name_ckb": "ریزگای پێشبڕکێی جامی (بارکا)"
         },
         {
           "name_en": "Al Bashaer Camel Racetrack (Adam)",
@@ -4971,7 +5508,10 @@
             "ڕیکێکی پاڵەوانێتی ناوخۆ",
             "ئادەم، ئەل دەخیلییە",
             "میوانداری فێستیڤاڵی ساڵانەی ڕەسانی جامیلەکانی ئەلباشێر دەکات"
-          ]
+          ],
+          "name_fr": "La piste de course de chameaux Al Bashaer (Adam)",
+          "name_tr": "Al Bashaer deve yarış pistü (Adam)",
+          "name_ckb": "ڕیزەکانی ڕیزەکانی جامی (ئادەم)"
         },
         {
           "name_en": "Oman Camel Racing Federation (OCRF)",
@@ -5001,7 +5541,10 @@
             "دەستەی بەرێوەبەریی نیشتمانیی",
             "موسکات / لە ئاستی وڵاتدا",
             "ڕێکخستنی ڕۆژژمێری پێشبڕکێی نیشتمانی، پاڵاوتنی ناوچەیی، یاساکانی تۆمارکردن و سەلامەتی"
-          ]
+          ],
+          "name_fr": "Fédération du chameau d'Oman (OCRF)",
+          "name_tr": "Oman Develer Yarış Federasyonu (OCRF)",
+          "name_ckb": "فیدراسیۆنی ڕکابەری تۆڕی دوه کانی عومەن (OCRF)"
         },
         {
           "name_en": "Royal Camel Corps (Al Hajana Al Sultaniyah)",
@@ -5031,7 +5574,10 @@
             "دەستەی شانشین بۆ شوێنەوار و بەخێوکردن",
             "بارکا / موسکات",
             "پارێزەری ڕەسمی تۆڕی تۆمی عومانی، نمایشە مەراسیمەکان و فێستیڤاڵەکانی میراتی"
-          ]
+          ],
+          "name_fr": "Corps royal du chameau (Al Hajana Al Sultaniyah)",
+          "name_tr": "Kraliyet Devel Korpusu (Al Hajana Al Sultaniyah)",
+          "name_ckb": "کۆڕێکی شاڵەتی تۆڵ (الحجانا السلطانية)"
         },
         {
           "name_en": "Al-Ardha Traditional Camel Running",
@@ -5061,7 +5607,10 @@
             "نەریتەکانی جەژنی میراتی نامەردی",
             "Bidiyah, Ibra, Sinaw & لە ئاستی وڵاتدا (Eid & Winter)",
             "پێشبڕکێی جووتکردنی جامی ڕازاوەی بە شێوەیەک ڕازاو کە سواری سواری کەسانی پێگەیشتوو بوون"
-          ]
+          ],
+          "name_fr": "Al-Ardha, course traditionnelle de chameaux",
+          "name_tr": "Al-Ardha Geleneksel Devel Koşu",
+          "name_ckb": "ڕەوتی ئەنجوومەنی ڕەوتی شەمال"
         }
       ],
       "facts_en": [
@@ -5157,19 +5706,40 @@
           "title": "دەروازەی گشتی",
           "text": "رێگەی وەرگرتنی بینەران بۆ پەلەبەندی جەماوەریی جامی عومانی و فولایج لە وەرزی ئۆکتۆبەر- نیسان بەخۆڕاییە."
         }
+      ],
+      "intro_fr": [
+        "Oman est universellement vénéré dans toute la péninsule arabique comme le berceau historique des meilleurs chameaux de course de race pure (Al-Omaniyat).",
+        "La saison nationale se déroule d'octobre à avril sur des pistes régionales du désert - ancrées par la piste Al Fulaij à Barka (ouest de Muscat) et la piste Al Bashaer à Adam (Al Dakhiliyah), culminant dans le Festival annuel de course de chameaux royaux et la Coupe du Sultan.",
+        "En plus des courses formelles de robots-jockey, Oman conserve la tradition unique de l'héritage d'Al-Ardha - des courses de chameaux cérémonielles partagées avec des hommes effectuées pendant l'Eid et les festivals nationaux à travers les Wilayats."
+      ],
+      "intro_tr": [
+        "Oman, Arap Yarımadası genelinde en iyi saf ırk yarış develerinin (Al-Omaniyat) tarihi beşik olarak kabul edilir.",
+        "Ulusal sezon Ekim'den Nisan'a kadar bölgesel çöl pistleri boyunca yürür. Bu yarış, Barka'daki (Muskât'ın batısında) Al Fulaij Racetrack ve Adam'daki Al Bashaer Racetrack ile başlıyor.",
+        "Formal robot-joke yarışları ile birlikte, Oman, Al-Ardha'nın eşliğinde eşliğinde insan süren tören deve yarışlarını korur."
+      ],
+      "intro_ckb": [
+        "عومەن بە گشتی لە نیمچە دوورگەی عەرەبیدا وەکوو بەرگەی مێژوویی باشترین تۆپەکانی ڕەسەن (الومانیات) ڕێزی لێ دەگیرێت. ڕەسەن بە تۆپەکان قووڵانە لە میراتە گوندستانی و نەتەوەییەکەی عومەندا جێگیرە، کە بە فەرمی لەلایەن فیدراسیۆنی ڕەسەن بە تۆپەکانی عومەن (OCRF) و لە پاڵ کۆمەڵی شاڵ (الحاجانا السلطانیا) بەڕێوەدەبرێت.",
+        "وەرزی نیشتمانی لە مانگی ئۆکتۆبەر تا نیسان بەسەر پارتە بیابانەکانی هەرێمدا بەردەوامە - لە لایەن پارتە سەرەکییەکەی \"ئەل فولاج\" لە بارکا (بە ڕۆژئاوای مسقط) و پارتە سەرەکییەکەی \"ئەل باشێر\" لە ئادەم (ال داقیلیاه) دا بەستراوە، کە کۆتایی بە فێستیڤاڵی ساڵانەی \"ڕەسپاندنی شازادەکانی شا\" و \"کاپی سلطان\" دێت.",
+        "لە پاڵ ڕکابەرییە فەرمییەکانی ڕۆبۆت-جۆکەی، عومەن نەریتێکی تایبەت بە نەریتەکانی ئەردە - ڕکابەرییە مەراسیمییەکانی بە مرۆڤەوە ئەنجام دەدرێن لە کاتی جەژنی عید و جەژنە نەتەوەییەکان لە سەرانسەری ویلایات."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Oman",
-    "capital": "Mascate"
+    "capital": "Mascate",
+    "intro": "L'Oman occupe la partie sud-est de la péninsule arabique, et sa capitale est Muscat.",
+    "photo": "Côte de Muttrah, Muscat"
   },
   "country_meta_tr": {
     "name": "Umman",
-    "capital": "Maskat"
+    "capital": "Maskat",
+    "intro": "Oman, Arap Yarımadasının güneydoğu kısmını işgal eder ve başkenti Mıskat'tır. Ülkenin kıyı şeridi, dağları ve tarihi kaleler uzun bir deniz ve ticaret mirasını yansıtır.",
+    "photo": "Muttrah kıyı şeridi, Muscat"
   },
   "country_meta_ckb": {
     "name": "عومان",
-    "capital": "مەسقەت"
+    "capital": "مەسقەت",
+    "intro": "عومەن بەشی باشووری ڕۆژهەڵاتی نیمچە دوورگەی عەرەبی داگیر دەکات و پایتەختی مسقطە. کەنار و شاخ و قەڵای مێژوویی وڵاتەکە پاشەکشەی میراتێکی دوور و درێژ لە بواری دەریایی و بازرگانی دەکات.",
+    "photo": "کەنارەکانی Muttrah، موسکات"
   }
 }
