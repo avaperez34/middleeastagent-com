@@ -4,7 +4,9 @@ Applies the approved white square-tile design + shared honey-badger logo to any 
 18 Infinitle network sites while preserving all URLs, SEO, GA4, Web3Forms, AR RTL,
 interactive directory scripts, and real content.
 """
-import html, os, re, glob
+import html, os, re, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mea_i18n import EXTRA_COUNTRY_LANGS, LANG_META, UI_EXTRA, NL_EXTRA, TOPICS_I18N, STRINGS
 
 E = html.escape
 ROOT = os.getcwd()
@@ -103,6 +105,23 @@ NL_SUBMIT_JS = """<script>
 """
 
 def build_newsletter_section(domain, lang):
+    if lang in NL_EXTRA:
+        nx = NL_EXTRA[lang]
+        return (
+            f'<section class="nl-sec" id="newsletter">\n<div class="wrap">\n<div class="nl-box">\n'
+            f'<div><p class="eyebrow">{E(nx["ey"])}</p><h2>{E(nx["h2"])}</h2><p>{E(nx["p"].format(domain=domain))}</p></div>\n'
+            f'<form class="nl-form" method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
+            f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
+            f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
+            f'<input type="hidden" name="from_name" value="Infinitle Newsletter">\n'
+            f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
+            f'<input type="hidden" name="language" value="{lang}">\n'
+            f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
+            f'<div class="nl-row"><input type="email" name="email" required autocomplete="email" placeholder="{E(nx["ph"])}" aria-label="{E(nx["ph"])}"><button type="submit">{E(nx["btn"])}</button></div>\n'
+            f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{E(nx["consent"])}</span></label>\n'
+            f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
+            f'</form>\n</div>\n</div>\n</section>\n'
+        )
     ar = (lang == "ar")
     ey = "النشرة البريدية الموحّدة" if ar else "Infinitle Network Newsletter"
     h2 = "اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
@@ -135,6 +154,24 @@ def build_newsletter_section(domain, lang):
     )
 
 def build_footer_newsletter(domain, lang):
+    if lang in NL_EXTRA:
+        nx = NL_EXTRA[lang]
+        return (
+            f'<div class="f-nl">\n'
+            f'<div class="f-nl-copy"><strong>{E(nx["f_t1"])}</strong><span>{E(nx["f_t2"])}</span></div>\n'
+            f'<form method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
+            f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
+            f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
+            f'<input type="hidden" name="from_name" value="Infinitle Newsletter">\n'
+            f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
+            f'<input type="hidden" name="language" value="{lang}">\n'
+            f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
+            f'<input type="email" name="email" required autocomplete="email" placeholder="{E(nx["f_ph"])}" aria-label="{E(nx["f_ph"])}">\n'
+            f'<button type="submit">{E(nx["f_btn"])}</button>\n'
+            f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{E(nx["f_consent"])}</span></label>\n'
+            f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
+            f'</form>\n</div>\n'
+        )
     ar = (lang == "ar")
     t1 = "النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
     t2 = "بيانات وأدلة جديدة من 18 موقعاً في شبكة Infinitle في رسالة واحدة." if ar else "New datasets and verified guides from 18 Infinitle network sites in one briefing."
@@ -288,6 +325,8 @@ UI = {
         foot_links=[("عن الموقع", "about.html"), ("الخصوصية", "privacy.html"), ("خريطة الموقع", "sitemap.html"), ("اتصل بنا", "contact.html")],
     ),
 }
+
+UI.update(UI_EXTRA)
 
 def detect_domain():
     cname = os.path.join(ROOT, "CNAME")
@@ -711,10 +750,10 @@ def build_footer(domain, cfg, lang, depth_lang, extra_scripts=""):
         else:
             url = f"https://{dom}/" + ("ar/" if lang == "ar" and dom != "infinitle.com" else "")
             net_items.append(f'<li><a href="{url}" dir="ltr">{dom_html(dom)}</a></li>')
-    desc = cfg["ar"] if lang == "ar" else cfg["en"]
-    pc_label = "مصادر الصور" if lang == "ar" else "Photo credits"
+    desc = t.get("about_desc") or (cfg["ar"] if lang == "ar" else cfg["en"])
+    pc_label = t.get("pc_label") or ("مصادر الصور" if lang == "ar" else "Photo credits")
     adv_url = "https://infinitle.com/ar/advertise.html" if lang == "ar" else "https://infinitle.com/advertise.html"
-    adv_label = "أعلن معنا" if lang == "ar" else "Advertise with us"
+    adv_label = t.get("adv_label") or ("أعلن معنا" if lang == "ar" else "Advertise with us")
     foot_links.append(f'<a href="{adv_url}">{adv_label}</a>')
     foot_links.append(f'<a href="https://infinitle.com/photo-credits.html">{pc_label}</a>')
     return (
@@ -1307,6 +1346,8 @@ MEA_TOPIC_CSS = """
 .mea-sources .src-org{display:block;font-size:12.5px;color:var(--muted,#525A66);margin-top:2px}
 .mea-ext{color:var(--accent-ink);font-weight:600;text-decoration:none;white-space:nowrap}
 .mea-ext:hover{text-decoration:underline}
+.lang-group{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+.lang-group .lang{padding:5px 10px;font-size:13px}
 .mea-badge-sq{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:var(--accent-soft);color:var(--accent-ink);font-weight:800;font-size:18px;border:1px solid var(--line,#E6E8EC);flex:none}
 .mea-topic-head{display:flex;align-items:flex-start;gap:16px}
 .mea-disclaimer{font-size:13px;color:var(--muted,#525A66);margin-top:14px;max-width:74ch}
@@ -1330,31 +1371,38 @@ def mea_main():
     country_data=load_country_data()
     extra_sitemap_names=[]
 
-    def render(lang, name, title, desc, body, image="uae", country=None, dataset=None, has_table=False):
-        ar=lang=="ar"
+    def render(lang, name, title, desc, body, image="uae", country=None, dataset=None, has_table=False, page_langs=None):
+        ar=(lang=="ar")
+        is_extra=(lang in STRINGS)
+        S=STRINGS.get(lang,{})
         T=lambda en,a: a if ar else en
         depth_lang=name.count("/")
-        depth_root=depth_lang+(1 if ar else 0)
+        depth_root=depth_lang+(0 if lang=="en" else 1)
         r_lang="../"*depth_lang
+        r_root="../"*depth_root
+        if page_langs is None:
+            page_langs=["en","ar"]
         def canon(l,n):
-            return "https://"+D+"/"+("ar/" if l=="ar" else "")+("" if n=="index.html" else n)
-        if ar:
-            alt=("../"*(depth_lang+1))+name
-        else:
-            alt=(r_lang+"ar/"+name)
+            pref="" if l=="en" else (l+"/")
+            return "https://"+D+"/"+pref+("" if n=="index.html" else n)
+        def rel_to(target_l):
+            pref="" if target_l=="en" else (target_l+"/")
+            return r_root + pref + name
+        alt=rel_to("en" if lang!="en" else "ar")
+        og_loc=LANG_META.get(lang,("English","ltr","en_US"))[2]
+        alt_links=[f'<link rel="alternate" hreflang="{l}" href="{canon(l,name)}">' for l in page_langs]
+        alt_links.append(f'<link rel="alternate" hreflang="x-default" href="{canon("en",name)}">')
         seo=[
           f'<meta name="description" content="{E(desc)}">',
           f'<meta name="robots" content="index,follow">',
           f'<link rel="canonical" href="{canon(lang,name)}">',
-          f'<link rel="alternate" hreflang="en" href="{canon("en",name)}">',
-          f'<link rel="alternate" hreflang="ar" href="{canon("ar",name)}">',
-          f'<link rel="alternate" hreflang="x-default" href="{canon("en",name)}">',
+          *alt_links,
           '<meta property="og:type" content="website">',
           f'<meta property="og:site_name" content="{D}">',
           f'<meta property="og:title" content="{E(title)}">',
           f'<meta property="og:description" content="{E(desc)}">',
           f'<meta property="og:url" content="{canon(lang,name)}">',
-          f'<meta property="og:locale" content="{"ar_AR" if ar else "en_US"}">',
+          f'<meta property="og:locale" content="{og_loc}">',
           f'<meta property="og:image" content="https://{D}/assets/countries/{image}.webp">',
           '<meta name="twitter:card" content="summary_large_image">',
         ]
@@ -1364,23 +1412,47 @@ def mea_main():
         if dataset is not None:
             ld=dataset
         seo.append('<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace("<","\u003c")+'</script>')
-        nav=[(T("Countries","الدول"),"index.html#countries"),(T("United Arab Emirates","الإمارات"),"uae.html"),
-             (T("Data","البيانات"),"data.html"),(T("Notify me","أبلغني"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
+        if is_extra:
+            nav=[(S["nav_countries"],r_root+"index.html#countries"),(S["nav_uae"],r_root+"uae.html"),
+                 (S["nav_data"],r_root+"data.html"),(S["nav_notify"],"#newsletter"),("infinitle.com","https://infinitle.com/")]
+        else:
+            nav=[(T("Countries","الدول"),"index.html#countries"),(T("United Arab Emirates","الإمارات"),"uae.html"),
+                 (T("Data","البيانات"),"data.html"),(T("Notify me","أبلغني"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
         h=build_head(D,cfg,lang,depth_root,title,"\n".join(seo))
         h=h.replace("</style>",MEA_CSS+"\n"+MEA_TOPIC_CSS+"\n</style>",1)
-        h+=build_header(D,cfg,lang,depth_lang,nav,alt)
+        hdr=build_header(D,cfg,lang,depth_lang,nav,alt)
+        if is_extra:
+            hdr=hdr.replace(f'href="{r_lang}index.html"',f'href="{r_root}index.html"',1)
+            for _,nh in nav:
+                if nh.startswith("../"):
+                    hdr=hdr.replace(f'href="{r_lang}{nh}"',f'href="{nh}"')
+        if len(page_langs)>2:
+            sw=[]
+            for ol in page_langs:
+                if ol==lang:
+                    continue
+                ol_label=LANG_META[ol][0]
+                sw.append(f'<a class="lang" href="{rel_to(ol)}" hreflang="{ol}" lang="{ol}">{E(ol_label)}</a>')
+            old_lang_tag=re.search(r'<a class="lang"[^>]*>.*?</a>',hdr)
+            if old_lang_tag:
+                hdr=hdr.replace(old_lang_tag.group(0),'<span class="lang-group">'+"".join(sw)+'</span>',1)
+        h+=hdr
         h+='<main id="main">\n'+body+'\n</main>\n'
         f=build_footer(D,cfg,lang,depth_lang,HOME_SEARCH_JS)
-        f=f.replace('<nav class="f-links" aria-label="Footer">',f'<nav class="f-links" aria-label="Footer"><a href="{r_lang}data.html">'+T("Data","البيانات")+'</a>',1)
+        data_href=(r_root+"data.html") if is_extra else (r_lang+"data.html")
+        pc_href=(r_root+"photo-credits.html") if is_extra else (r_lang+"photo-credits.html")
+        data_lbl=S["nav_data"] if is_extra else T("Data","البيانات")
+        f=f.replace('<nav class="f-links" aria-label="Footer">',f'<nav class="f-links" aria-label="Footer"><a href="{data_href}">'+E(data_lbl)+'</a>',1)
         if dataset is not None or has_table:
             f=f.replace("</body>",MEA_SORT_JS+"</body>",1)
-        f=f.replace('href="https://infinitle.com/photo-credits.html"',f'href="{r_lang}photo-credits.html"')
+        f=f.replace('href="https://infinitle.com/photo-credits.html"',f'href="{pc_href}"')
         f=f.replace('href="https://infinitle.com/ar/advertise.html"','href="https://infinitle.com/advertise.html"')
         if country:
             f=f.replace(f'<input type="hidden" name="language" value="{lang}">',
                         f'<input type="hidden" name="language" value="{lang}">\n<input type="hidden" name="country" value="{E(country[1])}">')
         h+=f
-        path=os.path.join(ROOT,("ar/" if ar else "")+name)
+        pref="" if lang=="en" else (lang+"/")
+        path=os.path.join(ROOT,pref+name)
         os.makedirs(os.path.dirname(path),exist_ok=True)
         open(path,"w",encoding="utf-8").write(h)
 
@@ -1519,7 +1591,8 @@ def mea_main():
             body+=sec("other-countries",T("Explore","استكشف"),T("Other countries","دول أخرى"),"",f'<div class="chips">{others}</div>',True)
             desc=T(f"{name} on middleeastagent.com: "+("17 live, source-verified guides covering schools, property, fine dining, free zones, healthcare, culture and technology." if live else "guides to schools, property, business, culture and technology are coming soon. Sign up to be notified."),
                    f"{name} على middleeastagent.com: "+("17 دليلاً متاحاً وموثّقاً بالمصادر حول المدارس والعقارات والمطاعم والمناطق الحرة والصحة والثقافة والتكنولوجيا." if live else "أدلة المدارس والعقارات والأعمال والثقافة والتكنولوجيا قريباً. سجّل لتصلك إشعارات عند إطلاقها."))
-            render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides coming soon")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة قريباً")+f" | {D}"),desc,body,c_slug,c)
+            c_langs=["en","ar"]+(EXTRA_COUNTRY_LANGS.get(c_slug,[]) if has_json else [])
+            render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides coming soon")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة قريباً")+f" | {D}"),desc,body,c_slug,c,page_langs=c_langs)
 
             # Render all 17 topic pages for countries with JSON data
             if has_json:
@@ -1669,7 +1742,7 @@ def mea_main():
                             "inLanguage":lang,
                             "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"},
                         }
-                    render(lang,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl)
+                    render(lang,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl,page_langs=c_langs)
 
         def credit_item(label,x):
             title=x["title"].removeprefix("File:")
@@ -1689,16 +1762,162 @@ def mea_main():
         title,desc,body,ld=mea_data_content(lang,COUNTRIES)
         render(lang,"data.html",title+" | "+D,desc,body+newsletter(lang),dataset=ld)
 
+    # Render extra local-language editions (FR for Lebanon/Morocco, TR for Turkey, CKB for Iraq)
+    page_lang_map={}
+    for c in COUNTRIES:
+        c_slug=c[0]
+        if c_slug not in country_data:
+            continue
+        elangs=EXTRA_COUNTRY_LANGS.get(c_slug,[])
+        if not elangs:
+            continue
+        cdata=country_data[c_slug]
+        ctopics=cdata.get("topics",{})
+        c_langs=["en","ar"]+elangs
+        page_lang_map[c_slug+".html"]=c_langs
+        for tslug in TOPIC_SLUGS:
+            if tslug in ctopics:
+                page_lang_map[f"{c_slug}/{tslug}.html"]=c_langs
+        for el in elangs:
+            S=STRINGS[el]
+            cmeta=cdata.get(f"country_meta_{el}",{})
+            cname=cmeta.get("name",c[1])
+            ccap=cmeta.get("capital",c[3])
+            cintro=cmeta.get("intro",c[5])
+            cphoto=cmeta.get("photo",c[7])
+            # Hub page /{el}/{c_slug}.html
+            tiles=[]
+            for i,(dom,en,a) in enumerate(TOPICS):
+                tslug=TOPIC_SLUGS[i]
+                ttitle=TOPICS_I18N[el][tslug]
+                slug=NET_SITE_PHOTO[dom]
+                img=TILE_BASE+slug+".webp"
+                if tslug in ctopics:
+                    td=ctopics[tslug]
+                    blurb=td.get(f"short_blurb_{el}") or td.get("short_blurb_en","")
+                    tiles.append(tile(i,f"{c_slug}/{tslug}.html",img,ttitle,S["live"],ttitle,E(blurb),True))
+            hub_body=(
+              f'<section class="hero"><div class="wrap mea-hero"><div>'
+              f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">{D}</a><span>/</span><span>{E(cname)}</span></nav>'
+              f'<p class="eyebrow">{E(S["live"])} · {E(S["guides_count"].format(n=len(ctopics)))} · {E(S["capital"].format(cap=ccap))}</p>'
+              f'<h1>{E(cname)}</h1><p class="lead">{E(cintro)}</p>'
+              f'<div class="mea-actions"><a class="mea-btn" href="#categories">{E(S["explore_topics"])}</a>'
+              f'<a class="mea-btn alt" href="../index.html#countries">{E(S["all_countries"])}</a></div></div>'
+              f'<figure><img src="../assets/countries/{c_slug}.webp" alt="{E(cphoto)}" width="600" height="400" fetchpriority="high"><figcaption>{E(cphoto)}</figcaption></figure>'
+              f'</div></section>\n'
+            )
+            hub_body+=sec("categories",S["topics_ey"],S["topics_h"].format(country=cname),S["topics_p"],'<ul class="tiles mea-tiles">'+"".join(tiles)+"</ul>")
+            hub_body+=newsletter(el,c)
+            hub_desc=S["meta_country"].format(country=cname,n=len(ctopics))
+            render(el,c_slug+".html",f"{cname} | {D}",hub_desc,hub_body,c_slug,c,page_langs=c_langs)
+
+            # Topic pages /{el}/{c_slug}/{tslug}.html
+            for i,(dom,en,a) in enumerate(TOPICS):
+                tslug=TOPIC_SLUGS[i]
+                if tslug not in ctopics:
+                    continue
+                td=ctopics[tslug]
+                rel_page=f"{c_slug}/{tslug}.html"
+                ttitle=TOPICS_I18N[el][tslug]
+                page_h1=S["overview_h"].format(topic=ttitle,country=cname)
+                meta_desc=td.get(f"meta_desc_{el}") or td.get("meta_desc_en","")
+                entries=td.get("entries",[])
+                is_ctx=td.get("is_context_page",False)
+                intros=td.get(f"intro_{el}") or td.get("intro_en",[])
+                if isinstance(intros,str):
+                    intros=[intros]
+                lead_p=intros[0] if intros else meta_desc
+                rest_ps=intros[1:] if len(intros)>1 else []
+                tbody_html=(
+                  f'<section class="hero"><div class="wrap">'
+                  f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">{D}</a><span>/</span><a href="../{c_slug}.html">{E(cname)}</a><span>/</span><span>{E(ttitle)}</span></nav>'
+                  f'<div class="mea-topic-head"><span class="mea-badge-sq">{i+1:02d}</span><div>'
+                  f'<p class="eyebrow">{E(S["verified_ey"].format(country=cname))} · {E(S["context_badge"] if is_ctx else S["verified_entries"].format(n=len(entries)))}</p>'
+                  f'<h1>{E(page_h1)}</h1>'
+                  f'<p class="lead">{E(lead_p)}</p>'
+                  f'</div></div>'
+                  f'<div class="mea-actions">'
+                  +(f'<a class="mea-btn" href="#directory">{E(S["verified_entries"].format(n=len(entries)))}</a>' if entries else '')
+                  +f'<a class="mea-btn alt" href="#facts">{E(S["facts_ey"])}</a>'
+                  +f'<a class="mea-btn alt" href="#sources">{E(S["sources_btn"])}</a>'
+                  +f'</div>'
+                  +f'<p class="mea-disclaimer">{E(S["disclaimer"])}</p>'
+                  +f'</div></section>\n'
+                )
+                if rest_ps or is_ctx:
+                    ov=""
+                    if is_ctx:
+                        cnote=td.get(f"context_note_{el}") or S["default_ctx"].format(country=cname)
+                        ov+=f'<div class="mea-context-note">{E(cnote)}</div>'
+                    ov+='<div class="mea-prose">'+"".join(f"<p>{E(p)}</p>" for p in rest_ps)+'</div>'
+                    tbody_html+=sec("overview",S["overview_ey"],page_h1,"",ov)
+                has_tbl=False
+                if entries:
+                    has_tbl=True
+                    cols=td.get(f"columns_{el}") or td.get("columns_en",["Name","Category","Location","Notes"])
+                    th_html="".join(f'<th data-sort="str">{E(col)}</th>' for col in cols)+f'<th>{E(S["official_link"])}</th>'
+                    rows_html=[]
+                    for ent in entries:
+                        ename=ent.get(f"name_{el}") or ent.get("name_en","")
+                        ecols=ent.get(f"cols_{el}") or ent.get("cols_en",[])
+                        eurl=ent.get("url","")
+                        tds=[f'<td><strong>{E(ename)}</strong></td>']+[f'<td>{E(str(v))}</td>' for v in ecols]
+                        while len(tds)<len(cols):
+                            tds.append('<td>—</td>')
+                        lcell=f'<td><a class="mea-ext" href="{E(eurl)}" target="_blank" rel="noopener noreferrer">{E(S["official_site"])}</a></td>' if eurl else '<td>—</td>'
+                        rows_html.append("<tr>"+"".join(tds[:len(cols)])+lcell+"</tr>")
+                    tbl_block=(
+                        f'<div class="dt-bar"><input id="dataset-filter" type="search" placeholder="{E(S["filter_ph"])}" aria-label="{E(S["filter_ph"])}">'
+                        f'<span id="dataset-count">{E(S["rows_shown"].format(n=len(entries)))}</span></div>'
+                        f'<div class="dt-wrap"><table id="dataset-table" class="dt-table"><thead><tr>{th_html}</tr></thead><tbody>{"".join(rows_html)}</tbody></table></div>'
+                    )
+                    tbody_html+=sec("directory",S["dir_ey"],S["dir_h"].format(topic=ttitle,country=cname),S["dir_p"],tbl_block,True)
+                facts=td.get(f"facts_{el}") or td.get("facts_en",[])
+                if facts:
+                    flis=[f'<li><strong>{E(fi.get("title",""))}</strong>{E(fi.get("text",""))}</li>' if isinstance(fi,dict) else f'<li>{E(str(fi))}</li>' for fi in facts]
+                    tbody_html+=sec("facts",S["facts_ey"],S["facts_h"].format(country=cname),"",'<ul class="mea-facts">'+"".join(flis)+'</ul>',not has_tbl)
+                srcs=td.get("sources",[])
+                if srcs:
+                    slis=[]
+                    for sr in srcs:
+                        stitle=sr.get(f"title_{el}") or sr.get("title_en","")
+                        sorg=sr.get("org","")
+                        surl=sr.get("url","")
+                        slis.append(f'<li><a href="{E(surl)}" target="_blank" rel="noopener noreferrer">{E(stitle)} ↗</a>'+(f'<span class="src-org">{E(sorg)}</span>' if sorg else '')+'</li>')
+                    tbody_html+=sec("sources",S["src_ey"],S["src_h"],S["src_p"],'<ul class="mea-sources">'+"".join(slis)+'</ul>',has_tbl)
+                ochips="".join(
+                    f'<a class="chip c{j%4+1}" href="{TOPIC_SLUGS[j]}.html"><i></i>{E(TOPICS_I18N[el][TOPIC_SLUGS[j]])}</a>'
+                    for j in range(len(TOPICS)) if j!=i and TOPIC_SLUGS[j] in ctopics
+                )
+                tbody_html+=sec("more-topics",S["more_ey"].format(country=cname),S["more_h"].format(country=cname),"",
+                                f'<div class="chips"><a class="chip c1" href="../{c_slug}.html"><i></i>{E(S["back_overview"].format(country=cname))}</a>{ochips}</div>',True)
+                tbody_html+=newsletter(el,c)
+                canon_url=f"https://{D}/{el}/{rel_page}"
+                if entries:
+                    ld_obj={
+                        "@context":"https://schema.org","@type":"ItemList","name":page_h1,"description":meta_desc,
+                        "url":canon_url,"inLanguage":el,"numberOfItems":len(entries),
+                        "itemListElement":[{"@type":"ListItem","position":idx+1,"name":ent.get(f"name_{el}") or ent.get("name_en",""),"url":ent.get("url",canon_url)} for idx,ent in enumerate(entries)],
+                    }
+                else:
+                    ld_obj={"@context":"https://schema.org","@type":"WebPage","name":page_h1,"description":meta_desc,"url":canon_url,"inLanguage":el,
+                            "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"}}
+                render(el,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl,page_langs=c_langs)
+
     names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+["data.html","photo-credits.html"]
-    def url(l,n):return "https://"+D+"/"+("ar/" if l=="ar" else "")+("" if n=="index.html" else n)
+    def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    total_pages=0
     for n in names:
-        for l in ["en","ar"]:
-            sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="{url("en",n)}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar",n)}"/><xhtml:link rel="alternate" hreflang="x-default" href="{url("en",n)}"/></url>')
+        plangs=page_lang_map.get(n,["en","ar"])
+        alts="".join(f'<xhtml:link rel="alternate" hreflang="{al}" href="{url(al,n)}"/>' for al in plangs)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",n)}"/>'
+        for l in plangs:
+            sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-26</lastmod>{alts}</url>')
+            total_pages+=1
     sm.append("</urlset>")
     open(os.path.join(ROOT,"sitemap.xml"),"w",encoding="utf-8").write("\n".join(sm)+"\n")
     open(os.path.join(ROOT,"robots.txt"),"w",encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: https://{D}/sitemap.xml\n")
-    print(f"{D}: generated {len(names)*2} pages.")
+    print(f"{D}: generated {total_pages} pages.")
 
 if __name__ == "__main__":
     mea_main()

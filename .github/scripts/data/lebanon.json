@@ -1,0 +1,2802 @@
+{
+  "country": "lebanon",
+  "updated": "2026-12-26",
+  "country_meta_fr": {
+    "name": "Liban",
+    "capital": "Beyrouth",
+    "intro": "Le Liban, dont la capitale est Beyrouth, associe des cités côtières phéniciennes millénaires, les montagnes du Mont-Liban et la vallée de la Bekaa. Ses 17 guides vérifiés couvrent le patrimoine UNESCO, les écoles internationales, la gastronomie, les hôpitaux universitaires et la vie culturelle.",
+    "photo": "Côte méditerranéenne et horizon de Beyrouth"
+  },
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "8 heritage sites & museums · All 6 UNESCO sites, National Museum of Beirut & Sursock Museum",
+      "short_blurb_ar": "8 مواقع تراثية ومتاحف · مواقع اليونسكو الستة، متحف بيروت الوطني ومتحف سرسق",
+      "short_blurb_fr": "8 sites & musées · Les 6 sites UNESCO, Musée national de Beyrouth & Musée Sursock",
+      "meta_desc_en": "Verified guide to Lebanon's heritage and museums: all 6 UNESCO World Heritage Sites (Baalbek, Byblos, Tyre, Anjar, Qadisha Valley, Rachid Karami Fair), National Museum of Beirut, and Sursock Museum.",
+      "meta_desc_ar": "دليل موثّق لتراث لبنان ومتاحفه: مواقع التراث العالمي الستة لليونسكو (بعلبك، جبيل، صور، عنجر، وادي قاديشا، معرض رشيد كرامي)، متحف بيروت الوطني ومتحف سرسق.",
+      "meta_desc_fr": "Guide vérifié du patrimoine et des musées du Liban : les 6 sites inscrits à l'UNESCO (Baalbek, Byblos, Tyr, Anjar, Vallée de la Qadisha, Foire Rachid Karami), Musée national de Beyrouth et Musée Sursock.",
+      "intro_en": [
+        "Lebanon holds six properties inscribed on the UNESCO World Heritage List—from the monumental Roman temple complex of Baalbek and the Phoenician ports of Byblos and Tyre to the Qadisha Valley cedar forests and Oscar Niemeyer's modernist Rachid Karami International Fair in Tripoli (inscribed in 2023).",
+        "National antiquities and museums are managed by the Directorate General of Antiquities under the Ministry of Culture, alongside private cultural foundations such as the Sursock Museum in Achrafieh."
+      ],
+      "intro_ar": [
+        "يضم لبنان ستة مواقع مسجلة على قائمة التراث العالمي لليونسكو، من معابد بعلبك الرومانية وميناءي جبيل وصور الفينيقيين إلى وادي قاديشا وغابة أرز الرب ومعرض رشيد كرامي الدولي في طرابلس (أُدرج عام 2023).",
+        "وتشرف المديرية العامة للآثار في وزارة الثقافة على صون المواقع الأثرية والمتحف الوطني في بيروت، إلى جانب مؤسسات ثقافية عريقة مثل متحف سرسق."
+      ],
+      "intro_fr": [
+        "Le Liban compte six biens inscrits sur la Liste du patrimoine mondial de l'UNESCO : les temples romains de Baalbek, les cités phéniciennes de Byblos et de Tyr, Anjar, la vallée sainte de la Qadisha et la forêt des Cèdres de Dieu, ainsi que la Foire internationale Rachid Karami de Tripoli conçue par Oscar Niemeyer (inscrite en 2023).",
+        "La conservation relève de la Direction générale des Antiquités (ministère de la Culture), complétée par des institutions majeures telles que le Musée national de Beyrouth et le Musée Sursock."
+      ],
+      "columns_en": [
+        "Site / Museum",
+        "Designation",
+        "Region",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المتحف",
+        "التصنيف",
+        "المنطقة",
+        "أبرز المعالم"
+      ],
+      "columns_fr": [
+        "Site / Musée",
+        "Statut",
+        "Région",
+        "Points clés"
+      ],
+      "entries": [
+        {
+          "name_en": "Baalbek",
+          "name_ar": "بعلبك",
+          "name_fr": "Baalbek",
+          "cols_en": [
+            "UNESCO World Heritage (1984)",
+            "Bekaa Valley",
+            "Monumental Roman sanctuaries of Jupiter, Bacchus, and Venus"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1984)",
+            "سهل البقاع",
+            "معابد جوبيتر وباخوس وفينوس الرومانية الضخمة"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1984)",
+            "Vallée de la Bekaa",
+            "Sanctuaires romains monumentaux de Jupiter, Bacchus et Vénus"
+          ],
+          "url": "https://whc.unesco.org/en/list/294/"
+        },
+        {
+          "name_en": "Byblos (Jbeil)",
+          "name_ar": "جبيل (بيبلوس)",
+          "name_fr": "Byblos (Jbeil)",
+          "cols_en": [
+            "UNESCO World Heritage (1984)",
+            "Mount Lebanon",
+            "One of the oldest continuously inhabited Phoenician port cities; linked to the spread of the Phoenician alphabet"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1984)",
+            "جبل لبنان",
+            "من أقدم المدن المأهولة باستمرار في العالم وموطن الأبجدية الفينيقية"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1984)",
+            "Mont-Liban",
+            "L'une des plus anciennes cités habitées sans interruption, berceau de l'alphabet phénicien"
+          ],
+          "url": "https://whc.unesco.org/en/list/295/"
+        },
+        {
+          "name_en": "Tyre (Sour)",
+          "name_ar": "صور",
+          "name_fr": "Tyr (Sour)",
+          "cols_en": [
+            "UNESCO World Heritage (1984)",
+            "South Lebanon",
+            "Ancient Phoenician maritime power featuring Roman hippodrome, triumphal arch, and necropolis"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1984)",
+            "جنوب لبنان",
+            "مدينة فينيقية بحرية عريقة تضم ميدان سباق روماني وقوس نصر ومدافن أثرية"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1984)",
+            "Liban-Sud",
+            "Ancienne puissance maritime phénicienne, hippodrome romain et nécropole"
+          ],
+          "url": "https://whc.unesco.org/en/list/299/"
+        },
+        {
+          "name_en": "Anjar",
+          "name_ar": "عنجر",
+          "name_fr": "Anjar",
+          "cols_en": [
+            "UNESCO World Heritage (1984)",
+            "Bekaa Valley",
+            "Unique 8th-century Umayyad fortified inland trading city laid out on a Roman-style grid"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1984)",
+            "سهل البقاع",
+            "مدينة أموية تاريخية فريدة من القرن الثامن الميلادي بتخطيط هندسي منظم"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1984)",
+            "Vallée de la Bekaa",
+            "Cité omeyyade fortifiée du VIIIe siècle au plan orthogonal unique"
+          ],
+          "url": "https://whc.unesco.org/en/list/293/"
+        },
+        {
+          "name_en": "Ouadi Qadisha & the Forest of the Cedars of God",
+          "name_ar": "وادي قاديشا وغابة أرز الرب",
+          "name_fr": "Ouadi Qadisha et forêt des Cèdres de Dieu",
+          "cols_en": [
+            "UNESCO World Heritage (1998)",
+            "North Lebanon",
+            "Deep gorge of historic rock-cut monasteries and ancient Cedrus libani groves"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (1998)",
+            "شمال لبنان",
+            "وادٍ تاريخي للأديرة المنحوتة في الصخر وغابة أرز الرب المعمرة"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (1998)",
+            "Liban-Nord",
+            "Vallée monastique historique et forêt millénaire de cèdres du Liban"
+          ],
+          "url": "https://whc.unesco.org/en/list/850/"
+        },
+        {
+          "name_en": "Rachid Karami International Fair – Tripoli",
+          "name_ar": "معرض رشيد كرامي الدولي — طرابلس",
+          "name_fr": "Foire internationale Rachid Karami – Tripoli",
+          "cols_en": [
+            "UNESCO World Heritage (2023)",
+            "Tripoli, North Lebanon",
+            "Modernist architectural ensemble designed by Brazilian architect Oscar Niemeyer in the 1960s"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2023)",
+            "طرابلس، شمال لبنان",
+            "تحفة معمارية حداثية صممها المعماري البرازيلي أوسكار نيماير في الستينيات"
+          ],
+          "cols_fr": [
+            "Patrimoine mondial UNESCO (2023)",
+            "Tripoli, Liban-Nord",
+            "Ensemble architectural moderniste conçu par Oscar Niemeyer dans les années 1960"
+          ],
+          "url": "https://whc.unesco.org/en/list/1702/"
+        },
+        {
+          "name_en": "National Museum of Beirut",
+          "name_ar": "متحف بيروت الوطني",
+          "name_fr": "Musée national de Beyrouth",
+          "cols_en": [
+            "National Archaeological Museum",
+            "Badaro / Museum Square, Beirut",
+            "Principal archaeological museum housing the Ahiram Sarcophagus and Phoenician gilded bronze figurines"
+          ],
+          "cols_ar": [
+            "متحف أثري وطني",
+            "بيروت",
+            "المتحف الأثري الرئيسي ويضم ناووس أحيرام ومقتنيات فينيقية ورومانية"
+          ],
+          "cols_fr": [
+            "Musée archéologique national",
+            "Beyrouth",
+            "Principal musée archéologique abritant le sarcophage d'Ahiram et les figurines phéniciennes"
+          ],
+          "url": "https://www.museebeyrouth-liban.org/"
+        },
+        {
+          "name_en": "Sursock Museum",
+          "name_ar": "متحف سرسق",
+          "name_fr": "Musée Sursock",
+          "cols_en": [
+            "Modern & Contemporary Art Museum",
+            "Achrafieh, Beirut",
+            "1912 Venetian-Ottoman mansion housing modern Lebanese and international art collections"
+          ],
+          "cols_ar": [
+            "متحف الفن الحديث والمعاصر",
+            "الأشرفية، بيروت",
+            "قصر تاريخي من عام 1912 يعرض الفن اللبناني الحديث والمعاصر"
+          ],
+          "cols_fr": [
+            "Musée d'art moderne et contemporain",
+            "Achrafieh, Beyrouth",
+            "Palais vénitien-ottoman de 1912 dédié à l'art moderne et contemporain"
+          ],
+          "url": "https://sursock.museum/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Six UNESCO Properties",
+          "text": "All six Lebanese UNESCO World Heritage properties are cultural sites spanning Phoenician, Roman, Umayyad, monastic, and 20th-century modernist heritage."
+        },
+        {
+          "title": "Visitor Advisory",
+          "text": "Travellers planning heritage visits outside Beirut should confirm opening hours and local road conditions in advance."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ستة مواقع على قائمة اليونسكو",
+          "text": "تغطي مواقع اليونسكو الستة في لبنان الحقب الفينيقية والرومانية والأموية والديرية والعمارة الحداثية."
+        },
+        {
+          "title": "تنبيه للزوار",
+          "text": "يُنصح بالتحقق مسبقاً من أوقات الدوام وظروف التنقل قبل زيارة المواقع الأثرية خارج بيروت."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Six biens inscrits à l'UNESCO",
+          "text": "Les six sites libanais sont tous des biens culturels couvrant les périodes phénicienne, romaine, omeyyade, monastique et moderniste."
+        },
+        {
+          "title": "Conseil pratique",
+          "text": "Il est recommandé de vérifier les horaires d'ouverture et les conditions d'accès locales avant tout déplacement hors de Beyrouth."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO World Heritage Convention – Lebanon",
+          "title_ar": "اتفاقية التراث العالمي لليونسكو – لبنان",
+          "title_fr": "Convention du patrimoine mondial UNESCO – Liban",
+          "url": "https://whc.unesco.org/en/statesparties/lb/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Sursock Museum (Official Site)",
+          "title_ar": "متحف سرسق",
+          "title_fr": "Musée Sursock (site officiel)",
+          "url": "https://sursock.museum/",
+          "org": "Sursock Museum"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "6 historic international schools · IC Beirut (1891), ACS Beirut (1905), Grand Lycée & Brummana High",
+      "short_blurb_ar": "6 مدارس دولية عريقة · إنترناشونال كوليدج، المدرسة الأمريكية، الليسيه الكبير وبرمانا",
+      "short_blurb_fr": "6 écoles internationales historiques · IC Beyrouth, ACS, Grand Lycée Franco-Libanais & Brummana",
+      "meta_desc_en": "Verified guide to accredited international schools in Lebanon: International College (IC Beirut), American Community School (ACS Beirut), Grand Lycée Franco-Libanais, Collège Louise Wegmann, and Brummana High School.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في لبنان: إنترناشونال كوليدج، المدرسة الأمريكية في بيروت، الليسيه الكبير الفرنسي، لويز فيغمان ومدرسة برمانا العالية.",
+      "meta_desc_fr": "Guide vérifié des écoles internationales au Liban : International College (IC), ACS Beyrouth, Grand Lycée Franco-Libanais (MLF/AEFE), Collège Louise Wegmann et Brummana High School.",
+      "intro_en": [
+        "Lebanon has a century-old multilingual education tradition combining trilingual Arabic–French–English schooling with accredited American, French Baccalauréat, British, and International Baccalaureate (IB) programmes.",
+        "Flagship non-profit schools in Beirut and Mount Lebanon hold international accreditations from NEASC, CIS, IB, AEFE, and Mission laïque française (MLF)."
+      ],
+      "intro_ar": [
+        "يتمتع لبنان بتقليد تعليمي متعدد اللغات يمتد لأكثر من قرن، يجمع بين العربية والفرنسية والإنجليزية مع برامج البكالوريا الدولية والفرنسية والأمريكية والبريطانية.",
+        "وتحمل المدارس الرائدة في بيروت وجبل لبنان اعتمادات دولية من NEASC وCIS وIB وAEFE والبعثة العلمانية الفرنسية."
+      ],
+      "intro_fr": [
+        "Le Liban dispose d'une tradition éducative multilingue centenaire associant arabe, français et anglais, avec des cursus homologués Baccalauréat français, Baccalauréat international (IB), américain et britannique.",
+        "Les établissements de référence de Beyrouth et du Mont-Liban sont accrédités par l'AEFE, la Mission laïque française (MLF), NEASC, CIS et l'IB."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Location",
+        "Profile & Accreditation"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الموقع",
+        "الاعتماد والملاحظات"
+      ],
+      "columns_fr": [
+        "Établissement",
+        "Programme",
+        "Localisation",
+        "Accréditation & profil"
+      ],
+      "entries": [
+        {
+          "name_en": "International College (IC Beirut)",
+          "name_ar": "إنترناشونال كوليدج (IC بيروت)",
+          "name_fr": "International College (IC Beyrouth)",
+          "cols_en": [
+            "IB Diploma / French Bac / Lebanese Bac",
+            "Ras Beirut & Ain Aar",
+            "Founded 1891; non-profit NEASC, CIS, and AEFE-accredited school"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية / الفرنسية / اللبنانية",
+            "رأس بيروت وعين عار",
+            "تأسست عام 1891؛ مدرسة غير ربحية معتمدة من NEASC وCIS وAEFE"
+          ],
+          "cols_fr": [
+            "IB / Baccalauréat français / Bac libanais",
+            "Ras Beyrouth & Ain Aar",
+            "Fondé en 1891 ; établissement à but non lucratif accrédité NEASC, CIS et AEFE"
+          ],
+          "url": "https://www.ic.edu.lb/"
+        },
+        {
+          "name_en": "American Community School Beirut (ACS)",
+          "name_ar": "المدرسة الأمريكية في بيروت (ACS)",
+          "name_fr": "American Community School (ACS Beyrouth)",
+          "cols_en": [
+            "American / IB Diploma / Lebanese Bac",
+            "Ras Beirut",
+            "Founded 1905; non-profit KG–12 school accredited by MSA and IB"
+          ],
+          "cols_ar": [
+            "أمريكي / البكالوريا الدولية / البكالوريا اللبنانية",
+            "رأس بيروت",
+            "تأسست عام 1905؛ مدرسة غير ربحية معتمدة من MSA وIB"
+          ],
+          "cols_fr": [
+            "Américain / IB / Bac libanais",
+            "Ras Beyrouth",
+            "Fondée en 1905 ; accréditée MSA et Baccalauréat international"
+          ],
+          "url": "https://www.acs.edu.lb/"
+        },
+        {
+          "name_en": "Grand Lycée Franco-Libanais (GLFL)",
+          "name_ar": "الليسيه الكبير الفرنسي اللبناني",
+          "name_fr": "Grand Lycée Franco-Libanais (GLFL)",
+          "cols_en": [
+            "French National (Baccalauréat) & Lebanese Bac",
+            "Achrafieh, Beirut",
+            "Founded 1909; flagship Mission laïque française (MLF) & AEFE homologated lycée"
+          ],
+          "cols_ar": [
+            "البكالوريا الفرنسية واللبنانية",
+            "الأشرفية، بيروت",
+            "تأسس عام 1909؛ مدرسة رائدة ضمن شبكة البعثة العلمانية الفرنسية وAEFE"
+          ],
+          "cols_fr": [
+            "Baccalauréat français & Bac libanais",
+            "Achrafieh, Beyrouth",
+            "Fondé en 1909 ; établissement phare de la Mission laïque française (MLF) homologué AEFE"
+          ],
+          "url": "https://www.glfl.edu.lb/"
+        },
+        {
+          "name_en": "Collège Louise Wegmann (CLW)",
+          "name_ar": "مدرسة لويز فيغمان",
+          "name_fr": "Collège Louise Wegmann (CLW)",
+          "cols_en": [
+            "French Baccalauréat & Lebanese Bac",
+            "Badaro & Bchamoun",
+            "AEFE-homologated non-profit secular school founded in 1966"
+          ],
+          "cols_ar": [
+            "البكالوريا الفرنسية واللبنانية",
+            "بدارو وبشامون",
+            "مدرسة علمانية غير ربحية معتمدة من AEFE تأسست عام 1966"
+          ],
+          "cols_fr": [
+            "Baccalauréat français & Bac libanais",
+            "Badaro & Bchamoun",
+            "Établissement laïc à but non lucratif homologué AEFE, fondé en 1966"
+          ],
+          "url": "https://www.clw.edu.lb/"
+        },
+        {
+          "name_en": "Brummana High School (BHS)",
+          "name_ar": "مدرسة برمانا العالية",
+          "name_fr": "Brummana High School (BHS)",
+          "cols_en": [
+            "IB Diploma / IGCSE / Lebanese Bac",
+            "Brummana, Mount Lebanon",
+            "Founded 1873; historic Quaker international day and boarding school"
+          ],
+          "cols_ar": [
+            "البكالوريا الدولية / IGCSE / اللبنانية",
+            "برمانا، جبل لبنان",
+            "تأسست عام 1873؛ مدرسة دولية عريقة في جبل لبنان"
+          ],
+          "cols_fr": [
+            "IB / IGCSE / Bac libanais",
+            "Brummana, Mont-Liban",
+            "Fondée en 1873 ; école internationale historique du Mont-Liban"
+          ],
+          "url": "https://bhs.edu.lb/"
+        },
+        {
+          "name_en": "Lycée Abdel Kader",
+          "name_ar": "ليسيه عبد القادر",
+          "name_fr": "Lycée Abdel Kader",
+          "cols_en": [
+            "French National (Baccalauréat) & Lebanese Bac",
+            "Bata / Ras Beirut",
+            "AEFE-conventioned trilingual school operated with the Hariri Foundation and MLF"
+          ],
+          "cols_ar": [
+            "البكالوريا الفرنسية واللبنانية",
+            "بيروت",
+            "مدرسة ثلاثية اللغة معتمدة ضمن شبكة AEFE والبعثة العلمانية الفرنسية"
+          ],
+          "cols_fr": [
+            "Baccalauréat français & Bac libanais",
+            "Beyrouth",
+            "Établissement conventionné AEFE et partenaire de la Mission laïque française"
+          ],
+          "url": "https://www.lak.edu.lb/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "AEFE Network",
+          "text": "Lebanon hosts one of the largest concentrations of AEFE-homologated French-curriculum schools in the world outside France."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "شبكة المدارس الفرنسية",
+          "text": "يضم لبنان إحدى أكبر شبكات المدارس المعتمدة للمنهج الفرنسي (AEFE) خارج فرنسا."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Réseau AEFE",
+          "text": "Le Liban abrite l'une des plus importantes concentrations d'établissements homologués AEFE au monde hors de France."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "International College Beirut",
+          "title_ar": "إنترناشونال كوليدج بيروت",
+          "title_fr": "International College Beyrouth",
+          "url": "https://www.ic.edu.lb/",
+          "org": "IC Beirut"
+        },
+        {
+          "title_en": "Grand Lycée Franco-Libanais",
+          "title_ar": "الليسيه الكبير الفرنسي اللبناني",
+          "title_fr": "Grand Lycée Franco-Libanais",
+          "url": "https://www.glfl.edu.lb/",
+          "org": "MLF / AEFE"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "5 residential districts & mountain/coastal hubs · Solidere BCD, Achrafieh, Saifi, Faqra & Batroun",
+      "short_blurb_ar": "5 مناطق سكنية وعقارية رئيسية · وسط بيروت، الأشرفية، الصيفي، فقرا والبترون",
+      "short_blurb_fr": "5 quartiers & destinations immobilières · Centre-ville (Solidere), Achrafieh, Saifi, Faqra & Batroun",
+      "meta_desc_en": "Verified overview of Lebanon's residential neighbourhoods and real estate framework: Beirut Central District (Solidere), Achrafieh, Saifi Village, Faqra mountain estates, and foreign ownership rules.",
+      "meta_desc_ar": "نظرة موثّقة على الأحياء السكنية وإطار العقارات في لبنان: وسط بيروت (سوليدير)، الأشرفية، قرية الصيفي، فقرا وقواعد تملك الأجانب.",
+      "meta_desc_fr": "Aperçu vérifié des quartiers résidentiels et du cadre immobilier au Liban : Centre-ville de Beyrouth (Solidere), Achrafieh, Saifi Village, Faqra et règles d'acquisition par les étrangers.",
+      "intro_en": [
+        "Lebanon's residential property market spans historic Beirut districts such as Achrafieh, Saifi Village, and Ras Beirut, the reconstructed Beirut Central District (Solidere), Mount Lebanon ski and summer villages such as Faqra and Broummana, and coastal towns like Batroun and Byblos.",
+        "Real estate ownership by non-Lebanese nationals is governed by Law No. 296 of 2001 (amending Decree No. 11614 of 1969), which allows foreigners to acquire up to 3,000 sq m nationwide without Cabinet decree, subject to statutory caps."
+      ],
+      "intro_ar": [
+        "يمتد السوق العقاري السكني في لبنان بين أحياء بيروت العريقة كالأشرفية وقرية الصيفي ورأس بيروت، ووسط بيروت (سوليدير)، ومصايف ومنتجعات جبل لبنان مثل فقرا وبرمانا، والمدن الساحلية مثل البترون وجبيل.",
+        "ويُنظم تملك غير اللبنانيين للعقارات القانون رقم 296 لسنة 2001 ضمن سقوف مساحية محددة."
+      ],
+      "intro_fr": [
+        "Le marché résidentiel libanais s'articule autour des quartiers historiques de Beyrouth (Achrafieh, Saifi Village, Ras Beyrouth), du centre-ville reconstruit (Solidere), des stations de montagne (Faqra, Broummana) et des villes côtières (Batroun, Byblos).",
+        "L'acquisition immobilière par des non-Libanais est régie par la loi n° 296 de 2001, autorisant jusqu'à 3 000 m² sans décret en Conseil des ministres, dans le respect des plafonds légaux."
+      ],
+      "columns_en": [
+        "District / Developer",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنطقة / المطور",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Quartier / Acteur",
+        "Type",
+        "Localisation",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Solidere (Beirut Central District)",
+          "name_ar": "سوليدير (وسط بيروت)",
+          "name_fr": "Solidere (Centre-ville de Beyrouth)",
+          "cols_en": [
+            "Listed Master Developer",
+            "Downtown Beirut",
+            "Publicly listed company on the Beirut Stock Exchange managing the Beirut Central District"
+          ],
+          "cols_ar": [
+            "شركة تطوير مدرجة بالبورصة",
+            "وسط بيروت",
+            "شركة مساهمة مدرجة في بورصة بيروت لإعادة إعمار وتطوير وسط بيروت"
+          ],
+          "cols_fr": [
+            "Aménageur coté en bourse",
+            "Centre-ville de Beyrouth",
+            "Société cotée à la Bourse de Beyrouth chargée du développement du centre-ville"
+          ],
+          "url": "https://www.solidere.com/"
+        },
+        {
+          "name_en": "Saifi Village",
+          "name_ar": "قرية الصيفي",
+          "name_fr": "Saifi Village",
+          "cols_en": [
+            "Heritage Residential Quarter",
+            "Beirut Central District",
+            "Restored ochre-stone residential and design quarter adjacent to Martyrs' Square"
+          ],
+          "cols_ar": [
+            "حي سكني وتراثي",
+            "وسط بيروت",
+            "حي سكني وتصميمي مرمم بطراز معماري لبناني تقليدي"
+          ],
+          "cols_fr": [
+            "Quartier résidentiel patrimonial",
+            "Centre-ville de Beyrouth",
+            "Quartier résidentiel et de créateurs restauré dans le style traditionnel beyrouthin"
+          ],
+          "url": "https://www.solidere.com/"
+        },
+        {
+          "name_en": "Achrafieh",
+          "name_ar": "الأشرفية",
+          "name_fr": "Achrafieh",
+          "cols_en": [
+            "Historic Urban District",
+            "East Beirut",
+            "Dense hilltop residential quarter combining heritage mansions, Sursock Museum, and modern towers"
+          ],
+          "cols_ar": [
+            "حي سكني تاريخي",
+            "شرق بيروت",
+            "حي سكني عريق يجمع بين القصور التاريخية ومتحف سرسق والأبراج السكنية الحديثة"
+          ],
+          "cols_fr": [
+            "Quartier résidentiel historique",
+            "Beyrouth-Est",
+            "Colline résidentielle mêlant demeures patrimoniales, Musée Sursock et tours contemporaines"
+          ],
+          "url": "https://sursock.museum/"
+        },
+        {
+          "name_en": "Faqra & Kfardebian (Mzaar)",
+          "name_ar": "فقرا وكفرذبيان (مزار)",
+          "name_fr": "Faqra & Kfardebian (Mzaar)",
+          "cols_en": [
+            "Alpine Resort Community",
+            "Keserwan, Mount Lebanon",
+            "Year-round mountain chalet and villa estates adjacent to Mzaar Ski Resort and Roman ruins"
+          ],
+          "cols_ar": [
+            "مجتمع جبلي ومنتجع تزلج",
+            "كسروان، جبل لبنان",
+            "شاليهات وفيلات جبلية قرب منتجع مزار للتزلج وآثار فقرا الرومانية"
+          ],
+          "cols_fr": [
+            "Station résidentielle de montagne",
+            "Kesrouan, Mont-Liban",
+            "Chalets et villas de montagne à proximité de la station de ski de Mzaar"
+          ],
+          "url": "https://www.mzaarskiresort.com/"
+        },
+        {
+          "name_en": "Beirut Stock Exchange (Listed Real Estate)",
+          "name_ar": "بورصة بيروت (الشركات العقارية المدرجة)",
+          "name_fr": "Bourse de Beyrouth (Immobilier coté)",
+          "cols_en": [
+            "Regulated Exchange",
+            "Beirut",
+            "Official securities exchange listing Solidere A and B shares"
+          ],
+          "cols_ar": [
+            "بورصة منظمة",
+            "بيروت",
+            "البورصة الرسمية المدرجة فيها أسهم شركة سوليدير"
+          ],
+          "cols_fr": [
+            "Bourse réglementée",
+            "Beyrouth",
+            "Marché officiel où sont cotées les actions Solidere A et B"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Beirut_Stock_Exchange"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Law No. 296 of 2001",
+          "text": "Non-Lebanese individuals may purchase up to 3,000 sq m of land nationwide without a Cabinet decree, subject to a 3% district cap on foreign ownership."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون تملك الأجانب رقم 296",
+          "text": "يسمح لغير اللبنانيين بتملك ما يصل إلى 3000 متر مربع دون مرسوم من مجلس الوزراء ضمن السقوف القانونية لكل قضاء."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Loi n° 296 de 2001",
+          "text": "Les ressortissants étrangers peuvent acquérir jusqu'à 3 000 m² sans décret ministériel, sous réserve du plafond légal de 3 % par caza."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Solidere Official Website",
+          "title_ar": "الموقع الرسمي لشركة سوليدير",
+          "title_fr": "Site officiel de Solidere",
+          "url": "https://www.solidere.com/",
+          "org": "Solidere"
+        },
+        {
+          "title_en": "Beirut Stock Exchange",
+          "title_ar": "بورصة بيروت",
+          "title_fr": "Bourse de Beyrouth",
+          "url": "https://en.wikipedia.org/wiki/Beirut_Stock_Exchange",
+          "org": "BSE"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "6 acclaimed Beirut restaurants · Beihouse (#5), Em Sherif (#13) & Buco (#39) on MENA's 50 Best 2026",
+      "short_blurb_ar": "6 مطاعم بارزة في بيروت · بيهوس (#5)، أم شريف (#13) وبوكو (#39) في قائمة 50 أفضل مطعم 2026",
+      "short_blurb_fr": "6 grandes tables de Beyrouth · Beihouse (#5), Em Sherif (#13) & Buco (#39) au MENA's 50 Best 2026",
+      "meta_desc_en": "Verified guide to fine dining in Lebanon: Beihouse (No. 5 & Best Restaurant in Lebanon 2026), Em Sherif (#13), Buco (#39), Tawlet (Souk El Tayeb), Liza Beirut, and Babel.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الراقية في لبنان: بيهوس (المرتبة 5 وأفضل مطعم في لبنان 2026)، أم شريف (#13)، بوكو (#39)، طاولة سوق الطيب، ليزا بيروت وبابل.",
+      "meta_desc_fr": "Guide vérifié de la gastronomie au Liban : Beihouse (#5 et Meilleur restaurant du Liban 2026), Em Sherif (#13), Buco (#39), Tawlet (Souk El Tayeb), Liza Beyrouth et Babel.",
+      "intro_en": [
+        "Beirut remains one of the Middle East's culinary capitals, placing three restaurants on Middle East & North Africa's 50 Best Restaurants 2026: Beihouse (#5, Highest New Entry & Best Restaurant in Lebanon), Em Sherif (#13), and Buco (#39).",
+        "Alongside fine-dining innovators, regional-heritage kitchens such as Tawlet (Souk El Tayeb) and landmark Lebanese institutions like Liza Beirut and Babel define the country's dining culture."
+      ],
+      "intro_ar": [
+        "تواصل بيروت حضورها القوي كإحدى عواصم الطهي في الشرق الأوسط، مع دخول ثلاثة مطاعم لبنانية قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026: بيهوس (#5، أعلى دخول جديد وأفضل مطعم في لبنان)، أم شريف (#13)، وبوكو (#39).",
+        "وإلى جانب هذه المطاعم المعاصرة، تحظى مشاريع المطبخ المناطقي مثل طاولة (سوق الطيب) وليزا بيروت وبابل بتقدير دولي واسع."
+      ],
+      "intro_fr": [
+        "Beyrouth demeure l'une des grandes capitales gastronomiques du Moyen-Orient, avec trois tables classées dans le MENA's 50 Best Restaurants 2026 : Beihouse (#5, Meilleure nouvelle entrée et Meilleur restaurant du Liban), Em Sherif (#13) et Buco (#39).",
+        "Aux côtés de cette scène contemporaine, des maisons emblématiques telles que Tawlet (Souk El Tayeb), Liza Beyrouth et Babel perpétuent les terroirs libanais."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Cuisine",
+        "Location",
+        "Recognition / Notes"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "المطبخ",
+        "الموقع",
+        "التصنيف والملاحظات"
+      ],
+      "columns_fr": [
+        "Restaurant",
+        "Cuisine",
+        "Localisation",
+        "Distinctions & profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Beihouse",
+          "name_ar": "بيهوس (Beihouse)",
+          "name_fr": "Beihouse",
+          "cols_en": [
+            "Contemporary Levantine & Cultural House",
+            "Gemmayzeh, Beirut",
+            "No. 5 on MENA's 50 Best Restaurants 2026 (Highest New Entry & Best Restaurant in Lebanon)"
+          ],
+          "cols_ar": [
+            "مطبخ شامي معاصر وبيت ثقافي",
+            "الجميزة، بيروت",
+            "المرتبة 5 في قائمة أفضل 50 مطعماً 2026 (أعلى دخول جديد وأفضل مطعم في لبنان)"
+          ],
+          "cols_fr": [
+            "Cuisine levantine contemporaine",
+            "Gemmayzeh, Beyrouth",
+            "N° 5 du MENA's 50 Best 2026 (Meilleure nouvelle entrée & Meilleur restaurant du Liban)"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "Em Sherif",
+          "name_ar": "أم شريف",
+          "name_fr": "Em Sherif",
+          "cols_en": [
+            "Classic Lebanese Fine Dining",
+            "Achrafieh, Beirut",
+            "No. 13 on MENA's 50 Best Restaurants 2026; flagship house of Chef Mireille Hayek"
+          ],
+          "cols_ar": [
+            "مطبخ لبناني فاخر",
+            "الأشرفية، بيروت",
+            "المرتبة 13 في قائمة أفضل 50 مطعماً 2026 بإشراف الشيف ميراي حايك"
+          ],
+          "cols_fr": [
+            "Haute cuisine libanaise",
+            "Achrafieh, Beyrouth",
+            "N° 13 du MENA's 50 Best 2026 ; maison fondatrice de la cheffe Mireille Hayek"
+          ],
+          "url": "https://emsherif.com/"
+        },
+        {
+          "name_en": "Buco",
+          "name_ar": "بوكو (Buco)",
+          "name_fr": "Buco",
+          "cols_en": [
+            "Contemporary Bistro",
+            "Beirut",
+            "No. 39 on MENA's 50 Best Restaurants 2026"
+          ],
+          "cols_ar": [
+            "بيسترو معاصر",
+            "بيروت",
+            "المرتبة 39 في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2026"
+          ],
+          "cols_fr": [
+            "Bistrot contemporain",
+            "Beyrouth",
+            "N° 39 du MENA's 50 Best Restaurants 2026"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50"
+        },
+        {
+          "name_en": "Tawlet (Souk El Tayeb)",
+          "name_ar": "طاولة (سوق الطيب)",
+          "name_fr": "Tawlet (Souk El Tayeb)",
+          "cols_en": [
+            "Regional Lebanese Farmer's Kitchen",
+            "Mar Mikhael, Beirut",
+            "Celebrated rotating menu cooked daily by women chefs from villages across Lebanon"
+          ],
+          "cols_ar": [
+            "مطبخ لبناني قروي مناطقي",
+            "مار مخايل، بيروت",
+            "قائمة يومية متجددة تطهوها طاهيات من مختلف القرى والمناطق اللبنانية"
+          ],
+          "cols_fr": [
+            "Table paysanne régionale",
+            "Mar Mikhael, Beyrouth",
+            "Cuisine régionale préparée chaque jour par des cuisinières venues des villages du Liban"
+          ],
+          "url": "https://soukeltayeb.com/"
+        },
+        {
+          "name_en": "Liza Beirut",
+          "name_ar": "ليزا بيروت",
+          "name_fr": "Liza Beyrouth",
+          "cols_en": [
+            "Refined Contemporary Lebanese",
+            "Achrafieh, Beirut",
+            "Set in a restored 19th-century Lebanese palace overlooking Beirut"
+          ],
+          "cols_ar": [
+            "لبناني معاصر راقٍ",
+            "الأشرفية، بيروت",
+            "يقع في قصر لبناني مرمم من القرن التاسع عشر في الأشرفية"
+          ],
+          "cols_fr": [
+            "Cuisine libanaise raffinée",
+            "Achrafieh, Beyrouth",
+            "Installé dans un palais beyrouthin restauré du XIXe siècle"
+          ],
+          "url": "https://lizabeirut.com/"
+        },
+        {
+          "name_en": "Babel (Dbayeh & Bay)",
+          "name_ar": "بابل",
+          "name_fr": "Babel",
+          "cols_en": [
+            "Progressive Lebanese & Seafood",
+            "Dbayeh & Zaitunay Bay",
+            "Architectural limestone restaurants renowned for progressive Lebanese cuisine and seafood"
+          ],
+          "cols_ar": [
+            "لبناني متطور ومأكولات بحرية",
+            "ضبية وزيتونة باي",
+            "سلسلة مطاعم لبنانية بارزة بتصميمها الحجري وأطباقها البحرية واللبنانية"
+          ],
+          "cols_fr": [
+            "Cuisine libanaise & fruits de mer",
+            "Dbayeh & Zaitunay Bay",
+            "Tables emblématiques reconnues pour leur architecture en pierre et leur cuisine libanaise"
+          ],
+          "url": "https://www.babelrestaurant.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's 50 Best 2026",
+          "text": "Three Beirut restaurants placed on the 2026 MENA's 50 Best list (#5 Beihouse, #13 Em Sherif, #39 Buco)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قائمة 50 أفضل مطعم 2026",
+          "text": "ضمّت قائمة 2026 ثلاثة مطاعم في بيروت (#5 بيهوس، #13 أم شريف، #39 بوكو)."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "MENA's 50 Best 2026",
+          "text": "Trois tables beyrouthines figurent au classement 2026 : Beihouse (#5), Em Sherif (#13) et Buco (#39)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "MENA's 50 Best Restaurants 2026",
+          "title_ar": "قائمة أفضل 50 مطعماً 2026",
+          "title_fr": "MENA's 50 Best Restaurants 2026",
+          "url": "https://www.theworlds50best.com/mena/en/lists/1-50",
+          "org": "50 Best"
+        },
+        {
+          "title_en": "Condé Nast Traveller ME – MENA's 50 Best 2026",
+          "title_ar": "كوندي ناست ترافلر – قائمة 2026",
+          "title_fr": "Condé Nast Traveller ME – Liste 2026",
+          "url": "https://www.cntravellerme.com/story/these-are-the-middle-east-and-north-africas-50-best-restaurants-for-2026",
+          "org": "Condé Nast Traveller"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "4 economic zones & business hubs · Tripoli Special Economic Zone (TSEZ), IDAL, Beirut Digital District & Berytech",
+      "short_blurb_ar": "4 مناطق اقتصادية ومراكز أعمال · المنطقة الاقتصادية الخاصة بطرابلس، إيدال، بيروت الرقمية وبيريتك",
+      "short_blurb_fr": "4 zones économiques & hubs · Zone économique spéciale de Tripoli (TSEZ), IDAL, BDD & Berytech",
+      "meta_desc_en": "Verified guide to Lebanon's economic zones and business hubs: Tripoli Special Economic Zone (TSEZ), IDAL, Beirut Digital District (BDD), and Berytech.",
+      "meta_desc_ar": "دليل موثّق للمناطق الاقتصادية ومراكز الأعمال في لبنان: المنطقة الاقتصادية الخاصة في طرابلس، إيدال، منطقة بيروت الرقمية وبيريتك.",
+      "meta_desc_fr": "Guide vérifié des zones économiques et pôles d'affaires au Liban : Zone économique spéciale de Tripoli (TSEZ), IDAL, Beirut Digital District (BDD) et Berytech.",
+      "intro_en": [
+        "Lebanon's formal special-zone framework is anchored by the Tripoli Special Economic Zone (TSEZ)—established under Law No. 18 of 2008 adjacent to the Port of Tripoli with customs and tax exemptions—alongside the Investment Development Authority of Lebanon (IDAL) and private technology parks led by Beirut Digital District (BDD) and Berytech.",
+        "Businesses operating in Lebanon should consult qualified local legal and tax advisers regarding banking, currency, and commercial registration procedures."
+      ],
+      "intro_ar": [
+        "يرتكز إطار المناطق الاقتصادية الخاصة في لبنان على المنطقة الاقتصادية الخاصة في طرابلس (المنشأة بموجب القانون رقم 18 لسنة 2008 بمحاذاة مرفأ طرابلس)، إلى جانب المؤسسة العامة لتشجيع الاستثمارات في لبنان (إيدال) والمجمعات التكنولوجية مثل منطقة بيروت الرقمية (BDD) وبيريتك.",
+        "ويُوصى باستشارة مكاتب قانونية ومحاسبية محلية معتمدة حول إجراءات التسجيل والضرائب والخدمات المصرفية."
+      ],
+      "intro_fr": [
+        "Le cadre des zones spéciales au Liban s'articule autour de la Zone économique spéciale de Tripoli (TSEZ, créée par la loi n° 18 de 2008 près du port de Tripoli), de l'autorité d'investissement IDAL et de pôles technologiques privés comme le Beirut Digital District (BDD) et Berytech.",
+        "Les entreprises envisageant une implantation sont invitées à consulter des conseils juridiques et fiscaux locaux qualifiés."
+      ],
+      "columns_en": [
+        "Zone / Institution",
+        "Type",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنطقة / المؤسسة",
+        "النوع",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Zone / Institution",
+        "Type",
+        "Localisation",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Tripoli Special Economic Zone (TSEZ)",
+          "name_ar": "المنطقة الاقتصادية الخاصة في طرابلس (TSEZ)",
+          "name_fr": "Zone économique spéciale de Tripoli (TSEZ)",
+          "cols_en": [
+            "Statutory Special Economic Zone",
+            "Tripoli, North Lebanon",
+            "Independent public authority offering tax exemptions and one-stop licensing adjacent to Tripoli Port"
+          ],
+          "cols_ar": [
+            "منطقة اقتصادية خاصة بقانون",
+            "طرابلس، شمال لبنان",
+            "هيئة عامة مستقلة تقدم إعفاءات ضريبية وجمركية ونافذة موحدة قرب مرفأ طرابلس"
+          ],
+          "cols_fr": [
+            "Zone économique spéciale légale",
+            "Tripoli, Liban-Nord",
+            "Autorité publique offrant exonérations fiscales et guichet unique près du port de Tripoli"
+          ],
+          "url": "https://tsez.gov.lb/"
+        },
+        {
+          "name_en": "Beirut Digital District (BDD)",
+          "name_ar": "منطقة بيروت الرقمية (BDD)",
+          "name_fr": "Beirut Digital District (BDD)",
+          "cols_en": [
+            "Tech & Innovation Hub",
+            "Bachoura, Central Beirut",
+            "Private-sector technology park housing software firms, startups, and regional engineering teams"
+          ],
+          "cols_ar": [
+            "مجمع تكنولوجيا وابتكار",
+            "الباشورة، وسط بيروت",
+            "مجمع تكنولوجي خاص يحتضن شركات البرمجيات والشركات الناشئة وفرق الهندسة"
+          ],
+          "cols_fr": [
+            "Pôle technologique",
+            "Bachoura, Beyrouth",
+            "Parc technologique privé réunissant éditeurs logiciels, start-ups et équipes d'ingénierie"
+          ],
+          "url": "https://beirutdigitaldistrict.com/"
+        },
+        {
+          "name_en": "Berytech",
+          "name_ar": "بيريتك (Berytech)",
+          "name_fr": "Berytech",
+          "cols_en": [
+            "Innovation & Incubation Ecosystem",
+            "Mar Roukoz, Mathaf & BDD",
+            "Founded with USJ; Lebanon's flagship startup incubator, agrifood and clean-tech innovation hub"
+          ],
+          "cols_ar": [
+            "حاضنة أعمال وابتكار",
+            "مار روكز، المتحف وBDD",
+            "أبرز حاضنة أعمال وابتكار تكنولوجي وزراعي في لبنان تأسست بشراكة مع جامعة القديس يوسف"
+          ],
+          "cols_fr": [
+            "Écosystème d'incubation",
+            "Mar Roukoz, Mathaf & BDD",
+            "Principal incubateur libanais (fondé avec l'USJ) dédié à la tech, l'agrifood et la cleantech"
+          ],
+          "url": "https://berytech.org/"
+        },
+        {
+          "name_en": "IDAL – Investment Development Authority of Lebanon",
+          "name_ar": "المؤسسة العامة لتشجيع الاستثمارات (إيدال)",
+          "name_fr": "IDAL – Agence de promotion des investissements",
+          "cols_en": [
+            "National Investment Agency",
+            "Beirut",
+            "Official agency administering Investment Law No. 360 incentives for ICT, industry, and tourism"
+          ],
+          "cols_ar": [
+            "هيئة الاستثمار الوطنية",
+            "بيروت",
+            "الجهة الرسمية المسؤولة عن حوافز قانون الاستثمار رقم 360 للتكنولوجيا والصناعة والسياحة"
+          ],
+          "cols_fr": [
+            "Agence nationale d'investissement",
+            "Beyrouth",
+            "Agence officielle administrant les incitations de la loi d'investissement n° 360"
+          ],
+          "url": "https://investinlebanon.gov.lb/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "TSEZ Legal Framework",
+          "text": "Established by Law No. 18 (2008), TSEZ is structured as a duty-free logistics, industrial, and services zone beside Lebanon's second-largest port."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإطار القانوني لمنطقة طرابلس الخاصة",
+          "text": "تأسست بموجب القانون رقم 18 لسنة 2008 كمنطقة حرة للوجستيات والصناعة والخدمات بجوار مرفأ طرابلس."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Cadre légal de la TSEZ",
+          "text": "Instituée par la loi n° 18 de 2008, la TSEZ est conçue comme une zone franche logistique, industrielle et de services adossée au port de Tripoli."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Tripoli Special Economic Zone (TSEZ)",
+          "title_ar": "المنطقة الاقتصادية الخاصة بطرابلس",
+          "title_fr": "Zone économique spéciale de Tripoli (TSEZ)",
+          "url": "https://tsez.gov.lb/",
+          "org": "TSEZ"
+        },
+        {
+          "title_en": "Beirut Digital District",
+          "title_ar": "منطقة بيروت الرقمية",
+          "title_fr": "Beirut Digital District",
+          "url": "https://beirutdigitaldistrict.com/",
+          "org": "BDD"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "4 university-hospital dermatology & plastic surgery centres · AUBMC, Hôtel-Dieu, CMC & LAUMC",
+      "short_blurb_ar": "4 مراكز جامعية ومستشفيات للجلدية والتجميل · AUBMC، أوتيل ديو، كليمنصو ورزق",
+      "short_blurb_fr": "4 centres hospitaliers de dermatologie & chirurgie esthétique · AUBMC, Hôtel-Dieu, CMC & LAUMC",
+      "meta_desc_en": "Verified guide to hospital-grade dermatology and reconstructive/aesthetic surgery in Lebanon: AUBMC, Hôtel-Dieu de France, Clemenceau Medical Center, and LAU Medical Center–Rizk Hospital.",
+      "meta_desc_ar": "دليل موثّق لطب الجلدية وجراحة التجميل والترميم في المستشفيات المعتمدة بلبنان: المركز الطبي في الجامعة الأمريكية، أوتيل ديو، كليمنصو ومستشفى رزق.",
+      "meta_desc_fr": "Guide vérifié de la dermatologie et chirurgie esthétique hospitalière au Liban : AUBMC, Hôtel-Dieu de France, Clemenceau Medical Center et LAU Medical Center–Hôpital Rizk.",
+      "intro_en": [
+        "Beirut is historically known across the Levant for board-certified dermatologists and plastic and reconstructive surgeons trained in American, French, and Lebanese university hospital systems.",
+        "Medical practice is regulated by the Ministry of Public Health and the Lebanese Order of Physicians; patients should verify physician registration and prioritise accredited hospital departments."
+      ],
+      "intro_ar": [
+        "تشتهر بيروت تاريخياً بأطباء الجلدية وجراحي التجميل والترميم الحائزين على شهادات اختصاص أمريكية وفرنسية ولبنانية ضمن المستشفيات الجامعية.",
+        "وتخضع الممارسة الطبية لترخيص وزارة الصحة العامة ونقابة الأطباء في لبنان."
+      ],
+      "intro_fr": [
+        "Beyrouth est reconnue de longue date au Levant pour ses dermatologues et chirurgiens plasticiens formés dans les filières universitaires américaines, françaises et libanaises.",
+        "La pratique médicale est encadrée par le ministère de la Santé publique et l'Ordre des médecins du Liban."
+      ],
+      "columns_en": [
+        "Hospital / Department",
+        "Specialty",
+        "Location",
+        "Accreditation / Profile"
+      ],
+      "columns_ar": [
+        "المستشفى / القسم",
+        "التخصص",
+        "الموقع",
+        "الاعتماد والنبذة"
+      ],
+      "columns_fr": [
+        "Établissement / Service",
+        "Spécialité",
+        "Localisation",
+        "Accréditation & profil"
+      ],
+      "entries": [
+        {
+          "name_en": "AUBMC – Dermatology & Plastic Surgery",
+          "name_ar": "المركز الطبي للجامعة الأمريكية (AUBMC) — الجلدية والتجميل",
+          "name_fr": "AUBMC – Dermatologie & Chirurgie plastique",
+          "cols_en": [
+            "Academic Dermatology & Reconstructive Surgery",
+            "Hamra, Beirut",
+            "JCI-accredited academic medical centre affiliated with the American University of Beirut"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل وترميم جامعية",
+            "الحمرا، بيروت",
+            "مركز طبي جامعي معتمد من JCI تابع للجامعة الأمريكية في بيروت"
+          ],
+          "cols_fr": [
+            "Dermatologie & chirurgie plastique universitaire",
+            "Hamra, Beyrouth",
+            "CHU accrédité JCI affilié à l'Université américaine de Beyrouth"
+          ],
+          "url": "https://aubmc.org.lb/"
+        },
+        {
+          "name_en": "Hôtel-Dieu de France (USJ) – Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى أوتيل ديو دو فرانس — الجلدية وجراحة التجميل",
+          "name_fr": "Hôtel-Dieu de France (USJ) – Dermatologie & Chirurgie plastique",
+          "cols_en": [
+            "Academic Hospital Department",
+            "Achrafieh, Beirut",
+            "Flagship Francophone teaching hospital of Université Saint-Joseph"
+          ],
+          "cols_ar": [
+            "قسم جامعي في مستشفى تعليمي",
+            "الأشرفية، بيروت",
+            "المستشفى الجامعي الفرانكوفوني الرائد التابع لجامعة القديس يوسف"
+          ],
+          "cols_fr": [
+            "Service hospitalo-universitaire",
+            "Achrafieh, Beyrouth",
+            "CHU francophone de référence de l'Université Saint-Joseph"
+          ],
+          "url": "https://www.usj.edu.lb/"
+        },
+        {
+          "name_en": "Clemenceau Medical Center (CMC) – Dermatology & Aesthetics",
+          "name_ar": "مركز كليمنصو الطبي (CMC) — الجلدية والتجميل",
+          "name_fr": "Clemenceau Medical Center (CMC) – Dermatologie",
+          "cols_en": [
+            "Private Hospital Dermatology & Laser",
+            "Clemenceau, Beirut",
+            "JCI-accredited private hospital in central Beirut"
+          ],
+          "cols_ar": [
+            "جلدية وليزر بمستشفى خاص معتمد",
+            "كليمنصو، بيروت",
+            "مستشفى خاص معتمد من JCI في وسط بيروت"
+          ],
+          "cols_fr": [
+            "Dermatologie & laser hospitaliers",
+            "Clemenceau, Beyrouth",
+            "Hôpital privé accrédité JCI au cœur de Beyrouth"
+          ],
+          "url": "https://cmc.com.lb/"
+        },
+        {
+          "name_en": "LAU Medical Center – Rizk Hospital",
+          "name_ar": "المركز الطبي للجامعة اللبنانية الأمريكية — مستشفى رزق",
+          "name_fr": "LAU Medical Center – Hôpital Rizk",
+          "cols_en": [
+            "Academic Dermatology & Plastic Surgery",
+            "Achrafieh, Beirut",
+            "Teaching hospital of the Lebanese American University Gilbert and Rose-Marie Chagoury School of Medicine"
+          ],
+          "cols_ar": [
+            "جلدية وجراحة تجميل جامعية",
+            "الأشرفية، بيروت",
+            "المستشفى الجامعي لكلية الطب في الجامعة اللبنانية الأمريكية"
+          ],
+          "cols_fr": [
+            "Dermatologie & chirurgie plastique universitaire",
+            "Achrafieh, Beyrouth",
+            "Hôpital universitaire de la Lebanese American University"
+          ],
+          "url": "https://www.laumcrh.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Regulatory Oversight",
+          "text": "Always verify that practitioners are registered with the Lebanese Order of Physicians (Beirut or Tripoli) and operate in Ministry of Public Health-licensed clinics."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الرقابة التنظيمية",
+          "text": "يُوصى دائماً بالتحقق من تسجيل الطبيب في نقابة الأطباء في لبنان وترخيص المركز لدى وزارة الصحة العامة."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Encadrement médical",
+          "text": "Il convient de vérifier l'inscription du praticien à l'Ordre des médecins du Liban et l'agrément de l'établissement par le ministère de la Santé publique."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "AUBMC Official Website",
+          "title_ar": "المركز الطبي في الجامعة الأمريكية ببيروت",
+          "title_fr": "Site officiel de l'AUBMC",
+          "url": "https://aubmc.org.lb/",
+          "org": "AUBMC"
+        },
+        {
+          "title_en": "Hôtel-Dieu de France (USJ)",
+          "title_ar": "مستشفى أوتيل ديو دو فرانس",
+          "title_fr": "Hôtel-Dieu de France (USJ)",
+          "url": "https://www.usj.edu.lb/",
+          "org": "USJ"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "5 flagship academic & JCI hospitals · AUBMC, Hôtel-Dieu de France, CMC, LAUMC–Rizk & Saint George",
+      "short_blurb_ar": "5 مستشفيات جامعية ومعتمدة دولياً · AUBMC، أوتيل ديو، كليمنصو، مستشفى رزق والروم",
+      "short_blurb_fr": "5 hôpitaux universitaires & accrédités · AUBMC, Hôtel-Dieu de France, CMC, LAUMC–Rizk & Saint-Georges",
+      "meta_desc_en": "Verified guide to Lebanon's leading hospitals: AUBMC, Hôtel-Dieu de France (USJ), Clemenceau Medical Center (CMC), LAU Medical Center–Rizk Hospital, and Saint George Hospital University Medical Center.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في لبنان: المركز الطبي للجامعة الأمريكية، أوتيل ديو دو فرانس، مركز كليمنصو الطبي، مستشفى رزق ومستشفى القديس جاورجيوس الجامعي.",
+      "meta_desc_fr": "Guide vérifié des principaux hôpitaux du Liban : AUBMC, Hôtel-Dieu de France (USJ), Clemenceau Medical Center, LAU Medical Center–Rizk et Hôpital Saint-Georges.",
+      "intro_en": [
+        "Lebanon's tertiary healthcare sector is built around historic university medical centres in Beirut combining American and French academic medicine traditions—led by AUBMC (founded 1902), Hôtel-Dieu de France (1923), Saint George Hospital (1878), LAU Medical Center–Rizk Hospital, and Clemenceau Medical Center."
+      ],
+      "intro_ar": [
+        "يرتكز القطاع الصحي التخصصي في لبنان على مستشفيات جامعية عريقة في بيروت تجمع بين المدرستين الطبية الأمريكية والفرنسية، وعلى رأسها AUBMC (1902) وأوتيل ديو (1923) ومستشفى القديس جاورجيوس (1878) ومستشفى رزق ومركز كليمنصو الطبي."
+      ],
+      "intro_fr": [
+        "Le secteur hospitalier de référence au Liban repose sur de grands centres hospitalo-universitaires beyrouthins mêlant traditions médicales américaine et française : AUBMC (1902), Hôtel-Dieu de France (1923), Hôpital Saint-Georges (1878), LAUMC–Rizk et Clemenceau Medical Center."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Affiliation / Accreditation",
+        "Location",
+        "Core Specialties"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "الانتماء / الاعتماد",
+        "الموقع",
+        "أبرز التخصصات"
+      ],
+      "columns_fr": [
+        "Hôpital",
+        "Affiliation / Accréditation",
+        "Localisation",
+        "Spécialités clés"
+      ],
+      "entries": [
+        {
+          "name_en": "American University of Beirut Medical Center (AUBMC)",
+          "name_ar": "المركز الطبي في الجامعة الأمريكية ببيروت (AUBMC)",
+          "name_fr": "Centre médical de l'Université américaine de Beyrouth (AUBMC)",
+          "cols_en": [
+            "AUB · JCI, CAP & Magnet Accredited",
+            "Hamra, Beirut",
+            "Tertiary referral centre for oncology, cardiology, neurosurgery, and organ transplantation"
+          ],
+          "cols_ar": [
+            "الجامعة الأمريكية · معتمد JCI وCAP وMagnet",
+            "الحمرا، بيروت",
+            "مركز إحالة تخصصي للأورام والقلب وجراحة الأعصاب وزراعة الأعضاء"
+          ],
+          "cols_fr": [
+            "AUB · Accrédité JCI, CAP & Magnet",
+            "Hamra, Beyrouth",
+            "Centre de référence en oncologie, cardiologie, neurochirurgie et transplantation"
+          ],
+          "url": "https://aubmc.org.lb/"
+        },
+        {
+          "name_en": "Hôtel-Dieu de France (HDF)",
+          "name_ar": "مستشفى أوتيل ديو دو فرانس",
+          "name_fr": "Hôtel-Dieu de France (HDF)",
+          "cols_en": [
+            "Université Saint-Joseph (USJ)",
+            "Achrafieh, Beirut",
+            "Major Francophone academic hospital covering surgery, oncology, cardiology, and paediatrics"
+          ],
+          "cols_ar": [
+            "جامعة القديس يوسف (USJ)",
+            "الأشرفية، بيروت",
+            "مستشفى جامعي فرانكوفوني رائد في الجراحة والأورام والقلب وطب الأطفال"
+          ],
+          "cols_fr": [
+            "Université Saint-Joseph (USJ)",
+            "Achrafieh, Beyrouth",
+            "Grand CHU francophone en chirurgie, oncologie, cardiologie et pédiatrie"
+          ],
+          "url": "https://www.usj.edu.lb/"
+        },
+        {
+          "name_en": "Clemenceau Medical Center (CMC)",
+          "name_ar": "مركز كليمنصو الطبي (CMC)",
+          "name_fr": "Clemenceau Medical Center (CMC)",
+          "cols_en": [
+            "Private Tertiary · JCI Accredited",
+            "Clemenceau, Beirut",
+            "Robotic surgery, cardiology, oncology, and international patient services"
+          ],
+          "cols_ar": [
+            "خاص تخصصي · معتمد JCI",
+            "كليمنصو، بيروت",
+            "الجراحة الروبوتية والقلب والأورام وخدمات المرضى الدوليين"
+          ],
+          "cols_fr": [
+            "Hôpital privé · Accrédité JCI",
+            "Clemenceau, Beyrouth",
+            "Chirurgie robotique, cardiologie, oncologie et accueil international"
+          ],
+          "url": "https://cmc.com.lb/"
+        },
+        {
+          "name_en": "LAU Medical Center – Rizk Hospital",
+          "name_ar": "المركز الطبي للجامعة اللبنانية الأمريكية — مستشفى رزق",
+          "name_fr": "LAU Medical Center – Hôpital Rizk",
+          "cols_en": [
+            "Lebanese American University",
+            "Achrafieh, Beirut",
+            "Academic hospital offering multi-specialty surgery, ophthalmology, and internal medicine"
+          ],
+          "cols_ar": [
+            "الجامعة اللبنانية الأمريكية",
+            "الأشرفية، بيروت",
+            "مستشفى جامعي للجراحات المتعددة وطب العيون والطب الباطني"
+          ],
+          "cols_fr": [
+            "Lebanese American University",
+            "Achrafieh, Beyrouth",
+            "CHU multidisciplinaire en chirurgie, ophtalmologie et médecine interne"
+          ],
+          "url": "https://www.laumcrh.com/"
+        },
+        {
+          "name_en": "Saint George Hospital University Medical Center",
+          "name_ar": "مستشفى القديس جاورجيوس الجامعي (الروم)",
+          "name_fr": "Hôpital Saint-Georges (CHU)",
+          "cols_en": [
+            "University of Balamand",
+            "Achrafieh, Beirut",
+            "Founded 1878; historic non-profit university medical centre"
+          ],
+          "cols_ar": [
+            "جامعة البلمند",
+            "الأشرفية، بيروت",
+            "تأسس عام 1878؛ مركز طبي جامعي عريق غير ربحي"
+          ],
+          "cols_fr": [
+            "Université de Balamand",
+            "Achrafieh, Beyrouth",
+            "Fondé en 1878 ; centre hospitalo-universitaire historique à but non lucratif"
+          ],
+          "url": "https://www.stgeorgehospital.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Contacts",
+          "text": "Lebanese Red Cross ambulance dispatch is reachable nationwide on 140; Civil Defence on 125."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أرقام الطوارئ",
+          "text": "رقم الصليب الأحمر اللبناني للإسعاف هو 140، والدفاع المدني 125."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Numéros d'urgence",
+          "text": "Croix-Rouge libanaise (ambulance) : 140 ; Défense civile : 125."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "AUBMC",
+          "title_ar": "المركز الطبي للجامعة الأمريكية",
+          "title_fr": "AUBMC",
+          "url": "https://aubmc.org.lb/",
+          "org": "AUBMC"
+        },
+        {
+          "title_en": "Clemenceau Medical Center",
+          "title_ar": "مركز كليمنصو الطبي",
+          "title_fr": "Clemenceau Medical Center",
+          "url": "https://cmc.com.lb/",
+          "org": "CMC"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 historic institutions & estates · AUB (1866), USJ (1875), Château Ksara (1857), Château Musar & Hippodrome (1916)",
+      "short_blurb_ar": "6 مؤسسات وتقاليد عريقة · الجامعة الأمريكية (1866)، القديس يوسف (1875)، شاتو كسارا وميدان سباق الخيل (1916)",
+      "short_blurb_fr": "6 institutions historiques · AUB (1866), USJ (1875), Château Ksara (1857), Château Musar & Hippodrome (1916)",
+      "meta_desc_en": "Verified guide to Lebanon's historic institutions and heritage culture: AUB (1866), USJ (1875), Château Ksara (1857), Château Musar (1930), Sursock Museum, and Hippodrome du Parc de Beyrouth (1916).",
+      "meta_desc_ar": "دليل موثّق للمؤسسات العريقة في لبنان: الجامعة الأمريكية (1866)، جامعة القديس يوسف (1875)، شاتو كسارا (1857)، شاتو موزار وميدان سباق الخيل ببيروت (1916).",
+      "meta_desc_fr": "Guide vérifié des institutions historiques du Liban : AUB (1866), USJ (1875), Château Ksara (1857), Château Musar (1930), Musée Sursock et Hippodrome du Parc de Beyrouth (1916).",
+      "intro_en": [
+        "Lebanon's institutional heritage spans 19th-century universities, Bekaa Valley wine estates founded in 1857 and 1930, Ottoman-Venetian mansions in Achrafieh, and the 1916 Hippodrome du Parc de Beyrouth.",
+        "These institutions reflect Lebanon's longstanding scholarly, viticultural, architectural, and equestrian traditions."
+      ],
+      "intro_ar": [
+        "يمتد الإرث المؤسسي اللبناني بين جامعات القرن التاسع عشر العريقة، ومزارع الكروم التاريخية في البقاع منذ 1857 و1930، وقصور الأشرفية التاريخية، وميدان سباق الخيل في بيروت الذي تأسس عام 1916."
+      ],
+      "intro_fr": [
+        "Le patrimoine institutionnel libanais s'illustre à travers ses universités du XIXe siècle, les domaines viticoles historiques de la Bekaa (fondés en 1857 et 1930), les demeures de la colline d'Achrafieh et l'Hippodrome du Parc de Beyrouth (1916)."
+      ],
+      "columns_en": [
+        "Institution / Estate",
+        "Founded",
+        "Location",
+        "Heritage Profile"
+      ],
+      "columns_ar": [
+        "المؤسسة / المعلم",
+        "التأسيس",
+        "الموقع",
+        "الطابع التراثي"
+      ],
+      "columns_fr": [
+        "Institution / Domaine",
+        "Fondation",
+        "Localisation",
+        "Profil patrimonial"
+      ],
+      "entries": [
+        {
+          "name_en": "American University of Beirut (AUB)",
+          "name_ar": "الجامعة الأمريكية في بيروت (AUB)",
+          "name_fr": "Université américaine de Beyrouth (AUB)",
+          "cols_en": [
+            "1866",
+            "Ras Beirut",
+            "Historic cliffside Mediterranean campus with Archaeological Museum (1868) and botanical gardens"
+          ],
+          "cols_ar": [
+            "1866",
+            "رأس بيروت",
+            "حرم جامعي تاريخي مطل على المتوسط يضم متحف الآثار (1868) وحدائق نباتية"
+          ],
+          "cols_fr": [
+            "1866",
+            "Ras Beyrouth",
+            "Campus historique en bord de mer abritant le Musée archéologique (1868)"
+          ],
+          "url": "https://www.aub.edu.lb/"
+        },
+        {
+          "name_en": "Université Saint-Joseph de Beyrouth (USJ)",
+          "name_ar": "جامعة القديس يوسف في بيروت (USJ)",
+          "name_fr": "Université Saint-Joseph de Beyrouth (USJ)",
+          "cols_en": [
+            "1875",
+            "Beirut",
+            "Historic Francophone university and custodian of the Bibliothèque Orientale (1875)"
+          ],
+          "cols_ar": [
+            "1875",
+            "بيروت",
+            "جامعة فرانكوفونية عريقة وحاضنة المكتبة الشرقية التاريخية (1875)"
+          ],
+          "cols_fr": [
+            "1875",
+            "Beyrouth",
+            "Université francophone historique abritant la Bibliothèque orientale (1875)"
+          ],
+          "url": "https://www.usj.edu.lb/"
+        },
+        {
+          "name_en": "Château Ksara",
+          "name_ar": "شاتو كسارا",
+          "name_fr": "Château Ksara",
+          "cols_en": [
+            "1857",
+            "Zahle, Bekaa Valley",
+            "Lebanon's oldest commercial winery with 2-kilometre Roman-era limestone caves"
+          ],
+          "cols_ar": [
+            "1857",
+            "زحلة، البقاع",
+            "أقدم مصنع نبيذ في لبنان مع مغاور حجرية رومانية تمتد لكيلومترين"
+          ],
+          "cols_fr": [
+            "1857",
+            "Zahlé, Vallée de la Bekaa",
+            "Plus ancien domaine viticole du Liban et ses caves romaines de 2 km"
+          ],
+          "url": "https://chateauksara.com/"
+        },
+        {
+          "name_en": "Château Musar",
+          "name_ar": "شاتو موزار",
+          "name_fr": "Château Musar",
+          "cols_en": [
+            "1930",
+            "Ghazir / Bekaa Valley",
+            "Internationally collected family wine estate founded by Gaston Hochar"
+          ],
+          "cols_ar": [
+            "1930",
+            "غزير / البقاع",
+            "دار عائلية عريقة ذات سمعة عالمية أسستها عائلة حوشار"
+          ],
+          "cols_fr": [
+            "1930",
+            "Ghazir / Vallée de la Bekaa",
+            "Domaine familial de renommée internationale fondé par Gaston Hochar"
+          ],
+          "url": "https://chateaumusar.com/"
+        },
+        {
+          "name_en": "Hippodrome du Parc de Beyrouth",
+          "name_ar": "ميدان سباق الخيل في بيروت",
+          "name_fr": "Hippodrome du Parc de Beyrouth",
+          "cols_en": [
+            "1916",
+            "Badaro / Pine Forest, Beirut",
+            "Historic Arabian horse-racing track surrounded by Horsh Beirut pines"
+          ],
+          "cols_ar": [
+            "1916",
+            "بدارو / حرج بيروت",
+            "مضمار سباق تاريخي للخيول العربية الأصيلة محاط بحرج بيروت"
+          ],
+          "cols_fr": [
+            "1916",
+            "Badaro / Bois des Pins, Beyrouth",
+            "Hippodrome historique dédié aux courses de pur-sang arabes"
+          ],
+          "url": "https://www.beiruthorseracing.com/"
+        },
+        {
+          "name_en": "Automobile et Touring Club du Liban (ATCL)",
+          "name_ar": "النادي اللبناني للسيارات والسياحة (ATCL)",
+          "name_fr": "Automobile et Touring Club du Liban (ATCL)",
+          "cols_en": [
+            "1919",
+            "Kaslik, Jounieh",
+            "Historic private yachting, sporting, and motorsport members' club"
+          ],
+          "cols_ar": [
+            "1919",
+            "الكسليك، جونية",
+            "نادٍ عريق لليخوت والرياضات البحرية ورياضة السيارات"
+          ],
+          "cols_fr": [
+            "1919",
+            "Kaslik, Jounieh",
+            "Club privé historique de plaisance, sports nautiques et sport automobile"
+          ],
+          "url": "https://www.atcl.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Bekaa Valley Viticulture",
+          "text": "Viticulture in the Bekaa Valley dates back over 5,000 years to Phoenician antiquity and remains one of Lebanon's signature heritage exports."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تراث الكروم في البقاع",
+          "text": "تمتد زراعة الكروم في سهل البقاع لأكثر من خمسة آلاف عام منذ الحقبة الفينيقية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Viticulture de la Bekaa",
+          "text": "La viticulture dans la vallée de la Bekaa remonte à plus de 5 000 ans, depuis l'époque phénicienne."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "American University of Beirut (AUB)",
+          "title_ar": "الجامعة الأمريكية في بيروت",
+          "title_fr": "Université américaine de Beyrouth",
+          "url": "https://www.aub.edu.lb/",
+          "org": "AUB"
+        },
+        {
+          "title_en": "Université Saint-Joseph (USJ)",
+          "title_ar": "جامعة القديس يوسف",
+          "title_fr": "Université Saint-Joseph",
+          "url": "https://www.usj.edu.lb/",
+          "org": "USJ"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "5 luxury hotels, alpine & marina hubs · Phoenicia Beirut, Albergo (Relais & Châteaux), Mzaar & Zaitunay Bay",
+      "short_blurb_ar": "5 فنادق ومرافق فاخرة · فينيسيا بيروت، ألبيرغو، منتجع مزار وزيتونة باي",
+      "short_blurb_fr": "5 hôtels & adresses d'exception · Phoenicia Beyrouth, Albergo (Relais & Châteaux), Mzaar & Zaitunay Bay",
+      "meta_desc_en": "Verified guide to luxury hospitality, boutique hotels, marinas, and mountain resorts in Lebanon: Phoenicia Hotel Beirut, Albergo Hotel, Arthaus Beirut, Mzaar Ski Resort, and Zaitunay Bay.",
+      "meta_desc_ar": "دليل موثّق للضيافة الفاخرة والفنادق البوتيكية والمراسي في لبنان: فندق فينيسيا بيروت، ألبيرغو، أرت هاوس، منتجع مزار للتزلج وزيتونة باي.",
+      "meta_desc_fr": "Guide vérifié de l'hôtellerie de luxe et des marinas au Liban : Phoenicia Beyrouth, Hôtel Albergo, Arthaus Beyrouth, Mzaar Ski Resort et Zaitunay Bay.",
+      "intro_en": [
+        "Lebanon's luxury hospitality combines iconic Beirut seafront properties, heritage boutique hotels in restored 1930s Achrafieh mansions, Mediterranean yacht marinas at Zaitunay Bay and Kaslik, and high-altitude winter ski resorts at Mzaar Kfardebian."
+      ],
+      "intro_ar": [
+        "تجمع الضيافة الفاخرة في لبنان بين فنادق الواجهة البحرية العريقة في بيروت والفنادق البوتيكية في قصور الأشرفية المرممة، ومراسي اليخوت في زيتونة باي والكسليك، ومنتجعات التزلج الجبلية في مزار كفرذبيان."
+      ],
+      "intro_fr": [
+        "L'hôtellerie de luxe au Liban associe grands hôtels emblématiques du front de mer beyrouthin, boutiques-hôtels dans des demeures des années 1930 à Achrafieh, marinas méditerranéennes et stations de ski à Mzaar Kfardebian."
+      ],
+      "columns_en": [
+        "Property / Venue",
+        "Category",
+        "Location",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المنشأة / الوجهة",
+        "الفئة",
+        "الموقع",
+        "النبذة"
+      ],
+      "columns_fr": [
+        "Établissement / Lieu",
+        "Catégorie",
+        "Localisation",
+        "Profil"
+      ],
+      "entries": [
+        {
+          "name_en": "Phoenicia Hotel Beirut",
+          "name_ar": "فندق فينيسيا بيروت",
+          "name_fr": "Hôtel Phoenicia Beyrouth",
+          "cols_en": [
+            "Landmark Five-Star Hotel",
+            "Minet El Hosn, Beirut",
+            "Iconic seafront Beirut hotel opened in 1961 overlooking Zaitunay Bay"
+          ],
+          "cols_ar": [
+            "فندق خمس نجوم تاريخي",
+            "ميناء الحصن، بيروت",
+            "فندق بيروت البحري العريق منذ عام 1961 المطل على زيتونة باي"
+          ],
+          "cols_fr": [
+            "Palace historique 5 étoiles",
+            "Minet El Hosn, Beyrouth",
+            "Hôtel emblématique ouvert en 1961 face à la baie de Zaitunay"
+          ],
+          "url": "https://www.ihg.com/intercontinental/hotels/gb/en/beirut/beyha/hoteldetail"
+        },
+        {
+          "name_en": "Albergo Hotel (Relais & Châteaux)",
+          "name_ar": "فندق ألبيرغو (Relais & Châteaux)",
+          "name_fr": "Hôtel Albergo (Relais & Châteaux)",
+          "cols_en": [
+            "Heritage Boutique Hotel",
+            "Achrafieh, Beirut",
+            "1930s Lebanese mansion featuring 33 antique-furnished suites and rooftop dining"
+          ],
+          "cols_ar": [
+            "فندق بوتيكي تراثي",
+            "الأشرفية، بيروت",
+            "قصر لبناني من الثلاثينيات يضم 33 جناحاً ومطعماً على السطح"
+          ],
+          "cols_fr": [
+            "Boutique-hôtel de charme",
+            "Achrafieh, Beyrouth",
+            "Demeure libanaise des années 1930 comptant 33 suites et un restaurant panoramique"
+          ],
+          "url": "https://albergobeirut.com/"
+        },
+        {
+          "name_en": "Arthaus Beirut",
+          "name_ar": "أرت هاوس بيروت",
+          "name_fr": "Arthaus Beyrouth",
+          "cols_en": [
+            "Design Boutique Hotel",
+            "Gemmayzeh, Beirut",
+            "Restored heritage complex built around Roman archaeological remains and private gardens"
+          ],
+          "cols_ar": [
+            "فندق بوتيكي فني",
+            "الجميزة، بيروت",
+            "مجمع تراثي مرمم حول آثار رومانية وحدائق خاصة"
+          ],
+          "cols_fr": [
+            "Boutique-hôtel design",
+            "Gemmayzeh, Beyrouth",
+            "Ensemble patrimonial restauré autour de vestiges romains et jardins privés"
+          ],
+          "url": "https://www.arthaus.international/"
+        },
+        {
+          "name_en": "Mzaar Ski Resort (Kfardebian)",
+          "name_ar": "منتجع مزار للتزلج (كفرذبيان)",
+          "name_fr": "Station de ski de Mzaar (Kfardebian)",
+          "cols_en": [
+            "Alpine Ski Resort",
+            "Mount Lebanon (1,850–2,465 m)",
+            "The Middle East's largest ski resort with 42 slopes and InterContinental Mzaar mountain hotel"
+          ],
+          "cols_ar": [
+            "منتجع تزلج جبلي",
+            "جبل لبنان (1850–2465 م)",
+            "أكبر منتجع تزلج في الشرق الأوسط ويضم 42 مساراً وفندق إنتركونتيننتال مزار"
+          ],
+          "cols_fr": [
+            "Station de ski alpine",
+            "Mont-Liban (1 850–2 465 m)",
+            "Plus grand domaine skiable du Moyen-Orient avec 42 pistes"
+          ],
+          "url": "https://www.mzaarskiresort.com/"
+        },
+        {
+          "name_en": "Zaitunay Bay",
+          "name_ar": "زيتونة باي",
+          "name_fr": "Zaitunay Bay",
+          "cols_en": [
+            "Yacht Marina & Waterfront Promenade",
+            "Downtown Beirut",
+            "Steven Holl-designed waterfront yacht marina and dining promenade"
+          ],
+          "cols_ar": [
+            "مرسى يخوت وواجهة بحرية",
+            "وسط بيروت",
+            "مرسى يخوت وممشى مطاعم حديث على الواجهة البحرية لبيروت"
+          ],
+          "cols_fr": [
+            "Marina & promenade maritime",
+            "Centre-ville de Beyrouth",
+            "Marina de plaisance et promenade gastronomique dessinée par Steven Holl"
+          ],
+          "url": "https://www.zaitunaybay.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Aviation Gateway",
+          "text": "Beirut–Rafic Hariri International Airport (BEY) hosts private-aviation FBO handling and Middle East Airlines' Cedar Lounge."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "بوابة الطيران",
+          "text": "يضم مطار رفيق الحريري الدولي في بيروت خدمات مناولة الطيران الخاص وصالة الأرز التابعة لطيران الشرق الأوسط."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Accès aérien",
+          "text": "L'aéroport international de Beyrouth–Rafic Hariri (BEY) dispose d'un terminal d'aviation privée et du salon Cedar de Middle East Airlines."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Phoenicia Hotel Beirut",
+          "title_ar": "فندق فينيسيا بيروت",
+          "title_fr": "Hôtel Phoenicia Beyrouth",
+          "url": "https://www.ihg.com/intercontinental/hotels/gb/en/beirut/beyha/hoteldetail",
+          "org": "Phoenicia Beirut"
+        },
+        {
+          "title_en": "Mzaar Ski Resort",
+          "title_ar": "منتجع مزار للتزلج",
+          "title_fr": "Station de ski de Mzaar",
+          "url": "https://www.mzaarskiresort.com/",
+          "org": "Mzaar"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "6 cities & Beirut quarters · Achrafieh, Gemmayzeh/Mar Mikhael, Hamra, Byblos, Batroun & Tripoli",
+      "short_blurb_ar": "6 مدن وأحياء رئيسية · الأشرفية، الجميزة ومار مخايل، الحمرا، جبيل، البترون وطرابلس",
+      "short_blurb_fr": "6 villes & quartiers · Achrafieh, Gemmayzeh/Mar Mikhael, Hamra, Byblos, Batroun & Tripoli",
+      "meta_desc_en": "Verified guide to Lebanon's main cities and Beirut districts: Achrafieh, Gemmayzeh & Mar Mikhael, Hamra, Byblos (Jbeil), Batroun, and Tripoli.",
+      "meta_desc_ar": "دليل موثّق لأبرز المدن اللبنانية وأحياء بيروت: الأشرفية، الجميزة ومار مخايل، الحمرا، جبيل، البترون وطرابلس.",
+      "meta_desc_fr": "Guide vérifié des grandes villes et quartiers du Liban : Achrafieh, Gemmayzeh & Mar Mikhael, Hamra, Byblos (Jbeil), Batroun et Tripoli.",
+      "intro_en": [
+        "Lebanon's compact coastal-and-mountain geography places historic Phoenician ports, vibrant Beirut neighbourhoods, and 2,000-metre alpine peaks within an hour's drive of one another."
+      ],
+      "intro_ar": [
+        "تتيح الجغرافيا اللبنانية المتقاربة الانتقال خلال ساعة واحدة بين أحياء بيروت والموانئ الفينيقية التاريخية وقمم جبل لبنان."
+      ],
+      "intro_fr": [
+        "La géographie compacte du Liban réunit à moins d'une heure de route quartiers historiques de Beyrouth, ports phéniciens millénaires et sommets alpins du Mont-Liban."
+      ],
+      "columns_en": [
+        "City / Quarter",
+        "Region",
+        "Character",
+        "Key Anchors"
+      ],
+      "columns_ar": [
+        "المدينة / الحي",
+        "المنطقة",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "columns_fr": [
+        "Ville / Quartier",
+        "Région",
+        "Caractère",
+        "Repères clés"
+      ],
+      "entries": [
+        {
+          "name_en": "Achrafieh",
+          "name_ar": "الأشرفية",
+          "name_fr": "Achrafieh",
+          "cols_en": [
+            "East Beirut",
+            "Historic residential & cultural hill",
+            "Sursock Museum, Grand Lycée, Hôtel-Dieu de France, Sassine Square, ABC Achrafieh"
+          ],
+          "cols_ar": [
+            "شرق بيروت",
+            "حي سكني وثقافي تاريخي",
+            "متحف سرسق، الليسيه الكبير، أوتيل ديو وساحة ساسين"
+          ],
+          "cols_fr": [
+            "Beyrouth-Est",
+            "Colline résidentielle et culturelle",
+            "Musée Sursock, Grand Lycée, Hôtel-Dieu de France, place Sassine"
+          ],
+          "url": "https://sursock.museum/"
+        },
+        {
+          "name_en": "Gemmayzeh & Mar Mikhael",
+          "name_ar": "الجميزة ومار مخايل",
+          "name_fr": "Gemmayzeh & Mar Mikhael",
+          "cols_en": [
+            "Central-East Beirut",
+            "Dining, design & heritage-house corridor",
+            "Beihouse, Tawlet, art galleries, and traditional triple-arch Ottoman-era townhouses"
+          ],
+          "cols_ar": [
+            "وسط وشرق بيروت",
+            "محور المطاعم والتصميم والبيوت التراثية",
+            "بيهوس وطاولة والمعارض الفنية والبيوت البيروتية التراثية"
+          ],
+          "cols_fr": [
+            "Beyrouth Centre-Est",
+            "Quartier gastronomique et créatif",
+            "Beihouse, Tawlet, galeries d'art et maisons traditionnelles à triple arcade"
+          ],
+          "url": "https://soukeltayeb.com/"
+        },
+        {
+          "name_en": "Hamra & Ras Beirut",
+          "name_ar": "الحمرا ورأس بيروت",
+          "name_fr": "Hamra & Ras Beyrouth",
+          "cols_en": [
+            "West Beirut",
+            "University, medical & coastal promenade hub",
+            "AUB, AUBMC, IC Beirut, Corniche El Manara, and Pigeon Rocks (Raouche)"
+          ],
+          "cols_ar": [
+            "غرب بيروت",
+            "مركز جامعي وطبي وبحري",
+            "الجامعة الأمريكية، المركز الطبي AUBMC، كورنيش المنارة وصخرة الروشة"
+          ],
+          "cols_fr": [
+            "Beyrouth-Ouest",
+            "Pôle universitaire, médical et maritime",
+            "AUB, AUBMC, IC Beyrouth, Corniche et Grotte aux Pigeons (Raouché)"
+          ],
+          "url": "https://www.aub.edu.lb/"
+        },
+        {
+          "name_en": "Byblos (Jbeil)",
+          "name_ar": "جبيل",
+          "name_fr": "Byblos (Jbeil)",
+          "cols_en": [
+            "Mount Lebanon Coast",
+            "UNESCO Phoenician harbour town",
+            "Crusader castle, ancient fishing harbour, and restored stone souks"
+          ],
+          "cols_ar": [
+            "ساحل جبل لبنان",
+            "ميناء فينيقي مدرج باليونسكو",
+            "القلعة الصليبية والميناء القديم والأسواق الحجرية المرممة"
+          ],
+          "cols_fr": [
+            "Côte du Mont-Liban",
+            "Port phénicien classé UNESCO",
+            "Citadelle croisée, vieux port de pêche et souks de pierre restaurés"
+          ],
+          "url": "https://whc.unesco.org/en/list/295/"
+        },
+        {
+          "name_en": "Batroun",
+          "name_ar": "البترون",
+          "name_fr": "Batroun",
+          "cols_en": [
+            "North Lebanon Coast",
+            "Coastal stone town & summer hospitality hub",
+            "Phoenician sea wall, old souks, craft lemonade, and Mediterranean beaches"
+          ],
+          "cols_ar": [
+            "ساحل شمال لبنان",
+            "مدينة ساحلية حجرية وسياحية",
+            "السور الفينيقي البحري والأسواق القديمة والشواطئ المتوسطية"
+          ],
+          "cols_fr": [
+            "Côte du Liban-Nord",
+            "Cité côtière en pierre",
+            "Mur phénicien, vieux souks et plages méditerranéennes"
+          ],
+          "url": "https://whc.unesco.org/en/statesparties/lb/"
+        },
+        {
+          "name_en": "Tripoli",
+          "name_ar": "طرابلس",
+          "name_fr": "Tripoli",
+          "cols_en": [
+            "North Lebanon",
+            "Second-largest city & Mamluk heritage capital",
+            "Citadel of Raymond de Saint-Gilles, Mamluk souks, Port of Tripoli, and TSEZ"
+          ],
+          "cols_ar": [
+            "شمال لبنان",
+            "ثاني كبرى المدن وعاصمة التراث المملوكي",
+            "قلعة طرابلس والأسواق المملوكية ومرفأ طرابلس والمنطقة الاقتصادية الخاصة"
+          ],
+          "cols_fr": [
+            "Liban-Nord",
+            "Deuxième ville et capitale mamelouke",
+            "Citadelle, souks mamelouks, port de Tripoli et TSEZ"
+          ],
+          "url": "https://whc.unesco.org/en/list/1702/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Governorates",
+          "text": "Lebanon is organised into eight governorates (Beirut, Mount Lebanon, North, Akkar, Bekaa, Baalbek-Hermel, South, and Nabatieh)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "المحافظات",
+          "text": "ينقسم لبنان إدارياً إلى ثماني محافظات."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Gouvernorats",
+          "text": "Le Liban est divisé en huit gouvernorats administratifs."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "UNESCO – Lebanon Properties",
+          "title_ar": "اليونسكو – مواقع لبنان",
+          "title_fr": "UNESCO – Sites du Liban",
+          "url": "https://whc.unesco.org/en/statesparties/lb/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Ministry of Tourism Lebanon",
+          "title_ar": "وزارة السياحة اللبنانية",
+          "title_fr": "Ministère du Tourisme du Liban",
+          "url": "https://whc.unesco.org/en/statesparties/lb/",
+          "org": "MoT Lebanon"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "5 retail & design destinations · ABC Achrafieh/Verdun, Beirut Souks, Saifi Village & City Centre Beirut",
+      "short_blurb_ar": "5 وجهات تسوق وتصميم · ABC الأشرفية وفردان، أسواق بيروت، قرية الصيفي وسيتي سنتر بيروت",
+      "short_blurb_fr": "5 destinations shopping & design · ABC Achrafieh/Verdun, Souks de Beyrouth, Saifi Village & City Centre",
+      "meta_desc_en": "Verified guide to shopping and Lebanese design boutiques in Beirut: ABC Achrafieh & Verdun, Beirut Souks, Saifi Village, City Centre Beirut, and traditional souks in Byblos and Tripoli.",
+      "meta_desc_ar": "دليل موثّق للتسوق وبوتيكات التصميم في بيروت: ABC الأشرفية وفردان، أسواق بيروت، قرية الصيفي، سيتي سنتر بيروت وأسواق جبيل وطرابلس.",
+      "meta_desc_fr": "Guide vérifié du shopping et des boutiques de créateurs à Beyrouth : ABC Achrafieh & Verdun, Souks de Beyrouth, Saifi Village et City Centre Beirut.",
+      "intro_en": [
+        "Beirut is renowned for independent Lebanese fashion, haute couture, and jewellery ateliers alongside modern department stores and malls led by ABC (Achrafieh, Verdun, and Dbayeh) and Majid Al Futtaim's City Centre Beirut."
+      ],
+      "intro_ar": [
+        "تشتهر بيروت بدور الأزياء والمجوهرات اللبنانية المستقلة، إلى جانب المراكز التجارية الحديثة مثل سلسلة ABC (الأشرفية وفردان وضبية) وسيتي سنتر بيروت."
+      ],
+      "intro_fr": [
+        "Beyrouth est reconnue pour ses maisons de couture, joailliers et créateurs indépendants, aux côtés des grands magasins et centres commerciaux ABC et City Centre Beirut."
+      ],
+      "columns_en": [
+        "Destination",
+        "Type",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "النوع",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "columns_fr": [
+        "Destination",
+        "Type",
+        "Localisation",
+        "Points forts"
+      ],
+      "entries": [
+        {
+          "name_en": "ABC Achrafieh & ABC Verdun",
+          "name_ar": "مجمعات ABC الأشرفية وفردان",
+          "name_fr": "ABC Achrafieh & ABC Verdun",
+          "cols_en": [
+            "Department Store & Lifestyle Malls",
+            "Achrafieh & Verdun, Beirut",
+            "Lebanon's flagship retail group since 1936 with international fashion, beauty, and terrace dining"
+          ],
+          "cols_ar": [
+            "مراكز تسوق كبرى",
+            "الأشرفية وفردان، بيروت",
+            "أبرز مجموعة تجارية في لبنان منذ عام 1936 للأزياء والعطور والمطاعم"
+          ],
+          "cols_fr": [
+            "Grands magasins & centres commerciaux",
+            "Achrafieh & Verdun, Beyrouth",
+            "Enseigne libanaise emblématique depuis 1936 : mode internationale, beauté et restauration"
+          ],
+          "url": "https://www.abc.com.lb/"
+        },
+        {
+          "name_en": "City Centre Beirut",
+          "name_ar": "سيتي سنتر بيروت",
+          "name_fr": "City Centre Beirut",
+          "cols_en": [
+            "Regional Mall",
+            "Hazmieh, Greater Beirut",
+            "Majid Al Futtaim mall housing 200+ retail stores, Carrefour, and VOX Cinemas"
+          ],
+          "cols_ar": [
+            "مركز تسوق إقليمي",
+            "الحازمية، بيروت الكبرى",
+            "مركز تجاري تابع لماجد الفطيم يضم أكثر من 200 متجر وسينما فوكس"
+          ],
+          "cols_fr": [
+            "Centre commercial régional",
+            "Hazmieh, Grand Beyrouth",
+            "Centre Majid Al Futtaim réunissant plus de 200 enseignes et cinémas VOX"
+          ],
+          "url": "https://www.citycentrebeirut.com/"
+        },
+        {
+          "name_en": "Beirut Souks",
+          "name_ar": "أسواق بيروت",
+          "name_fr": "Souks de Beyrouth",
+          "cols_en": [
+            "Open-Air Commercial District",
+            "Beirut Central District",
+            "Pedestrian shopping district designed by Rafael Moneo on historic street alignments"
+          ],
+          "cols_ar": [
+            "منطقة تسوق مفتوحة",
+            "وسط بيروت",
+            "منطقة تسوق للمشاة بتصميم رافاييل مونيو على امتداد الأسواق التاريخية"
+          ],
+          "cols_fr": [
+            "Quartier commerçant piétonnier",
+            "Centre-ville de Beyrouth",
+            "Ensemble piétonnier dessiné par Rafael Moneo sur le tracé des anciens souks"
+          ],
+          "url": "https://www.solidere.com/"
+        },
+        {
+          "name_en": "Saifi Village Design Quarter",
+          "name_ar": "حي التصميم في قرية الصيفي",
+          "name_fr": "Quartier des créateurs de Saifi Village",
+          "cols_en": [
+            "Independent Design Boutiques",
+            "Downtown Beirut",
+            "Cluster of Lebanese ready-to-wear, jewellery, ceramics, and gallery ateliers"
+          ],
+          "cols_ar": [
+            "بوتيكات تصميم مستقل",
+            "وسط بيروت",
+            "تجمع لدور الأزياء والمجوهرات والخزف والمعارض اللبنانية المستقلة"
+          ],
+          "cols_fr": [
+            "Boutiques de créateurs",
+            "Centre-ville de Beyrouth",
+            "Ateliers de prêt-à-porter, joaillerie, céramique et galeries libanaises"
+          ],
+          "url": "https://www.solidere.com/"
+        },
+        {
+          "name_en": "Tripoli & Byblos Historic Souks",
+          "name_ar": "الأسواق التاريخية في طرابلس وجبيل",
+          "name_fr": "Souks historiques de Tripoli et Byblos",
+          "cols_en": [
+            "Heritage Artisan Markets",
+            "Tripoli & Byblos",
+            "Traditional olive-oil soap (Khan al-Saboun), copperwork, textiles, and Lebanese sweets"
+          ],
+          "cols_ar": [
+            "أسواق حرفية تراثية",
+            "طرابلس وجبيل",
+            "صابون زيت الزيتون التقليدي في خان الصابون والمشغولات النحاسية والحلويات الطرابلسية"
+          ],
+          "cols_fr": [
+            "Souks artisanaux historiques",
+            "Tripoli & Byblos",
+            "Savon d'huile d'olive (Khan al-Saboun), cuivres, textiles et pâtisseries orientales"
+          ],
+          "url": "https://whc.unesco.org/en/statesparties/lb/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT & Cash Context",
+          "text": "Lebanon applies an 11% VAT; retail prices are commonly quoted in USD alongside LBP, and both cash USD and cards are accepted at major malls."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الضريبة والدفع",
+          "text": "تبلغ ضريبة القيمة المضافة 11%، وتُعرض الأسعار عادة بالدولار الأمريكي أو ما يعادله بالليرة اللبنانية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "TVA & paiements",
+          "text": "La TVA est de 11 % ; les prix sont fréquemment affichés en USD et les cartes bancaires sont acceptées dans les grands centres commerciaux."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "ABC Lebanon",
+          "title_ar": "مجمعات ABC لبنان",
+          "title_fr": "ABC Liban",
+          "url": "https://www.abc.com.lb/",
+          "org": "ABC"
+        },
+        {
+          "title_en": "City Centre Beirut",
+          "title_ar": "سيتي سنتر بيروت",
+          "title_fr": "City Centre Beirut",
+          "url": "https://www.citycentrebeirut.com/",
+          "org": "Majid Al Futtaim"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "5 official visitor & transport portals · Beirut Airport (BEY), Middle East Airlines, General Security & MoT",
+      "short_blurb_ar": "5 بوابات رسمية للزوار والنقل · مطار بيروت، طيران الشرق الأوسط، الأمن العام ووزارة السياحة",
+      "short_blurb_fr": "5 portails officiels · Aéroport de Beyrouth (BEY), Middle East Airlines, Sûreté générale & Tourisme",
+      "meta_desc_en": "Verified practical guide to visiting Lebanon: Beirut–Rafic Hariri International Airport (BEY), Middle East Airlines (MEA), visa rules (General Security), currency, and telecoms.",
+      "meta_desc_ar": "دليل عملي موثّق لزيارة لبنان: مطار رفيق الحريري الدولي، طيران الشرق الأوسط، قواعد التأشيرة (الأمن العام)، العملة والاتصالات.",
+      "meta_desc_fr": "Guide pratique vérifié pour visiter le Liban : aéroport de Beyrouth (BEY), Middle East Airlines (MEA), visas (Sûreté générale), devise et télécoms.",
+      "intro_en": [
+        "Visitors enter Lebanon primarily via Beirut–Rafic Hariri International Airport (BEY). Citizens of GCC states, the EU, the UK, the US, Canada, and several other countries generally receive a complimentary 1-month tourist visa on arrival (extendable), subject to General Security entry rules.",
+        "Arabic is the official language, with French and English widely spoken across business, hospitality, and daily life. Visitors should carry clean USD banknotes for cash transactions alongside international bank cards."
+      ],
+      "intro_ar": [
+        "يصل معظم الزوار إلى لبنان عبر مطار رفيق الحريري الدولي (BEY)، ويحصل مواطنو دول مجلس التعاون الخليجي والاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة وغيرها على تأشيرة سياحية عند الوصول وفق أنظمة المديرية العامة للأمن العام.",
+        "اللغة الرسمية هي العربية، بينما تُستخدم الفرنسية والإنجليزية على نطاق واسع في الأعمال والضيافة والحياة اليومية."
+      ],
+      "intro_fr": [
+        "L'accès principal se fait par l'aéroport international de Beyrouth–Rafic Hariri (BEY). Les ressortissants de nombreux pays (UE, CCG, Royaume-Uni, États-Unis, Canada) obtiennent généralement un visa touristique gratuit à l'arrivée selon les règles de la Sûreté générale.",
+        "L'arabe est la langue officielle, le français et l'anglais étant couramment pratiqués dans les affaires et la vie quotidienne."
+      ],
+      "columns_en": [
+        "Authority / Service",
+        "Category",
+        "Coverage",
+        "Official Guidance"
+      ],
+      "columns_ar": [
+        "الجهة / الخدمة",
+        "الفئة",
+        "النطاق",
+        "الإرشادات الرسمية"
+      ],
+      "columns_fr": [
+        "Autorité / Service",
+        "Catégorie",
+        "Couverture",
+        "Informations officielles"
+      ],
+      "entries": [
+        {
+          "name_en": "General Directorate of General Security",
+          "name_ar": "المديرية العامة للأمن العام اللبناني",
+          "name_fr": "Direction générale de la Sûreté générale",
+          "cols_en": [
+            "Visas & Immigration",
+            "Nationwide",
+            "Official authority governing entry visas, residency permits, and passport controls"
+          ],
+          "cols_ar": [
+            "التأشيرات والهجرة",
+            "على مستوى الجمهورية",
+            "الجهة الرسمية المسؤولة عن التأشيرات والإقامات وضوابط الدخول"
+          ],
+          "cols_fr": [
+            "Visas & immigration",
+            "National",
+            "Autorité compétente pour les visas d'entrée et titres de séjour"
+          ],
+          "url": "https://www.general-security.gov.lb/"
+        },
+        {
+          "name_en": "Beirut–Rafic Hariri International Airport (BEY)",
+          "name_ar": "مطار رفيق الحريري الدولي — بيروت",
+          "name_fr": "Aéroport international de Beyrouth (BEY)",
+          "cols_en": [
+            "International Aviation",
+            "Beirut",
+            "Lebanon's sole commercial international airport, located ~9 km south of central Beirut"
+          ],
+          "cols_ar": [
+            "الطيران الدولي",
+            "بيروت",
+            "المطار التجاري الدولي الوحيد في لبنان على بُعد نحو 9 كم جنوب وسط بيروت"
+          ],
+          "cols_fr": [
+            "Aviation internationale",
+            "Beyrouth",
+            "Seul aéroport international commercial du Liban, à environ 9 km du centre-ville"
+          ],
+          "url": "https://www.beirutairport.gov.lb/"
+        },
+        {
+          "name_en": "Middle East Airlines (MEA)",
+          "name_ar": "طيران الشرق الأوسط (MEA)",
+          "name_fr": "Middle East Airlines (MEA)",
+          "cols_en": [
+            "National Flag Carrier",
+            "BEY Hub",
+            "SkyTeam member airline operating routes across Europe, the Gulf, and the Middle East"
+          ],
+          "cols_ar": [
+            "الناقل الوطني",
+            "مطار بيروت",
+            "عضو تحالف SkyTeam يربط بيروت بأوروبا والخليج والشرق الأوسط"
+          ],
+          "cols_fr": [
+            "Compagnie nationale",
+            "Hub BEY",
+            "Membre de SkyTeam desservant l'Europe, le Golfe et le Moyen-Orient"
+          ],
+          "url": "https://www.mea.com.lb/"
+        },
+        {
+          "name_en": "Banque du Liban (BDL)",
+          "name_ar": "مصرف لبنان (المركزي)",
+          "name_fr": "Banque du Liban (BDL)",
+          "cols_en": [
+            "Central Bank",
+            "Nationwide",
+            "Central bank overseeing the Lebanese Pound (LBP) and banking sector regulations"
+          ],
+          "cols_ar": [
+            "المصرف المركزي",
+            "على مستوى الجمهورية",
+            "المصرف المركزي المشرف على الليرة اللبنانية والقطاع المصرفي"
+          ],
+          "cols_fr": [
+            "Banque centrale",
+            "National",
+            "Banque centrale supervisant la livre libanaise (LBP) et la réglementation bancaire"
+          ],
+          "url": "https://www.bdl.gov.lb/"
+        },
+        {
+          "name_en": "Ministry of Tourism – Destination Lebanon",
+          "name_ar": "وزارة السياحة اللبنانية",
+          "name_fr": "Ministère du Tourisme du Liban",
+          "cols_en": [
+            "Official Tourism Portal",
+            "Nationwide",
+            "Official visitor guide, licensed hotels, and cultural calendar"
+          ],
+          "cols_ar": [
+            "البوابة السياحية الرسمية",
+            "على مستوى الجمهورية",
+            "الدليل الرسمي للزوار والفنادق المرخصة والفعاليات الثقافية"
+          ],
+          "cols_fr": [
+            "Portail officiel du tourisme",
+            "National",
+            "Guide officiel des visiteurs, hôtels agréés et agenda culturel"
+          ],
+          "url": "https://whc.unesco.org/en/statesparties/lb/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Mobile Networks",
+          "text": "Lebanon's two state-owned mobile operators are Alfa and Touch; tourist prepaid SIM cards are available at BEY airport and city branches with passport registration."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "شبكات المحمول",
+          "text": "تعمل في لبنان شبكتا ألفا وتاتش، وتتوفر شرائح الزوار في المطار والفروع الرسمية بموجب جواز السفر."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Téléphonie mobile",
+          "text": "Les deux opérateurs mobiles sont Alfa et Touch ; des cartes SIM prépayées sont disponibles à l'aéroport BEY sur présentation du passeport."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "General Security Lebanon",
+          "title_ar": "الأمن العام اللبناني",
+          "title_fr": "Sûreté générale du Liban",
+          "url": "https://www.general-security.gov.lb/",
+          "org": "General Security"
+        },
+        {
+          "title_en": "Middle East Airlines",
+          "title_ar": "طيران الشرق الأوسط",
+          "title_fr": "Middle East Airlines",
+          "url": "https://www.mea.com.lb/",
+          "org": "MEA"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "4 university robotics hubs · AUB Maroun Semaan Faculty, LAU (VEX Robotics), USJ ESIB & Berytech",
+      "short_blurb_ar": "4 مراكز جامعية للروبوتات · الجامعة الأمريكية، اللبنانية الأمريكية (VEX)، القديس يوسف وبيريتك",
+      "short_blurb_fr": "4 pôles universitaires de robotique · AUB, LAU (VEX Robotics), USJ ESIB & Berytech",
+      "meta_desc_en": "Verified guide to robotics education and university labs in Lebanon: AUB Maroun Semaan Faculty of Engineering, LAU School of Engineering (VEX Robotics Lebanon), USJ ESIB, and Berytech.",
+      "meta_desc_ar": "دليل موثّق لتعليم وأبحاث الروبوتات في لبنان: كلية الهندسة بالجامعة الأمريكية (AUB)، الجامعة اللبنانية الأمريكية (LAU)، كلية الهندسة بجامعة القديس يوسف وبيريتك.",
+      "meta_desc_fr": "Guide vérifié de la robotique universitaire au Liban : Faculté d'ingénierie de l'AUB, LAU (VEX Robotics Lebanon), ESIB de l'USJ et Berytech.",
+      "intro_en": [
+        "Lebanon's robotics activity is driven by its top engineering universities—AUB, LAU, and USJ's École Supérieure d'Ingénieurs de Beyrouth (ESIB)—which train mechatronics, control, and autonomous-systems engineers and host national youth robotics competitions such as VEX Robotics Lebanon."
+      ],
+      "intro_ar": [
+        "يقود قطاع الروبوتات في لبنان جامعاته الهندسية الرائدة — AUB وLAU وكلية الهندسة في جامعة القديس يوسف (ESIB) — التي تضم مختبرات للميكاترونكس والأنظمة الذكية وتنظم بطولات وطنية مثل VEX Robotics Lebanon."
+      ],
+      "intro_fr": [
+        "La robotique au Liban est portée par les grandes écoles d'ingénieurs — AUB, LAU et l'ESIB de l'Université Saint-Joseph — qui forment des ingénieurs en mécatronique et accueillent des compétitions nationales telles que VEX Robotics Lebanon."
+      ],
+      "columns_en": [
+        "Institution",
+        "Type",
+        "Location",
+        "Robotics Focus"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "النوع",
+        "الموقع",
+        "مجال الروبوتات"
+      ],
+      "columns_fr": [
+        "Institution",
+        "Type",
+        "Localisation",
+        "Spécialité robotique"
+      ],
+      "entries": [
+        {
+          "name_en": "AUB – Maroun Semaan Faculty of Engineering and Architecture",
+          "name_ar": "الجامعة الأمريكية (AUB) — كلية مارون سمعان للهندسة",
+          "name_fr": "AUB – Faculté d'ingénierie Maroun Semaan",
+          "cols_en": [
+            "Research University",
+            "Beirut",
+            "Autonomous systems, vision-guided robotics, and biomedical mechatronics labs"
+          ],
+          "cols_ar": [
+            "جامعة بحثية",
+            "بيروت",
+            "مختبرات الأنظمة الذاتية والروبوتات الموجهة بالرؤية والميكاترونكس الطبي"
+          ],
+          "cols_fr": [
+            "Université de recherche",
+            "Beyrouth",
+            "Laboratoires de systèmes autonomes, robotique guidée par vision et mécatronique"
+          ],
+          "url": "https://www.aub.edu.lb/msfea/"
+        },
+        {
+          "name_en": "LAU – School of Engineering (VEX Robotics Lebanon)",
+          "name_ar": "الجامعة اللبنانية الأمريكية (LAU) — كلية الهندسة",
+          "name_fr": "LAU – École d'ingénierie (VEX Robotics Liban)",
+          "cols_en": [
+            "Research University",
+            "Byblos & Beirut",
+            "Mechatronics engineering and organiser of VEX Robotics Lebanon and national robotics competitions"
+          ],
+          "cols_ar": [
+            "جامعة بحثية",
+            "جبيل وبيروت",
+            "هندسة الميكاترونكس والجهة المنظمة لبطولة VEX Robotics Lebanon"
+          ],
+          "cols_fr": [
+            "Université de recherche",
+            "Byblos & Beyrouth",
+            "Génie mécatronique et organisateur de VEX Robotics Lebanon"
+          ],
+          "url": "https://soe.lau.edu.lb/"
+        },
+        {
+          "name_en": "USJ – École Supérieure d'Ingénieurs de Beyrouth (ESIB)",
+          "name_ar": "جامعة القديس يوسف — المدرسة العليا للمهندسين (ESIB)",
+          "name_fr": "USJ – École Supérieure d'Ingénieurs de Beyrouth (ESIB)",
+          "cols_en": [
+            "Francophone Engineering School",
+            "Mar Roukoz, Mount Lebanon",
+            "Founded 1913; industrial automation, embedded control, and robotics research"
+          ],
+          "cols_ar": [
+            "كلية هندسة فرانكوفونية",
+            "مار روكز، جبل لبنان",
+            "تأسست عام 1913؛ أبحاث الأتمتة الصناعية والتحكم المدمج والروبوتات"
+          ],
+          "cols_fr": [
+            "École d'ingénieurs francophone",
+            "Mar Roukoz, Mont-Liban",
+            "Fondée en 1913 ; automatisation industrielle, contrôle embarqué et robotique"
+          ],
+          "url": "https://www.usj.edu.lb/esib/"
+        },
+        {
+          "name_en": "Berytech Fab Lab",
+          "name_ar": "مختبر التصنيع الرقمي في بيريتك",
+          "name_fr": "Berytech Fab Lab",
+          "cols_en": [
+            "Hardware Prototyping Lab",
+            "Mar Roukoz",
+            "MIT-chartered digital fabrication lab supporting electronics and robotics prototyping"
+          ],
+          "cols_ar": [
+            "مختبر نماذج أولية",
+            "مار روكز",
+            "مختبر تصنيع رقمي يدعم بناء النماذج الإلكترونية والروبوتية الأولية"
+          ],
+          "cols_fr": [
+            "Laboratoire de prototypage",
+            "Mar Roukoz",
+            "Fab Lab dédié au prototypage électronique et robotique"
+          ],
+          "url": "https://berytech.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Engineering Talent",
+          "text": "Lebanese engineering graduates from AUB, LAU, and USJ are heavily represented in robotics and AI teams across Europe, North America, and the Gulf."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الكفاءات الهندسية",
+          "text": "يحظى خريجو الهندسة من AUB وLAU وUSJ بحضور قوي في فرق الروبوتات والذكاء الاصطناعي في الخليج وأوروبا وأمريكا الشمالية."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Viviers d'ingénieurs",
+          "text": "Les diplômés de l'AUB, de la LAU et de l'ESIB sont fortement représentés dans les équipes robotiques et IA en Europe, en Amérique du Nord et dans le Golfe."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "AUB Maroun Semaan Faculty of Engineering",
+          "title_ar": "كلية الهندسة بالجامعة الأمريكية ببيروت",
+          "title_fr": "Faculté d'ingénierie de l'AUB",
+          "url": "https://www.aub.edu.lb/msfea/",
+          "org": "AUB"
+        },
+        {
+          "title_en": "LAU School of Engineering",
+          "title_ar": "كلية الهندسة بالجامعة اللبنانية الأمريكية",
+          "title_fr": "École d'ingénierie de la LAU",
+          "url": "https://soe.lau.edu.lb/",
+          "org": "LAU"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Academic-only stage · University AI & robotics labs; no commercial humanoid hardware sector",
+      "short_blurb_ar": "مرحلة أكاديمية فقط · أبحاث جامعية دون صناعة تجارية للروبوتات البشرية",
+      "short_blurb_fr": "Stade académique · Recherche universitaire sans industrie commerciale de robots humanoïdes",
+      "meta_desc_en": "Honest context on embodied AI in Lebanon: academic research at AUB, LAU, and USJ with no commercial humanoid robotics manufacturing.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي المجسّد في لبنان: يقتصر النشاط على الأبحاث الجامعية دون تصنيع تجاري للروبوتات البشرية.",
+      "meta_desc_fr": "État des lieux vérifié de l'IA incarnée au Liban : recherche universitaire à l'AUB, la LAU et l'USJ, sans filière industrielle de robots humanoïdes.",
+      "context_note_en": "Editorial note: Lebanon has no commercial embodied-AI or humanoid-robot manufacturing sector. Relevant work is limited to academic research in computer vision, autonomous drones, and control theory at AUB, LAU, and USJ.",
+      "context_note_ar": "ملاحظة تحريرية: لا يوجد قطاع تجاري لتصنيع الروبوتات البشرية أو الذكاء الاصطناعي المجسّد في لبنان؛ ويقتصر العمل ذو الصلة على الأبحاث الأكاديمية في الجامعات.",
+      "context_note_fr": "Note éditoriale : le Liban ne dispose pas de filière commerciale de robotique humanoïde ou d'IA incarnée. L'activité reste académique au sein des laboratoires de l'AUB, de la LAU et de l'USJ.",
+      "intro_en": [
+        "Embodied-AI work in Lebanon takes place exclusively inside university engineering faculties and small software-engineering teams in Beirut Digital District."
+      ],
+      "intro_ar": [
+        "يقتصر البحث المرتبط بالذكاء الاصطناعي المجسّد في لبنان على كليات الهندسة الجامعية وبعض فرق البرمجيات في منطقة بيروت الرقمية."
+      ],
+      "intro_fr": [
+        "Les travaux liés à l'IA incarnée au Liban se concentrent exclusivement dans les facultés d'ingénierie universitaires et quelques équipes logicielles du Beirut Digital District."
+      ],
+      "columns_en": [
+        "Institution",
+        "Role",
+        "Location",
+        "Relevance"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "الدور",
+        "الموقع",
+        "الصلة بالقطاع"
+      ],
+      "columns_fr": [
+        "Institution",
+        "Rôle",
+        "Localisation",
+        "Pertinence"
+      ],
+      "entries": [
+        {
+          "name_en": "AUB – AI, Data Science & Computing Hub",
+          "name_ar": "الجامعة الأمريكية (AUB) — أبحاث الذكاء الاصطناعي",
+          "name_fr": "AUB – Recherche en IA et science des données",
+          "cols_en": [
+            "Academic Research",
+            "Beirut",
+            "Computer vision, machine learning, and autonomous-systems research"
+          ],
+          "cols_ar": [
+            "بحث أكاديمي",
+            "بيروت",
+            "أبحاث الرؤية الحاسوبية وتعلم الآلة والأنظمة الذاتية"
+          ],
+          "cols_fr": [
+            "Recherche académique",
+            "Beyrouth",
+            "Vision par ordinateur, apprentissage automatique et systèmes autonomes"
+          ],
+          "url": "https://www.aub.edu.lb/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Software Over Hardware",
+          "text": "Lebanese technology startups predominantly focus on SaaS, fintech, and AI software services rather than capital-intensive physical robotics."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "البرمجيات قبل العتاد",
+          "text": "تركز الشركات التكنولوجية اللبنانية على البرمجيات والخدمات الرقمية بدلاً من التصنيع الروبوتي كثيف رأس المال."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Priorité au logiciel",
+          "text": "Les jeunes pousses libanaises privilégient les logiciels et services d'IA plutôt que la fabrication matérielle robotique."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "American University of Beirut",
+          "title_ar": "الجامعة الأمريكية في بيروت",
+          "title_fr": "Université américaine de Beyrouth",
+          "url": "https://www.aub.edu.lb/",
+          "org": "AUB"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Small niche · Beirut's famed fine-jewellery houses remain anchored in natural diamonds & gold",
+      "short_blurb_ar": "سوق محدود · تركز دور المجوهرات اللبنانية العريقة على الألماس الطبيعي والذهب",
+      "short_blurb_fr": "Niche très réduite · La haute joaillerie beyrouthine reste centrée sur le diamant naturel et l'or",
+      "meta_desc_en": "Honest overview of lab-grown diamonds in Lebanon: Beirut's heritage fine-jewellery ateliers focus overwhelmingly on natural diamonds and 18k gold, with minimal lab-grown retail.",
+      "meta_desc_ar": "نظرة موثّقة على الألماس المصنّع مخبرياً في لبنان: تركز دور المجوهرات اللبنانية على الألماس الطبيعي والذهب عيار 18، مع حضور محدود جداً للألماس المخبري.",
+      "meta_desc_fr": "État des lieux vérifié des diamants de laboratoire au Liban : les ateliers de joaillerie de Beyrouth restent centrés sur le diamant naturel et l'or 18 carats.",
+      "context_note_en": "Editorial note: Lebanon is internationally respected for bespoke fine-jewellery design and goldsmithing, particularly in Beirut and Bourj Hammoud, but local demand remains overwhelmingly committed to natural diamonds and 18k gold. Lab-grown diamonds occupy a very small niche with no local manufacturing.",
+      "context_note_ar": "ملاحظة تحريرية: يشتهر لبنان عالمياً بصياغة المجوهرات الفاخرة، غير أن السوق المحلي يظل متمسكاً بالألماس الطبيعي والذهب عيار 18، بينما يبقى الألماس المصنّع مخبرياً قطاعاً هامشياً دون تصنيع محلي.",
+      "context_note_fr": "Note éditoriale : le Liban est reconnu internationalement pour sa haute joaillerie, mais le marché local demeure très attaché aux diamants naturels et à l'or 18 carats. Les diamants de laboratoire restent marginaux sans production locale.",
+      "intro_en": [
+        "Buyers evaluating diamonds in Beirut—whether natural or laboratory-grown—rely on independent international gemological reports from the Gemological Institute of America (GIA)."
+      ],
+      "intro_ar": [
+        "يعتمد مشترو الألماس في بيروت — سواء الطبيعي أو المصنّع مخبرياً — على الشهادات الدولية المستقلة الصادرة عن معهد الأحجار الكريمة الأمريكي (GIA)."
+      ],
+      "intro_fr": [
+        "Pour tout achat de diamant à Beyrouth, naturel ou de laboratoire, la référence demeure le certificat indépendant du Gemological Institute of America (GIA)."
+      ],
+      "columns_en": [
+        "Standard / Reference",
+        "Role",
+        "Scope",
+        "Guidance"
+      ],
+      "columns_ar": [
+        "المعيار / المرجع",
+        "الدور",
+        "النطاق",
+        "التوجيه"
+      ],
+      "columns_fr": [
+        "Référence",
+        "Rôle",
+        "Portée",
+        "Conseil"
+      ],
+      "entries": [
+        {
+          "name_en": "Gemological Institute of America (GIA)",
+          "name_ar": "معهد الأحجار الكريمة الأمريكي (GIA)",
+          "name_fr": "Gemological Institute of America (GIA)",
+          "cols_en": [
+            "International Grading Standard",
+            "Global",
+            "Standard independent report used by Lebanese jewellers to certify natural vs. lab-grown diamonds"
+          ],
+          "cols_ar": [
+            "معيار تصنيف دولي",
+            "عالمي",
+            "الشهادة المعتمدة لدى صاغة بيروت للتفريق بين الألماس الطبيعي والمخبري"
+          ],
+          "cols_fr": [
+            "Standard international",
+            "Mondial",
+            "Certificat de référence utilisé par les joailliers libanais pour distinguer diamants naturels et de laboratoire"
+          ],
+          "url": "https://www.gia.edu/laboratory-grown-diamond"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Disclosure Practice",
+          "text": "Always request a written invoice specifying natural vs. lab-grown origin alongside a GIA dossier number."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الإفصاح التجاري",
+          "text": "ينبغي دائماً الحصول على فاتورة توضّح بوضوح نوع الألماس مرفقة بشهادة GIA."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Transparence",
+          "text": "Exigez toujours une mention écrite sur la facture précisant l'origine naturelle ou de laboratoire, accompagnée du numéro de certificat GIA."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "GIA – Laboratory-Grown Diamonds",
+          "title_ar": "معهد GIA – الألماس المصنّع مخبرياً",
+          "title_fr": "GIA – Diamants de laboratoire",
+          "url": "https://www.gia.edu/laboratory-grown-diamond",
+          "org": "GIA"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Early policy stage · Digital Transformation Strategy (OMSAR) & academic AI; no national GPU cluster",
+      "short_blurb_ar": "مرحلة سياسات أولية · استراتيجية التحول الرقمي وأبحاث الجامعات دون بنية حوسبة وطنية كبرى",
+      "short_blurb_fr": "Stade initial · Stratégie de transformation numérique (OMSAR) & recherche universitaire",
+      "meta_desc_en": "Honest overview of sovereign AI and digital infrastructure in Lebanon: OMSAR Digital Transformation Strategy, Law No. 81/2018 (Electronic Transactions & Personal Data), and university AI research.",
+      "meta_desc_ar": "نظرة موثّقة على الذكاء الاصطناعي السيادي في لبنان: استراتيجية التحول الرقمي، قانون المعاملات الإلكترونية والبيانات الشخصية رقم 81/2018 وأبحاث الجامعات.",
+      "meta_desc_fr": "État des lieux vérifié de l'IA souveraine au Liban : stratégie de transformation numérique (OMSAR), loi n° 81/2018 sur les données personnelles et recherche universitaire.",
+      "context_note_en": "Editorial note: Lebanon does not currently operate a sovereign AI compute cluster or national foundation model. Digital governance rests on the Lebanon Digital Transformation Strategy (2020–2030) coordinated by OMSAR and Law No. 81 of 2018 on Electronic Transactions and Personal Data, while AI talent is driven by private startups and universities.",
+      "context_note_ar": "ملاحظة تحريرية: لا يمتلك لبنان حالياً بنية حوسبة وطنية سيادية للذكاء الاصطناعي؛ وتستند الحوكمة الرقمية إلى استراتيجية التحول الرقمي (2020–2030) وقانون المعاملات الإلكترونية وحماية البيانات الشخصية رقم 81 لسنة 2018.",
+      "context_note_fr": "Note éditoriale : le Liban ne dispose pas aujourd'hui d'infrastructure souveraine de calcul IA. Le cadre repose sur la Stratégie de transformation numérique (2020–2030, OMSAR) et la loi n° 81 de 2018 relative aux transactions électroniques et aux données personnelles.",
+      "intro_en": [
+        "Lebanon's AI ecosystem is private-sector and university-led, anchored in Beirut Digital District, AUB, LAU, and USJ, with strong international diaspora links."
+      ],
+      "intro_ar": [
+        "يقود القطاع الخاص والجامعات مشهد الذكاء الاصطناعي في لبنان عبر منطقة بيروت الرقمية والجامعات البحثية وروابط الاغتراب التكنولوجي."
+      ],
+      "intro_fr": [
+        "L'écosystème IA libanais est tiré par le secteur privé et les universités (BDD, AUB, LAU, USJ), avec un fort rayonnement au sein de la diaspora technologique."
+      ],
+      "columns_en": [
+        "Institution / Framework",
+        "Role",
+        "Location",
+        "Scope"
+      ],
+      "columns_ar": [
+        "الجهة / الإطار",
+        "الدور",
+        "الموقع",
+        "النطاق"
+      ],
+      "columns_fr": [
+        "Institution / Cadre",
+        "Rôle",
+        "Localisation",
+        "Portée"
+      ],
+      "entries": [
+        {
+          "name_en": "OMSAR – Office of the Minister of State for Administrative Reform",
+          "name_ar": "مكتب وزير الدولة لشؤون التنمية الإدارية (OMSAR)",
+          "name_fr": "OMSAR – Bureau du ministre d'État à la Réforme administrative",
+          "cols_en": [
+            "Public Digital Strategy",
+            "Beirut",
+            "Coordinates Lebanon's Digital Transformation Strategy (2020–2030) and e-government standards"
+          ],
+          "cols_ar": [
+            "استراتيجية التحول الرقمي",
+            "بيروت",
+            "ينسق استراتيجية التحول الرقمي 2020–2030 ومعايير الحكومة الإلكترونية"
+          ],
+          "cols_fr": [
+            "Stratégie numérique publique",
+            "Beyrouth",
+            "Coordonne la Stratégie de transformation numérique (2020–2030)"
+          ],
+          "url": "https://www.omsar.gov.lb/"
+        },
+        {
+          "name_en": "Beirut Digital District (BDD)",
+          "name_ar": "منطقة بيروت الرقمية (BDD)",
+          "name_fr": "Beirut Digital District (BDD)",
+          "cols_en": [
+            "Private Tech Cluster",
+            "Beirut",
+            "Hosts AI software engineering startups and regional tech offices"
+          ],
+          "cols_ar": [
+            "تجمع تكنولوجي خاص",
+            "بيروت",
+            "يحتضن الشركات الناشئة في البرمجيات والذكاء الاصطناعي"
+          ],
+          "cols_fr": [
+            "Pôle technologique privé",
+            "Beyrouth",
+            "Regroupe des start-ups d'ingénierie logicielle et d'IA"
+          ],
+          "url": "https://beirutdigitaldistrict.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Data Protection Law No. 81/2018",
+          "text": "Enacted in October 2018, Law No. 81 governs electronic transactions, e-signatures, cybercrime, and personal-data processing in Lebanon."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون المعاملات الإلكترونية 81/2018",
+          "text": "أُقرّ عام 2018 لتنظيم المعاملات الإلكترونية وحماية البيانات الشخصية في لبنان."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Loi n° 81/2018",
+          "text": "Adoptée en octobre 2018, elle encadre les transactions électroniques, la signature numérique et la protection des données personnelles."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "OMSAR – Digital Transformation",
+          "title_ar": "مكتب التنمية الإدارية – التحول الرقمي",
+          "title_fr": "OMSAR – Transformation numérique",
+          "url": "https://www.omsar.gov.lb/",
+          "org": "OMSAR"
+        },
+        {
+          "title_en": "Beirut Digital District",
+          "title_ar": "منطقة بيروت الرقمية",
+          "title_fr": "Beirut Digital District",
+          "url": "https://beirutdigitaldistrict.com/",
+          "org": "BDD"
+        }
+      ]
+    },
+    "camel-racing": {
+      "is_context_page": true,
+      "short_blurb_en": "Not practised in Lebanon · Arabian horse racing at Beirut Hippodrome (1916) is the local tradition",
+      "short_blurb_ar": "غير موجودة في لبنان · سباقات الخيول العربية بميدان بيروت (1916) هي التقليد المحلي",
+      "short_blurb_fr": "Non pratiqué au Liban · Les courses de pur-sang arabes à l'Hippodrome de Beyrouth (1916) sont la tradition locale",
+      "meta_desc_en": "Honest context on camel racing in Lebanon: camel racing is not part of Lebanese sport or geography; Lebanon's historic racing tradition is Arabian horse racing at the 1916 Hippodrome du Parc de Beyrouth.",
+      "meta_desc_ar": "نظرة موثّقة حول سباقات الهجن في لبنان: لا توجد مضامير أو سباقات هجن في لبنان بحكم جغرافيته الجبلية والمتوسطية، بينما تمثل سباقات الخيول العربية الأصيلة في ميدان بيروت (1916) التقليد العريق.",
+      "meta_desc_fr": "Contexte vérifié sur les courses de dromadaires au Liban : cette discipline n'existe pas au Liban ; la tradition équestre locale repose sur les courses de pur-sang arabes à l'Hippodrome de Beyrouth (1916).",
+      "context_note_en": "Editorial note: Lebanon has a Mediterranean-mountain geography rather than desert terrain, and camel racing is not practised in the country. Lebanon's century-old heritage racing sport is Arabian horse racing at the Hippodrome du Parc de Beyrouth (opened 1916).",
+      "context_note_ar": "ملاحظة تحريرية: لا توجد سباقات هجن في لبنان نظراً لطبيعته الجغرافية المتوسطية والجبلية؛ أما التقليد العريق في السباقات فهو سباقات الخيول العربية الأصيلة في ميدان سباق الخيل ببيروت منذ عام 1916.",
+      "context_note_fr": "Note éditoriale : en raison de sa géographie méditerranéenne et montagneuse, le Liban ne pratique pas les courses de dromadaires. La grande tradition locale est celle des courses de chevaux pur-sang arabes à l'Hippodrome du Parc de Beyrouth (fondé en 1916).",
+      "intro_en": [
+        "Visitors interested in equestrian heritage in Lebanon should look instead to the historic Hippodrome du Parc de Beyrouth, where Arabian horse races have been staged for more than a century."
+      ],
+      "intro_ar": [
+        "يمكن للمهتمين بتراث الفروسية في لبنان زيارة ميدان سباق الخيل التاريخي في بيروت الذي يستضيف سباقات الخيول العربية الأصيلة منذ أكثر من قرن."
+      ],
+      "intro_fr": [
+        "Les amateurs de patrimoine équestre au Liban se tourneront vers l'Hippodrome du Parc de Beyrouth, dédié aux pur-sang arabes depuis plus d'un siècle."
+      ],
+      "columns_en": [
+        "Historic Equestrian Venue",
+        "Founded",
+        "Location",
+        "Tradition"
+      ],
+      "columns_ar": [
+        "المعلم الفروسي التاريخي",
+        "التأسيس",
+        "الموقع",
+        "التقليد"
+      ],
+      "columns_fr": [
+        "Lieu équestre historique",
+        "Fondation",
+        "Localisation",
+        "Tradition"
+      ],
+      "entries": [
+        {
+          "name_en": "Hippodrome du Parc de Beyrouth",
+          "name_ar": "ميدان سباق الخيل في بيروت",
+          "name_fr": "Hippodrome du Parc de Beyrouth",
+          "cols_en": [
+            "1916",
+            "Beirut",
+            "Lebanon's historic Arabian horse-racing track (SPARCA)"
+          ],
+          "cols_ar": [
+            "1916",
+            "بيروت",
+            "مضمار سباق الخيول العربية الأصيلة العريق في بيروت"
+          ],
+          "cols_fr": [
+            "1916",
+            "Beyrouth",
+            "Hippodrome historique consacré aux pur-sang arabes (SPARCA)"
+          ],
+          "url": "https://www.beiruthorseracing.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "No Camel Racing Tracks",
+          "text": "There are no camel-racing tracks or federations in Lebanon; regional enthusiasts travel to Jordan (Wadi Rum), Egypt (Sharm El Sheikh), or the Gulf."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "عدم وجود مضامير هجن",
+          "text": "لا توجد مضامير لسباقات الهجن في لبنان؛ وتُقام السباقات الإقليمية في الأردن ومصر ودول الخليج."
+        }
+      ],
+      "facts_fr": [
+        {
+          "title": "Absence d'hippodromes de dromadaires",
+          "text": "Il n'existe aucun champ de courses de dromadaires au Liban ; la discipline se pratique en Jordanie, en Égypte et dans le Golfe."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Hippodrome du Parc de Beyrouth",
+          "title_ar": "ميدان سباق الخيل في بيروت",
+          "title_fr": "Hippodrome du Parc de Beyrouth",
+          "url": "https://www.beiruthorseracing.com/",
+          "org": "SPARCA"
+        }
+      ]
+    }
+  }
+}
