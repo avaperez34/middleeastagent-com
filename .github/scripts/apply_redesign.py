@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Universal Infinitle network redesign transformer (GitHub Actions Pages build step).
 Applies the approved white square-tile design + shared honey-badger logo to any of the
-16 Infinitle network sites while preserving all URLs, SEO, GA4, Web3Forms, AR RTL,
+18 Infinitle network sites while preserving all URLs, SEO, GA4, Web3Forms, AR RTL,
 interactive directory scripts, and real content.
 """
 import html, os, re, glob
@@ -107,9 +107,9 @@ def build_newsletter_section(domain, lang):
     ey = "النشرة البريدية الموحّدة" if ar else "Infinitle Network Newsletter"
     h2 = "اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
     p = (
-        f"تحديثات أسبوعية موثّقة من {domain} وبقية مواقع شبكة Infinitle الـ 17: بيانات جديدة، أدلة محدّثة، وأبرز التحولات في الإمارات."
+        f"تحديثات أسبوعية موثّقة من {domain} وبقية مواقع شبكة Infinitle الـ 18: بيانات جديدة، أدلة محدّثة، وأبرز التحولات في الإمارات."
         if ar else
-        f"Verified updates from {domain} and all 17 Infinitle UAE publications: new datasets, updated guides, and key regional shifts."
+        f"Verified updates from {domain} and all 18 Infinitle network publications: new datasets, updated guides, and key regional shifts."
     )
     ph = "أدخل بريدك الإلكتروني" if ar else "Your email address"
     btn = "اشترك" if ar else "Subscribe"
@@ -137,7 +137,7 @@ def build_newsletter_section(domain, lang):
 def build_footer_newsletter(domain, lang):
     ar = (lang == "ar")
     t1 = "النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
-    t2 = "بيانات وأدلة جديدة من 17 موقعاً إماراتياً في رسالة واحدة." if ar else "New datasets and verified guides from 17 UAE sites in one briefing."
+    t2 = "بيانات وأدلة جديدة من 18 موقعاً في شبكة Infinitle في رسالة واحدة." if ar else "New datasets and verified guides from 18 Infinitle network sites in one briefing."
     ph = "بريدك الإلكتروني" if ar else "Email address"
     btn = "اشترك" if ar else "Subscribe"
     consent = "أوافق على استلام النشرة ويمكنني إلغاء الاشتراك دائماً." if ar else "I consent to receive the newsletter and can unsubscribe anytime."
@@ -217,6 +217,7 @@ NETWORK = [
     ("synth.ae", "Lab-grown diamonds", "الألماس المزروع مخبرياً"),
     ("ai1.ae", "UAE AI index", "مؤشر الذكاء الاصطناعي"),
     ("arabcamelracing.com", "Camel racing", "سباقات الهجن"),
+    ("middleeastagent.com", "Middle East country guides", "أدلة دول الشرق الأوسط"),
 ]
 
 SITES = {
@@ -264,7 +265,7 @@ UI = {
         about_eyebrow="About this site", about_h="Independent, source-cited & part of Infinitle",
         pillars=[("Verified sources", "Built from official portals, registries and direct primary sources."),
                  ("Independent editorial", "Not official, not government-affiliated, and no paid rankings."),
-                 ("Connected network", "Part of the 17-site Infinitle network, searchable with Infinitle Agent.")],
+                 ("Connected network", "Part of the 18-site Infinitle network, searchable with Infinitle Agent.")],
         about_link="About & sources",
         net_eyebrow="Infinitle network", net_h="Explore the Infinitle network", net_p="Independent guides across the UAE and the Gulf, all searchable with Infinitle Agent.",
         foot_net="Part of the Infinitle network",
@@ -280,7 +281,7 @@ UI = {
         about_eyebrow="عن هذا الموقع", about_h="مستقل وموثّق المصادر ضمن شبكة Infinitle",
         pillars=[("مصادر موثّقة", "مبني على البوابات الرسمية والسجلات والمصادر الأولية المباشرة."),
                  ("استقلالية تحريرية", "غير رسمي وغير تابع لأي جهة حكومية ودون تصنيفات مدفوعة."),
-                 ("شبكة متكاملة", "جزء من شبكة Infinitle المكوّنة من 17 موقعاً، قابلة للبحث عبر Infinitle Agent.")],
+                 ("شبكة متكاملة", "جزء من شبكة Infinitle المكوّنة من 18 موقعاً، قابلة للبحث عبر Infinitle Agent.")],
         about_link="عن الموقع والمصادر",
         net_eyebrow="شبكة Infinitle", net_h="استكشف شبكة Infinitle", net_p="أدلة مستقلة في الإمارات والخليج، يمكن البحث فيها جميعاً عبر Infinitle Agent.",
         foot_net="جزء من شبكة Infinitle",
@@ -406,6 +407,7 @@ NET_SITE_PHOTO = {
     "synth.ae": "dia-u02",
     "ai1.ae": "tech-datacenter",
     "arabcamelracing.com": "cam-racing",
+    "middleeastagent.com": "dxb-u03",
 }
 
 KW_PHOTOS = [
@@ -959,6 +961,91 @@ def transform_inner(domain, cfg, rel_path, lang, nav_items):
     h += build_footer(domain, cfg, lang, depth_lang, build_directory_photo_js(domain, lang) + body_scripts)
     open(os.path.join(ROOT, rel_path), "w", encoding="utf-8").write(h)
 
+
+# ---- Infinitle network site 18: update legacy lists and counts at build time ----
+def sync_site18(h, lang):
+    import json as _json
+    ar = lang == "ar"
+    replacements = [
+        ("and all 17 Infinitle UAE publications", "and all 18 Infinitle network publications"),
+        ("from 17 UAE sites in one briefing", "from 18 Infinitle network sites in one briefing"),
+        ("من 17 موقعاً إماراتياً في رسالة واحدة", "من 18 موقعاً في شبكة Infinitle في رسالة واحدة"),
+        ("17-site Infinitle network", "18-site Infinitle network"),
+        ("17-site <strong>Infinitle</strong> network", "18-site <strong>Infinitle</strong> network"),
+        ("17 Independent UAE &amp; Gulf Guides", "18 Independent UAE, Gulf &amp; Middle East Guides"),
+        ("17 Independent UAE & Gulf Guides", "18 Independent UAE, Gulf & Middle East Guides"),
+        ("17 independent UAE &amp; Gulf publications", "18 independent UAE, Gulf &amp; Middle East publications"),
+        ("17 independent uae &amp; gulf publications", "18 independent uae, gulf &amp; middle east publications"),
+        ("17 independent UAE & Gulf publications", "18 independent UAE, Gulf & Middle East publications"),
+        ("17 independent uae & gulf publications", "18 independent uae, gulf & middle east publications"),
+        ("مواقع شبكة Infinitle الـ 17", "مواقع شبكة Infinitle الـ 18"),
+        ("المكوّنة من 17 موقعاً", "المكوّنة من 18 موقعاً"),
+        ("المواقع الـ 17 المستقلة في شبكة", "المواقع الـ 18 المستقلة في شبكة"),
+        ("المواقع الـ 17 المستقلة في شبكة", "المواقع الـ 18 المستقلة في شبكة"),
+        ("شبكة Infinitle — 17 موقعاً مستقلاً في الإمارات والخليج", "شبكة Infinitle — 18 موقعاً مستقلاً في الإمارات والخليج والشرق الأوسط"),
+        ("شبكة Infinitle: 17 دليلاً مستقلاً في الإمارات والخليج", "شبكة Infinitle: 18 دليلاً مستقلاً في الإمارات والخليج والشرق الأوسط"),
+    ]
+    for old, new in replacements:
+        h = h.replace(old, new)
+
+    def add_list(m):
+        block = m.group(0)
+        if "middleeastagent.com" in block:
+            return block
+        # Only complete network lists; leave partial lists such as data sources alone.
+        domains = [d for d, _, _ in NETWORK if d not in ("infinitle.com", "middleeastagent.com")]
+        low = block.lower()
+        if sum(1 for d in domains if d in low) < 15:
+            return block
+        item = re.search(r'<li\b[^>]*>(?:(?!</li>).)*?href="https://arabcamelracing\.com/(?:ar/)?"(?:(?!</li>).)*?</li>', block, re.S)
+        if not item:
+            return block
+        old = item.group(0)
+        # Copy the existing item structure, replacing its domain and topic.
+        new = old.replace("https://arabcamelracing.com/", "https://middleeastagent.com/")
+        new = new.replace("arabcamelracing<wbr>.com", "middleeastagent<wbr>.com").replace("arabcamelracing.com", "middleeastagent.com")
+        label = "أدلة دول الشرق الأوسط" if ar else "Middle East country guides"
+        if " — " in new:
+            new = new.split(" — ", 1)[0] + " — " + label + "</li>"
+        else:
+            return block
+        return block[:item.end()] + new + block[item.end():]
+
+    h = re.sub(r"<ul\b[^>]*>.*?</ul>", add_list, h, flags=re.S)
+
+    def schema(m):
+        try:
+            data = _json.loads(m.group(2))
+        except Exception:
+            return m.group(0)
+        changed = [False]
+        def walk(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k in ("subOrganization", "sameAs", "hasPart") and isinstance(v, list):
+                        txt = _json.dumps(v, ensure_ascii=False)
+                        domains = [d for d, _, _ in NETWORK if d not in ("infinitle.com", "middleeastagent.com")]
+                        if sum(1 for d in domains if d in txt.lower()) >= 10 and "middleeastagent.com" not in txt:
+                            last = next((x for x in v if "arabcamelracing.com" in _json.dumps(x).lower()), None)
+                            if isinstance(last, str):
+                                v.append("https://middleeastagent.com/")
+                                changed[0] = True
+                            elif isinstance(last, dict):
+                                v.append({"@type": "Organization", "@id": "https://middleeastagent.com/#organization",
+                                          "name": "middleeastagent.com", "url": "https://middleeastagent.com/"})
+                                changed[0] = True
+                    walk(v)
+            elif isinstance(o, list):
+                for x in o:
+                    walk(x)
+        walk(data)
+        if not changed[0]:
+            return m.group(0)
+        return m.group(1) + _json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c") + m.group(3)
+
+    return re.sub(r'(<script[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', schema, h, flags=re.S | re.I)
+
+
 def main():
     domain = detect_domain()
     cfg = SITES[domain]
@@ -988,8 +1075,85 @@ def main():
             transform_home(domain, cfg, rel, lang, nav)
         else:
             transform_inner(domain, cfg, rel, lang, nav)
+        _p = os.path.join(ROOT, rel)
+        with open(_p, encoding="utf-8") as _f:
+            _h = _f.read()
+        _synced = sync_site18(_h, lang)
+        if _synced != _h:
+            with open(_p, "w", encoding="utf-8") as _f:
+                _f.write(_synced)
         count += 1
     print(f"{domain}: redesigned {count} HTML pages cleanly.")
+
+"""Sourced country overview for middleeastagent.com, retrieved 26 December 2026."""
+import html as _html
+import json as _json
+
+MEA_DATA = {'uae': {'iso': 'ARE', 'population': 11513149, 'year': '2025', 'currency_en': 'UAE dirham', 'currency_ar': 'درهم إماراتي', 'code': 'AED', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/united-arab-emirates/'}, 'saudi-arabia': {'iso': 'SAU', 'population': 36973555, 'year': '2025', 'currency_en': 'Saudi riyal', 'currency_ar': 'ريال سعودي', 'code': 'SAR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/saudi-arabia/'}, 'qatar': {'iso': 'QAT', 'population': 2873401, 'year': '2025', 'currency_en': 'Qatari riyal', 'currency_ar': 'ريال قطري', 'code': 'QAR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/qatar/'}, 'kuwait': {'iso': 'KWT', 'population': 4865298, 'year': '2025', 'currency_en': 'Kuwaiti dinar', 'currency_ar': 'دينار كويتي', 'code': 'KWD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/kuwait/'}, 'bahrain': {'iso': 'BHR', 'population': 1603260, 'year': '2025', 'currency_en': 'Bahraini dinar', 'currency_ar': 'دينار بحريني', 'code': 'BHD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/bahrain/'}, 'oman': {'iso': 'OMN', 'population': 5494691, 'year': '2025', 'currency_en': 'Omani rial', 'currency_ar': 'ريال عُماني', 'code': 'OMR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/oman/'}, 'egypt': {'iso': 'EGY', 'population': 118365995, 'year': '2025', 'currency_en': 'Egyptian pound', 'currency_ar': 'جنيه مصري', 'code': 'EGP', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/egypt/'}, 'jordan': {'iso': 'JOR', 'population': 11520684, 'year': '2025', 'currency_en': 'Jordanian dinar', 'currency_ar': 'دينار أردني', 'code': 'JOD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/jordan/'}, 'lebanon': {'iso': 'LBN', 'population': 5849421, 'year': '2025', 'currency_en': 'Lebanese pound', 'currency_ar': 'ليرة لبنانية', 'code': 'LBP', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/lebanon/'}, 'iraq': {'iso': 'IRQ', 'population': 47020774, 'year': '2025', 'currency_en': 'Iraqi dinar', 'currency_ar': 'دينار عراقي', 'code': 'IQD', 'language_en': 'Arabic, Kurdish', 'language_ar': 'العربية والكردية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/iraq/'}, 'turkey': {'iso': 'TUR', 'population': 85878556, 'year': '2025', 'currency_en': 'Turkish lira', 'currency_ar': 'ليرة تركية', 'code': 'TRY', 'language_en': 'Turkish', 'language_ar': 'التركية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/turkey/'}, 'morocco': {'iso': 'MAR', 'population': 38430770, 'year': '2025', 'currency_en': 'Moroccan dirham', 'currency_ar': 'درهم مغربي', 'code': 'MAD', 'language_en': 'Arabic, Tamazight', 'language_ar': 'العربية والأمازيغية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/morocco/'}}
+MEA_SORT_JS = "<script>\n(function(){\n  var tbl=document.getElementById('dataset-table'); if(!tbl)return;\n  var tbody=tbl.tBodies[0], ths=[].slice.call(tbl.tHead.rows[0].cells);\n  var filter=document.getElementById('dataset-filter'), count=document.getElementById('dataset-count');\n  var ar=/^ar\\b/i.test(document.documentElement.lang||'');\n  function updateCount(){\n    if(!count)return;\n    var vis=[].slice.call(tbody.rows).filter(function(r){return !r.hidden;}).length;\n    count.textContent=ar?(vis+' صف معروض'):(vis+' rows shown');\n  }\n  ths.forEach(function(th,idx){\n    if(!th.hasAttribute('data-sort'))return;\n    th.setAttribute('tabindex','0');\n    function doSort(){\n      var dir=th.getAttribute('aria-sort')==='ascending'?'descending':'ascending';\n      ths.forEach(function(h){h.removeAttribute('aria-sort');});\n      th.setAttribute('aria-sort',dir);\n      var isNum=th.getAttribute('data-sort')==='num';\n      var rows=[].slice.call(tbody.rows);\n      rows.sort(function(a,b){\n        var av=a.cells[idx].getAttribute('data-val')||a.cells[idx].textContent.trim();\n        var bv=b.cells[idx].getAttribute('data-val')||b.cells[idx].textContent.trim();\n        if(isNum){\n          var an=parseFloat(av), bn=parseFloat(bv);\n          if(isNaN(an))an=-1e18; if(isNaN(bn))bn=-1e18;\n          return dir==='ascending'?an-bn:bn-an;\n        }\n        return dir==='ascending'?av.localeCompare(bv):bv.localeCompare(av);\n      });\n      rows.forEach(function(r){tbody.appendChild(r);});\n    }\n    th.addEventListener('click',doSort);\n    th.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();doSort();}});\n  });\n  if(filter){\n    filter.addEventListener('input',function(){\n      var q=filter.value.trim().toLowerCase();\n      [].slice.call(tbody.rows).forEach(function(r){\n        r.hidden=!!q&&r.textContent.toLowerCase().indexOf(q)===-1;\n      });\n      updateCount();\n    });\n  }\n  updateCount();\n})();\n</script>"
+
+def mea_data_content(lang, countries):
+    ar = lang == "ar"
+    T = lambda en, a: a if ar else en
+    E = _html.escape
+    title = T("Middle East Country Overview", "نظرة عامة على دول الشرق الأوسط")
+    desc = T("Population, capital, currency and official languages for the 12 countries covered by middleeastagent.com, based on World Bank data and the CIA World Factbook.",
+             "عدد السكان والعاصمة والعملة واللغات الرسمية للدول الاثنتي عشرة التي يغطيها middleeastagent.com، استناداً إلى بيانات البنك الدولي وكتاب حقائق العالم الصادر عن وكالة الاستخبارات المركزية الأمريكية.")
+    canon = "https://middleeastagent.com/" + ("ar/" if ar else "") + "data.html"
+    sources = [
+        ("World Bank — Population, total (SP.POP.TOTL)", "البنك الدولي — إجمالي عدد السكان (SP.POP.TOTL)", "https://data.worldbank.org/indicator/SP.POP.TOTL"),
+        ("World Bank — Country API (capitals)", "البنك الدولي — بيانات الدول (العواصم)", "https://api.worldbank.org/v2/country/ARE;SAU;QAT;KWT;BHR;OMN;EGY;JOR;LBN;IRQ;TUR;MAR?format=json"),
+        ("CIA World Factbook", "كتاب حقائق العالم — وكالة الاستخبارات المركزية الأمريكية", "https://www.cia.gov/the-world-factbook/"),
+        ("ISO 4217 currency codes — SIX (maintenance agency)", "رموز العملات ISO 4217 — وكالة الصيانة SIX", "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"),
+    ]
+    trs=[]
+    for c in countries:
+        d=MEA_DATA[c[0]]
+        wb="https://data.worldbank.org/indicator/SP.POP.TOTL?locations=" + {"ARE":"AE","SAU":"SA","QAT":"QA","KWT":"KW","BHR":"BH","OMN":"OM","EGY":"EG","JOR":"JO","LBN":"LB","IRQ":"IQ","TUR":"TR","MAR":"MA"}[d["iso"]]
+        trs.append(
+          f'<tr><td><a href="{c[0]}.html">{E(c[2] if ar else c[1])}</a></td>'
+          f'<td data-val="{d["population"]}"><span dir="ltr">{d["population"]:,}</span></td>'
+          f'<td>{E(c[4] if ar else c[3])}</td>'
+          f'<td>{E(d["currency_ar"] if ar else d["currency_en"])} (<span dir="ltr">{d["code"]}</span>)</td>'
+          f'<td>{E(d["language_ar"] if ar else d["language_en"])}</td>'
+          f'<td><a href="{E(wb)}" target="_blank" rel="noopener noreferrer">{T("World Bank","البنك الدولي")}</a> · '
+          f'<a href="{E(d["cia"])}" target="_blank" rel="noopener noreferrer">{T("CIA World Factbook","كتاب حقائق العالم")}</a></td></tr>'
+        )
+    cols=[(T("Country","الدولة"),"str"),(T("Population (2025)","عدد السكان (2025)"),"num"),(T("Capital","العاصمة"),"str"),(T("Currency","العملة"),"str"),(T("Official language(s)","اللغة أو اللغات الرسمية"),"str"),(T("Sources","المصادر"),None)]
+    ths="".join((f'<th scope="col" data-sort="{typ}">{E(label)}</th>' if typ else f'<th scope="col">{E(label)}</th>') for label,typ in cols)
+    total=sum(d["population"] for d in MEA_DATA.values())
+    src="".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener noreferrer">{E(a if ar else en)}</a></li>' for en,a,u in sources)
+    ph=T("Filter table rows...","ابحث أو صفّ الجدول...")
+    body=f"""<section class="data-hero">
+  <div class="wrap">
+    <p class="eyebrow">{T("Sourced Dataset","بيانات موثّقة")} · <span dir="ltr">middleeastagent.com</span></p>
+    <h1>{E(title)}</h1>
+    <p class="lead">{E(desc)}</p>
+    <div class="data-meta"><span>{T("Last updated: 26 December 2026","آخر تحديث: 26 ديسمبر 2026")}</span><span>{T("12 verified rows","12 سجل موثّق")}</span><span dir="ltr">middleeastagent.com</span></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="data-kpis"><div class="data-kpi"><b>12</b><span>{T("Countries","دولة")}</span></div><div class="data-kpi"><b dir="ltr">{total:,}</b><span>{T("Combined population (2025)","إجمالي عدد السكان (2025)")}</span></div><div class="data-kpi"><b>12</b><span>{T("National currencies","عملة وطنية")}</span></div><div class="data-kpi"><b>2025</b><span>{T("Population reference year","سنة بيانات السكان")}</span></div></div>
+    <div class="data-tools"><input id="dataset-filter" type="search" placeholder="{ph}" aria-label="{ph}"><span id="dataset-count" class="data-count"></span></div>
+    <p style="font-size:13px;color:var(--muted,#525A66);margin:0 0 10px">{T("Click any column header to sort ascending or descending.","اضغط على أي عنوان عمود للفرز تصاعدياً أو تنازلياً.")}</p>
+    <div class="data-table-wrap"><table id="dataset-table" class="data-table"><thead><tr>{ths}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>
+    <div class="data-grid2">
+      <div class="data-card"><h2>{T("Methodology & verification","المنهجية والتحقق")}</h2>
+      <p>{T("Population figures are the World Bank's 2025 values (indicator SP.POP.TOTL, updated 16 December 2026), retrieved on 26 December 2026. Capitals are from the World Bank and were checked against the CIA World Factbook. Currencies and official languages are from the CIA World Factbook; currency codes follow ISO 4217. Other languages are also widely spoken in several of these countries. In Iraq, Turkmen and Syriac are also recognised as official languages in areas where their speakers are present.","أرقام السكان هي قيم البنك الدولي لعام 2025 (المؤشر SP.POP.TOTL، المحدّث في 16 ديسمبر 2026)، وتم استرجاعها في 26 ديسمبر 2026. العواصم مأخوذة من البنك الدولي وتم التحقق منها بمقارنتها بكتاب حقائق العالم. العملات واللغات الرسمية مأخوذة من كتاب حقائق العالم، ورموز العملات وفق معيار ISO 4217. وتُستخدم لغات أخرى على نطاق واسع في عدد من هذه الدول. وفي العراق، يُعترف أيضاً بالتركمانية والسريانية لغتين رسميتين في المناطق التي يتواجد فيها الناطقون بهما.")}</p></div>
+      <div class="data-card"><h2>{T("Official & independent sources","المصادر الرسمية والمستقلة")}</h2><ul>{src}</ul></div>
+    </div>
+  </div>
+</section>
+"""
+    ld={"@context":"https://schema.org","@type":"Dataset","name":title,"description":desc,"url":canon,
+        "inLanguage":lang,"dateModified":"2026-12-26","temporalCoverage":"2025","isAccessibleForFree":True,
+        "creator":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"},
+        "publisher":{"@type":"Organization","name":"middleeastagent.com","url":"https://middleeastagent.com/"},
+        "spatialCoverage":[{"@type":"Country","name":c[2] if ar else c[1]} for c in countries],
+        "variableMeasured":[T("Population","عدد السكان"),T("Capital","العاصمة"),T("Currency","العملة"),T("Official language(s)","اللغة أو اللغات الرسمية")],
+        "citation":[u for _,_,u in sources]}
+    return title,desc,body,ld
 
 
 
@@ -1112,7 +1276,7 @@ def mea_main():
     credits=json.load(open(os.path.join(ROOT,".github","scripts","photo_credits.json"),encoding="utf-8"))
     pages=[]
 
-    def render(lang, name, title, desc, body, image="uae", country=None):
+    def render(lang, name, title, desc, body, image="uae", country=None, dataset=None):
         ar=lang=="ar"
         T=lambda en,a: a if ar else en
         r="../" if ar else ""
@@ -1138,14 +1302,19 @@ def mea_main():
         ld={"@context":"https://schema.org","@type":"WebSite" if name=="index.html" else "WebPage",
             "name":title,"url":canon(lang,name),"description":desc,"inLanguage":lang,
             "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"}}
+        if dataset is not None:
+            ld=dataset
         seo.append('<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace("<","\\u003c")+'</script>')
         nav=[(T("Countries","الدول"),"index.html#countries"),(T("United Arab Emirates","الإمارات"),"uae.html"),
-             (T("Notify me","أبلغني"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
+             (T("Data","البيانات"),"data.html"),(T("Notify me","أبلغني"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
         h=build_head(D,cfg,lang,1 if ar else 0,title,"\n".join(seo))
         h=h.replace("</style>",MEA_CSS+"\n</style>",1)
         h+=build_header(D,cfg,lang,0,nav,alt)
         h+='<main id="main">\n'+body+'\n</main>\n'
         f=build_footer(D,cfg,lang,0,HOME_SEARCH_JS)
+        f=f.replace('<nav class="f-links" aria-label="Footer">','<nav class="f-links" aria-label="Footer"><a href="data.html">'+T("Data","البيانات")+'</a>',1)
+        if dataset is not None:
+            f=f.replace("</body>",MEA_SORT_JS+"</body>",1)
         f=f.replace('href="https://infinitle.com/photo-credits.html"','href="photo-credits.html"')
         f=f.replace('href="https://infinitle.com/ar/advertise.html"','href="https://infinitle.com/advertise.html"')
         if country:
@@ -1220,13 +1389,14 @@ def mea_main():
         home+=sec("wider-region",T("Beyond the Gulf","خارج الخليج"),T("The wider Middle East and North Africa","الشرق الأوسط وشمال أفريقيا"),
                   T("More countries will follow as the network expands.","ستنضم دول أخرى مع توسع الشبكة."),
                   country_tiles(lang,COUNTRIES[6:]),True)
+        home+=f'<section class="section"><div class="wrap"><div class="data-callout"><div><strong>{T("Middle East country data","بيانات دول الشرق الأوسط")}</strong><span>{T("Compare population, capitals, currencies and official languages across 12 countries.","قارن عدد السكان والعواصم والعملات واللغات الرسمية في 12 دولة.")}</span></div><a href="data.html">{T("Explore the dataset","تصفح البيانات")}</a></div></div></section>\n'
         about=(f'<section class="section"><div class="wrap"><div class="about"><div>'
                f'<p class="eyebrow">{T("About","عن الموقع")}</p><h2>{T("One network, growing across the region","شبكة واحدة تتوسع في المنطقة")}</h2>'
-               f'<p>{T("Each country will receive guides across the same topics covered by the 17 live Infinitle sites in the UAE. middleeastagent.com is an independent publication and is not affiliated with any government. The Infinitle Agent search above searches the existing network.","ستحصل كل دولة على أدلة تغطي الموضوعات نفسها التي تتناولها مواقع Infinitle الـ 17 المتاحة في الإمارات. موقع middleeastagent.com موقع مستقل وغير تابع لأي جهة حكومية. يتيح بحث Infinitle Agent أعلاه البحث في مواقع الشبكة الحالية.")}</p>'
+               f'<p>{T("Each country will receive guides across the same topics covered by the Infinitle network in the UAE. middleeastagent.com is part of the 18-site Infinitle network and is an independent publication and is not affiliated with any government. The Infinitle Agent search above searches the existing network.","ستحصل كل دولة على أدلة تغطي الموضوعات نفسها التي تتناولها شبكة Infinitle في الإمارات. موقع middleeastagent.com جزء من شبكة Infinitle المكوّنة من 18 موقعاً، وهو موقع مستقل وغير تابع لأي جهة حكومية. يتيح بحث Infinitle Agent أعلاه البحث في مواقع الشبكة الحالية.")}</p>'
                f'<div class="mea-actions"><a class="mea-btn" href="uae.html">{T("Explore the live UAE guides","استكشف أدلة الإمارات المتاحة")}</a>'
                f'<a class="mea-btn alt" href="https://infinitle.com/advertise.html">{T("Advertise with us","أعلن معنا")}</a></div>'
                f'</div></div></div></section>\n')
-        home+=about+newsletter(lang)
+        home+=about+newsletter(lang)+build_network_section(D,lang)
         render(lang,"index.html",T("middleeastagent.com — Middle East guides, country by country","middleeastagent.com — أدلة الشرق الأوسط دولةً بعد دولة"),
                T("The Middle East expansion of the Infinitle network. Explore live UAE guides and upcoming guides for Saudi Arabia, Qatar and other countries in the region.","امتداد شبكة Infinitle إلى الشرق الأوسط. استكشف أدلة الإمارات المتاحة والأدلة القادمة للمملكة العربية السعودية وقطر ودول أخرى في المنطقة."),home)
 
@@ -1284,7 +1454,11 @@ def mea_main():
         cb+=newsletter(lang)
         render(lang,"photo-credits.html",T(f"Photo credits | {D}",f"مصادر الصور | {D}"),T("Sources, photographers and licenses for the photographs on middleeastagent.com.","مصادر الصور والمصورون والتراخيص الخاصة بالصور المنشورة على middleeastagent.com."),cb)
 
-    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+["photo-credits.html"]
+    for lang in ["en","ar"]:
+        title,desc,body,ld=mea_data_content(lang,COUNTRIES)
+        render(lang,"data.html",title+" | "+D,desc,body+newsletter(lang),dataset=ld)
+
+    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+["data.html","photo-credits.html"]
     def url(l,n):return "https://"+D+"/"+("ar/" if l=="ar" else "")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for n in names:
