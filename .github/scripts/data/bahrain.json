@@ -58,7 +58,10 @@
             "شوێنەواری جیهانیی یونیسکۆ (2005)",
             "کەرباباد، کەناری باکوور",
             "بەندەری کۆن و پایتەختی دیلمون؛ میوزیمێکی شوێنەواری چەندین سەردەم"
-          ]
+          ],
+          "name_fr": "Qal'at al-Bahrain (forte de Bahreïn)",
+          "name_tr": "Qal'at al-Bahrain (Bahrain Kalesini)",
+          "name_ckb": "قەڵات ئەلبەحرەین (قەڵای بەحرەین)"
         },
         {
           "name_en": "Pearling, Testimony of an Island Economy (Pearling Path)",
@@ -88,7 +91,10 @@
             "میراتی جیهانی یۆنەسکۆ (2012)",
             "خەوەکانی موحاراق و ئوسترە دەریاییەکان",
             "رێگای شارستانی 3.5 کیلۆمەتری 17 ماڵی بازرگانی مێژوویی موڵکی، سیادی مەجلیس و قەڵای بو مەهەر دەبەستێتەوە"
-          ]
+          ],
+          "name_fr": "Perle, témoignage d'une économie insulaire (Piste de perle)",
+          "name_tr": "İnci, Bir Ada Ekonomisinin Tanıklığı (Inci Yol)",
+          "name_ckb": "پرلینگ، شایەتی ئابووریی دوورگەکان (ڕەوتی پرلینگ)"
         },
         {
           "name_en": "Dilmun Burial Mounds",
@@ -118,7 +124,10 @@
             "میراتی جیهانیی یونیسکۆ (2019)",
             "عەلی، جەنابیە و ڕۆژئاوای بەحرەین",
             "کۆمەڵی گۆڕی پاشایەتی و کۆمەڵگا لە سەردەمی بەرازی سەرەتایی (~ 2200-1750 پێش زایین)"
-          ]
+          ],
+          "name_fr": "Les monticules funéraires de Dilmun",
+          "name_tr": "Dilmun Mezarlık Meydanları",
+          "name_ckb": "کۆشکەکانی گۆڕانی دیلمون"
         },
         {
           "name_en": "Bahrain National Museum",
@@ -148,7 +157,10 @@
             "مۆزەخانەی نیشتمانی (BACA)",
             "دەریاکانی ماناما",
             "ساڵی ١٩٨٨ دەستپێكرا؛ ٤٠٠٠ ساڵ كۆمەڵەی دیلمون، تایلس، ئیسلامی و ئیتنۆگرافی"
-          ]
+          ],
+          "name_fr": "Musée national du Bahreïn",
+          "name_tr": "Bahreyn Ulusal Müzesi",
+          "name_ckb": "مۆزەخانەی نیشتمانی بەحرەین"
         },
         {
           "name_en": "Bab Al Bahrain & Manama Souq",
@@ -178,7 +190,10 @@
             "دەروازەی مێژوویی و بازاڕ",
             "ماناما ناوەندی",
             "١٩٤٩ دەروازەی مێژوویی بۆ سەر سوقە نەریتیە زێڕ و زەردەخەن و دەزگای توێکڵی ماناما"
-          ]
+          ],
+          "name_fr": "Bab Al Bahrain et Manama Souq",
+          "name_tr": "Bab Al Bahrain & Manama Souq",
+          "name_ckb": "باب ئەل بەحرەین و ماناما سوق"
         },
         {
           "name_en": "Shaikh Ebrahim bin Mohammed Al Khalifa Center",
@@ -208,7 +223,10 @@
             "تۆڕی میراتی کولتووری",
             "محەرق",
             "خانوویە نەریتیە بەحرینییەکان کە تایبەتن بە ئەدەب، موزیک، دەستکاری و میراتەکەی قاوە"
-          ]
+          ],
+          "name_fr": "Centre du cheikh Ebrahim bin Mohammed Al Khalifa",
+          "name_tr": "Şeyh İbrahim bin Muhammed Al Khalifa Merkezi",
+          "name_ckb": "ناوەندی شێخ ئیبراهیم بن محەمەد ئەل خەلیفە"
         },
         {
           "name_en": "Al-Fatih Grand Mosque",
@@ -238,7 +256,10 @@
             "شوێنەوارێکی ئاینی نەتەوەیی",
             "جوفیر، ماناما",
             "یەکێک لە گەورەترین مزگەوتەکانی جیهان، کە خاوەنی کۆمەڵی گەورەی شاشەی شاشە و گەشتەکانی سەردانکاری"
-          ]
+          ],
+          "name_fr": "La grande mosquée d'Al-Fatih",
+          "name_tr": "Al-Fatih Büyük Cami",
+          "name_ckb": "مزگەوتی گەورەی الفاتیح"
         },
         {
           "name_en": "Beit Al Quran",
@@ -268,7 +289,10 @@
             "مۆزەخانەی دەستنوسییە ئیسلامییەکان",
             "هۆرە، ماناما",
             "دەستنوسییە مێژووییە دەگمەنەکانی قورئان کە لە سەدەی حەوتەمەوە تا کاریگرافی مۆدێرن"
-          ]
+          ],
+          "name_fr": "Beit Al-Qur'an",
+          "name_tr": "Beit Al Quran",
+          "name_ckb": "بیت القرآن"
         }
       ],
       "facts_en": [
@@ -373,6 +397,21 @@
           "title": "بەڕێوەبردنی BACA",
           "text": "دەسەڵاتی بەحرەین بۆ کولتوور و كۆنە (culture.gov.bh) مۆزەخانەکان، شوێنەوارانی هەڵکەندن و فێستیڤاڵی ساڵانەی بەهاری کولتوور بەڕێوەدەبات."
         }
+      ],
+      "intro_fr": [
+        "Le Bahreïn est un royaume insulaire avec plus de 4000 ans d'histoire enregistrée comme le cœur de l'ancienne civilisation Dilmun et le centre historique du commerce de perles naturelles du golfe d'Arabie. Malgré sa taille compacte, le Bahreïn possède trois sites du patrimoine mondial de l'UNESCO, supervisés par l'Autorité de la culture et des antiquités du Bahreïn (BACA).",
+        "Le chemin des perles de Muharraq relie 17 maisons commerciales historiques, des lits d'huîtres et des forteresses dans un sentier culturel promenade célébrant l'identité maritime pré-petrole de Bahreïn. Sur la côte nord, Qal'at al-Bahrain préserve des fortifications en couches Dilmun, Tylos, islamiques et portugaises, tandis que des milliers de monticules funéraires de l'âge du bronze Dilmun pointent l'intérieur de l'île.",
+        "Complétée par le Musée national du Bahreïn, le centre de culture et de recherche Shaikh Ebrahim et Bab Al Bahrain à l'entrée de Manama Souq, le patrimoine de l'île reste profondément intégré à la vie quotidienne de la communauté."
+      ],
+      "intro_tr": [
+        "Bahreyn, eski Dilmun medeniyetinin kalbine ve Arap Körfezi'nin doğal inciler ticareti tarihi merkezine sahip 4.000 yıldan fazla tarihi bir ada krallığıdır.",
+        "Muharraq'taki İnci Yol, Bahreyn'in petrol öncesi denizsel kimliğini kutlayan bir yürüyüşsel kültürel yolla 17 tarihi tüccar evini, istiridye yataklarını ve kaleyi birleştirir.",
+        "Bahreyn Ulusal Müzesi, Şahin Ebrahim Kültür ve Araştırma Merkezi ve Manama Souq girişindeki Bab Al Bahreyn tarafından tamamlanan ada mirası, günlük topluluk yaşamına derin bir şekilde entegre edilmiştir."
+      ],
+      "intro_ckb": [
+        "بەحرەین پاشایەتییەکی دوورگەیە کە زیاتر لە ٤٠٠٠ ساڵ مێژووی تۆمارکراوە و وەک دڵی شارستانیەتی دلمونە کۆن و ناوەندی مێژووی بازرگانی موشکە سروشتییەکانی کەنداوی عەرەبی.",
+        "رێگای موڕەق لە محەراق 17 خانووی بازرگانی مێژوویی، جێگای هێڵ و قەڵا دەبەستێتەوە بۆ رێگایەکی کەلتوری کە بە ڕێژەیەکی ڕۆیشتوودا یادی ناسنامەی دەریایی پێش نەوتەکەی بەحرەین دەکات. لە کەنارەکانی باکووردا، Qal'at al-Bahrain قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و قەڵا و",
+        "بە تەواوبوونی مۆسیۆمی نەتەوەیی بەحرەین، ناوەندی شێخ ئیبراهیم بۆ کولتوور و توێژینەوە و باب ئەل بەحرەین لە دەروازەی ماناما سوق، میراتی دوورگەکە بە قووڵایی لە ژیانی ڕۆژانەی کۆمەڵگادا تێکەڵ دەبێت."
       ]
     },
     "international-schools": {
@@ -431,7 +470,10 @@
             "بەریتانی (EYFS بۆ ئاستی A و IB Diploma)",
             "BSO Outstanding، BQA Outstanding، COBIS، IBO · دامەزراوە لە ساڵی ١٩٦١",
             "شارۆچکەی سار و عیسا"
-          ]
+          ],
+          "name_fr": "École Saint-Christophe, Bahreïn",
+          "name_tr": "St Christopher's School, Bahreyn",
+          "name_ckb": "قوتابخانەی سانت کریستۆفەر، بەحرەین"
         },
         {
           "name_en": "British School of Bahrain (BSB)",
@@ -461,7 +503,10 @@
             "بەریتانی (IGCSE، A-Level & BTEC · Inspired Education)",
             "پێداچوونەوە بە BSO، COBIS، BQA",
             "هامالا (گۆڤەرناتی باکوور)"
-          ]
+          ],
+          "name_fr": "École britannique du Bahreïn (BSB)",
+          "name_tr": "Bahrain İngiliz Okulu (BSB)",
+          "name_ckb": "قوتابخانەی بەریتانی بەحرەین (BSB)"
         },
         {
           "name_en": "Ibn Khuldoon National School (IKNS)",
@@ -491,7 +536,10 @@
             "دیپلۆما دوو زمانەی ئەمریکی و IB",
             "MSA، IBO، BQA پێداچوونەوە · دامەزراوە 1983",
             "شاری ئيسا"
-          ]
+          ],
+          "name_fr": "École nationale Ibn Khuldoon (IKNS)",
+          "name_tr": "Ibn Khuldoon Ulusal Okulu (IKNS)",
+          "name_ckb": "قوتابخانەی نیشتمانی ئیبن خولدۆن (IKNS)"
         },
         {
           "name_en": "Bahrain Bayan School (BBS)",
@@ -521,7 +569,10 @@
             "دیپلۆما دوو زمانەی ئەمریکی و IB",
             "MSA، IBO، BQA پێداچوونەوە · دامەزراوە 1982",
             "شاری ئيسا"
-          ]
+          ],
+          "name_fr": "École Bahreïn Bayan (BBS)",
+          "name_tr": "Bahrain Bayan Okulu (BBS)",
+          "name_ckb": "قوتابخانەی بەحرەین بایان (BBS)"
         },
         {
           "name_en": "American School of Bahrain (ASB)",
@@ -551,7 +602,10 @@
             "دیپلۆما ئەمریکی و IB (Esol Education)",
             "MSA، WASC، IBO",
             "ریففا (وادی ئەل سیل)"
-          ]
+          ],
+          "name_fr": "École américaine du Bahreïn (ASB)",
+          "name_tr": "Bahreyn'in Amerikan Okulu (ASB)",
+          "name_ckb": "قوتابخانەی ئەمریکی بەحرەین (ASB)"
         },
         {
           "name_en": "Riffa Views International School (RVIS)",
@@ -581,7 +635,10 @@
             "دیپلۆما ئەمریکی و IB",
             "CIS، NEASC، IBO",
             "ڕوانگەی ریففا"
-          ]
+          ],
+          "name_fr": "Riffa Views International School (RVIS)",
+          "name_tr": "Riffa Views Uluslararası Okulu (RVIS)",
+          "name_ckb": "قوتابخانەی نێونەتەوەیی ریففا ڤیوز (RVIS)"
         },
         {
           "name_en": "Lycée Français MLF de Bahreïn",
@@ -611,7 +668,10 @@
             "پرۆگرامی نیشتمانی فەرەنسی (باکالۆری)",
             "مۆڵەتی AEFE / MLF",
             "Busaiteen، Muharraq"
-          ]
+          ],
+          "name_fr": "Lycée français MLF de Bahreïn",
+          "name_tr": "Bahreyn'deki Fransız Lisesi MLF",
+          "name_ckb": "لیكسیۆ فەڕەنسی MLF لە بەحرەین"
         }
       ],
       "facts_en": [
@@ -707,6 +767,21 @@
           "title": "مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی",
           "text": "هەموو قوتابخانەکانی تایبەت لەلایەن وەزارەتی پەروەردە (moe.gov.bh)ەوە مۆڵەت پێدراون، کە هەروەها ڕێکخستنەکانی خوێندن ڕێکدەخات."
         }
+      ],
+      "intro_fr": [
+        "Bahreïn bénéficie d'un des cadres d'inspection scolaire les plus transparents du Golfe: en plus de l'octroi de licences par le ministère de l'Éducation (MOE), l'Autorité indépendante de la qualité de l'éducation et de la formation (BQA) procède et publie des examens publics d'inspection des écoles privées et internationales.",
+        "Le secteur est ancré par des institutions historiques et de hauts résultats - notamment l'École Saint-Christopher (fondée en 1961, classée Outstanding par BQA et BSO), l'École britannique du Bahreïn (BSB), l'École nationale Ibn Khuldoon (IKNS), l'École Bahreïn Bayan et l'École américaine du Bahreïn (ASB).",
+        "Les familles qui déménagent dans les îles Manama, Saar, Riffa ou Amwaj peuvent consulter directement en ligne les rapports de qualité de la BQA publiques, ainsi que les accréditations internationales de la BSO, du COBIS, de la CIS, de la MSA et de l'IBO."
+      ],
+      "intro_tr": [
+        "Bahreyn, Körfez'in en şeffaf okul denetimi çerçevelerinden birine sahiptir: Eğitim Bakanlığı (MOE) tarafından lisanslandırma ile birlikte, bağımsız Eğitim ve Eğitim Kalite Yetkililiği (BQA) özel ve uluslararası okulların kamu denetimi incelemelerini yürütür ve yayınlar.",
+        "Sektör, en önemli olarak St Christopher's School (inşası 1961, BQA ve BSO tarafından seçkin olarak değerlendirilmiştir), British School of Bahrain (BSB), Ibn Khuldoon National School (IKNS), Bahrain Bayan School ve American School of Bahrain (ASB) tarafından kurulmuş tarihi, yüksek başarılı kurumlar tarafından bağlanmıştır.",
+        "Manama, Saar, Riffa veya Amwaj Adalarına yerleşen aileler, BSO, COBIS, CIS, MSA ve IBO'dan uluslararası akreditasyonlarla birlikte halka açık BQA kalite raporlarını doğrudan çevrimiçi olarak gözden geçirebilir."
+      ],
+      "intro_ckb": [
+        "بەحرەین یەکێک لە ڕێكخراوەکانی پشکنینی خوێندنگەکانی کەنداوە شەفافە: لە پاڵ مۆڵەتدان لەلایەن وەزارەتی پەروەردە (MOE) ، دەسەڵاتی سەربەخۆی جۆری پەروەردە و ڕاهێنان (BQA) پشکنینی پشکنینی گشتی بۆ قوتابخانەکانی تایبەت و نێودەوڵەتی ئەنجام دەدات و بڵاودەکاتەوە.",
+        "ئەم کەرتە لە لایەن دامەزراوە مێژوویی و سەرکەوتووەکانەوە بەستراوە - بەتایبەتی قوتابخانەی سانت کریستۆفەر ( دامەزراوە لە ساڵی ١٩٦١، لەلایەن BQA و BSOەوە هەڵسەنگێندراوە ، قوتابخانەی بەریتانی بەحرەین (BSB) ، قوتابخانەی نیشتمانی ابن خولدون (IKNS) ، قوتابخانەی بەحرەین بایان و قوتابخانەی ئەمریکی بەحرەین (ASB).",
+        "خێزانەکانی گواستنەوەیان بۆ دوورگەکانی ماناما، سار، ریففا، یان ئامواج دەتوانن راستەوخۆ لە ئینتەرنێتدا بە پاڵ مۆڵەتی نێودەوڵەتییەکانی BSO، COBIS، CIS، MSA و IBO ڕاپۆرتی جۆری BQA بخوێننەوە."
       ]
     },
     "property-communities": {
@@ -765,7 +840,10 @@
             "خاوەندارێتی ئازاد",
             "پایتەختی (ماناما)",
             "ناوچەی دارایی و نیشتەجێبوونی نایاب لە دەریا (چوار وەرز، ئۆنیکس، دەروازەکان)"
-          ]
+          ],
+          "name_fr": "Baie du Bahreïn",
+          "name_tr": "Bahreyn Körfezi",
+          "name_ckb": "کەنداوی بەحرەین"
         },
         {
           "name_en": "Reef Island (Lulu Island)",
@@ -795,7 +873,10 @@
             "خاوەندارێتی ئازاد",
             "پایتەختی (ماناما)",
             "دوورگەیەکی زەمینەی دەروازەی لە چەند خولەکێک دوور لە شاری سیف و ناوەندی شاری ماناما"
-          ]
+          ],
+          "name_fr": "Île des récifs (île de Lulu)",
+          "name_tr": "resif adası (Lulu adası)",
+          "name_ckb": "دوورگەی ریف (زۆی لولو)"
         },
         {
           "name_en": "Amwaj Islands",
@@ -825,7 +906,10 @@
             "خاوەندارێتی ئازاد",
             "محەرق",
             "کۆمەڵگای دوورگەی لاگوین کە بە ڤیلە و شوقە و دەریای ئامواژەوە دەستکەوتووە"
-          ]
+          ],
+          "name_fr": "Îles Amwaj",
+          "name_tr": "Amwaj Adaları",
+          "name_ckb": "دوورگەکانی ئاموا"
         },
         {
           "name_en": "Diyar Al Muharraq & Marassi Al Bahrain",
@@ -855,7 +939,10 @@
             "خاوەندارێتی خاوەندارێتی (پارچەی دیاریکراو)",
             "محەرق",
             "شارێکی کەناراوەی یەکگرتو لە قەبارەیەکی گەورە کە تێیدا نیشتەجێیەکانی کەناراوەی ماراسی و گالریای ماراسی هەیە"
-          ]
+          ],
+          "name_fr": "Diyar Al Muharraq et Marassi Al Bahreïn",
+          "name_tr": "Diyar Al Muharraq & Marassi Al Bahrain",
+          "name_ckb": "دیار ئەل محەرەق و ماراسی ئەل بەحرەین"
         },
         {
           "name_en": "Seef District",
@@ -885,7 +972,10 @@
             "خاوەندارێتی ئازاد",
             "پایتەختی (ماناما)",
             "ناوچەی باڵای بازرگانی و نیشتەجێبوون لە نزیک سەنتەری شار و سەنتەری دەریا"
-          ]
+          ],
+          "name_fr": "Le district de Seef",
+          "name_tr": "Seef Bölgesi",
+          "name_ckb": "ناوچەی سیف"
         },
         {
           "name_en": "Riffa Views",
@@ -915,7 +1005,10 @@
             "خاوەندارێتی ئازاد",
             "پارێزگای باشوور",
             "کۆمەڵی ڤیلا نیشتەجێبوونەکانی گۆڵف گۆڵف لەگەڵ یانەی گۆڵف شاڵ و RVIS"
-          ]
+          ],
+          "name_fr": "Les points de vue de Riffa",
+          "name_tr": "Riffa Görüşleri",
+          "name_ckb": "ڕوانگەی ریففا"
         },
         {
           "name_en": "Durrat Al Bahrain",
@@ -945,7 +1038,10 @@
             "خاوەندارێتی ئازاد",
             "کەناری باشوور",
             "کۆمەڵی دوورگەی ئارام بە شێوەی مانگی دوو لە ڤیلای تایبەت و مارینا"
-          ]
+          ],
+          "name_fr": "Durrat Al Bahreïn",
+          "name_tr": "Durrat Al Bahrain",
+          "name_ckb": "دۆرات ئەل بەحرەین"
         }
       ],
       "facts_en": [
@@ -1061,6 +1157,21 @@
           "title": "کرێی تۆمارکردنی ناونیشان",
           "text": "گواستنەوەی موڵک لە دەزگای لێکۆڵینەوە و تۆمارکردنی زەوی (SLRB) تۆمار دەکرێت بە باجێکی تۆمارکردنی ستاندارد لە % 2 (لە حاڵەتی خەرجکردنی لە ماوەی ٦٠ ڕۆژدا کەمدەکرێتەوە بۆ ١،٧٪)."
         }
+      ],
+      "intro_fr": [
+        "Le Bahreïn a été le premier pays du Golfe à ouvrir la propriété désignée de propriété privée aux ressortissants étrangers non membres du CCG (décret législatif n° 2 de 2001).",
+        "La propriété privée étrangère est autorisée dans les districts désignés d'investissement et de bord de mer, y compris les îles Amwaj, l'île de récif, la baie de Bahreïn, Diyar Al Muharraq (y compris Marassi Al Bahreïn), Durrat Al Bahreïn, Seef, Juffair et Riffa Views.",
+        "Les acheteurs admissibles de biens immobiliers peuvent également obtenir le visa de résidence doré de Bahreïn (goldenresidency.gov.bh) lorsqu'ils possèdent un bien immobilier au Royaume évalué à 200 000 BHD (~ 530 000 USD) ou plus."
+      ],
+      "intro_tr": [
+        "Bahreyn, GCC dışındaki yabancı vatandaşlara özel mülkiyet sahibiliği açan ilk Körfez ülkesiydi (2001 No. 2 Yasama Kuruluşu). Bugün sektör, geliştiricileri, brokerleri, sahiplerin birleşmeleri ve plan dışı depo hesaplarını lisanslayan Emlak Daire Kuruluşu (RERA Bahrain) tarafından düzenlenir.",
+        "Amwaj Adaları, Reef Adası, Bahreyn Körfezi, Diyar Al Muharraq (Marassi Al Bahreyn dahil), Durrat Al Bahreyn, Seef, Juffair ve Riffa Views dahil olmak üzere belirtilen yatırım ve deniz kenarlarındaki yabancı mülkiyetlere izin verilir.",
+        "Ekipmanlık satın alanlar, Krallık'ta 200.000 BHD (~ 530.000 USD) veya daha fazla değerde emlak sahibi olduklarında Bahreyn'in Altın İcracılık Vizesini (goldenresidency.gov.bh) de alabilirler."
+      ],
+      "intro_ckb": [
+        "بەحرەین یەکەم وڵاتی کەنداو بوو کە خاوەندارێتی خاوەندارێتی خاوەندارێتی دیاریکراو بۆ هاوڵاتیانی بیانی دەرەوەی وڵاتانی کەنداو (فەرمانی یاسایی ژمارە 2 لە ساڵی 2001) بکاتەوە. ئەمڕۆ ئەم کەرتە لەلایەن دەسەڵاتی ڕێكخەریی ئیملاکت (RERA Bahrain) یەوە ڕێكخراوە، کە مۆڵەت بە گەشەپێدەران، دلالان، کۆمەڵە خاوەنین و هەژمارە حوکمدارەکانی دەرەوەی پلان دەدات.",
+        "خاوەندارێتی خاوەندارێتی بیانی ڕێگە پێدراوە لە ناوچەکانی دیاریکراوی و سەرمایاندن و کەنار دەریایی لەوانە دوورگەکانی ئامواج، دوورگەی ریف، کەنداوی بەحرەین، دیار ئەل محەرەق (بەخۆوەش Marassi Al Bahrain) ، دورات ئەل بەحرەین، سیف، جوففیر و ریففا Views.",
+        "کڕینی خانووەکان کە شایەنی بوون دەتوانن ڤیزای زێڕینی نیشتەجێبوون لە بەحرەین (goldenresidency.gov.bh) بەدەستبهێنن کاتێک خاوەنی خانوو و خانووێکی لە شانشینی بەریتانیا بە نرخەکەی ٢٠٠ هەزار بەهای (~ ٥٣٠ هەزار دۆلار) یان زیاترن."
       ]
     },
     "fine-dining": {
@@ -1119,7 +1230,10 @@
             "50 باشترین ساڵی 2025ی MENA (#6) · بەحرەینی مۆدێرن",
             "هۆتێل خولیش بەحرەین، ئادڵی",
             "مێنیوی چێژکردنی هاوچەرخ و کەنداوەکانی باخیری هاوچەرخ و باخیری شۆفێر تالا باشمی"
-          ]
+          ],
+          "name_fr": "Fusions par Tala",
+          "name_tr": "Tala tarafından birleşmeler",
+          "name_ckb": "تێکەڵکردن لەلایەن تالا"
         },
         {
           "name_en": "CUT by Wolfgang Puck",
@@ -1149,7 +1263,10 @@
             "ماڵێکی ستیک و گریل",
             "هۆتێل فۆر سیزۆنز بەحرەین بای",
             "دیمەنی پانۆرامی ئاسۆی ماناما، بڕینی سەرەک و خزمەتگوزاری ڤۆڵفگانگ پەک"
-          ]
+          ],
+          "name_fr": "CUT par Wolfgang Puck",
+          "name_tr": "Wolfgang Puck tarafından KUT",
+          "name_ckb": "بڕینی (وۆڵفگانگ پاک)"
         },
         {
           "name_en": "re/ASIAN Cuisine by Wolfgang Puck",
@@ -1179,7 +1296,10 @@
             "هاوچەرخەکانی پەنە ئاسیا",
             "50ەم قەوارە، چوار وەرز خایەی بەحرەین",
             "نانخۆرێکی مۆدێرن و ئاسیایی بەرز و بە بینینێکی زۆر لە دەریای بەحرەین"
-          ]
+          ],
+          "name_fr": "re/ASEAN Cuisine par Wolfgang Puck",
+          "name_tr": "re/ASEAN Mutfağı Wolfgang Puck",
+          "name_ckb": "re/ASIAN چێشتخانە لەلایەن وۆڵفگانگ پەک"
         },
         {
           "name_en": "Masso",
@@ -1209,7 +1329,10 @@
             "ئیتالیایی- ناوەڕاست · 50 باشترین دۆزینەوەی",
             "هۆتێل بوتیک پەڵاس، ئادڵی (بلاک 338)",
             "ئامێری خۆراکێکی جوان و کۆنەی Adliya کە بەرهەمە ئۆرگانییەکانی وەرزییەکانی بەحرەین بەکاردەهێنێت"
-          ]
+          ],
+          "name_fr": "Masso",
+          "name_tr": "Masso",
+          "name_ckb": "ماسۆ"
         },
         {
           "name_en": "Mirai",
@@ -1239,7 +1362,10 @@
             "ژاپۆنی هاوچەرخ",
             "کۆلکەی ٣٣٨، ئاردی، ماناما",
             "ڕیستۆرانێکی سەربەخۆی ژاپۆنی سۆشی و ڕۆباتای بەحرەین لە ساڵی 2002ەوە"
-          ]
+          ],
+          "name_fr": "Mirai",
+          "name_tr": "Mirai",
+          "name_ckb": "مێرای"
         },
         {
           "name_en": "La Table Krug by Y",
@@ -1269,7 +1395,10 @@
             "چێشتخانەی فەرەنسی",
             "ڕیتز کارلتون، بەحرەین (سیف)",
             "ژووری ژووره وه ی ژووره وه ی 16 جێگایه ی فه ره نسی له ناو ڕیتز کارلتون"
-          ]
+          ],
+          "name_fr": "La Table Krug par Y",
+          "name_tr": "Y'den La Table Krug",
+          "name_ckb": "La Table Krug لە Y"
         },
         {
           "name_en": "Haji's Traditional Café",
@@ -1299,7 +1428,10 @@
             "میراتی ناوبانگی بەحرەین",
             "باب ئەل بەحرەین / ماناما سوق",
             "دامەزراوەی مێژوویی مەناما لە هەوای کراوەیی کە لە ساڵی ١٩٥٠وە نانی بەیانی و خواردنەکانی تەڕەکەی بەحرەین پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "Le café traditionnel de Haji",
+          "name_tr": "Haji'nin Geleneksel Kahveciği",
+          "name_ckb": "کافێیە نەریتیەى حاجی"
         }
       ],
       "facts_en": [
@@ -1395,6 +1527,21 @@
           "title": "پۆل:یادیی 338",
           "text": "بلوک ٣٣٨ لە ئادلی، ناوچەی خۆراک و گالری هونەری مانەمایە، بەتایبەت لە ئێوارەکانی پێنجشەممە و هەینی، زۆر سەرقاڵە."
         }
+      ],
+      "intro_fr": [
+        "Bahreïn dépasse de loin sa taille géographique dans la gastronomie du Golfe, avec les fusions de Tala par Tala, chef bahreïné Tala Bashmi à The Gulf Hotel Bahreïn - classé au 6e rang de la liste des 50 meilleurs restaurants 2025 de la région du Moyen-Orient pour sa réinterprétation moderne et profondément étudiée de la cuisine bahreïné et khaleeji.",
+        "Le restaurant hôtelier cinq étoiles est dirigé par Four Seasons Hotel Bahrain Bay (qui abrite la cuisine CUT et re/ASIAN de Wolfgang Puck) et The Ritz-Carlton, Bahreïn (qui abrite La Table Krug par Y et Primavera), tandis que le bloc 338 d'Ajdy reste le quartier indépendant de Manama, ancré par Masso et Mirai.",
+        "Contrairement au Koweït ou à l'Arabie saoudite, les hôtels cinq étoiles agréés et certains lieux agréés à Bahreïn offrent des boissons alcoolisées aux côtés de menus à zéro."
+      ],
+      "intro_tr": [
+        "Bahreyn, modern, derinlemesine araştırılmış Bahreini ve Khaleeji mutfağının yeniden yorumlanması için MENA'nın 50 En İyi Restoran 2025 listesinde 6. sırada yer alan The Gulf Hotel Bahreyn'de Bahreini Şef Tala Bashmi'nin Fusions by Tala's tarafından başlatılan Fusion'lar ile Körfez Gastronomi'nde coğrafi boyutundan çok daha fazla bir darbe vurur.",
+        "Beş yıldızlı otel yemekleri, Four Seasons Hotel Bahrain Bay (Wolfgang Puck'ın CUT ve re/ASIAN Mutfağı) ve The Ritz-Carlton, Bahreyn (Y ve Primavera tarafından La Table Krug'un evinde) tarafından yönetilirken, Adliya'nın 338 bloku, Masso ve Mirai tarafından demirlenen Manama'nın bağımsız yemek ve sanat mahallesi olarak kalır.",
+        "Kuveyt veya Suudi Arabistan'dan farklı olarak, Bahreyn'de lisanslı beş yıldızlı oteller ve seçilmiş lisanslı mekanlar güçlü sıfır-sürekli menülerle birlikte alkollü içecekler sunuyor."
+      ],
+      "intro_ckb": [
+        "بەحرەین زۆر لە قەبارەی جوگرافی خۆی لە گسترانۆمی خەزێنەکە بەرزتر دەبێت، بە پێشەنگایەتی شێشتخانەی بەحرەین تالا بەشمی لە فۆژنی تالا لە هۆتێل خەزێنەکە بەحرەین - پلەی شەشەمی لیستی 50 باشترین رستۆرانتەکانی ناوچەی MENA 2025 بۆ لێکدانەوەی نوێ و لێکۆڵینەوەیەکی قووڵ لە چێشتخانەی بەحرەین و خەلیجی.",
+        "خانووخانەی پێنج ئەستێرەی هۆتێل Four Seasons Hotel Bahrain Bay (کە شوێنی CUT و re / ASIAN Cooking ی وۆلفگانگ پەکە) و The Ritz-Carlton، بەحرەینە (ماڵەکەی La Table Krug by Y و Primavera) ، لەکاتێکدا Bloke 338 ی Adliya هەر وەک گەڕەکی خۆراک و هونەری سەربەخۆی ماناما دەمێنێتەوە، کە لەلایەن Masso و Miraiەوە بەستراوە.",
+        "جیاواز لە کوەیت و سعودیە، هۆتێلەکانی مۆڵەتی پێنج ئەستێرە و شوێنی مۆڵەتی دیاریکراو لە بەحرەین خواردنەوەی ئەلكۆلی پێشکەش دەکەن لەگەڵ مینوو بەهێزەکانی بێ هیچ."
       ]
     },
     "free-zones": {
@@ -1453,7 +1600,10 @@
             "بازرگانی، تەکنۆلۆژی، ڕاوێژکاری و خزمەتگوزاری (100% خاوەندارێتی بیانی لە زۆربەی کەرتەکان)",
             "0% باجێکی گشتیی کۆمپانیاکان؛ تۆمارکردنی بازرگانیی ئۆنلاین (CR) ؛ مۆڵەتی خاوەن یەک WLL",
             "لە ئاستی وڵاتدا (لە ئینتەرنێت)"
-          ]
+          ],
+          "name_fr": "MOIC Sijilat 3.0 (L'économie du continent)",
+          "name_tr": "MOIC Sijilat 3.0 (Meninland WLL / SPC)",
+          "name_ckb": "مۆئیسی سیجیلات ٣.٠ (WLL / SPC)"
         },
         {
           "name_en": "Bahrain International Investment Park (BIIP)",
@@ -1483,7 +1633,10 @@
             "بەرهەمهێنان و خزمەتگوزاری نێودەوڵەتی تایبەت بە هەناردەکردن",
             "100% خاوەندارێتی بیانی؛ دەستکەوتنی بێ باج بۆ کۆڕ و فریای بازرگانیی ئەمریکا؛ 0% باج گشتیی کۆمپانیاکان",
             "شاری پیشەسازی سلێمانی، هید"
-          ]
+          ],
+          "name_fr": "Parque international d'investissement du Bahreïn (PIBI)",
+          "name_tr": "Bahreyn Uluslararası Yatırım Parkı (BIIP)",
+          "name_ckb": "پارکی نێودەوڵەتیی وەبەرهێنان لە بەحرەین (BIIP)"
         },
         {
           "name_en": "Bahrain Logistics Zone (BLZ)",
@@ -1513,7 +1666,10 @@
             "هاوردە/نەناردە، دووبارە هەناردەکردنی، کۆکردنەوە و لۆجستیکی بەهای زیادکراو",
             "نزیک بەندەری خەلیفە بن سەلمان؛ گواستنەوەی گومرگی و 100% خاوەندارێتی بیانی",
             "هید (لە تەنیشت بەندەری KBSP)"
-          ]
+          ],
+          "name_fr": "Zone logistique du Bahreïn (BLZ)",
+          "name_tr": "Bahreyn Logistik Bölgesi (BLZ)",
+          "name_ckb": "ناوچەی لۆجستیکی بەحرەین (BLZ)"
         },
         {
           "name_en": "Central Bank of Bahrain (CBB) & Bahrain FinTech Bay",
@@ -1543,7 +1699,10 @@
             "بانکی، داراییە کریپتوپڕەکان، بانکی کراو، پارەدان و بیمە",
             "یەک ڕێژیمی دارایی؛ پێشه نگترین پێشه نگەکانی یاسایی FinTech Sandbox & crypto licensing framework",
             "ماناما"
-          ]
+          ],
+          "name_fr": "Banque centrale du Bahreïn (CBB) et Bahreïn FinTech Bay",
+          "name_tr": "Bahreyn Merkez Bankası (CBB) ve Bahreyn FinTech Körfezi",
+          "name_ckb": "بانکی ناوەندی بەحرەین (CBB) & Bay FinTech"
         },
         {
           "name_en": "Bahrain Economic Development Board (EDB)",
@@ -1573,7 +1732,10 @@
             "ڕاکێشانی هێنانی راستەوخۆیی و ئاسانکاری بۆ وەبەرهێنەران لە هەموو کەرتەکانی سەرەکیدا",
             "ڕاوێژکاریی تایبەت بە وەبەرهێنانەکانی حکومەت بۆ پشتیوانی لە کۆمپانیاکانی بیانی کە هاتووەتە بەحرەین",
             "کەنداوی بەحرەین، ماناما"
-          ]
+          ],
+          "name_fr": "Conseil de développement économique du Bahreïn (BED)",
+          "name_tr": "Bahreyn Ekonomik Gelişim Kurulu (BGE)",
+          "name_ckb": "دەستەی گەشەپێدانی ئابووری بەحرەین (EDB)"
         },
         {
           "name_en": "Bahrain International Airport — Logistics & Cargo Zone",
@@ -1603,7 +1765,10 @@
             "بارگاوی ئاسمانی، لۆجستیکی خێرا و چاودێری فڕۆکە",
             "بەستەری خێرای دەریا بۆ ئاسمانی بە بەندەری خەلیفە بن سەلمان و دەروازەی پاشا فەهد بۆ KSA",
             "محەرق"
-          ]
+          ],
+          "name_fr": "Aéroport international du Bahreïn - Zone logistique et de fret",
+          "name_tr": "Bahreyn Uluslararası Havaalanı - Logistik ve Kargo Bölgesi",
+          "name_ckb": "فڕۆکەخانەی نێودەوڵەتی بەحرەین - ناوچەی لۆجستیک و بارگاو"
         }
       ],
       "facts_en": [
@@ -1728,6 +1893,21 @@
           "title": "ڤایچ و کۆڵەکەی دوو DMTT",
           "text": "باجى پارەی گشتیی ستاندارد ١٠٪ (لە لایەن NBR - nbr.gov.bhەوە بەڕێوەبرا) ، ١٥٪ی کەمترین باجى ناوخۆ تەنها بۆ گرووپە گەورەکانی خاوەن کۆمپانیاى گەورە کە داهاتی ساڵانەى جیهانى لە ٧٥٠ ملیۆن یۆرۆ زیاترە، جێبەجێ دەکرێت."
         }
+      ],
+      "intro_fr": [
+        "Le Bahreïn est largement reconnu comme l'une des juridictions les plus simples et les plus rentables du CCG pour la création d'entreprises étrangères. Grâce au portail numérique Sijilat 3.0 du ministère de l'Industrie et du Commerce, la propriété étrangère est autorisée à 100% dans la majorité des activités commerciales, technologiques, industrielles et de services directement sur le continent - sans avoir besoin d'un emballage séparé de la zone libre.",
+        "Le Bahreïn impose 0% d'impôt sur le revenu des particuliers et 0% d'impôt général sur le revenu des sociétés (à l'exception du pétrole et du gaz, et soumis à l'impôt minimum de 15% de la taxe nationale de la Bahreïn pour les grands groupes multinationaux ayant un revenu mondial de plus de 750 millions d'euros dans le cadre du deuxième pilier de l'OCDE), ainsi que 10% de TVA.",
+        "Pour la fabrication industrielle, la logistique et la fintech, le Bahreïn complète la licence continentale avec le parc international d'investissement du Bahreïn (BIIP), la zone logistique du Bahreïn (BLZ) et la banque centrale du Bahreïn, le pionnier de la réglementation des technologies financières."
+      ],
+      "intro_tr": [
+        "Bahreyn, yabancı şirket kurulması için GCC'deki en basit ve maliyetle en uygun yargılardan biri olarak yaygın olarak kabul edilir. Sanayi ve Ticaret Bakanlığı'nın dijital Sijilat 3.0 portalı aracılığıyla, doğrudan karada yapılan ticari, teknolojik, endüstriyel ve hizmet faaliyetlerinin çoğunluğunda ayrı bir serbest bölge sarılmasına gerek kalmadan 100% yabancı mülkiyet izin veriliyor.",
+        "Bahreyn, OECD İkinci Dikmeğindeki 750 milyon EUR'dan fazla küresel geliri olan büyük çok uluslu gruplar için %15 Bahreyn'in iç iç en az artış vergisi ile petrol ve gaz dışındaki ve %10 KDV ile birlikte, 0% kişisel gelir vergisi ve 0% genel kurumsal gelir vergisi (%10 KDV) yükler.",
+        "Endüstriyel üretim, lojistik ve fintech için Bahreyn, ana bölge lisanslarını Bahreyn Uluslararası Yatırım Parkı (BIIP), Bahreyn Logistik Bölgesi (BLZ) ve Bahreyn Merkez Bankası'nın öncü FinTech Düzenleme Kum Kutusu ile tamamlıyor."
+      ],
+      "intro_ckb": [
+        "بەحرەین بە شێوەیەکی بەرفراوان وەک یەکێک لە ڕاستەوخۆترین و هەرزانترین دەسەڵاتە لە وڵاتانی کۆشکی کەنداو بۆ پێکهێنانی کۆمپانیاکانی بیانی ناسراوە. لەڕێگەی دەروازەی دیجیتاڵی سیجیلات ٣.٠ی وەزارەتی پیشەسازی و بازرگانی، ڕێگا پێدراوە کە ١٠٠٪ خاوەندارێتی بیانی لە زۆربەی چالاکییە بازرگانیی و تەکنەلۆژی و پیشەسازیی و خزمەتگوزارییەکاندا ڕاستەوخۆ لە ناو خاکی بەرزی بکرێت - بەبێ ئەوەی پێویستی بە پەردەپۆشەیەکی جیای زونێکی ئازاد بێت.",
+        "بەحرەین 0% باج لەسەر داهاتى کەسەکان و 0% باج لەسەر داهاتى گشتی کۆمپانیاکان (دەر لە نەوت و گاز، و بەژێر سایەی 15% باجى کەمترین باجى ناوخۆیی بەحرەین بۆ گروپە فرە نەتەوەییەکانى گەورە کە داهاتى جیهانى 750 ملیۆن یۆرۆ زیاترە لە سەر کۆمەڵی دووەمی ڕێکخراوی ڕێکخراوى ڕێکخستن و رێکخستن و گەشەپێدان لە بواری ئابووری) ، لەگەڵ 10% باج لەسەر داهاتى کۆمپانیاکان وەردەگرێت.",
+        "بۆ بەرهەمهێنان و لۆجستی و فینتەک، بەحرەین مۆڵەتیی چەمکی بەحرەین لەگەڵ پارکی نێودەوڵەتیی وەبەرهێنان (BIIP) و ناوچەی لۆجستیکی بەحرەین و سندووکی پێشمەرگەی فینتەک لە بانکی ناوەندی بەحرەین تەواوکەری دەکات."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1786,7 +1966,10 @@
             "دەرما، لیزەر و نەشتەرگەری جوانکاری/ ئاوەدانکردنەوە",
             "جوفیر، ماناما",
             "نەخۆشخانەی تایبەتی بەرزنجی مۆڵەتی جەی سی ئای و ئێن ئێچ ئاڕ"
-          ]
+          ],
+          "name_fr": "Hôpital spécialiste du Bahreïn - Dermatologie et chirurgie plastique",
+          "name_tr": "Bahreyn Uzman Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی تایبەتمەندی بەحرەین - دەرما و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Royal Bahrain Hospital — Dermatology & Aesthetics",
@@ -1816,7 +1999,10 @@
             "دەرووناسی کلینیکی، ڕێوشوێنی جوانکاری و نەشتەرگەری پلاستیکی",
             "سلێمانی، ماناما",
             "نەخۆشخانەی تایبەتە تایبەتە تایبەتە تایبەتە بە چەندین تایبەتمەندی کە لەلایەن NHRAەوە akredita"
-          ]
+          ],
+          "name_fr": "Hôpital royal du Bahreïn - Dermatologie et esthétique",
+          "name_tr": "Royal Bahrain Hastanesi - Dermatoloji & Estetik",
+          "name_ckb": "نەخۆشخانەی شاولی بەحرەین - دەرما و جوانکاری"
         },
         {
           "name_en": "American Mission Hospital (King Hamad AMH) — Dermatology",
@@ -1846,7 +2032,10 @@
             "دەرگی پزیشکی و چاودێریی لەیزەر/شەر",
             "ئەعالی و ماناما",
             "سیستەمی تەندروستی ناسراو بە NHRA Diamond ( دامەزراوە لە ساڵی ١٩٠٣)"
-          ]
+          ],
+          "name_fr": "Hôpital de la mission américaine (King Hamad AMH) - Dermatologie",
+          "name_tr": "Amerikan Görev Hastanesi (King Hamad AMH) - Dermatoloji",
+          "name_ckb": "نەخۆشخانەی ئەرکەکانی ئەمریکا (کینگ حەمەد AMH) - دەرما"
         },
         {
           "name_en": "Ibn Al-Nafees Hospital — Dermatology & Plastic Surgery",
@@ -1876,7 +2065,10 @@
             "دەرما، نەشتەرگەری بنیاتنانی و جوانکاری",
             "ماناما",
             "نەخۆشخانەی تایبەتی خاوەن مۆڵەتی NHRA"
-          ]
+          ],
+          "name_fr": "Hôpital Ibn Al-Nafees - Dermatologie et chirurgie plastique",
+          "name_tr": "Ibn Al-Nafees Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی ئیبن النفیس - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "NHRA Practitioner & Facility Registry",
@@ -1906,7 +2098,10 @@
             "تۆمارى فەرمى بۆ پشتڕاستکردنەوە",
             "لە ئاستی وڵاتدا (لە ئینتەرنێت)",
             "پشکنینی مۆڵەتی چالاک بۆ پزیشکانی پێست، جراحانی پلاستیک و کلینیکی جوانکاری لە بەحرەین"
-          ]
+          ],
+          "name_fr": "Le registre des praticiens et des établissements de l'NHRA",
+          "name_tr": "NHRA Pratiker & Facility Registry",
+          "name_ckb": "تۆمارکردنی پەیڕەوکار و دامەزراوەکانی NHRA"
         }
       ],
       "facts_en": [
@@ -2002,6 +2197,21 @@
           "title": "تۆمارکردنی ئامێرە پزیشکییەکان",
           "text": "هەموو لیزەر و شیشەیێنێنێن ئەستیکی پێویستیان بە پەسەندکردنی یاسای ئامێرە پزیشکییەکانی NHRA هەیە پێش بەکارهێنانی کلینیکی لە بەحرەین."
         }
+      ],
+      "intro_fr": [
+        "La médecine esthétique, la dermatologie et la chirurgie plastique au Bahreïn sont strictement réglementées par l'Autorité nationale de réglementation de la santé (NHRA), qui autorise chaque clinique, hôpital, appareil médical et professionnel de la santé individuel.",
+        "La dermatologie clinique et l'esthétique reconstructive sont concentrées dans les hôpitaux privés accrédités par la NHRA à Manama, Juffair, Salmaniya et A'ali - y compris l'hôpital spécialiste de Bahreïn, l'hôpital royal du Bahreïn, l'hôpital de la mission américaine (dont trois centres ont obtenu l'accréditation NHRA Diamond) et l'hôpital Ibn Al-Nafees.",
+        "Les patients peuvent vérifier la licence active de leur clinique ou de leur profession esthétique au Bahreïn directement par l'intermédiaire du registre en ligne de la NHRA avant de procéder à la réservation."
+      ],
+      "intro_tr": [
+        "Bahreyn'de estetik tıp, dermatoloji ve plastik cerrahi, her klinik, hastane, tıbbi cihaz ve bireysel sağlık uzmanının lisansını veren Ulusal Sağlık Düzenleme Kurumu (NHRA) tarafından sıkı bir şekilde düzenlenir.",
+        "Klinik dermatoloji ve rekonstrüksiyon estetik NHRA tarafından akredite edilmiş Manama, Juffair, Salmaniya ve A'ali'deki özel hastaneler içinde yoğunlaşmaktadır. Buna Bahreyn Uzman Hastanesi, Royal Bahrain Hastanesi, Amerikan Görev Hastanesi (üç merkezi NHRA Elmas akreditasyonunu kazandı) ve Ibn Al-Nafees Hastanesi de dahil.",
+        "Hastalar, rezervasyon işlemlerinden önce herhangi bir kliniğin veya estetik uzmanın aktif Bahreyn lisansı doğrudan NHRA çevrimiçi kayıt aracılığıyla doğrulayabilirler."
+      ],
+      "intro_ckb": [
+        "پزیشکی جوانکاری، پێست و نەشتەرگەری پلاستیکی لە بەحرەین لەلایەن دەسەڵاتی نیشتمانیی تەندروستییەوە (NHRA) بە توندی ڕێژیم دەکرێت، کە مۆڵەتی هەموو کلینیک و نەخۆشخانە و ئامێرێکی پزیشکی و پیشەسازی تەندروستی دەدات.",
+        "پزیشکی دەرگی و جوانکاریی بنیاتنانی لە نەخۆشخانەکانی تایبەت کە لەلایەن NHRAەوە مۆڵەتی پێدراوە لە ماناما، جوفەر، سلێمانی و عەلی - لەوانە نەخۆشخانەی تایبەت بە بەحرەین، نەخۆشخانەی شاڵ بەحرەین، نەخۆشخانەی ئەرتەشی ئەمریکی (کە سێ ناوەندی ئەو نەخۆشخانەیە مۆڵەتی دایلامەندی NHRAیان بەدەست هێناوە) و نەخۆشخانەی ئیبن النفیس.",
+        "نەخۆشەکان دەتوانن پێش ئەنجامدانی ڕێوشوێنی رزێنەکردندا ڕاستەوخۆ لە رێگەی تۆڕی ئینتەرنێتی NHRA، مۆڵەتی کارکردنی هەر کلینیکێک یان پزیشکی جوانکاریی بەحرینییان پشتڕاست بکەنەوە."
       ]
     },
     "surgeons-hospitals": {
@@ -2060,7 +2270,10 @@
             "ئەکادیمیای گشتی · خوێندنی سێهەم، ئۆنکۆلۆژی و نەشتەرگەری",
             "NHRA Diamond Accredited · RCSI نەخۆشخانەی فێرکاری بەحرەین",
             "Busaiteen، Muharraq"
-          ]
+          ],
+          "name_fr": "Hôpital universitaire du roi Hamad (KHUH)",
+          "name_tr": "Kral Hamad Üniversitesi Hastanesi (KHUH)",
+          "name_ckb": "نەخۆشخانەی زانکۆی شا حەمەد (KHUH)"
         },
         {
           "name_en": "Bahrain Defence Force (BDF) Hospital",
@@ -2090,7 +2303,10 @@
             "سەربازی / گشتی · نەشتەرگەری دڵ (MKCC) و نەشتەرگەری سێهەم",
             "ناسنامەی ئەڵماس",
             "ریففا"
-          ]
+          ],
+          "name_fr": "Hôpital de la Force de défense du Bahreïn (BDF)",
+          "name_tr": "Bahreyn Savunma Kuvvetleri (BDF) Hastanesi",
+          "name_ckb": "نەخۆشخانەی هێزی بەرگری بەحرەین (BDF)"
         },
         {
           "name_en": "Salmaniya Medical Complex (SMC)",
@@ -2120,7 +2336,10 @@
             "گشتی · توڕامی نیشتمانی، فریاکەوتن و چەندین تایبەتمەندی",
             "نەخۆشخانەکانی حکومی بەحرەین (ڕێکخراوەی (NHRA)",
             "ماناما"
-          ]
+          ],
+          "name_fr": "Le complexe médical de Salmaniya (SMC)",
+          "name_tr": "Salmaniya Tıp Kompleksü (SMC)",
+          "name_ckb": "کۆلێکسێکی پزیشکی سلێمانی (SMC)"
         },
         {
           "name_en": "American Mission Hospital (AMH & King Hamad AMH)",
@@ -2150,7 +2369,10 @@
             "بۆ قازانج نەکراو تایبەت · گشتی & جراح",
             "NHRA Diamond Accredited (3 ناوەندی) · دامەزراوە لە ساڵی 1903",
             "عەلی، ماناما، سار و ئامواج"
-          ]
+          ],
+          "name_fr": "Hôpital de la mission américaine (AMH & King Hamad AMH)",
+          "name_tr": "American Mission Hospital (AMH & King Hamad AMH)",
+          "name_ckb": "نەخۆشخانەی ئەرکەکانی ئەمریکا (AMH & King Hamad AMH)"
         },
         {
           "name_en": "Bahrain Specialist Hospital (BSH)",
@@ -2180,7 +2402,10 @@
             "تایبەت · بەشی سێدارەیی و نەشتەرگەری",
             "پێدانی مۆڵەتی JCI و پێدانی مۆڵەتی NHRA",
             "جوفیر، ماناما"
-          ]
+          ],
+          "name_fr": "Hôpital spécialisé du Bahreïn (BSH)",
+          "name_tr": "Bahreyn Uzman Hastanesi (BSH)",
+          "name_ckb": "نەخۆشخانەی تایبەتمەندی بەحرەین (BSH)"
         },
         {
           "name_en": "Royal Bahrain Hospital (RBH)",
@@ -2210,7 +2435,10 @@
             "تایبەت · زۆر پسپۆڕی & پزیشکی ئاسی",
             "ناساندنی NHRA",
             "سلێمانی، ماناما"
-          ]
+          ],
+          "name_fr": "Hôpital royal du Bahreïn (RBH)",
+          "name_tr": "Royal Bahrain Hastanesi (RBH)",
+          "name_ckb": "نەخۆشخانەی شاولی بەحرەین (RBH)"
         },
         {
           "name_en": "Al Kindi Hospital",
@@ -2240,7 +2468,10 @@
             "تایبەت · گشتی، دایکبوون و نەشتەرگەری",
             "ناساندنی NHRA",
             "ماناما (زینج)"
-          ]
+          ],
+          "name_fr": "Hôpital d'Al Kindi",
+          "name_tr": "Al Kindi Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئەل کیندی"
         }
       ],
       "facts_en": [
@@ -2336,6 +2567,21 @@
           "title": "ستانداردەکانی ئەڵماس NHRA",
           "text": "ناساندنی NHRA Diamond Accreditation بەرزترین خەڵاتی نیشتمانییە لە بارەی جۆری کلینیکی بەحرەین، کە لەلایەن KHUH، نەخۆشخانەی BDF و نەخۆشخانەی ئەرکەکانی ئەمریکا بەدەستهێناوە."
         }
+      ],
+      "intro_fr": [
+        "Le système de santé de Bahreïn est réglementé par l'Autorité nationale de réglementation de la santé (NHRA) et combine les principaux hôpitaux publics et universitaires avec des installations privées accréditées internationalement.",
+        "L'hôpital KHUH et le BDF - ainsi que les trois centres de l'hôpital American Mission - détiennent l'accréditation NHRA Diamond, le niveau de qualité clinique le plus élevé du Royaume.",
+        "Bahreïn abrite également l'histoire de l'hôpital américain de la mission - le plus ancien hôpital moderne du golfe arabe, fondé en 1903."
+      ],
+      "intro_tr": [
+        "Bahreyn'in sağlık sistemi Ulusal Sağlık Düzenleme Kurulu (NHRA) tarafından düzenlenir ve büyük kamu ve akademik hastaneleri uluslararası akredite özel tesislerle birleştirir. Kamu terciyel bakım Busaiteen'deki King Hamad Üniversite Hastanesi (KHUH), Bahreyn Savunma Kuvvetleri (BDF) Kraliyet Tıp Hizmetleri Hastanesi ve Salmaniya Tıp Kompleks tarafından yönetilir.",
+        "Hem KHUH hem de BDF Hastanesi - hem de Amerikan Misyon Hastanesi'nin üç merkezi - Krallığın en yüksek klinik kalitesi olan NHRA Elmas Akreditasyonuna sahiptir. Özel terciyel cerrahi, Bahreyn Uzman Hastanesi (JCI akredite), A'ali'deki Kral Hamad Amerikan Misyon Hastanesi, Royal Bahrain Hastanesi ve Al Kindi Hastanesi tarafından bağlanır.",
+        "Bahreyn ayrıca tarihiy Amerikan Görev Hastanesi'nin ev sahipliği yapmaktadır. 1903'te kurulan Arap Körfezi'ndeki en eski modern hastanedir."
+      ],
+      "intro_ckb": [
+        "سیستەمی تەندروستی بەحرەین لەلایەن دەسەڵاتی نیشتمانیی چاودێری تەندروستیەوە ڕێكخراوە و نەخۆشخانە گشتی و ئەکادیمییەكانی گەورەی لەگەڵ دامەزراوە تایبەتە نێودەوڵەتییەكان تێكەڵ دەكات. چاودێریی باڵای گشتی لەلایەن نەخۆشخانەی زانكۆی شا حەمەد (KHUH) لە بوساتین، نەخۆشخانەی خزمەتگوزارییە پزیشكییەكانی هێزی بەرگریی بەحرەین (BDF) و كۆمپلیسی پزیشكی سلێمانییەوە بەڕێوەدەچێت.",
+        "هەردوو نەخۆشخانەی KHUH و BDF - هەروەها سێ سەنتەری نەخۆشخانەی ئەرتەشی ئەمریکی - خاوەنی سندەی NHRA Diamond ، بەرزترین ئاستی جۆری کلینیکی شانشینی. جراحەتی تایبەت بە دارستان لە نەخۆشخانەی تایبەتمەندی بەحرەین (JCI) ، نەخۆشخانەی پاشا حەمەدی ئەرتەشی ئەمریکی لە عەلی ، نەخۆشخانەی شاڵ بەحرەین و نەخۆشخانەی ئەلکندی.",
+        "بەحرەین هەروەها ماڵی نەخۆشخانەی مێژوویی میسیۆنی ئەمریکییە - کۆنترین نەخۆشخانەی سەردەمی لە کەنداوی عەرەبی، کە لە ساڵی ١٩٠٣ دامەزراوە."
       ]
     },
     "old-money-heritage": {
@@ -2394,7 +2640,10 @@
             "بڕوانامەی مەرگ سروشتی و میراتی",
             "سەنتەری بازرگانی جیهانی، ماناما",
             "تاقیگەیەکی پێشەنگی جیهانی بڕوانامەی موچە و بەردی سروشتییە ڕاستەقینەکانی بەحرەین دەکات"
-          ]
+          ],
+          "name_fr": "DANAT (Institut bahreïn pour les perles et pierres précieuses)",
+          "name_tr": "DANAT (Bahrain İnstitüsü İncilerin ve Taşların)",
+          "name_ckb": "دانات (ئینستیتۆی بەهەڕای بۆ موێر و بەردی گرانبەها)"
         },
         {
           "name_en": "Muharraq Pearl Merchant Houses (Pearling Path)",
@@ -2424,7 +2673,10 @@
             "تەلارسازی و پاراستنی کەنداوەکانی بەردەم کۆرال",
             "موحەڕەقی پیر",
             "کۆشکەکانی سەدەی نۆزدەهەم (سیادی، بن ماتار، کۆشکی کورار) کە ئاهەنگدان بە دەستی دەستی کاری دێرین"
-          ]
+          ],
+          "name_fr": "Maison de marchands de perles de Muharraq (Path de Perles)",
+          "name_tr": "Muharraq İncıl Ticaret Evi (Incıl Yolları)",
+          "name_ckb": "خانووى بازرگانى موڕەکى موڕەک (ڕێگاى موڕەکى)"
         },
         {
           "name_en": "Kurar House (Traditional Gold-Thread Embroidery)",
@@ -2454,7 +2706,10 @@
             "دەستکاریی دەستکاریی بەحرەین",
             "محەرق",
             "پارێزگاری لە هونەری لەناوچوون لە دەست دروستکردنی خەتی زێڕین (kurar)"
-          ]
+          ],
+          "name_fr": "Maison de Kurar (tradictionnel broderie à fil d'or)",
+          "name_tr": "Kurar Evi (Geleneksel Altın İçe Ekmeği)",
+          "name_ckb": "ماڵی کورار (بەخشە نەرمەییەکانی خشتەی زێڕ)"
         },
         {
           "name_en": "Rashid Equestrian & Horseracing Club (REHC)",
@@ -2484,7 +2739,10 @@
             "ڕەسەن و ڕەسەنەکانی عەرەبی",
             "ساکیر، باشووری بەحرەین",
             "میوانداری ترافیای نێودەوڵەتی بەحرەین (گروپەی ٢) و وەرزی زستان"
-          ]
+          ],
+          "name_fr": "Rashid Equestrian & Horse Racing Club (REHC)",
+          "name_tr": "Rashid Atçılı ve At Yarışları Kulübü (REHC)",
+          "name_ckb": "یانەی ڕەشید ئەسپ و ڕەسەن (REHC)"
         },
         {
           "name_en": "Manama Gold City & Traditional Goldsmiths",
@@ -2514,7 +2772,10 @@
             "میراتی 21K زێڕ و مرواردە سروشتی",
             "ماناما ناوەندی",
             "جێنراسیۆنێک جواهەرانی بەحرەین کە مێرگەلێکی سروشتی و 21K ئاڵتونیان بەرهەمهێناوە"
-          ]
+          ],
+          "name_fr": "La ville d'or de Manama et les orfèvres traditionnels",
+          "name_tr": "Manama Altın Şehri ve Geleneksel Altıncılar",
+          "name_ckb": "شاری زێڕەکەی ماناما و زێڕچەکەرانی دێرینی"
         },
         {
           "name_en": "Bahraini Arabic Coffee & Majlis Craft (Al Jasra Crafts Centre)",
@@ -2544,7 +2805,10 @@
             "کاری گڵۆپی و پۆشینی و شۆرکردنی مۆدێل",
             "ئەل جەسرا، ڕۆژئاوای بەحرەین",
             "سەنتەری کاری هونەریی فەرمیی BACA کە پارێزگاری لە کاڵا و سەبەت و دارستانکارییە دێرینییەکانی ئەعالی دەکات"
-          ]
+          ],
+          "name_fr": "Café et métier arabe bahreïn (Centre artisanal Al Jasra)",
+          "name_tr": "Bahreini Arap Kahve & Majlis Sanat (Al Jasra Sanat Merkezi)",
+          "name_ckb": "کاری هونەری عەرەبی قاوە و مەجلیس (سەرکەندی هونەری ئەل جەسر)"
         }
       ],
       "facts_en": [
@@ -2640,6 +2904,21 @@
           "title": "ترافیای نێودەوڵەتی بەحرەین",
           "text": "هەموو مانگی تشرینی دووەم لە یانەی ڕەشید ئەسپ و ئەسپەکان بەڕێوەدەچێت، کە ڕاهێنەر و خاوەن ئەسپە تەواوەکانی ئاستی گروپەکە ڕاکێشێت."
         }
+      ],
+      "intro_fr": [
+        "L'élégance du patrimoine bahreïné est définie de manière unique par la perle naturelle du golfe arabique. Pendant des millénaires - et encore aujourd'hui protégée par la loi - le Bahreïn a gardé l'authenticité des perles naturelles pêchées de ses gisements d'huîtres du nord, interdisant le commerce commercial de perles cultivées à l'intérieur du Royaume en vertu du décret législatif no 10 de 1990.",
+        "Au-delà de la perle, le style du patrimoine calme prospère dans les maisons commerçantes restaurées de pierre de corail du 19e siècle de Muharraq (le réseau du centre Shaikh Ebrahim), la tradition bahreïnienne de l'orfèvre 21K à Manama Souq et les courses de chevaux arabes au Rashid Equestrian and Horseracing Club à Sakhir.",
+        "Le cosmopolitisme historique de Bahreïn - qui relie les familles arabes du Golfe au commerce maritime depuis des siècles - confère à sa culture patrimoniale un caractère discrète, intellectuel et communautaire."
+      ],
+      "intro_tr": [
+        "Bahreyn'in miras görkeminin doğal Arap Körfezi incisi tarafından eşsiz bir şekilde tanımlanır. Binlerce yıldır ve bugün de yasa tarafından korunmaktadır. Bahreyn, kuzey istiridye yataklarından balıklanan doğal incilerin özgünlüğünü korudu ve 1990'ın 10 numaralı yasasıyla Krallık içinde kültürel incilerin ticari ticareti yasakladı.",
+        "Mücevherleme dışında, Muharraq'un 19. yüzyılda restore edilmiş mercan taşlı tüccar evlerinde (Şeikh Ebrahim Merkezi ağı), Manama Souq'daki geleneksel Bahreini 21K altıncıcılık ve Sakhir'deki Rashid Atçılı ve At Yarışları Kulübünde Arap at yarışları gelişmektedir.",
+        "Bahreyn'in tarihi kozmopolitliği - Körfez Arap ailesini yüzyıllar boyunca deniz ticaretine bağlayan - miras kültürüne bir aşağılayıcı, entelektüel ve topluluk odaklı bir karakteri verir."
+      ],
+      "intro_ckb": [
+        "زێڕە سروشتییەکانی بەحرەین بە شێوەیەکی تایبەت بە مرواری سروشتی کەنداوی عەرەبی پێناسە دەکرێت. بۆ هەزاران ساڵ - و هێشتا بە یاسا پارێزراوە - بەحرەین پارێزگاری لە راستایی مرواری سروشتی کردووە کە لە خەوەکانی باکووری سەوزەکانیدا ڕاو دەکرێن، بە قەدەغەی بازرگانی مرواری کشتوکاڵی لە ناو شانشینی بە پێی فەرمانی یاسایی ژمارە 10 لە ساڵی 1990دا.",
+        "لەدەرەوەی بەرگەکان، شێوازی میراتێکی هێمن لە خانوو بازرگانییەکانی مۆحەڕەق کە بە بەردەی کۆرالەوە لە سەدەی ١٩ی سەدەی ڕابردوودا چاککراونەتەوە (شبەکەی ناوەندی شێخ ئیبراحیمی) ، زێڕگەری نەریتوی بەحرینی 21K لە مانامای سوق، و ڕەساتی ئەسپەکانی عەرەب لە یانەی ڕەشید ئەسپ و ڕەسەن لە سەخیر گەشە دەکات.",
+        "کۆسمۆپۆلیتانی مێژوویی بەحرەین - پەیوەندیکردنی خێزانە عەرەبییەکانی کەنداو لەگەڵ سەدەها بازرگانی دەریایی - کەلتوری میراتەکەی بە شێوەیەکی کەم و زیرەک و ڕۆشنبیری و کۆمەڵگاییەوە دەنێت."
       ]
     },
     "luxury-private-services": {
@@ -2698,7 +2977,10 @@
             "هۆتێلێکی نایاب لە نیڤایتی ئیسلاند",
             "کەنداوی بەحرەین، ماناما",
             "دوورگەی تایبەت لەگەڵ کەناراو، سپا، خۆراک و تاکسی ئاوی"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Bahreïn Bay",
+          "name_tr": "Four Seasons Hotel Bahrain Bay",
+          "name_ckb": "هۆتێل فۆر سیزۆنز بەحرەین بای"
         },
         {
           "name_en": "Raffles Al Areen Palace Bahrain",
@@ -2728,7 +3010,10 @@
             "کۆشکی کۆشک و کۆشک",
             "زەلاق / ساکیر",
             "78 ڤیلای مەلەوانگەی تایبەت لەگەڵ خزمەتگوزاری رافڵس بەتلەر و سپای باش و باش لە نزیک BIC"
-          ]
+          ],
+          "name_fr": "Palais Raffles Al Areen Bahreïn",
+          "name_tr": "Raffles Al Areen Sarayı Bahreyn",
+          "name_ckb": "کۆشکی رافڵس ئەل ئارین بەحرەین"
         },
         {
           "name_en": "The Ritz-Carlton, Bahrain",
@@ -2758,7 +3043,10 @@
             "کۆڕۆژۆتی فلیجی و ڤیلای تایبەت",
             "سیف، ماناما",
             "دوورگەیەکی تایبەت لە لاگۆن، ٢٣ ڤیلەی کەناراو، یانەی شاڵ بیچ و مارینا"
-          ]
+          ],
+          "name_fr": "Le Ritz-Carlton, Bahreïn",
+          "name_tr": "Ritz-Carlton, Bahreyn",
+          "name_ckb": "ڕیتز کارلتون، بەحرەین"
         },
         {
           "name_en": "Address Beach Resort Bahrain",
@@ -2788,7 +3076,10 @@
             "ئاوەدانگەیەکی نایاب",
             "ماراسی ئەل بەحرەین، دیار ئەل محەرەق",
             "دەستڕاگەیشتنێکی ڕاستەوخۆ بۆ کەناراوەکانی ماراسی و گالریای ماراسی"
-          ]
+          ],
+          "name_fr": "Adresse Beach Resort Bahreïn",
+          "name_tr": "Adres Bahreyn Beach Resort",
+          "name_ckb": "ناونیشانی (بەحرەین)"
         },
         {
           "name_en": "NBB Private Wealth (National Bank of Bahrain)",
@@ -2818,7 +3109,10 @@
             "بانکی تایبەت و بەڕێوەبردنی سامانی",
             "ماناما",
             "بانکی بازرگانیی باڵای شانشینە کە تایبەتمەندی بانکی تایبەت و ڕاوێژکاریی وەبەرهێنان پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "NBB Private Wealth (Banque nationale du Bahreïn)",
+          "name_tr": "NBB Özel Servet (Bahrain Ulusal Bankası)",
+          "name_ckb": "NBB Private Wealth (بنکی نیشتمانی بەحرەین)"
         },
         {
           "name_en": "BBK Al-Wajaha Private Banking",
@@ -2848,7 +3142,10 @@
             "بانکی تایبەت",
             "ماناما",
             "بەڕێوەبردنی پەیوەندیی تایبەت، خزمەتگوزاریی سەرمایەداری جیهانی و خزمەتگوزاریی کۆنسێرج"
-          ]
+          ],
+          "name_fr": "BBK Al-Wajaha Banque privée",
+          "name_tr": "BBK Al-Wajaha Özel Bankacılık",
+          "name_ckb": "BBK Al-Wajaha بانکی تایبەت"
         },
         {
           "name_en": "Bahrain International Airport — Private Aviation Terminal",
@@ -2878,7 +3175,10 @@
             "فڕۆکە تایبەتەکان FBO & VIP Terminal",
             "محەرق (BAH)",
             "وێبگەی تایبەت بۆ فڕۆکەخانەی تایبەت بە گەمارۆ/ کۆچ و هۆڵی VIP"
-          ]
+          ],
+          "name_fr": "Aéroport international du Bahreïn - Terminal d'aviation privée",
+          "name_tr": "Bahreyn Uluslararası Havaalanı - Özel Havacılık Terminal",
+          "name_ckb": "فڕۆکەخانەی نێودەوڵەتی بەحرەین - ناوەندی فڕۆکەخانەی تایبەت"
         }
       ],
       "facts_en": [
@@ -2983,6 +3283,21 @@
           "title": "یاسای دارایی CBB",
           "text": "هەموو بانکە تایبەتەکان و ڕاوێژکاری وەبەرهێنانەکان لە بەحرەین لەلایەن بانکی ناوەندی بەحرەینەوە مۆڵەت پێدراون و چاودێری دەکرێت (cbb.gov.bh)."
         }
+      ],
+      "intro_fr": [
+        "Bahreïn offre un paysage de luxe intime, axé sur les centres de villégiature et les finances. L'hôtellerie ultra-luxueuse est ancrée par Four Seasons Hotel Bahrain Bay (sur sa propre île privée à Manama), le Raffles Al Areen Palace Bahreïn à Sakhir, le Ritz-Carlton, Bahreïn en Seef et Address Beach Resort Bahreïn à Marassi.",
+        "En tant que plus ancien centre financier international du Golfe, Bahreïn accueille des bureaux de gestion de patrimoine et de banque privée très expérimentés - dirigés par la Banque nationale du Bahreïn (NBB Private Wealth), la Banque du Bahreïn et du Koweït (BBK Al-Wajaha), la Banque Al Salam et les banques et entreprises d'investissement privées internationales agréées par la CBB.",
+        "L'aviation privée est desservie par le terminal d'aviation privée dédié de l'aéroport international de Bahreïn (géré par la compagnie aérienne Bahreïn avec le soutien de MENA Aerospace / Texel FBO)."
+      ],
+      "intro_tr": [
+        "Bahreyn, özel bir lüks manzara sunmaktadır. Ultra lüks konukseverlik, Four Seasons Hotel Bahrain Bay (Manama'daki kendi özel adasında), Sahir'deki Raffles Al Areen Saray Bahreyn, Seef'teki Ritz-Carlton, Bahreyn ve Marassi'deki Address Beach Resort Bahreyn'de yer almaktadır.",
+        "Körfezin en eski uluslararası finansal merkezi olarak, Bahreyn, Bahreyn Ulusal Bankası (NBB Private Wealth), Bahreyn ve Kuveyt Bankası (BBK Al-Wajaha), Al Salam Bankası ve CBB lisanslı uluslararası özel bankalar ve yatırım firmalarının liderliğinde derin deneyimli özel bankacılık ve servet yönetimi masalarına ev sahipliği yapıyor.",
+        "Özel havacılık, Bahreyn Uluslararası Havaalanının özel özel özel havacılık terminali tarafından hizmet verilir (MENA Aerospace / Texel FBO desteği ile Bahreyn Havaalanı Şirketi tarafından yönetilir)."
+      ],
+      "intro_ckb": [
+        "بەحرەین دیمەنێکی نازناوی و نازناوی بە هۆی وەرزشی و داراییەوە پێشکەش دەکات. میوانپەروەرییەتی فرە نازناوی لە هۆتێل فۆر سيزۆنز بەحرەین بەحرەین (لە دوورگەی تایبەتی خۆی لە مەناما) ، کۆشکی رافڵز ئەل ئارین بەحرەین لە سەخیر، ڕیتز کارلتون، بەحرەین لە سیف و دەروازە دەروازەی دەروازە بەحرەین لە ماراسی.",
+        "وەک کۆنترین ناوەندی دارایی نێودەوڵەتی کەنداو، بەحرەین میوانداری چەندین کۆنسەی تایبەت و بەڕێوەبردنی سامانییە کە ئەزموونیان زۆرە - کە لەلایەن بانکی نیشتمانیی بەحرەین (NBB Private Wealth) ، بانکی بەحرەین و کوێت (BBK Al-Wajaha) ، بانکی ئەل سەلام و بانکی تایبەت و کۆمپانیاکانی وەبەرهێنان کە سندوقیان لە لایەن CBB وەرگیراوە.",
+        "فڕۆکەخانەی تایبەت لە فڕۆکەخانەی نێودەوڵەتی بەحرەین خزمەتگوزاری تایبەت بە فڕۆکەخانەی تایبەت دەکات (کە لەلایەن کۆمپانیای فڕۆکەخانەی بەحرەینەوە بەڕێوەدەبرێت لەگەڵ پشتیوانی MENA Aerospace / Texel FBO)."
       ]
     },
     "cities-neighbourhoods": {
@@ -3041,7 +3356,10 @@
             "سەرمایەی",
             "سەرمایەی نەتەوەیی، بانکی و ناوەندی مێژوویی",
             "ناوەندی بازرگانی جیهانی بەحرەین، کەنداوی بەحرەین، مۆدای مۆداو ماناما سوق"
-          ]
+          ],
+          "name_fr": "Manama (Bai du Bahreïn, port financier et Bab Al Bahreïn)",
+          "name_tr": "Manama (Bahrain Körfezi, Finansal Liman ve Bab Al Bahreyn)",
+          "name_ckb": "ماناما (بەحرەین، بەندەری دارایی و باب ئەل بەحرەین)"
         },
         {
           "name_en": "Seef District",
@@ -3071,7 +3389,10 @@
             "سەرمایەی",
             "ناوچەی بازرگانی مۆدێرن، مۆڵ و نیشتەجێبوونە باڵا",
             "ناوەندی شار بەحرەین، سەنتەری سیف، ریتز کارلتون و Qal'at al-Bahrain لە نزیکەوە"
-          ]
+          ],
+          "name_fr": "Le district de Seef",
+          "name_tr": "Seef Bölgesi",
+          "name_ckb": "ناوچەی سیف"
         },
         {
           "name_en": "Adliya (Block 338) & Juffair",
@@ -3101,7 +3422,10 @@
             "سەرمایەی",
             "ژووری خواردن و خواردن و هونەری و گەڕەکی باڵا",
             "بلوک 338 ڕێستۆران/گالری، مزگەوتی گەورەی الفاتیح و نەخۆشخانەی تایبەتمەندی بەحرەین"
-          ]
+          ],
+          "name_fr": "Adliya (bloc 338) et Juffair",
+          "name_tr": "Adliya (Blok 338) & Juffair",
+          "name_ckb": "ئادی (بلاک 338) & جوفیر"
         },
         {
           "name_en": "Muharraq, Amwaj Islands & Diyar Al Muharraq",
@@ -3131,7 +3455,10 @@
             "محەرق",
             "ناوەندی مێژووی و کولتووری + شارە دوورکە مۆدێرنەکانی کەناراوایی دەریا",
             "ڕێڕەوی پیرلینگ (یۆنێسکۆ) ، فڕۆکەخانەی نێودەوڵەتی بەحرەین و ماراسی ئەل بەحرەین"
-          ]
+          ],
+          "name_fr": "Muharraq, îles Amwaj et Diyar Al Muharraq",
+          "name_tr": "Muharraq, Amwaj Adaları ve Diyar Al Muharraq",
+          "name_ckb": "محەرەق، دوورگەکانی ئامواج و دیار ئەل محەرەق"
         },
         {
           "name_en": "Saar & Janabiyah",
@@ -3161,7 +3488,10 @@
             "باکوور",
             "شارەکانی شارستانی وەلاتی سەربەرزی کە لە نێوان خێزانەکانی کۆچبەران و بەحرەینیدا بەناوبانگ بوون",
             "قوتابخانەی سانت کریستۆفەر، یانەی دیلمون، یانەی ڕگبی و رێگای کینگ فەهد"
-          ]
+          ],
+          "name_fr": "Saar et Janabiyah",
+          "name_tr": "Saar & Janabiyah",
+          "name_ckb": "سارە و جەنابیە"
         },
         {
           "name_en": "Riffa & Riffa Views",
@@ -3191,7 +3521,10 @@
             "باشوور",
             "ناوەندی نیشتەجێبوونی مێژوویی و کۆمەڵگەی پێشەنگی گۆڵف-ڤیل",
             "قەڵای ریففا، یانەی گۆڵفی شاڵ، نەخۆشخانەی BDF و قوتابخانەی ئەمریکی بەحرەین"
-          ]
+          ],
+          "name_fr": "Riffa & Riffa Views",
+          "name_tr": "Riffa & Riffa Views",
+          "name_ckb": "ڕففا و ڕففا Views"
         },
         {
           "name_en": "Sakhir & Zallaq",
@@ -3221,7 +3554,10 @@
             "باشوور",
             "وەرزشەکانی ئۆتۆمبێلی بیابان، سواری سواری، ئاژەڵی کێوی و ناوچەی ئارام",
             "بازنەی نێودەوڵەتی بەحرەین (F1) ، پێشانگای جیهانی بەحرەین، ئەل ئارین و ڕافڵس"
-          ]
+          ],
+          "name_fr": "Sakhir et Zallaq",
+          "name_tr": "Sakhir & Zallaq",
+          "name_ckb": "سەکیر و زەلاق"
         }
       ],
       "facts_en": [
@@ -3317,6 +3653,21 @@
           "title": "رێگای پاشا فەهد",
           "text": "کەناری جەسرەی بەحرەین ڕاستەوخۆ بە ئەلخوبەر لە پارێزگای ڕۆژهەڵاتی عەرەبستان (25 کیلۆمەتر) بەستووە."
         }
+      ],
+      "intro_fr": [
+        "Bahreïn est organisé en quatre gouvernorats - capitale, Muharraq, nord et sud - couvrant un archipel relié par des voies navigables et des ponts modernes.",
+        "Manama (gouvernement de la capitale) abrite le port financier de Bahreïn, la baie de Bahreïn, le district de Seef, Adliya (bloc 338), et Juffair. L'île de Muharraq abrite l'aéroport international de Bahreïn, le chemin des perles de l'UNESCO, les îles Amwaj et Diyar Al Muharraq.",
+        "La gouvernance du Nord (Saar, Janabiyah, Budaiya) est favorisée par les familles scolaires internationales, tandis que la gouvernance du Sud couvre Riffa, Isa Town, Sakhir (Bahrain International Circuit) et Durrat Al Bahrain."
+      ],
+      "intro_tr": [
+        "Bahreyn, modern yollar ve köprüler ile bağlantılı bir arşipelgeyi kapsayan dört yönetim devletiye ayrılmıştır.",
+        "Manama (Başkent Valiliği), Bahreyn Finansal Limanı, Bahreyn Körfezi, Seef Bölgesi, Adliya (Blok 338) ve Juffair'e ev sahipliği yapmaktadır. Muharraq Adası, Bahreyn Uluslararası Havaalanı, UNESCO İnci Yolunu, Amwaj Adaları ve Diyar Al Muharraq'ı ev sahipliği yapmaktadır.",
+        "Kuzey Valisi (Saar, Janabiyah, Budaiya) uluslararası okul aileleri tarafından tercih edilirken, Güney Valisi Riffa, Isa Town, Sakhir (Bahrain Uluslararası Çeviri) ve Durrat Al Bahreyn'i kapsar."
+      ],
+      "intro_ckb": [
+        "بەحرەین دابەشکراوە بەسەر چوار پارێزگا - پایتەختی، محەرەق، باکوور و باشوور - کە لە ئارشیپەلگێکدا بە ڕێگای مۆدێرن و پردەوە پێکەوە بەستراون. بەهۆی قەبارەی کەمی دوورگەکانیەوە، گەشتکردن لەنێوان ئاسۆی دارایی ماناما، خانوویە مروارەیییە مێژووییەکانی محەرەق، ڤیلای خێزانی شارەدێی ساڕ و پەمەڕی چۆڵایی لە ساکیر لە نێوان 15 بۆ 35 خولەک دەخایەنێت.",
+        "ماناما (حکومەتی پایتەختی) دەروازەی دارایی بەحرەین، کەنداوی بەحرەین، ناوچەی سیف، ئادڵی (بلاک 338) و جوفەرە. دوورگەی موهەڕەق فڕۆکەخانەی نێودەوڵەتی بەحرەین، ڕێگای مێرلینی یونیسکۆ، دوورگەکانی ئامواج و دیار ئەل موهەڕەقە میوانداری دەکات.",
+        "پارێزگای باکوور (سارە، جەنابیە، بودایا) لەلایەن خێزانەکانی قوتابخانەی نێودەوڵەتییەوە پەسەند دەکرێت، لە کاتێکدا پارێزگای باشوور ریففا، شاری عیسا، ساکیر (بازاری نێودەوڵەتی بەحرەین) و دورات ئەل بەحرەین دەگرێتەوە."
       ]
     },
     "boutiques-shopping": {
@@ -3375,7 +3726,10 @@
             "بازاڕی فرۆشەیی (Ultra-Luxury Mall)",
             "ماراسی ئەل بەحرەین، دیار ئەل محەرەق",
             "خانووەکانی مۆدی نایاب و بینەری نێودەوڵەتی ڕاستەوخۆ لە کەناری ماراسی"
-          ]
+          ],
+          "name_fr": "Galerie Marassi",
+          "name_tr": "Marassi Galleria",
+          "name_ckb": "گالریای ماراسی"
         },
         {
           "name_en": "Moda Mall (Bahrain World Trade Center)",
@@ -3405,7 +3759,10 @@
             "مۆڵی کلاسیک بوتیک لوکس",
             "دەریاکانی ماناما",
             "کاتژمێرخراوەی باڵا، زیوەری جوان و خانووی مۆدی ئەوروپی لە ناو شوێنەواری BWTC"
-          ]
+          ],
+          "name_fr": "Moda Mall (centre commercial mondial de Bahreïn)",
+          "name_tr": "Moda Mall (Bahrain World Trade Center)",
+          "name_ckb": "مۆدای مۆد (بەحرەین سەنتەری بازرگانی جیهانی)"
         },
         {
           "name_en": "The Avenues – Bahrain",
@@ -3435,7 +3792,10 @@
             "ژیان و فرۆشیاری ئاوەڕا",
             "کەنداوی بەحرەین، ماناما",
             "1.5 km promenade دەریا لەگەڵ بازرگانی نێودەوڵەتی، خواردنەوە و دەروازەی تاکسی ئاو"
-          ]
+          ],
+          "name_fr": "Les avenues - Bahreïn",
+          "name_tr": "Avenues - Bahreyn",
+          "name_ckb": "شەقامەکان - بەحرەین"
         },
         {
           "name_en": "City Centre Bahrain",
@@ -3465,7 +3825,10 @@
             "بازاڕی سەرەکی هەرێم",
             "ناوچەی سیف، ماناما",
             "340+ شوێنی جیهانیی مۆد، دوکانە گەورەکان، خواردن و وەرزشکردنی خێزان"
-          ]
+          ],
+          "name_fr": "Centre de la ville Bahreïn",
+          "name_tr": "Şehir Merkezi Bahreyn",
+          "name_ckb": "سەنتەری شار بەحرەین"
         },
         {
           "name_en": "Seef Mall",
@@ -3495,7 +3858,10 @@
             "بازاڕی بازرگانی دروستکرا",
             "ناوچەی سیف، ماناما",
             "پێگەیەکی زۆری خانووبەری، سینەما و خواردنەوەکان لە ماناما"
-          ]
+          ],
+          "name_fr": "Le centre commercial de Seef",
+          "name_tr": "Seef Mall",
+          "name_ckb": "بازاڕی سیف"
         },
         {
           "name_en": "Manama Souq & Gold City",
@@ -3525,7 +3891,10 @@
             "ناوەندی بازاڕ و زیوەرییە دێرینییەکان",
             "باب ئەل بەحرەین، ماناما",
             "مرواری سروشتی بەحرینی (بە بڕوانامەی DANAT) ، زێڕ 21K، هەلوا و تێکستیلەکانی بەحرینی"
-          ]
+          ],
+          "name_fr": "Manama Souq et la ville d'or",
+          "name_tr": "Manama Souq & Gold City",
+          "name_ckb": "ماناما سوق و شاری زێڕین"
         }
       ],
       "facts_en": [
@@ -3621,6 +3990,21 @@
           "title": "گەرەنتی موشکە سروشتییەکان",
           "text": "داواکاری بڕوانامەیەکی دانات بکە کاتێک مرواری سروشتی بەحرینی لە ماناما سوق یان جواهرەکانی عەرەبستان دەکڕیت."
         }
+      ],
+      "intro_fr": [
+        "La scène des magasins de luxe de Bahreïn a été élevée en 2024 avec l'ouverture de la Galerie Marassi sur le rivage de Diyar Al Muharraq - maintenant la plus grande concentration du Royaume de maisons internationales de haute couture et de montres de luxe aux côtés de restaurants au bord de la plage.",
+        "Au centre de Manama, le Moda Mall, à la base de l'iconique centre commercial mondial du Bahreïn, avec deux turbines, reste l'adresse classique de la boutique de luxe et des bijoux de Bahreïn, complétée par The Avenues Bahreïn le long de la baie du Bahreïn et le centre-ville de Bahreïn en Seef.",
+        "Pour les vraies perles naturelles bahreïniennes, 21K d'or, d'épices et de textiles, Manama Souq et la ville d'or derrière Bab Al Bahrain restent des arrêts essentiels."
+      ],
+      "intro_tr": [
+        "Bahreyn'in lüks alışveriş sahnesinin 2024 yılında Diyar Al Muharraq'ın deniz kenarında Marassi Galleria'nın açılışıyla yükseltilmesiyle - şimdi Krallığın uluslararası yüksek kıyafet ve lüks saat evlerinin plaj kenarında yemek yerleri ile birlikte en büyük yoğunluğu.",
+        "Manama'nın merkezinde, Bahrain World Trade Center'ın ikonik ikili türbinli merkezinin tabanındaki Moda Mall, Bahreyn'in klasik lüks butik ve güzel mücevher adresidir. Bahreyn Körfezi boyunca Bahreyn Caddesi ve Seef'teki Şehir Merkezi Bahreyn ile tamamlanmaktadır.",
+        "Sahte Bahreyn doğal inciler, 21K altın, baharatlar ve tekstiller için, Bab Al Bahreyn'in arkasındaki Manama Souq ve Altın Şehir önemli duracak yerler olarak kalıyor."
+      ],
+      "intro_ckb": [
+        "پێشه نگی بازاڕەکانی نایاب لە بەحرەین لە ساڵی 2024 بەرزبووەوە لەگەڵ کردنەوەی گالریای ماراسی لە کەناری دەریا لە دیار ئەل محەڕەق - ئێستا گەورەترین کۆنتڕۆڵی بینایی شاژ و مۆدێل و سەماخە نایابەکانی شانشینی شانشینی شانشینی شانشینی شانشینی شانشینی.",
+        "لە ناوەندی ماناما، مۆدا مۆڵ لە بنکەی مۆڵتی دوو توربینە ناسراوەکەی ناوەندی بازرگانی جیهانی بەحرەین بەردەوامە لە شوێنی کلاسیکۆی بوتیک و زیوەری نایاب و نایاب لە بەحرەین، لەگەڵ دەروازەکانی بەحرەین لە درێژایی کەنداوی بەحرەین و سەنتەری شار بەحرەین لە دەریا.",
+        "بۆ موڵکی سروشتی ڕاستەقینەی بەحرەین، 21K زێڕ، زەردەخەن و دەزگاکان، ماناما سوق و شاری زێڕ لە پشت باب ئەل بەحرەین جێگەی سەرەکیی مان."
       ]
     },
     "city-guidelines": {
@@ -3679,7 +4063,10 @@
             "جلوبەرگی ئاسایی و بێبەرژەوەندی لە مۆڵ و سوکان و مۆھرەق و بینای حکومەت",
             "شانی و زانوو لە گەڕەک و مزگەوتە نەریتیەکاندا بپۆشە؛ جلوبەرگی مەلەوانگە بۆ حەوزەکانی هۆتێل/شەمە تەنها",
             "BTEA / bahrain.com"
-          ]
+          ],
+          "name_fr": "Codes vestimentaires",
+          "name_tr": "Giyim Kodları",
+          "name_ckb": "کۆدی جلوبەرگ"
         },
         {
           "name_en": "Alcohol & Zero-Tolerance Driving",
@@ -3709,7 +4096,10 @@
             "بە یاسایی لە هۆتێل و یانە مۆڵەتدارەکان و ڕێستۆرانتەکانی دیاریکراو خزمەت دەکات (لە تەمەنی 21 ساڵ و زیاتر)",
             "سووتانی خەڵک نایاساییە و بەحرەین لێبوردنی سفر بۆ شۆفێری سەرخۆش جێبەجێ دەکات",
             "مۆدیای بەحرەین"
-          ]
+          ],
+          "name_fr": "Alcool et conduite sans tolérance",
+          "name_tr": "Alkol ve sıfır toleranslı araba kullanmak",
+          "name_ckb": "شۆفێری خواردنەوەی کحول و خۆڕاگریی سڕین"
         },
         {
           "name_en": "Photography & Privacy",
@@ -3739,7 +4129,10 @@
             "بەبێ ڕەزامەندی کەسەکان، یان کۆشکی شاڵەکان، شوێنە سەربازییەکان، دیپلۆماسییەکان یان نەوتییەکان وێنە مەگرن",
             "ڕێزگرتن لە تایبەتمەندیی کەسی لە تۆڕە کۆمەڵایەتییەکان بەپێی یاسای تاوانکاریی سایبری و تایبەتمەندیی بەحرەین",
             "مۆدیای بەحرەین"
-          ]
+          ],
+          "name_fr": "Photographie et vie privée",
+          "name_tr": "Fotoğraf & Gizlilik",
+          "name_ckb": "وێنەگرتن و تایبەتمەندی"
         },
         {
           "name_en": "Ramadan Etiquette",
@@ -3769,7 +4162,10 @@
             "لە کاتی ڕۆژوو خواردنەوە و خواردنەوە و جگەرە خواردنەوە لە خەڵک دووربکەوە",
             "زۆرێک لە هۆتێلەکان خواردنی ڕۆژانە لە ناو ژووردا پێشکەش دەکەن؛ ئێوارەکان جەژن لە سەرانسەری ماناما و موھرەقدا",
             "BTEA"
-          ]
+          ],
+          "name_fr": "Étiquette du Ramadan",
+          "name_tr": "Ramazan Etiketi",
+          "name_ckb": "ڕێژەی ڕەمەزان"
         },
         {
           "name_en": "Emergency & Official Numbers",
@@ -3799,7 +4195,10 @@
             "999 (پۆلسی، فریاکەوتن و بەرگری شارستانی) 199 (ئەنقەستەی هاتووچۆ)",
             "وەڵامدانەوەی دوو زمانە عەرەبی/ ئینگلیزی 24/7 لە سەرتاسەری وڵات",
             "مۆدیای بەحرەین"
-          ]
+          ],
+          "name_fr": "Numéros d'urgence et officiels",
+          "name_tr": "Acil Durum ve Resmi Numaralar",
+          "name_ckb": "ژمارە بەپەلە و فەرمییەکان"
         },
         {
           "name_en": "Currency, Payments & Workweek",
@@ -3829,7 +4228,10 @@
             "دیناری بەحرینی (BHD) بە BHD 0.376 = USD 1 (1,000 fils) گرێدراوە؛ BenefitPay & کارتەکان گشتگیر",
             "هەفتەیەكی فەرمی هەینی-شەممەە، ریاڵی سعودیەش بە شێوەیەکی بەرفراوان لە کاتژمێر 1:10 (١٠ SAR = ١ BHD) پەسەند دەکرێت.",
             "CBB"
-          ]
+          ],
+          "name_fr": "Monnaies, paiements et semaine de travail",
+          "name_tr": "Para, Ödeme ve İş Haftası",
+          "name_ckb": "دراو، مووچە و هەفتەی کار"
         },
         {
           "name_en": "Electricity & Telecoms",
@@ -3859,7 +4261,10 @@
             "گەڵاڵەی جۆری G (یەکیەتی یەکگرتوو) سێ پێن، 230V / 50Hz",
             "بەردەستکردنی خزمەتگوزاری 5G لە ڕێگەی Batelco، Zain Bahrain و stc Bahrain",
             "TRA بەحرەین"
-          ]
+          ],
+          "name_fr": "Électricité et télécommunications",
+          "name_tr": "Elektrik ve Telekom",
+          "name_ckb": "کارەبا و تەلەفۆن"
         }
       ],
       "facts_en": [
@@ -3955,6 +4360,21 @@
           "title": "دەستنیشانکردنی ڤیزا",
           "text": "سەردانیکەرانی شایستەی گەشتکردن دەتوانن پێش گەیشتن لە ماڵپەڕی فەرمیی بەحرەین (evisa.gov.bh) لە ڕێگەی ئۆنلاینەوە داواکاری پێشکەش بکەن."
         }
+      ],
+      "intro_fr": [
+        "Bahreïn est connu dans le Golfe pour son hospitalité chaleureuse, accessible et son atmosphère publique détendue mais respectueuse.",
+        "Les conseils officiels pour les résidents et les visiteurs sont maintenus via le portail national bahreïn (bahrain.bh) et l'autorité bahreïn pour le tourisme et les expositions (bahrain.com).",
+        "Voici les sept éléments essentiels pour les visiteurs et les résidents."
+      ],
+      "intro_tr": [
+        "Bahreyn, sıcak, yaklaşımlı misafirperverliği ve rahat ama saygılı kamu ortamı ile Körfez boyunca bilinir.",
+        "Resmi oturum ve ziyaretçi rehberliği Bahreyn Ulusal Portalı (bahrain.bh) ve Bahreyn Turizm ve Sergiler Yetkili (bahrain.com) üzerinden sürdürülmektedir.",
+        "Aşağıda ziyaretçiler ve sakinler için yedi pratik temel öğe veriliyor."
+      ],
+      "intro_ckb": [
+        "بەحرەین لە هەموو ناوچەکانی کەنداو بە میوانداری و کەڕکاوەیی و کەڕکاوەیی و هاوکات ڕێزگرتنەوەیەکی گشتی ناسراوە. ئەو گەشتیارانەی کە لە سوک و دامەزراوە گشتییەکاندا جلوبەرگیی بێبەری و نەرم لەبەر دەکەن، بە یاساکانی شۆفێری خواردنەوەی کحول و لێبوردەیی سڕ دەکەن و ڕێز لە تایبەتمەندی کەسی دەدەن، مانامای بە ئاسانی و پێشوازی دەبینن.",
+        "ڕێنماییە فەرمییەکانی دانیشتوان و سەردانیکەران لە ڕێگەی دەروازەی نیشتمانی بەحرەین (bahrain.bh) و دەسەڵاتی گەشتوگوزار و پێشانگاکان لە بەحرەین (bahrain.com) بەردەوامە.",
+        "لە خوارەوە حەوت بنەمای کردەیی بۆ سەردانیکاران و دانیشتوان دانراوە."
       ]
     },
     "robotics": {
@@ -4013,7 +4433,10 @@
             "ئەکادیمی میکاترۆنیک، کۆنترۆڵ و ڕۆبۆتیک",
             "شارۆچکەی ساکیر و عیسا",
             "ڕۆبۆتیکی زانکۆ نیشتمانی، سیستەمی جێگیرکراو و پرۆگرامی ئەندازیاری ئیتلاعاتی زیرەک"
-          ]
+          ],
+          "name_fr": "Université du Bahreïn (UoB) - Collège d'ingénierie",
+          "name_tr": "Bahreyn Üniversitesi (UoB) - Mühendislik Koleji",
+          "name_ckb": "زانکۆی بەحرەین (UoB) - کۆلێژی ئەندازیاری"
         },
         {
           "name_en": "Bahrain Polytechnic — School of Engineering",
@@ -4043,7 +4466,10 @@
             "میکاترانکس و ئۆتۆماتیزمی پیشەسازی",
             "شاری ئيسا",
             "تاقیگەكانی كاركردنی كێشە لەسەر بنەمای كاركردن، ئۆتۆماتیكاسی PLC و رۆبۆتیك"
-          ]
+          ],
+          "name_fr": "L'École polytechnique du Bahreïn - École d'ingénierie",
+          "name_tr": "Bahreyn Politehnik - Mühendislik Okulu",
+          "name_ckb": "پۆلیتەکنیکی بەحرەین - قوتابخانەی ئەندازیاری"
         },
         {
           "name_en": "Nasser Artificial Intelligence Research & Development Centre (NAIRDC)",
@@ -4073,7 +4499,10 @@
             "توێژینەوەی تەکنەلۆژیای کاریکردووی ئاین ئای و سەربەخۆی",
             "جاو / باشوری بەحرەین",
             "سەنتەری تایبەت بە نەتەوەیی بۆ توێژینەوە و گەشەپێدانی تەکنەلۆژیای کاری و ئیتلاعاتی پەیوەست بە سەنتەری راهێنانی پیشەیی ناسر"
-          ]
+          ],
+          "name_fr": "Centre de recherche et développement de l'intelligence artificielle Nasser (NAIRDC)",
+          "name_tr": "Nasser Sanal Zekilik Araştırma ve Geliştirme Merkezi (NAIRDC)",
+          "name_ckb": "ناوەندی توێژینەوە و گەشەپێدانی ناسر بۆ زیرەکی دەستکرد (NAIRDC)"
         },
         {
           "name_en": "Tamkeen (Labour Fund Bahrain)",
@@ -4103,7 +4532,10 @@
             "یارسانەکانی ڕاهێنانی تەکنەلۆژیا و ڕۆبۆتیک لە کۆمپانیاکان",
             "ماناما",
             "داراییەکان بەرزکردنەوەی لێهاتووی ئەندازیاری بەحرەین و وەرگرتنی دیجیتاڵی/ئەتۆماتیزمی ناوەندەکانی ناوەند"
-          ]
+          ],
+          "name_fr": "Tamkeen (Fonds du travail Bahreïn)",
+          "name_tr": "Tamkeen (Hazıristan Çalışma Fonu)",
+          "name_ckb": "تامکین (بەحرین سندوقی کار)"
         },
         {
           "name_en": "Bahrain National Space Science Agency (NSSA)",
@@ -4133,7 +4565,10 @@
             "سیستەمی چاودێریی خۆسەری زەوی و سیتی",
             "ماناما",
             "گەشەپێدانی ئەندازیاری مانگە ئاسمانییەکانی بەحرەین، هەستکردنە لە دوورەوە و شیکاری جیۆپاتیکی ئەژمار"
-          ]
+          ],
+          "name_fr": "Agence nationale de science spatiale du Bahreïn (NSSA)",
+          "name_tr": "Bahreyn Ulusal Uzay Bilim Ajansı (NSSA)",
+          "name_ckb": "ئاژانسی زانستی ئاسمانیی نیشتمانیی بەحرەین (NSSA)"
         }
       ],
       "facts_en": [
@@ -4218,6 +4653,21 @@
           "title": "گرنگی بە بەهرەو خۆکاریی پیشەسازی بدە",
           "text": "بەحرەین جەخت لەسەر راهێنانی ئەندازیارانی میکاترانکس و بڵاوکردنەوەی ئۆتۆماتیزمی پیشەسازی لە هەڵدانی ئالومینیۆم، لۆجستیک و فینتەک دەکات نەک بەرهەمهێنانی ڕۆبۆتی ناوخۆیی."
         }
+      ],
+      "intro_fr": [
+        "La robotique au Bahreïn est axée sur l'éducation universitaire en génie, le développement des talents STEM et l'automatisation industrielle / portuaire plutôt que sur la fabrication de la robotique domestique.",
+        "L'innovation en IA et en robotique appliquée est également soutenue par le Centre de recherche et développement sur l'intelligence artificielle Nasser (NAIRDC) et par le financement national de la main-d'œuvre de Tamkeen (Fonds du travail), qui subventionne la formation technique et la numérisation des entreprises.",
+        "Les principaux employeurs industriels - tels que Aluminium Bahrain (Alba) et APM Terminals Bahrain au port de Khalifa Bin Salman - déploient l'automatisation industrielle importée et la robotique d'inspection de la sécurité."
+      ],
+      "intro_tr": [
+        "Bahreyn'deki robotik, üniversite mühendisliği eğitimi, STEM yetenek gelişimine ve yerli robotik üretiminden ziyade endüstriyel / liman otomasyonuna odaklanmıştır. Akademik çalışma Bahreyn Üniversitesi (Mühhendislik ve Bilgisayar Bilgisayarları Koleji) ve Bahreyn Politeknik'in mühendislik ve mekatronik programlarında demirlenmiştir.",
+        "Uygulan AI ve robotik yenilikleri, Nasser Sanal Zekilik Araştırma ve Geliştirme Merkezi (NAIRDC) ve Tamkeen (İş Fonu) tarafından ulusal işgücü fonları tarafından daha da desteklenir. Bu fonlar teknik eğitim ve kurumsal dijitalleşmeyi destekler.",
+        "Büyük endüstriyel işverenler - Aluminium Bahrain (Alba) ve APM Terminals Bahrain'ın Khalifa Bin Salman Limanında - ithalat endüstriyel otomasyon ve güvenlik denetimi robotlarını kullanıyorlar."
+      ],
+      "intro_ckb": [
+        "ڕۆبۆتیک لە بەحرەین لە پەروەردەی ئەندازیاری زانکۆ، گەشەپێدانی بەهرەی STEM و ئۆتۆماتیزەی پیشەسازی/بەدەرگەکان زیاترە لە بەرهەمهێنانی ڕۆبۆتیک لە ناوخۆی وڵات.",
+        "داهێنانەکانی هوشیاری دەستکرد و ڕۆبۆتیک لە لایەن ناوەندی توێژینەوە و گەشەپێدانی زانیاری دەستکردی ناسر (NAIRDC) و پاڵپشتیکردنی هێزی کار لە لایەن تامکین (مەیدانی کار)ەوە، کە پاڵپشتی لە بواری ڕاهێنانی تەکنیکی و دیجیتاڵیزاسیۆنی کۆمپانیاکان دەکات.",
+        "خاوەنکارە پیشەسازییە گەورەکان - وەک آلومینیۆم بەحرەین (Alba) و APM Terminals بەحرەین لە بەندەری خەلیفە بن سەلمان - ڕۆبۆتیکی ئۆتۆماتیزمی پیشەسازی و پشکنینی سەلامەتی هاوردەکراو بەکاردەهێنن."
       ]
     },
     "embodied-ai": {
@@ -4279,7 +4729,10 @@
             "سیاسەتی نەتەوەیی بۆ هەورە یەکەم و بەڕێوەبردنی بواری هوشیاریی هونەریی لە کەرتی گشتی",
             "شاری عیسا / ماناما",
             "دەسەڵاتی دیجیتاڵی نیشتمانی چالاک"
-          ]
+          ],
+          "name_fr": "Autorités de l'information et du gouvernement électronique (iGA) - Cloud-First & AI",
+          "name_tr": "Bilgi ve E-Hükümet Yetkililiği (iGA) - Bulut-İlk & AI",
+          "name_ckb": "دەزگای زانیاری و حکومەتی ئەلیکترۆنی (iGA) - Cloud-First & AI"
         },
         {
           "name_en": "AWS Middle East (Bahrain) Region & Amazon Bedrock",
@@ -4309,7 +4762,10 @@
             "یەکەمین ناوچەی هەورەشیاری لە ڕۆژهەڵاتی ناوەڕاست + پلاتفۆرمی داهێنانی ئەژمارە هونەریی",
             "بەحرەین (باشوور-١)",
             "لە ساڵی 2019ەوە دەستپێکردووە؛ Bedrock بە iGA دەستپێکردووە"
-          ]
+          ],
+          "name_fr": "AWS région du Moyen-Orient (Bahraïn) et Amazon Bedrock",
+          "name_tr": "AWS Ortadoğu (Bahrain) Bölgesi & Amazon Bedrock",
+          "name_ckb": "AWS ڕۆژهەڵاتی ناوەڕاست (بەحرەین) ناوچەی & Amazon Bedrock"
         },
         {
           "name_en": "Bahrain FinTech Bay & EDB Tech Ecosystem",
@@ -4339,7 +4795,10 @@
             "ئینکوباسی دەستپێکردنی کاریکردووی ئای (بە تایبەتی دارایی و کاریکردووی ئیتیج)",
             "ماناما",
             "ناوەندی چالاک و ناوچەیی فینتەک و ئەژمارکردنی ئەژمار"
-          ]
+          ],
+          "name_fr": "Bahreïn FinTech Bay et l'écosystème technologique EDB",
+          "name_tr": "Bahreyn FinTech Bay & EDB Teknoloji Ekosistemi",
+          "name_ckb": "کۆری فین تەک و ئیدب تەک ئێکۆسیستم"
         }
       ],
       "facts_en": [
@@ -4409,6 +4868,21 @@
           "title": "بەرنامە و هەور سەرەتا",
           "text": "سوودێکی بەراوردی بەحەرەین لە بواری هوشیارییە، چڵکی یاسایی، بانکی کراوەیە و کەمی خەمی کۆمپیوتەری هەورامی AWS لەبری بەرهەمهێنانی ئامێرە رۆڤۆتیکەکان."
         }
+      ],
+      "intro_fr": [
+        "L'IA incarnée et la robotique humanoïde ne sont pas fabriquées à l'intérieur du pays. En tant que centre financier et cloud agile de l'île, le Bahreïn a délibérément concentré ses investissements nationaux en IA sur les logiciels, la fintech, l'IA générative du secteur public et l'infrastructure cloud hyperscale.",
+        "L'Autorité de l'information et du gouvernement électronique (iGA) a été le pionnier de la politique Cloud-First du CCG, ancrée par la région AWS Moyen-Orient (Bahrain) (`me-south-1`), qui s'est étendue pour lancer des services d'IA générative Amazon Bedrock en partenariat avec iGA.",
+        "Tout déploiement physique ou d'IA incorporé à court terme à Bahreïn devrait être effectué par l'intermédiaire d'inspections industrielles importées, d'automatisation portuaire ou de pilotes de services d'hôtellerie plutôt que par la fabrication de matériel domestique."
+      ],
+      "intro_tr": [
+        "Embodied AI ve humanoid robotikler Bahreyn'de yerli olarak üretilmez. Hileli bir ada finansal ve bulut merkezi olarak, Bahreyn ulusal AI yatırımlarını bilerek yazılım, fintech, kamu sektöründe üreticisi olan AI ve hiper ölçekli bulut altyapısına yoğunlaştırmıştır.",
+        "Bilgi ve E-Hükümet Yetkililiği (iGA), AWS Ortadoğu (Bahrain) Bölgesi (`me-güneş-1`) tarafından desteklenen GCC'nin Bulut-İlk Politikasına öncülük etti ve bu, iGA ile ortaklıkta Amazon Bedrock üreticisi AI hizmetlerini başlatmak için genişledi.",
+        "Bahreyn'de herhangi bir kısa vadeli fiziksel veya bedenleşmiş AI dağıtımının, yerel donanım üretiminden ziyade ithalatlı endüstriyel denetim, liman otomasyonu veya misafirperverlik hizmet pilotları yoluyla gerçekleşmesi bekleniyor."
+      ],
+      "intro_ckb": [
+        "بەھەڕەین وەک ناوەندێکی دارایی و هەورامیی دوورگەیەکی چڵک، بەھەڕەین بە مەبەستی چڕکردنەوەی وەبەرهێنانی نەتەوەیی لە بواری ئەلیکترۆنیی لە بواری نەرمەکاڵا، فینتەک، ئەلیکترۆنیی بەرهەمهێنەری کەرتی گشتی و ژێرخانی هەورامیی فرە بەرزی.",
+        "دەسەڵاتی زانیاری و حکومەتی ئەلیکترۆنی (iGA) پێشمەرگەی سیاسەتی هەورامی یەکەمی کۆمەڵەی کەنداو بوو، کە لەلایەن ناوچەی AWS ڕۆژهەڵاتی ناوەڕاست (بەحرەین) (`me-south-1`)ەوە بەسترا بوو، کە فراوانتر بوو بۆ راهێنانی خزمەتگوزارییەکانی ئەلیکترۆنی دروستکەرەوەی ئەلیکترۆنیی Amazon Bedrock بە هاوبەشی لەگەڵ iGA.",
+        "پێشبینی دەکرێت هەر دامەزراندنیەکی فزیکی یا بەدیلکردنی ئەژمارە زیرەکەکان لە بەحرەین لەڕێگەی پشکنینی پیشەسازی هاوردەکراو، ئۆتۆماتیزەکردنی بەندەرەکان، یان فڕۆکەوانانی خزمەتگوزاری میوانپەروەریەوە بێت نەک بەرهەمهێنانی ئامێرە ناوخۆییەکان."
       ]
     },
     "lab-grown-diamonds": {
@@ -4470,7 +4944,10 @@
             "تاقیگەی تاقیکردنەوەی ئەڵماس و مرواردە",
             "ناوەندی بازرگانی جیهانی بەحرەین، ماناما",
             "بڕوانامەی سەربەخۆی موڵکی سروشتی و بەردی ڕەنگاوڕەنگ و ئەڵماسە سروشتیەکان و بەردی بەرهەمهێنراوەکانی تاقیگە"
-          ]
+          ],
+          "name_fr": "DANAT (Institut bahreïn pour les perles et pierres précieuses)",
+          "name_tr": "DANAT (Bahrain İnstitüsü İncilerin ve Taşların)",
+          "name_ckb": "دانات (ئینستیتۆی بەهەڕای بۆ موێر و بەردی گرانبەها)"
         },
         {
           "name_en": "Jewellery Arabia",
@@ -4500,7 +4977,10 @@
             "یەکەمین پێشانگای ساڵانەی زیوەری نایاب",
             "پێشانگای جیهان بەحرەین، ساکیر · نوامبر",
             "سەدان خانووی جیهانی بۆ فرۆشتنی بەرگ و ئەڵماس"
-          ]
+          ],
+          "name_fr": "Jeuillaire Arabie",
+          "name_tr": "Zevrenler Arapistan",
+          "name_ckb": "جوتیارەکان عەرەبستان"
         },
         {
           "name_en": "MOIC — Precious Metals & Gemstones Testing Directorate",
@@ -4530,7 +5010,10 @@
             "هەڵسەنگاندن و دیاریکردنی شوێنەکان و فەرمانی ١٠/١٩٩٠ جێبەجێکردنی",
             "ماناما",
             "پەیامکردنی زێڕ، قەدەغەکردنی موچە گۆشەگێرییەکان و ئاشکراکردنی بەردی گرانبەهای ڕاستگۆ"
-          ]
+          ],
+          "name_fr": "MOIC - Direction des essais des métaux précieux et des pierres précieuses",
+          "name_tr": "MOIC - Değerli Metaller ve Taşlar Test Direktörü",
+          "name_ckb": "مۆئیس - بەڕێوەبەرایەتی تاقیکردنەوەی فلزە گرانبەهاکان و بەردە گرانبەهاکان"
         }
       ],
       "facts_en": [
@@ -4629,6 +5112,21 @@
           "title": "پشکنینی سەربەخۆی ئەڵماس لە دانات",
           "text": "کڕوان لە بەحرەین دەتوانن ئەڵماسە هەڵاواردراوەکان یان داناواردراوەکان بنێرن بۆ دانات لە ماناما بۆ دڵنیابوون لە سەرچاوەی سروشتی بەرامبەر بە بەرهەمی تاقیگەی."
         }
+      ],
+      "intro_fr": [
+        "L'identité de la bijouterie du Bahreïn est uniquement ancrée par les perles naturelles du Golfe Arabe et l'exposition annuelle Jewellery Arabia à l'Exposition World Bahrain - l'une des montres de luxe et des salons de commerce de diamants naturels les plus prestigieux du Moyen-Orient. 10 de 1990, le Bahreïn interdit strictement l'importation et la vente commerciales de perles cultivées pour protéger son patrimoine naturel de perles.",
+        "Pour les diamants, les acheteurs de bijoux de Bahreïn préfèrent fortement les diamants naturels et l'or 21K marqué par le hall. Les diamants cultivés en laboratoire ne sont pas illégaux, mais ils occupent une niche de détail très petite et doivent être divulgués de manière transparente sur les factures en vertu des règlements de test des métaux précieux et des pierres précieuses du ministère de l'Industrie et du Commerce (MOIC).",
+        "Le Bahreïn accueille également le DANAT (l'Institut Bahreïn pour les Perles et les Pierres précieuses), un laboratoire mondialement respecté à Manama qui offre des tests indépendants pour les perles naturelles, les diamants naturels et le dépistage des diamants synthétiques/cultivés en laboratoire."
+      ],
+      "intro_tr": [
+        "Bahreyn'in mücevher kimliği doğal Arap Körfezi incileri ve yıllık Jewellery Arabia sergisi ile benzersiz bir şekilde bağlanmıştır. Bahreyn, doğal inciler mirasını korumak için kültürel incilerin ticari ithalatını ve satılmasını kesinlikle yasaklıyor.",
+        "Bahreyn'in güzel mücevherler alıcıları elmaslar için doğal elmasları ve 21K altınları şiddetle tercih ederler. Laboratuvar yetiştirilen elmaslar yasadışı değildir, ancak çok küçük bir perakende nişesini oluşturuyor ve Sanayi ve Ticaret Bakanlığı (MOIC) Değerli Metaller ve Mücevherler Testleme düzenlemeleri uyarınca faturalarda şeffaf olarak açıklanmalıdır.",
+        "Bahreyn ayrıca Manama'da doğal inciler, doğal elmaslar ve sentetik/laboratör yetiştirilen elmasların incelemesi için bağımsız testler sunan küresel olarak saygın bir laboratuvar olan DANAT'e (Bahreyn İnstitüsü) ev sahipliği yapıyor."
+      ],
+      "intro_ckb": [
+        "ناسنامەی جواهرەکانی بەحرەین بە شێوەیەکی تایبەت لە لایەن مرواری سروشتی کەنداوی عەرەبی و پێشانگای ساڵانەی جواهرەکانی عەرەبی لە پێشانگای جیهانی بەحرەین - یەکێک لە گرینگترین کاتژمێرە لوکس و پێشانگاکانی بازرگانی ئەڵماسە سروشتییەکانی ڕۆژهەڵاتی ناوەڕاست - بەستراوە. 10 لە 1990 دا، بەحرەین بە توندی قەدەغەی هاوردە و فرۆشتنی بازرگانی مرواردە کشتوکاڵییەکان دەکات بۆ پاراستنی میراتە سروشتییەکەی مرواردە.",
+        "بۆ ئەڵماس، کڕیارانی زیوەری جوان لە بەحرەین زۆر زۆر حەز لە ئەڵماسە سروشتییەکان و زێڕە 21Kی دیاریکراو دەکەن. ئەڵماسە بەرهەمهێنراوەکانی تاقیگ نایاسایی نین، بەڵام لە ناوەندێکی بچوکدا دەژین و دەبێت بە شێوەیەکی شەفاف لەسەر فاکۆنتەکان بە پێی یاساکانی تاقیکردنەوەی فلزە گرانبەها و بەردەکانی وەزارەتی پیشەسازی و بازرگانی (MOIC) ئاشکرا بکرێن.",
+        "بەحرەین هەروەها میوانداری دانات (ئینستیتۆی بەحرەین بۆ موچە و بەرگییە گرانبەهاکان) یە، تاقیگەیەکی جیهانییە لە ماناما کە تاقیکردنەوەی سەربەخۆی بۆ مروچەکانی سرووشتی، ئەڵماسە سروشتییەکان و پشکنینی ئەڵماسە دەستکردەکان/لە تاقیگەکان پێشکەش دەکات."
       ]
     },
     "sovereign-ai": {
@@ -4687,7 +5185,10 @@
             "هەورە بەرزە لە ناو وڵات و ژنای",
             "هاوبەشی خزمەتگوزارییەکانی وێب لە ئامازۆن / iGA",
             "3 ناوچەی بەردەستبوون لە بەحرەین؛ میوانداری Amazon Bedrock بۆ بارەگاکانی کاری جیێنای سەربەخۆی ناوخۆیی دەکات"
-          ]
+          ],
+          "name_fr": "AWS région du Moyen-Orient (Bahrain) (sud-est-1) et Amazon Bedrock",
+          "name_tr": "AWS Ortadoğu (Bahrain) Bölgesi (me-south-1) & Amazon Bedrock",
+          "name_ckb": "AWS ڕۆژهەڵاتی ناوەڕاست (بەحرەین) ناوچەی (نێر-باشوور-1) و ئامازۆن بێدروک"
         },
         {
           "name_en": "Information & eGovernment Authority (iGA)",
@@ -4717,7 +5218,10 @@
             "ستراتیژی نیشتمانی هەورە یەکەم و هوشیاری ئەهلی",
             "حکومەتی بەحرەین",
             "پێشەنگ لە گۆڕانكاریی دیجیتاڵی نیشتمانی، كۆچكردنی هەورە حکومیەكان و بەڕێوەبردنی ئەلیكترۆنیی"
-          ]
+          ],
+          "name_fr": "Autorités de l'information et du gouvernement électronique (iGA)",
+          "name_tr": "Bilgi ve E-Hükümet Vakfı (iGA)",
+          "name_ckb": "دەزگای زانیاری و حکومەتی ئەلیکترۆنی (iGA)"
         },
         {
           "name_en": "Personal Data Protection Authority (PDPA — Law No. 30/2018)",
@@ -4747,7 +5251,10 @@
             "ڕێکخەری تایبەتمەندی و سەروەریی زانیاری",
             "وەزارەتی داد / PDPA بەحرەین",
             "جێبەجێکردنی یاسای پاراستنی زانیارییە کەسییەکان لە بەحرەین لەگەڵ GDPR و یاساکانی گواستنەوەی سنووری"
-          ]
+          ],
+          "name_fr": "Autorités de protection des données à caractère personnel (PDPA - Loi no 30/2018)",
+          "name_tr": "Kişisel Veriler Koruma Yetkililiği (PDPA - 30/2018 sayılı yasa)",
+          "name_ckb": "دەزگای پاراستنی زانیارییە کەسییەکان (PDPA - یاسای ژمارە 30/2018)"
         },
         {
           "name_en": "Bahrain Cloud Data Jurisdiction Law (Law No. 56 of 2018)",
@@ -4777,7 +5284,10 @@
             "داهێنانی یاسایی هەورامی سەروەری",
             "شانشینی بەحرەین",
             "ڕێگە بە دامەزراوە بیانییەکان دەدات کە لە ناوەندە داتایەکانی بەحرەین دا میوانداری دەکەن، یاسای داتای وڵاتەکەیان جێبەجێ بکەن"
-          ]
+          ],
+          "name_fr": "Loi sur la compétence en matière de données dans le cloud de Bahreïn (loi no 56 de 2018)",
+          "name_tr": "Bahreyn Bulut Verileri Yönetim Kuralı (2018 No 56 Kanun)",
+          "name_ckb": "یاسای دەسەڵاتی زانیاریی هەورامان لە بەحرەین ( یاسای ژمارە 56 لە ساڵی 2018)"
         },
         {
           "name_en": "National Cyber Security Centre (NCSC Bahrain)",
@@ -4807,7 +5317,10 @@
             "خۆڕاگریی سایبری نیشتمانی",
             "NCSC بەحرەین",
             "پێدانی پێوەرە نەتەوەییەکانی سەلامەتی سایبری بۆ ژێرخانی گرنگ، سیستەمی هەور و هوشیاری ئەهلی"
-          ]
+          ],
+          "name_fr": "Centre national de cybersécurité (CNSB Bahreïn)",
+          "name_tr": "Ulusal Siber Güvenlik Merkezi (NCSC Bahrain)",
+          "name_ckb": "سەنتەری نیشتمانیی ئەمنییەتی سایبری (NCSC Bahrain)"
         }
       ],
       "facts_en": [
@@ -4903,6 +5416,21 @@
           "title": "یاسای سەروەری PDPL و هەور",
           "text": "بەحرەین یاسای ژمارە 30ی ساڵی 2018 (PDPL) لەگەڵ یاسای ژمارە 56ی ساڵی 2018 (دەولەتانی زانیاریی هەورامان) پێکەوە گرێداوە بۆ ڕاکێشانی بارەگاکانی کاری هەورامی ناوچەیی."
         }
+      ],
+      "intro_fr": [
+        "Le Bahreïn a été le premier pays du Moyen-Orient à adopter une politique nationale officielle de Cloud-First et à accueillir une région cloud hyperscale mondiale - AWS Middle East (Bahreïn) (`me-south-1`), lancée en 2019. Au lieu de construire un LLM souverain autonome, le modèle d'IA souverain de Bahreïn met l'accent sur la résidence des données cloud dans le pays, la loi moderne sur la protection des données et l'IA réglementée du secteur financier / public.",
+        "L'Autorité de l'information et du gouvernement électronique (iGA) s'est associée à AWS pour lancer des services d'IA génératifs Amazon Bedrock dans la région de Bahreïn, permettant aux ministères et aux entreprises de gérer des modèles de fondation sans que les données quittent le Royaume.",
+        "La souveraineté des données et la confidentialité sont ancrées par la loi bahreïnienne sur la protection des données personnelles (PDPL, loi no 30 de 2018), appliquée par l'Autorité de protection des données personnelles (PDPA), ainsi que par la loi sur la juridiction des données (loi no 56 de 2018), qui permet de régir les données étrangères hébergées dans le cloud sous sa juridiction d'origine."
+      ],
+      "intro_tr": [
+        "Bahreyn, 2019 yılında başlatılan AWS Ortadoğu (Bahreyn) (`me-güneş-1`), küresel bir hiper ölçekli bulut bölgesini (hiper ölçekli bir bulut bölgesini) evlat edinmek için resmi bir ulusal Bulut İlk Politikasını benimsemiş Orta Doğu'daki ilk ülke oldu. Bahreyn'in egemen AI modeli bağımsız bir egemen LLM kurmak yerine, ülkedeki bulut verileri ikamet, modern veri koruma yasası ve düzenlenmiş finansal / kamu sektörü AI'ye önem verir.",
+        "Bilgi ve E-Hükümet Yetkililiği (iGA), AWS ile işbirliği yaparak, Bakanlıkların ve işletmelerin, Krallığı terk etmeden temel modelleri çalıştırmalarını sağlayan Amazon Bedrock üreticisi AI hizmetlerini Bahreyn bölgesinde başlatmak için işbirliği yaptı.",
+        "Verilerin egemenliği ve gizlilik, kişisel veriler koruma yetkili (PDPA) tarafından uygulanan Bahreyn'in Kişisel Veriler Koruma Yasası (PDPL, 2018 sayılı 30 sayılı Kanun) ile birlikte, bulutda barındırılan yabancı verilerin kendi yurisdiksiyonunun altında yönetilmesini sağlayan Veriler Yönetimi Yasası (Yasal No. 56 sayılı 2018) ile bağlantılıdır."
+      ],
+      "intro_ckb": [
+        "بەحرەین یەکەم وڵاتی ڕۆژهەڵاتی ناوەڕاست بوو کە سیاسەتی فەرمیی نەتەوەیی بۆ هەورە یەکەمی پەسەند کرد و میوانداری ناوچەیەکی جیهانیی هەورە بەرزە - AWS ڕۆژهەڵاتی ناوەڕاست (بەحرەین) (`me-south-1`) بوو، کە لە ساڵی 2019دا دەستپێکرد. لەبری دروستکردنی LLM سەربەخۆیی، مۆدێلی AI سەربەخۆیی بەحرەین جەخت لەسەر نیشتەجێبوونی داتای هەوری وڵات، یاسای هاوچەرخی پاراستنی داتاکان و سیستمی AI دارایی و کەرتی گشتی دەکات.",
+        "ئاژانسی زانیاری و حکومەتی ئەلیکترۆنی (iGA) هاوکار بوو لەگەڵ AWS بۆ راهێنانی خزمەتگوزاریی ئەلیکترۆنیی بەرهەمهێنانی ئەلیکترۆنیی Amazon Bedrock لە ناو ناوچەی بەحرەین، ئەمەش وایکردوە وەزارەت و کۆمپانیاکان مۆدێلی دامەزراوەیی بەڕێوەبگرن بەبێ ئەوەی زانیارییەکان لە شانشینە جێبهێڵن.",
+        "سەروەریی و تایبەتمەندیی زانیاری لە لایەن یاسای پاراستنی زانیارییە کەسییەکان (PDPL، یاسای ژمارە 30ی ساڵی 2018) ی بەحرەینەوە جێگیر دەکرێت، کە لەلایەن دەسەڵاتی پاراستنی زانیارییە کەسییەکانەوە جێبەجێ دەکرێت، هاوکات لەگەڵ یاسای دەسەڵاتی زانیارییەکان (قانون ژمارە 56ی ساڵی 2018) کە ڕێگە دەدات کە زانیارییە بیانییەکانی کە لە هەورادا میوانداری دەکرێت لەژێر دەسەڵاتی ناوخۆی وڵاتەکەیدا بەڕێوە بچێت."
       ]
     },
     "camel-racing": {
@@ -4964,7 +5492,10 @@
             "حەوشەی مۆڵەتی تۆڵ",
             "جەنابیە، پارێزگای باکوور",
             "ماڵی سەدان تۆڕی عەرەبی؛ کاتەکانی سەردانیکردنی گشتیی خۆڕایی بۆ خێزانەکان و گەشتیاران"
-          ]
+          ],
+          "name_fr": "La ferme royale des chameaux (Janabiyah)",
+          "name_tr": "Kraliyet Devel Çiftliği (Janabiyah)",
+          "name_ckb": "کێڵگەی شاڵەتی تۆڵە (جانابیا)"
         },
         {
           "name_en": "Rashid Equestrian & Horseracing Club (REHC)",
@@ -4994,7 +5525,10 @@
             "شوێنی پێشبڕکێی سەرەکایەتیی میراتی بەحرەین (شۆڕەکان)",
             "ساکیر، باشووری بەحرەین",
             "سازدانی وەرزی ڕەسبی ڕەسبییە تەواو و عەرەبییەکانی زستان"
-          ]
+          ],
+          "name_fr": "Rashid Equestrian & Horse Racing Club (REHC)",
+          "name_tr": "Rashid Atçılı ve At Yarışları Kulübü (REHC)",
+          "name_ckb": "یانەی ڕەشید ئەسپ و ڕەسەن (REHC)"
         },
         {
           "name_en": "Bahrain Royal Equestrian and Endurance Federation (BREEF)",
@@ -5024,7 +5558,10 @@
             "فیدراسیۆنی نیشتمانی خۆڕاگری و سواری",
             "شارۆچکەی خۆڕاگری نێودەوڵەتی بەحرەین، ساکیر",
             "سەرپەرشتی پاڵەوانێتیەکانی پاڵەوانێتی خۆڕاگریی بیابانەکانی بەحرەین دەکات"
-          ]
+          ],
+          "name_fr": "La Fédération royale de l'équitation et de l'endurance de Bahreïn (BREEF)",
+          "name_tr": "Bahreyn Kraliyet Atcılık ve Tahammül Federasyonu (BREEF)",
+          "name_ckb": "فیدراسیۆنی شاھایەتیی سوارکردن و خۆڕاگریی بەحرەین (BREEF)"
         }
       ],
       "facts_en": [
@@ -5123,19 +5660,40 @@
           "title": "گەیشتن بە ڕیزەکانی تۆپەکان",
           "text": "گەشتیارانی بەحرەین کە دەیانەوێت بەشداری لە کێبڕکێیە گەورەکانی تۆڵەباز بکەن بە ئاسانی دەتوانن بە ڕێگای شا فەہدەوە گەشت بکەن بۆ پارێزگای ڕۆژهەڵاتی عەرەبستان یان بە فڕۆکەوە ٤٠ خولەک بەرەو دوحە (ال شاهانیە) بڕۆن."
         }
+      ],
+      "intro_fr": [
+        "Bien que les chameaux fassent partie du plus vaste patrimoine arabe de Bahreïn, le royaume insulaire n'accueille pas de circuits de course de chameaux professionnels à grande échelle comparables à Al Shahaniya (Qatar), Al Marmoom (Émirats arabes unis) ou Taif (Arabie saoudite). Le sport de course traditionnel de Bahreïn est la course à chevaux - ancré par le Rashid Equestrian & Horse Racing Club et la Fédération royale de l'équitation et de l'endurance de Bahreïn (BREEF).",
+        "Pour les visiteurs intéressés par le patrimoine du chameau de Bahreïn, la principale destination vérifiée est la ferme royale du chameau à Janabiyah (gouvernement du Nord), où se trouvent des centaines de chameaux arabes gardés sous le patronage royal et ouverts gratuitement au public.",
+        "Les propriétaires de chameaux bahreïnens et les passionnés du patrimoine qui participent à des courses de chameaux à grande échelle participent généralement aux festivals d'hiver de la province orientale de l'Arabie saoudite voisine, du Qatar ou des Émirats arabes unis."
+      ],
+      "intro_tr": [
+        "Develer Bahreyn'in daha geniş Arap mirasının bir parçası olsa da, ada krallığı, Al Shahaniya (Qatar), Al Marmoom (ABE) veya Taif (Saudi Arabistan) gibi büyük ölçekli profesyonel deve yarışları çevresini oturtmuyor. Bahreyn'in karakterize geleneksel yarış sporunun at yarışları olduğunu - Rashid Atlı ve Atlı Yarış Kulübü ve Bahreyn Kraliyet Atlı ve Tahammül Federasyonu (BREEF) tarafından desteklenmektedir.",
+        "Bahreyn'in deve mirasına ilgi gösteren ziyaretçiler için, en doğrulanmış yer Janabiyah'daki Royal Camel Farm (Kuzey Governorate), kral patronu altında bakılan ve halka ücretsiz olarak açılan yüzlerce Arap deveye ev sahipliği yapmaktadır.",
+        "Büyük ölçekli deve yarışlarında yarışan Bahreynli deve sahipleri ve miras meraklıları genellikle komşu Suudi Arabistan'ın Doğu İlçesi, Katar veya BAE kış festivallerinde katılır."
+      ],
+      "intro_ckb": [
+        "لە کاتێکدا تۆڕەکان بەشێکن لە میراتی عەرەبی فراوانتر لە بەحرەین، پاشایەتی دوورگەکان میوانداری بازنەکانی پێشبڕکێی تۆڕە پیشەیی گەورە نییە وەک ئەل شاهیانیا (کاتار) ، ئەل مەرمووم (ئومارات) یان تایف (سعودیە). وەرزشی شارەزایی شارەزایی بەحرەین ڕەسەن و ڕەسەنە - کە لەلایەن یانەی ڕەشید ئەسپ و ڕەسەن و فیدراسیۆنی شاژی بەحرەین لە ڕەسەن و خۆڕاگری (BREEF) دا بەستراوە.",
+        "بۆ گەشتیارانی ئارەزوومەند لە میراتە تۆمییەکانی بەحرەین، شوێنی سەرەکیی دڵنیایی پێدرا بریتییە لە کێڵگەی شاڵەتی تۆمی لە جەنابی (گۆڤەرانیەتی باکوور) ، کە شوێنی سەدان تۆمی عەرەبییە کە لەژێر پاراستنی شاڵەتییەوە پارێزراوە و بەخۆڕایی بۆ گشتی کراوەیە.",
+        "خاوەن جامی بەحرەین و حەزدانیان بۆ شوێنەوار کە لە کێبڕکێی گەورەی جامی بەشداری دەکەن، بە شێوەیەکی ئاسایی بەشداری فێستیڤاڵەکانی زستان لە پارێزگای ڕۆژهەڵاتی عەرەبستان، قەتەر، یان ئیمارات دەکەن."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Bahreïn",
-    "capital": "Manama"
+    "capital": "Manama",
+    "intro": "Bahreïn est un royaume insulaire situé dans le golfe d'Arabie, relié à l'Arabie saoudite par la cause du roi Fahd. Sa capitale est Manama, et le pays a une longue histoire de perle et de commerce maritime.",
+    "photo": "Baie du Bahreïn, Manama"
   },
   "country_meta_tr": {
     "name": "Bahreyn",
-    "capital": "Manama"
+    "capital": "Manama",
+    "intro": "Bahreyn, Arap Körfezi'nde bulunan bir ada krallığıdır ve Kral Fahd Kausway ile Suudi Arabistan'a bağlıdır.",
+    "photo": "Bahrain Körfezi, Manama"
   },
   "country_meta_ckb": {
     "name": "بەحرەین",
-    "capital": "مەنامە"
+    "capital": "مەنامە",
+    "intro": "بەحرەین پاشایەتییەکی دوورگەییە لە کەنداوی عەرەبی، بە ڕێگای پاشای فەہدەوە بە عەرەبستانەوە بەستراوە. پایتەختی مانامایە و وڵاتەکە مێژوویەکی درێژەی هەیە لە بازرگانی مرواردە و دەریایی.",
+    "photo": "کەنداوی بەحرەین، ماناما"
   }
 }

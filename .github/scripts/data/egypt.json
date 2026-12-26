@@ -56,7 +56,10 @@
             "میراتی جیهانیی یونیسکۆ (1979)",
             "گیزا",
             "پیرامیدەکانی گەورەی گیزە، سپینکس، پیرامیدەکانی سەقەرە و داخسور"
-          ]
+          ],
+          "name_fr": "Memphis et sa nécropole: les champs des pyramides de Gizeh à Dahshur",
+          "name_tr": "Memphis ve Nekropolü - Giza'dan Dahshur'a kadar Piramit Alanları",
+          "name_ckb": "مێمفیس و نەقروپۆڵی - کێڵگە پیرامیدەکان لە گیزە تا داخشوور"
         },
         {
           "name_en": "Ancient Thebes with its Necropolis",
@@ -86,7 +89,10 @@
             "میراتی جیهانیی یونیسکۆ (1979)",
             "لێکسۆر",
             "پەرستگای کارناک و لوکسۆر، دۆڵی پاشاکان و دۆڵی شاژن"
-          ]
+          ],
+          "name_fr": "L'ancienne Thèbes avec sa nécropole",
+          "name_tr": "Antik Tebes ve Nekropolis",
+          "name_ckb": "تێبای کۆن و نەقروپۆڵی"
         },
         {
           "name_en": "Historic Cairo",
@@ -116,7 +122,10 @@
             "میراتی جیهانیی یونیسکۆ (1979)",
             "قاهیرە",
             "ئەلئەزحەر، قەڵای سەلاحەدین، مزگەوتی ئیبن تولون و گەڕەکی فاتیمیدی-ماملۆک"
-          ]
+          ],
+          "name_fr": "Le Caire historique",
+          "name_tr": "Tarihi Kahire",
+          "name_ckb": "قاھیرەی مێژوویی"
         },
         {
           "name_en": "Nubian Monuments from Abu Simbel to Philae",
@@ -146,7 +155,10 @@
             "میراتی جیهانیی یونیسکۆ (1979)",
             "ئاسوان",
             "پەرستگای بەردەپڕاوی ڕامسسی دووەم لە ئەبو سمبیل و پەرستگای ئایسیس لە فیلا"
-          ]
+          ],
+          "name_fr": "Monuments nubiens d'Abou Simbel à Philae",
+          "name_tr": "Abu Simbel'den Philae'ye Nübya Anıtları",
+          "name_ckb": "شوێنەوارەکانی نیوبیا لە ئەبو سمبلەوە بۆ فیلا"
         },
         {
           "name_en": "Saint Catherine Area",
@@ -176,7 +188,10 @@
             "میراتی جیهانیی یونیسکۆ (2002)",
             "باشووری سینای",
             "خانووی پیرۆزی کاترین یۆنانی ئۆرتۆدۆکس لە سەدەی شەشەم لەژێر چیای سینا"
-          ]
+          ],
+          "name_fr": "Zone de Sainte Catherine",
+          "name_tr": "Saint Catherine Bölgesi",
+          "name_ckb": "ناوچەی سانت کاترین"
         },
         {
           "name_en": "Abu Mena",
@@ -206,7 +221,10 @@
             "میراتی جیهانیی یونیسکۆ (1979)",
             "پارێزگای ئەسکەندریا",
             "شاری حاجیانی سەرەتای مەسیحی لەسەر گۆڕی پیرۆزه مینا دروستکرا"
-          ]
+          ],
+          "name_fr": "Abu Mena",
+          "name_tr": "Abu Mena",
+          "name_ckb": "ئەبو مینا"
         },
         {
           "name_en": "Wadi Al-Hitan (Whale Valley)",
@@ -236,7 +254,10 @@
             "میراتی سروشتی یۆنەسکۆ (2005)",
             "فایۆم",
             "شوێنە باڵیۆنۆلۆژیەکەی کراوەی کە حەشاردەدانی کەلوپەلی باڵیونەکانی ئەورووسیفەی ئێوزیفەی فۆسایل کراون"
-          ]
+          ],
+          "name_fr": "Wadi Al-Hitan (Vallée des baleines)",
+          "name_tr": "Wadi Al-Hitan (Başkabalık Vadisi)",
+          "name_ckb": "وادی ئەلهیتان (دالی باڵند)"
         },
         {
           "name_en": "Grand Egyptian Museum (GEM)",
@@ -266,7 +287,10 @@
             "مۆزەخانەی نیشتمانی",
             "گیزا",
             "مۆزەخانەی شوێنەواریی هەڵگری کۆلێکسیۆنی توتانخامۆن لە نزیک بەرزایی گیزە"
-          ]
+          ],
+          "name_fr": "Le Grand Musée égyptien (GEM)",
+          "name_tr": "Büyük Mısır Müzesi (GEM)",
+          "name_ckb": "مۆسیۆمی گەورەی میسر (GEM)"
         },
         {
           "name_en": "National Museum of Egyptian Civilization (NMEC)",
@@ -296,7 +320,10 @@
             "مۆزەخانەی نیشتمانی",
             "فۆستات، قاهیرە",
             "ماڵى هۆڵى مۆمیایەکانى شاهانە و گالەرى کە درێژەى مێژووى پێش مێژووى تا میسرى نوێى تێدەپەڕێت"
-          ]
+          ],
+          "name_fr": "Musée national de la civilisation égyptienne (MNEC)",
+          "name_tr": "Mısır Medeniyeti Ulusal Müzesi (NMEC)",
+          "name_ckb": "مۆزەخانەی نیشتمانی شارستانیەتی میسر (NMEC)"
         },
         {
           "name_en": "Bibliotheca Alexandrina",
@@ -326,7 +353,10 @@
             "دامەزراوەی کولتووری و توێژینەوە",
             "ئەسکەندریا",
             "کتێبخانە و مۆزەخانە و پلەناتاریۆم و سەنتەری دەستنوسییەکان لە کۆرنشی ناوەندی ناوەڕاست"
-          ]
+          ],
+          "name_fr": "Bibliothèque Alexandrina",
+          "name_tr": "Bibliotheca Alexandrina",
+          "name_ckb": "کتێبخانەی ئەلیکساندرینا"
         }
       ],
       "facts_en": [
@@ -431,6 +461,18 @@
           "title": "بلیتکردنی فەرمی",
           "text": "بلیتی وەرگرتنی ئینتەرنێت بۆ شوێنەوار و مۆزەخانە گەورەکان لە ڕێگەی دەروازەی یەکلۆنۆمنتس.کام و شوێنەوارەکانی وەزارەتی گەشتوگوزار و کۆندا فرۆشراوە."
         }
+      ],
+      "intro_fr": [
+        "L'Égypte possède sept propriétés inscrites sur la liste du patrimoine mondial de l'UNESCO: six sites culturels couvrant les époques pharaonique, gréco-romaine, copte et islamique, ainsi que la vallée naturelle des fossiles de Wadi Al-Hitan (valée de la baleine) à Fayoum.",
+        "La conservation du patrimoine national et les opérations du musée sont supervisées par le ministère du Tourisme et des Antiquités et le Conseil suprême des Antiquités, ancré par les principales institutions culturelles, notamment le Grand Musée égyptien (GEM) à Gizeh, le Musée national de la civilisation égyptienne (MNEC) à Fustat et la Bibliothèque Alexandrina."
+      ],
+      "intro_tr": [
+        "Mısır, UNESCO Dünya Mirası Listesi'ne yer alan yedi mülkiyetten oluşmaktadır. Firavun, Yunan-Roma, Koptik ve İslam dönemlerini kapsayan altı kültürel alan ve Fayoum'daki Wadi Al-Hitan (Whale Valley) doğal fosil vadisi.",
+        "Ulusal miras koruma ve müzeler operasyonları, Gizza'daki Büyük Mısır Müzesi (GEM), Fustat'taki Ulusal Mısır Medeniyeti Müzesi (NMEC) ve Bibliotheca Alexandrina gibi büyük kültürel kurumlar tarafından bağlanan Turizm ve Antiklikler Bakanlığı ve Yüksek Antiklik Konseyi tarafından denetlenir."
+      ],
+      "intro_ckb": [
+        "میسر حەوت شوێنەوارەی لە لیستی میراتی جیهانیی یونسکۆ تۆمارکراوە - شەش شوێنە کەلتوریی لە سەردەمی فەڕۆنی، یۆنانی-رۆمانی، کۆپتی و ئیسلامیدا تێدایە، هەروەها دۆڵی فسیلی سروشتی وادی ئەلهیتان (دۆڵی باڵندەکان) لە فایوم.",
+        "کارەکانی پاراستنی شوێنەواری نیشتمانی و کۆنفڕاسیۆنی مۆزەخانەکان لەلایەن وەزارەتی گەشتوگوزار و کۆنە و ئەنجومەنی باڵای کۆنە، کە لەلایەن دامەزراوە فەرهەنگییە سەرەکییەکانەوە بەستراونەتەوە، لەوانە مۆسیۆمی گەورەی میسر (GEM) لە گیزە، مۆسیۆمی نیشتمانی شارستانیەتی میسر (NMEC) لە فۆستات، و Bibliotheca Alexandrina."
       ]
     },
     "international-schools": {
@@ -487,7 +529,10 @@
             "دیپلۆما ئەمریکی / IB",
             "مەادی، قاهیرە",
             "دامەزراوە لە ساڵی ١٩٤٥، ڕێکخراوی K-12 کە بە MSA و CIS مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_fr": "Le Collège américain du Caire (CAC)",
+          "name_tr": "Kahire Amerikan Koleji (CAC)",
+          "name_ckb": "کۆلێژی ئەمریکی قاهیرە (CAC)"
         },
         {
           "name_en": "The British International School in Cairo (BISC)",
@@ -517,7 +562,10 @@
             "دیپلومی بەریتانی (IGCSE) / IB",
             "شێخ زاید، گیزە",
             "دامەزراوە لە ساڵی ١٩٧٦، قوتابخانەی بێ قازانج کە لەلایەن COBIS و BSOەوە پشکنین دەکرێت"
-          ]
+          ],
+          "name_fr": "L'École internationale britannique du Caire (BISC)",
+          "name_tr": "Kahire'deki İngiliz Uluslararası Okul (BISC)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی بەریتانی لە قاهیرە (BISC)"
         },
         {
           "name_en": "New Cairo British International School (NCBIS)",
@@ -547,7 +595,10 @@
             "دیپلومی بەریتانی / IB",
             "قاهیرەی نوێ",
             "قوتابخانەی نێودەوڵەتی بێ قازانج کە لە ساڵی ١٩٧٨ دامەزراوە، مۆڵەتی CIS"
-          ]
+          ],
+          "name_fr": "École internationale britannique du Nouveau Caire (NCBIS)",
+          "name_tr": "New Cairo British International School (NCBIS)",
+          "name_ckb": "قوتابخانەی نوێی نێودەوڵەتی بەریتانی قاهیرە (NCBIS)"
         },
         {
           "name_en": "Malvern College Egypt (MCE)",
@@ -577,7 +628,10 @@
             "بەریتانی (IGCSE) / دیپلۆما IB / ئا-ئاستەکان",
             "قاهیرەی نوێ",
             "کەمپی خوشکی کۆلێژی مالڤێرن بەریتانیا؛ کۆبیس و بی ئێس ئۆ مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_fr": "Malvern College Égypte (MCE)",
+          "name_tr": "Malvern College Mısır (MCE)",
+          "name_ckb": "کۆلێژی مالڤێرن میسر (MCE)"
         },
         {
           "name_en": "Modern English School Cairo (MES Cairo)",
@@ -607,7 +661,10 @@
             "دیپلومی بەریتانی / ئەمریکی / IB",
             "قاهیرەی نوێ",
             "دامەزراوە لە ساڵی ١٩٩٠، سێ ڕێڕەوی نێودەوڵەتی هاوتا پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "École d'anglais moderne au Caire (MES Caire)",
+          "name_tr": "Modern İngilizce Okulu Kahire (MES Kahire)",
+          "name_ckb": "قوتابخانەی ئینگلیزی مۆدێرن قاهیرە (MES قاهیرە)"
         },
         {
           "name_en": "Lycée Français du Caire (LFC)",
@@ -637,7 +694,10 @@
             "نیشتمانیی فەڕەنسی (باکالۆریات)",
             "مەعدی، زامالەک و قاهیرەی نوێ",
             "قوتابخانەی پرۆگرامی فەرەنسی سەربە AEFE کە خزمەتگوزاری K-12 دەکات لە سێ کامپۆزدا"
-          ]
+          ],
+          "name_fr": "Lycée Français du Caire (LFC)",
+          "name_tr": "Fransız Kahire Lisesi (LFC)",
+          "name_ckb": "لیكسیۆی فەرەنسیی قەیری (LFC)"
         },
         {
           "name_en": "Deutsche Evangelische Oberschule (DEO)",
@@ -667,7 +727,10 @@
             "Abitur ئەڵمانی",
             "دۆککی، گیزا",
             "دامەزراوە لە ساڵی 1873؛ خوێندنگەی ئەڵمانی لە دەرەوەی وڵات بەفەرمی ناسراوە (ZfA)"
-          ]
+          ],
+          "name_fr": "La Deutsche Evangelische Oberschule (DEO) est une université de langue allemande.",
+          "name_tr": "Deutsche Evangelische Oberschule (DEO)",
+          "name_ckb": "قوتابخانەی ئیڤنجلیجی ئەڵمانی (DEO)"
         },
         {
           "name_en": "Schutz American School",
@@ -697,7 +760,10 @@
             "ئەمریکی / AP",
             "ئەسکەندریا",
             "دامەزراوە لە ساڵی 1924؛ کۆنترین قوتابخانەی نێودەوڵەتی ئەمریکی لە میسر، NEASC مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_fr": "École américaine Schutz",
+          "name_tr": "Schutz Amerikan Okulu",
+          "name_ckb": "قوتابخانەی شوتز ئەمریکی"
         }
       ],
       "facts_en": [
@@ -802,6 +868,18 @@
           "title": "خولی وەرگرتنی وەرزش",
           "text": "کەمپۆزە سەرەکییە قازانج نەکراوەکان وەک CAC، BISC، و LFC پەنجەرەی وەرگرتنیان لە نێوان مانگی ئۆکتۆبەر و ئازاری مانگی ئەیلوول بۆ ساڵی خوێندنیی دەکاتەوە."
         }
+      ],
+      "intro_fr": [
+        "L'Égypte accueille l'un des plus anciens et des plus grands réseaux d'écoles internationales au Moyen-Orient et en Afrique du Nord, concentrés sur Maadi, le Nouveau Caire, le Cheikh Zayed et Alexandrie.",
+        "Les écoles internationales fonctionnent sous licence du ministère égyptien de l'Éducation et de l'Éducation technique aux côtés d'organismes externes d'accréditation tels que le baccalauréat international (IB), le Conseil des écoles internationales (CIS), l'AMS, le NEASC, l'AEFE et le BSO."
+      ],
+      "intro_tr": [
+        "Mısır, Orta Doğu ve Kuzey Afrika'daki en eski ve en büyük uluslararası okul ağlarından birini evlendirir.",
+        "Uluslararası okullar, MSA, NEASC, AEFE ve BSO gibi uluslararası lisans kurumları ile birlikte Mısır'ın Eğitim ve Teknik Eğitim Bakanlığı'ndan lisanslar altında çalışmaktadır."
+      ],
+      "intro_ckb": [
+        "میسر یەکێک لە کۆنترین و گەورەترین تۆڕەکانی قوتابخانە نێودەوڵەتییەکان لە ڕۆژهەڵاتی ناوەڕاست و باکوری ئەفریقا، کە لە مەعدی، قاهیرەی نوێ، شێخ زاید و ئەسکەندریایە.",
+        "قوتابخانەکانی نێودەوڵەتی لەژێر مۆڵەتەکانی وەزارەتی پەروەردە و پەروەردەی تەکنیکی میسر کاردەکەن لەگەڵ ئۆرگانەکانی akreditacionی دەرەکی وەک: International Baccalaureate (IB) ، Council of International Schools (CIS) ، MSA، NEASC، AEFE، و BSO."
       ]
     },
     "property-communities": {
@@ -858,7 +936,10 @@
             "دەسەڵاتی حکومی",
             "لە سەرانسەری وڵاتدا",
             "پلانی و ڕێکخستنەوەی شارە نوێیەکانی میسر لەوانە قاهیرەی نوێ، شێخ زاید و عەلامینەی نوێ"
-          ]
+          ],
+          "name_fr": "La nouvelle autorité des communautés urbaines (NUCA)",
+          "name_tr": "Yeni Şehir Toplulukları Yönetimi (NUCA)",
+          "name_ckb": "دەسەڵاتی نوێی کۆمەڵە شارستانییەکان (NUCA)"
         },
         {
           "name_en": "El Gouna (Orascom Development)",
@@ -888,7 +969,10 @@
             "شارۆچکەی کەناراوەی یەکگرتو",
             "دەریای سوور (لە نزیک هورغادا)",
             "شارۆچکەی گەرمیان کە ساڵانە دەروازە و قوتابخانە نێودەوڵەتییەکان و نەخۆشخانە و یاریگا گۆڵفەکانی تێدایە"
-          ]
+          ],
+          "name_fr": "Le projet de loi sur les droits de l'homme",
+          "name_tr": "El Gouna (Orascom Geliştirme)",
+          "name_ckb": "ئیل گۆنا (ئۆراسکۆ گەشەپێدانی)"
         },
         {
           "name_en": "Madinaty (Talaat Moustafa Group)",
@@ -918,7 +1002,10 @@
             "شارێکی پلانپێکراو",
             "ڕۆژهه ڵاتی قاھیرە",
             "33.6 ملیۆن مەتر چوارگۆشەی شارستانی نیشتەجێ بوونی تێکەڵکراو کە لەلایەن کۆمپانیای TMG Holding لە کۆستی EGXەوە گەشە پێدراوە"
-          ]
+          ],
+          "name_fr": "Madinaty (groupe Talaat Moustafa)",
+          "name_tr": "Madinaty (Talaat Moustafa Grubu)",
+          "name_ckb": "مەدیناتی (گروپی تەڵات مستەفا)"
         },
         {
           "name_en": "SODIC West & Villette",
@@ -948,7 +1035,10 @@
             "کۆمەڵگە داخراوەکان",
             "شێخ زاید و قاهیرەی نوێ",
             "کۆمەڵی نیشتەجێبوونی باڵوەری لەلایەن کۆمپانیای سودیک کە لە کۆمەڵی EGX دا تۆمارکراوە"
-          ]
+          ],
+          "name_fr": "Sodique West & Villette",
+          "name_tr": "SODIC West & Villette",
+          "name_ckb": "سۆدیک وێست و ڤیلێت"
         },
         {
           "name_en": "Palm Hills Developments",
@@ -978,7 +1068,10 @@
             "گەشەپێدەرێکی لیستکراو",
             "ڕۆژئاوای قاهیرە، رۆژهەڵاتی قاهیرە و کەناری باکووری",
             "گەشەپێدەرێکی لیستکراو لە EGX لە پشتەوەی کۆمەڵگاکانی Palm Hills October، Badya، و Hacienda"
-          ]
+          ],
+          "name_fr": "Les développements de Palm Hills",
+          "name_tr": "Palm Hills Gelişmeleri",
+          "name_ckb": "پێشهاتەکانی گردەکانی پەڵم"
         },
         {
           "name_en": "Emaar Misr (Mivida, Uptown Cairo, Marassi)",
@@ -1008,7 +1101,10 @@
             "گەشەپێدەرێکی لیستکراو",
             "قاهیرەی نوێ، مۆکاتام و کەناری باکوور",
             "کۆمپانیای دوکتۆر کە لە کۆڕی EGX دا تۆمارکراوە لە کۆمپانیای Emaar Properties کە شوێنی نیشتەجێبوون و کەناراوەکانی کاردەکات"
-          ]
+          ],
+          "name_fr": "Emaar Misr (Mivida, centre-ville du Caire, Marassi)",
+          "name_tr": "Emaar Misr (Mivida, Kahire'nin üst kesimindeki şehir, Marassi)",
+          "name_ckb": "Emaar Misr (میڤیدا، شارۆچکەی قاھیرە، ماراسی)"
         },
         {
           "name_en": "Administrative Capital for Urban Development (ACUD)",
@@ -1038,7 +1134,10 @@
             "خاوەن گەشەپێدەر",
             "رۆژهەڵاتی قاهیرە",
             "سەرپەرشتیکردنی حکومەتی پایتەختی نوێی ئیداری میسر، ناوچەکانی بازرگانی و نیشتەجێبوون"
-          ]
+          ],
+          "name_fr": "Capitale administrative pour le développement urbain (ACUD)",
+          "name_tr": "Şehir Geliştirme İdaresi Başkenti (ACUD)",
+          "name_ckb": "سەرمایەی ئیداری بۆ گەشەپێدانی شار (ACUD)"
         },
         {
           "name_en": "Mountain View Egypt",
@@ -1068,7 +1167,10 @@
             "گەشەپێدەرێکی تایبەت",
             "قاهیرەی نوێ، 6ی ئۆکتۆبەر و کەناری باکوور",
             "گەشەپێدەرێکی سەرەکی نیشتەجێبوون ناسراوە بۆ پرۆژەکانی iCity New Cairo، iCity October، و Ras El Hekma"
-          ]
+          ],
+          "name_fr": "La vue de la montagne en Égypte",
+          "name_tr": "Dağ Görüşü Mısır",
+          "name_ckb": "دیداری شاخاوی میسر"
         }
       ],
       "facts_en": [
@@ -1173,6 +1275,18 @@
           "title": "نیشتەجێبوون بە سەرمایەدانی موڵک",
           "text": "بڕیارەکانی وەزارەتی میسر ئاستەکانی نوێکردنەوەی نیشتەجێبوونیان پێ دەبەستێت بە کڕینی ئیمتیاری پشتڕاستکراوەی کە بە دراوی بیانی لە ڕێگەی بانکەکانی میسرەوە گواسترایەوە."
         }
+      ],
+      "intro_fr": [
+        "Le marché égyptien des biens immobiliers résidentiels et à usage mixte est ancré par les villes master-planifiées de quatrième génération supervisées par la Nouvelle Autorité des Communautés Urbaines (NUCA), ainsi que les communautés fermées établies au Caire oriental (Nouveau Caire, Ville de Mostakbal), au Caire occidental (Cheikh Zayed, 6 octobre), sur la côte nord (Nouveau Alamein) et sur la mer Rouge (El Gouna).",
+        "Les particuliers étrangers peuvent acheter des biens immobiliers en Égypte en vertu de la loi no 230 de 1996 (en date de sa modification), sous réserve des règles d'enregistrement et des restrictions spécifiques dans les zones du Sinaï et des zones frontalières."
+      ],
+      "intro_tr": [
+        "Mısır'ın konut ve karıştırılmış kullanımlı mülk pazarı, Doğu Kahire'de (Yeni Kahire, Mostakbal Şehri), Batı Kahire'de (Şeikh Zayed, 6 Ekim), Kuzey Kıyısı'nda (Yeni Alamein) ve Kızıl Denizde (El Gouna) kurulmuş kapalı topluluklarla birlikte Yeni Şehir Toplulukları Yönetimi (NUCA) tarafından denetlenen dördüncü nesil master planlı şehirler tarafından bağlanmıştır.",
+        "Yabancı bireyler, Sina ve sınır bölgelerinde kayıt kurallarına ve özel kısıtlamalara tabi olarak 1996'daki 230 sayılı yasa (değiştirilmiş olarak) uyarınca Mısır'da emlak satın alabilirler."
+      ],
+      "intro_ckb": [
+        "بازاڕی نیشتەجێبوون و موڵکەکانی بەکارھێنانی تێکەڵ لە میسر لە لایەن شارە پلانییە سەرکردەکانی نەوەی چوارەمەوە کە لەلایەن دەسەڵاتی کۆمەڵگە شارستانییەکانەوە (NUCA) چاودێری دەکرێت، لەگەڵ کۆمەڵگەگە داخراوەکانی دامەزراو لە قاهیرەی ڕۆژهەڵات (قاهیرەی نوێ، شاری Mostakbal) ، ڕۆژئاوای قاهیرە (شێخ زاید، 6ی ئۆکتۆبەر) ، کەناری باکوور (عەلەمین نوێ) و دەریای سوور (ال گونا) دا بەستراوە.",
+        "تاکانی بیانی دەتوانن لە میسر خانوو و خانوویان بکڕن بەپێی یاسای ژمارە ٢٣٠ی ساڵی ١٩٩٦ (بە هەموارکراوەکەی) ، بە گوێرەی یاساکانی تۆمارکردن و سنووردارکردنی تایبەت لە سنای و ناوچەکانی سنور."
       ]
     },
     "fine-dining": {
@@ -1229,7 +1343,10 @@
             "میسری مۆدێرن",
             "بەرزایی پیرامیدەکانی گیزە",
             "ژمارە 1 لە 50 باشترین رستۆرانتەکانی ناوچەی ڕۆژهەڵاتی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست ٢٠٢٦ و باشترین رستۆرانت لە میسر؛ لەلایەن شاف مستەفا سیفەوە"
-          ]
+          ],
+          "name_fr": "Le Khufu",
+          "name_tr": "Khufu'nun",
+          "name_ckb": "خوفوو"
         },
         {
           "name_en": "Reif Kushiyaki Cairo",
@@ -1259,7 +1376,10 @@
             "ژاپۆنی Izakaya / Kushiyaki",
             "قاهیرەی نوێ (5A لە لایەن دەروازەی ئاوەوە)",
             "ژمارە 20 لە 50 باشترین رستۆرانتەکانی ناوچەی مینا ٢٠٢٦ و بەرزترین خەڵاتی شاخەوان ٢٠٢٦"
-          ]
+          ],
+          "name_fr": "Le Caire",
+          "name_tr": "Reif Kushiyaki Kahire",
+          "name_ckb": "ریف کوشیایاکی قاهیرە"
         },
         {
           "name_en": "Kazoku",
@@ -1289,7 +1409,10 @@
             "ژاپۆنی هاوچەرخ",
             "قاهیرەی نوێ (بەحەری سوان)",
             "ژمارە ٢٥ لە ٥٠ باشترین رستۆرانتەکانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست ٢٠٢٦"
-          ]
+          ],
+          "name_fr": "Kazoku est un homme",
+          "name_tr": "Kazoku",
+          "name_ckb": "کازۆکۆ"
         },
         {
           "name_en": "Zooba (Zamalek)",
@@ -1319,7 +1442,10 @@
             "خۆراکێکی شەقامیی میسری بەرز",
             "زامالەک، قاهیرە",
             "ژمارە 32 لە 50 باشترین رستۆرانتەکانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست ٢٠٢٦"
-          ]
+          ],
+          "name_fr": "Le groupe Zooba (Zamalek)",
+          "name_tr": "Zooba (Zamalek)",
+          "name_ckb": "زووبا (زامالەک)"
         },
         {
           "name_en": "Sachi Cairo",
@@ -1349,7 +1475,10 @@
             "ناوەندی ناوەڕاست-ئاسیا",
             "هلیۆپۆڵیس و شێخ زاید",
             "ژمارە 37 لە 50 باشترین رستۆرانتەکانی ناوچەی مینا ٢٠٢٦"
-          ]
+          ],
+          "name_fr": "Sachi Le Caire",
+          "name_tr": "Sachi Kahire",
+          "name_ckb": "ساتی قاهیرە"
         },
         {
           "name_en": "139 Pavilion at Marriott Mena House",
@@ -1379,7 +1508,10 @@
             "نێونەتەوەیی و میسری",
             "گیزا",
             "ڕیستۆرانتی تەڕاسی مێژوویی راستەوخۆ ڕووبەڕووی پیرامیدی گەورەی گیزە دەبێتەوە"
-          ]
+          ],
+          "name_fr": "139 Pavillon à la maison Marriott Mena",
+          "name_tr": "139 Marriott Mena House'daki Pavilyon",
+          "name_ckb": "١٣٩ پەرستگای ماڵەکەی مارۆت مینا"
         },
         {
           "name_en": "1902 Restaurant at Sofitel Legend Old Cataract",
@@ -1409,7 +1541,10 @@
             "خواردنێکی باش لە فەڕەنسا",
             "ئاسوان",
             "ژووری خواردنەوە کە بە کۆمەڵی مۆڵەتەوە دەڕوانێت سەر دوورگەی فیل و نیل"
-          ]
+          ],
+          "name_fr": "1902 Restaurant à Sofitel Legend Vieille cataracte",
+          "name_tr": "1902 Sofitel Legend Eski Katarakta Restoranı",
+          "name_ckb": "1902 ڕێستۆران لە سۆفیتیل لیژاند کۆن کاتاراکت"
         }
       ],
       "facts_en": [
@@ -1505,6 +1640,18 @@
           "title": "دۆخی میخلین",
           "text": "لە ئێستادا ڕێبەری میخلین چاپێکی میسر بڵاودەکاتەوە، پێگەی سەرەکیی نێودەوڵەتی پێگەی 50 باشترینەکانی ناوچەی میناە."
         }
+      ],
+      "intro_fr": [
+        "La scène gastronomique contemporaine de l'Égypte a atteint une étape importante en février 2026 lorsque le restaurant de Khufu - situé directement sur le plateau des pyramides de Gizeh et dirigé par le chef Mostafa Seif - a été nommé numéro 1 sur le classement des 50 meilleurs restaurants du Moyen-Orient et de l'Afrique du Nord 2026, le premier restaurant égyptien à occuper le sommet du classement régional.",
+        "Cinq restaurants égyptiens ont été placés sur la liste des 50 meilleurs du 2026 MENA (Khufu's #1, Reif Kushiyaki Cairo #20, Kazoku #25, Zooba Zamalek #32, et Sachi Cairo #37), aux côtés d'institutions culinaires du Caire et de salles de restaurant d'hôtel avec vue sur le Nil."
+      ],
+      "intro_tr": [
+        "Mısır'ın çağdaş yemek sahnesinin, Gıza Piramitler platolarında yer alan ve Şef Mostafa Seif tarafından yönetilen Khufu'nun, Ortadoğu ve Kuzey Afrika'nın 2026'daki 50 En İyi Restoranlar listesinde No. 1 olarak seçildiği 2026 Şubat'ta bir dönüm noktası gerçekleştirildi.",
+        "Beş Mısırlı restoran, 2026 MENA'nın 50 En İyi listesine yerleştirildi (Khufu'nun #1, Reif Kushiyaki Kahire #20, Kazoku #2, Zooba Zamalek #32, ve Sachi Kahire #37), uzun süredir Kahire mutfak kurumları ve Nil manzarasındaki otel yemek odaları ile birlikte."
+      ],
+      "intro_ckb": [
+        "دیمەنی خۆراککردنی هاوچەرخ لە میسر لە مانگی شوباتی ٢٠٢٦دا پێگەگەلێکی گرنگ بەدەست هێنا کاتێک خوفوو - ڕاستەوخۆ لە بەرزایی پیرامیدەکانی گیزە دانراوە و لەلایەن شاف مستەفا سیفەوە سەرکردایەتی دەکرێت - لە لیستەکەی ٥٠ باشترین رستۆرانت لە ڕۆژهەڵاتی ناوەڕاست و باکووری ئەفریقا ٢٠٢٦ دا ژمارە ١ بوو، یەکەم رستۆرانتێکی میسری کە سەرووی پلەی ناوچەکە بوو.",
+        "پێنج رستۆرانی میسری لە لیستی 50 باشترینەکانی ساڵی 2026 ی MENA دا (خوفو # 1 ، ریف کوشیایاکی قاهیرە # 20 ، کازۆک # 25 ، زووبا زامالەک # 32 ، و ساچی قاهیرە # 37) ، لەگەڵ دامەزراوە خۆراکییەکانی قاهیرە و ژووری خواردنەوەی هۆتێلەکانی دەروازەی نیل."
       ]
     },
     "free-zones": {
@@ -1561,7 +1708,10 @@
             "رێکخەری نیشتمانی",
             "قاهیرە (لە ئاستی نیشتمانی)",
             "سەنتەرەکانی خزمەتگوزاریی بۆ وەبەرهێنەران (بە یەک جێگای ڕاگرتنی) و رێکخەری ناوچەکانی ئازاد و گشتی و تایبەت لە میسر"
-          ]
+          ],
+          "name_fr": "Autorités générales pour les investissements et les zones franches (AIFG)",
+          "name_tr": "Yatırım ve Serbest Bölgeler Genel Kurumu (GAFI)",
+          "name_ckb": "دەزگای گشتی بۆ وەبەرهێنان و ناوچەی ئازاد (GAFI)"
         },
         {
           "name_en": "Suez Canal Economic Zone (SCZONE)",
@@ -1591,7 +1741,10 @@
             "دەستەی سەربەخۆ",
             "عەین سوخنا، ڕۆژهەڵات/ڕۆژئاوای پۆرت سەید، قانتارا و ئەعرش",
             "455 کیلۆمەتر چوارگۆشەی ناوەندی پیشەسازی و لۆجستی لە 6 بەندەر و 4 ناوچەی پیشەسازی؛ ناوەندی سەوزی هیدروژنی و بەرهەمهێنان"
-          ]
+          ],
+          "name_fr": "Zone économique du canal de Suez (SCZONE)",
+          "name_tr": "Suez Kanalı Ekonomik Bölgesi (SCZONE)",
+          "name_ckb": "ناوچەی ئابووری کەناڵی سوێز (SCZONE)"
         },
         {
           "name_en": "Alexandria Public Free Zone",
@@ -1621,7 +1774,10 @@
             "GAFI",
             "ئەمریە، ئەسکەندریا",
             "گەورەترین ناوچەی ئازاد گشتی میسر؛ توێکڵ، پیترو کیمیایی، ئەندازیاری و کۆگای هەناردەکردنی"
-          ]
+          ],
+          "name_fr": "Zone libre publique d'Alexandrie",
+          "name_tr": "İskenderiye Halkın Serbest Bölgesi",
+          "name_ckb": "ناوچەی ئازاد گشتی ئەسکەندریا"
         },
         {
           "name_en": "Nasr City Public Free Zone",
@@ -1651,7 +1807,10 @@
             "GAFI",
             "قاهیرە",
             "خزمەتگوزارییەکان، بەرهەمهێنانی سووك، زانیاری و لۆجستیکی هەناردەکاران لە نزیک فڕۆکەخانەی نێودەوڵەتی قاهیرە"
-          ]
+          ],
+          "name_fr": "Zone libre publique de la ville de Nasr",
+          "name_tr": "Nasr Şehri Halkın Serbest Bölgesi",
+          "name_ckb": "ناوچەی ئازاد گشتی شاری نەسر"
         },
         {
           "name_en": "Port Said Public Free Zone",
@@ -1681,7 +1840,10 @@
             "GAFI",
             "پۆرت سەید",
             "لۆجستیکی دەریایی، بەرهەمهێنانی جلوبەرگ و دابەشکردنی هەناردەکردنی لە دەروازەی کەناڵی سوێز"
-          ]
+          ],
+          "name_fr": "Zone libre publique de Port-Saïd",
+          "name_tr": "Port Said Halkın Serbest Bölgesi",
+          "name_ckb": "ناوچەی ئازاد گشتی پۆرتسەید"
         },
         {
           "name_en": "Egyptian Media Production City (EMPC) Free Zone",
@@ -1711,7 +1873,10 @@
             "GAFI",
             "6ی ئۆکتۆبەر شار، گیزە",
             "ناوچەی ئازاد لە بواری پەخشکردن و بەرهەمهێنانی فیلم و سیتی و تەکنەلۆژیای میدیایی"
-          ]
+          ],
+          "name_fr": "Zone libre de la ville égyptienne de production de médias (EMPC)",
+          "name_tr": "Mısır Medya Üretimi Şehri (EMPC) Serbest Bölge",
+          "name_ckb": "ناوچەی ئازاد شاری بەرهەمهێنانی میدیایی میسر (EMPC)"
         },
         {
           "name_en": "Smart Village Cairo",
@@ -1741,7 +1906,10 @@
             "پارکی تەکنەلۆژیا و بازرگانی",
             "ئەبو ڕاواش، گیزە",
             "پارکی بازرگانیی ICT و Telecom و خزمەتگوزارییە داراییەکان کە میوانداری MCIT و NTRA و ئۆفیسی تەکنەلۆژیای جیهانی دەکات"
-          ]
+          ],
+          "name_fr": "Village intelligent au Caire",
+          "name_tr": "Akıllı Köy Kahire",
+          "name_ckb": "شارۆچکەی زیرەک قاهیرە"
         }
       ],
       "facts_en": [
@@ -1837,6 +2005,18 @@
           "title": "فراوانکردنی ناوچەی ئازاد",
           "text": "میسر ٩ ناوچەی ئازاد گشتیی لەژێر GAFI دا هەیە، لەگەڵ ناوچەی ئازاد گشتیی دیکە لە نیوو ئالامین، ١٠ی ڕەمەزان، نیۆی ئۆکتۆبەر و بۆرگ ئەل عەرەب لە ژێر پەرەپێدان."
         }
+      ],
+      "intro_fr": [
+        "L'Egypte exploite deux principaux cadres commerciaux de régime spécial: les zones libres publiques et privées réglementées par l'Autorité générale des investissements et des zones libres (GAFI) en vertu de la loi n° 72 sur les investissements de 2017 et la zone économique indépendante du canal de Suez (SCZONE), qui gère six ports de la mer Rouge et de la Méditerranée ainsi que quatre zones industrielles.",
+        "Les projets de zones franches bénéficient d'exemptions douanières et de TVA sur les équipements de capital et les intrants de production pour les opérations axées sur l'exportation, avec une structure de frais GAFI de 1% à 2% selon le type de projet."
+      ],
+      "intro_tr": [
+        "Mısır iki ana özel rejimli iş çerçevesini işletmektedir: Genel Yatırım ve Özgür Bölgeler Kurulu (GAFI) tarafından 2017'deki 72 numaralı Yatırım Yasası uyarınca düzenlenen kamu ve özel serbest bölgeleri ve altı Kızıl Deniz ve Akdeniz limanı ve dört endüstriyel bölgeyi yöneten bağımsız Suez Kanalı Ekonomik Bölgesi (SCZONE).",
+        "Serbest bölge projeleri, ihracat odaklı operasyonlar için sermaye ekipmanları ve üretim malzemeleri için gümrük ve GVAH'dan çıkarılmalardan yararlanmaktadır."
+      ],
+      "intro_ckb": [
+        "میسر دوو چوارچێوەی سەرەکیی بازرگانیی ڕێژیمی تایبەت بەڕێوەدەبات: ناوچەی ئازاد و گشتیی و تایبەت کە لەلایەن دەزگای گشتیی بۆ وەبەرهێنان و ناوچەی ئازاد (GAFI) لەژێر یاسای وەبەرهێنان ژمارە 72ی ساڵی 2017دا ڕێکدەخرێت، و ناوچەی ئابووری سەربەخۆی کەناڵی سوێز (SCZONE) کە شەش دەروازەی دەریای سوور و دەریای ناوەڕاست و چوار ناوچەی پیشەسازی بەڕێوەبردەکات.",
+        "پرۆژەکانی ناوچەی ئازاد سوود لە دەربازکردنی گومرگی و باج لە سەر ئامێرە سەرمایەدارەکان و ماددەی بەرهەمهێنان وەردەگرن بۆ کارەکانی تایبەت بە هەناردەکردن، بە پێکهاتەی ١-٢٪ باجەکانی GAFI بەپێی جۆری پڕۆژەکە."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1893,7 +2073,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
             "مەعدی و قاهیرەی نوێ",
             "گروپی نەخۆشخانەی مۆڵەتی زانکۆی (Alameda Health Care)"
-          ]
+          ],
+          "name_fr": "Hôpital international d'As-Salam - Dermatologie et chirurgie plastique",
+          "name_tr": "As-Salam Uluslararası Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی نێودەوڵەتی ئەس-سەلام - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Dar Al Fouad Hospital – Dermatology & Aesthetic Surgery",
@@ -1923,7 +2106,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری ئاوەدانکردنەوە",
             "6ی ئۆکتۆبەر و شاری نەسر",
             "نەخۆشخانەی تری (Alameda Health Care) کە لەلایەن JCIەوە akreditated کراوە"
-          ]
+          ],
+          "name_fr": "Hôpital de Dar Al Fouad - Dermatologie et chirurgie esthétique",
+          "name_tr": "Dar Al Fouad Hastanesi - Dermatoloji ve Estetik Cerrahi",
+          "name_ckb": "نەخۆشخانەی دار ئەل فوئاد - دەرماتۆلۆژی و نەشتەرگەری جوانکاری"
         },
         {
           "name_en": "Cleopatra Hospitals Group – Dermatology Departments",
@@ -1953,7 +2139,10 @@
             "دەرماتۆلۆژی و لیزەری چەند نەخۆشخانە",
             "هلیۆپۆڵیس، مۆهاندسین، مەادی و قاهیرەی نوێ",
             "گروپی نەخۆشخانەی لیستکراو لە EGX کە کلینیکی دەرەکی تایبەتمەند بە کارپێکردنی مۆڵەت هەیە"
-          ]
+          ],
+          "name_fr": "Groupe des hôpitaux de Cléopâtre - départements de dermatologie",
+          "name_tr": "Kleopatra Hastaneleri Grubu - Dermatoloji Departmanları",
+          "name_ckb": "گروپی نەخۆشخانەکانی کلیۆپاترا - بەشی دەرما"
         },
         {
           "name_en": "Saudi German Hospital Cairo – Dermatology & Aesthetics",
@@ -1983,7 +2172,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و جوانکاری",
             "نۆزا، قاهیرە",
             "نەخۆشخانەی تایبەتی مۆڵەتی JCI کە دەرمانی پێست و ڕێوشوێنی بنیاتنانی پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "Hôpital allemand saoudien au Caire - Dermatologie et esthétique",
+          "name_tr": "Suudi Alman Hastanesi Kahire - Dermatoloji & Estetik",
+          "name_ckb": "نەخۆشخانەی ئەڵمانی سعودیە قاهیرە - دەرما و جوانکاری"
         },
         {
           "name_en": "Andalusia Hospitals Egypt – Dermatology & Aesthetic Clinics",
@@ -2013,7 +2205,10 @@
             "دەرما، لیزەر و ئاستۆمی ددان",
             "مەادی (قاهیرۆ) و سمۆحە (ئەسەندریا)",
             "تۆڕی نەخۆشخانەی تایبەت بە مۆڵەت هەیە لە قاهیرە و ئەسکەندریادا"
-          ]
+          ],
+          "name_fr": "Hôpitaux d'Andalousie Égypte - Cliniques dermatologiques et esthétiques",
+          "name_tr": "Andalusia Hastaneleri Mısır - Dermatoloji & Estetik Klinikler",
+          "name_ckb": "نەخۆشخانەکانی ئاندالوسیا میسر - کلینیکی پێست و جوانکاری"
         }
       ],
       "facts_en": [
@@ -2118,6 +2313,18 @@
           "title": "چاودێریی دەرمان",
           "text": "پڕکەرەوەی پێست، ژەهراوی بۆتولین و بەرهەمەکانی دەرمانی دەرمانی کە لەسەر دەرمان دەردەکەوێت لەلایەن دەستەی دەرمانی میسرەوە ڕێژیم دەکرێت."
         }
+      ],
+      "intro_fr": [
+        "La dermatologie esthétique, la chirurgie reconstructive et la médecine au laser en Égypte sont réglementées par le ministère de la Santé et de la Population (Administration centrale des établissements curatifs non gouvernementaux et des licences) et le Syndicat médical égyptien (SME).",
+        "Les patients qui recherchent des normes vérifiées donnent généralement la priorité aux services de dermatologie et de chirurgie plastique dans les hôpitaux accrédités par la JCI ou dans les centres de spécialisation multi-établissements au Caire et à Alexandrie plutôt que dans les salons indépendants non vérifiés."
+      ],
+      "intro_tr": [
+        "Mısır'da estetik dermatoloji, rekonstrüksiyon cerrahi ve lazer tıpları Sağlık ve Nüfusa Bakanlığı (Hükümet dışı tedavi kurumları ve lisanslamaları için Merkez İdaresi) ve Mısır Tıp Sendikası (EMS) tarafından düzenlenmektedir.",
+        "Doğrulanmış standartlar isteyen hastalar, JCI akredite hastanelerindeki veya Kahire ve İskenderiye'deki kurulmuş çok uzmanlık merkezlerinde, doğrulanmamış bağımsız salonlardan ziyade dermatoloji ve plastik cerrahi bölümlerine öncelik verirler."
+      ],
+      "intro_ckb": [
+        "پزیشکی جگەری جوانکاری و نەشتەرگەری بنیاتنانی و لیزەر لە میسر لەلایەن وەزارەتی تەندروستی و دانیشتوانەوە (بەڕێوەبەرایەتی ناوەندی دامەزراوە چارەسەرکردنی ناحکومییەکان و مۆڵەت) و سندیکای پزیشکی میسر (EMS) دا ڕێژیم دەکرێت.",
+        "نەخۆشانی کە داوای ستانداردی پشتڕاستکراو دەکەن، بە شێوەیەکی ئاسایی بەشی پێست و نەشتەرگەری پلاستیکی لە ناو نەخۆشخانەکانی سندیکراوی JCI یان ناوەندەکانی تایبەتمەندییە فرە لە قاهیرە و ئەسکەندریا جێدەگرن وەک پەلایەت لە سەلونە سەربەخۆیە پشتڕاست نەکراوەکان."
       ]
     },
     "surgeons-hospitals": {
@@ -2174,7 +2381,10 @@
             "تایبەت و سێهەم · پێدانی مۆڵەتی JCI",
             "6ی ئۆکتۆبەر شار و شاری نەسر",
             "نەشتەرگەری دڵ و دڵ، جگەر/ ئەندامەکان، ئۆنکۆلۆژیا و ئۆرتۆپیدیا"
-          ]
+          ],
+          "name_fr": "Hôpital de Dar Al Fouad",
+          "name_tr": "Dar Al Fouad Hastanesi",
+          "name_ckb": "نەخۆشخانەی دار ئەل فوئاد"
         },
         {
           "name_en": "As-Salam International Hospital",
@@ -2204,7 +2414,10 @@
             "تایبەت و سێهەم · پێدانی مۆڵەتی JCI",
             "مەعدی و قاهیرەی نوێ",
             "چاودێری زۆر تایبەتمەندیی، نەخۆشی دڵ، نەشتەرگەری دەمار و توڕەیی"
-          ]
+          ],
+          "name_fr": "Hôpital international d'As-Salam",
+          "name_tr": "As-Salam Uluslararası Hastanesi",
+          "name_ckb": "نەخۆشخانەی نێودەوڵەتی ئەس-سەلام"
         },
         {
           "name_en": "Cleopatra Hospitals Group",
@@ -2234,7 +2447,10 @@
             "تۆڕی نەخۆشخانەکانی EGX",
             "قاهیرەی گەورە (چەندین کامپۆز)",
             "گەورەترین گروپی نەخۆشخانەی تایبەتی میسر کە تایبەتە بە نەشتەرگەری و نەخۆشییەکانی دڵ و منداڵبوون"
-          ]
+          ],
+          "name_fr": "Groupe des hôpitaux de Cléopâtre",
+          "name_tr": "Kleopatra Hastaneleri Grubu",
+          "name_ckb": "گروپی نەخۆشخانەکانی کلیۆپاترا"
         },
         {
           "name_en": "Saudi German Hospital Cairo",
@@ -2264,7 +2480,10 @@
             "تایبەت و سێهەم · پێدانی مۆڵەتی JCI",
             "نۆزا، قاهیرە",
             "نەخۆشخانەی تایبەتمەندیی زیاتر لە 300 جێگا لەگەڵ خزمەتگوزاریی نەشتەرگەری و چاودێریی تایبەت و نێودەوڵەتی بۆ نەخۆشەکان"
-          ]
+          ],
+          "name_fr": "Hôpital allemand saoudien au Caire",
+          "name_tr": "Suudi Alman Hastanesi Kahire",
+          "name_ckb": "نەخۆشخانەی ئەڵمانی سعودیە قاهیرە"
         },
         {
           "name_en": "Magdi Yacoub Heart Foundation – Aswan Heart Centre",
@@ -2294,7 +2513,10 @@
             "سەنتەری پسپۆڕی بێ قازانج",
             "ئاسوان",
             "ناوەندی توێژینەوەیەکی بێ بەرامبەر بۆ نەشتەرگەری دڵ، نەخۆشییەکانی دڵ و دڵ و خوێنبەر"
-          ]
+          ],
+          "name_fr": "Fondation cardiaque Magdi Yacoub - Centre cardiaque d'Aswan",
+          "name_tr": "Magdi Yacoub Kalp Vakfı - Aswan Kalp Merkezi",
+          "name_ckb": "دامەزراوەی دڵی مەجدی یاقوب - سەنتەری دڵی ئاسوان"
         },
         {
           "name_en": "Children's Cancer Hospital Egypt 57357",
@@ -2324,7 +2546,10 @@
             "ئۆنکۆلۆژیای منداڵانی بێ قازانج",
             "سەیدای زەیناب، قاهیرە",
             "نەخۆشخانەی سەرەکیی چارەسەری ئۆنکۆلۆژی منداڵان و توێژینەوەی کلینیکی"
-          ]
+          ],
+          "name_fr": "Hôpital pour le cancer pour enfants Égypte 57357",
+          "name_tr": "Çocuk Kanseri Hastanesi Mısır 57357",
+          "name_ckb": "نەخۆشخانەی شێرپەنجەی منداڵان میسر 57357"
         },
         {
           "name_en": "Andalusia Hospitals Egypt",
@@ -2354,7 +2579,10 @@
             "گروپی نەخۆشخانەی تایبەت",
             "قاهیرە و ئەسکەندریا",
             "نەخۆشخانەکانی نەشتەرگەری و دەروازەی تایبەت بە چەندین تایبەتمەندی کە خزمەتگوزاری قاهیرە و ئەسکەندریایە"
-          ]
+          ],
+          "name_fr": "Hôpitaux d'Andalousie Égypte",
+          "name_tr": "Andalusia Hastaneleri Mısır",
+          "name_ckb": "نەخۆشخانەکانی ئاندالوسیا میسر"
         }
       ],
       "facts_en": [
@@ -2459,6 +2687,18 @@
           "title": "ژمارەکانی فریاکەوتن",
           "text": "ناردنی فریاکەوتنی گشتی لە میسر بە ژمارە 123 دەگەیەنرێت، ژووری فریاکەوتنی نەخۆشخانەی تایبەتی لە قاهیرە ٢٤/٧ کاردەکەن."
         }
+      ],
+      "intro_fr": [
+        "L'Égypte est un important centre médical pour l'Afrique du Nord et le monde arabe, combinant des hôpitaux privés tertiaires accrédités par la JCI au Grand Caire avec des centres spécialisés à but non lucratif internationalement reconnus tels que le Centre cardiaque Magdi Yacoub Aswan et l'hôpital pour le cancer des enfants Égypte 57357.",
+        "Les normes de qualité des soins de santé sont supervisées par le ministère de la Santé et de la Population et l'Autorité générale pour l'accréditation et la réglementation des soins de santé (GAHAR), ainsi que par l'accréditation internationale de la Commission mixte internationale (JCI)."
+      ],
+      "intro_tr": [
+        "Mısır, Kuzey Afrika ve Arap dünyası için önemli bir tıbbi merkezdir. Büyük Kahire'deki JCI akredite özel yükseköğretim hastanelerini, Magdi Yacoub Aswan Kalp Merkezi ve Çocuk Kanser Hastanesi Mısır 57357 gibi uluslararası çapta tanınan kar amacı gütmeyen uzman merkezleriyle birleştirir.",
+        "Sağlık hizmetleri kalitesi standartları, Uluslararası Ortak Komisyon Uluslararası (JCI) akreditasyonu ile birlikte Sağlık ve Nüfusun Sağlık Bakanlığı ve Sağlık Akreditasyonu ve Düzenlemesi Genel Kurulu (GAHAR) tarafından denetlenir."
+      ],
+      "intro_ckb": [
+        "میسر ناوەندێکی سەرەکیی پزیشکییە بۆ باکووری ئەفریقا و جیهانی عەرەبی، کە نەخۆشخانەکانی تایبەت و سێدارەیی بە سندی JCI لە قاهیرە گەورەکە لەگەڵ ناوەندەکانی پسپۆڕی بێ قازانج ناسراو لە ئاستی نێودەوڵەتی وەک سەنتەری دڵی مەجدی یاقوب ئەسوان و نەخۆشخانەی شێرپەنجەی منداڵان میسر 57357 کۆدەکاتەوە.",
+        "پێوانەکانی جۆری تەندروستی لەلایەن وەزارەتی تەندروستی و دانیشتوان و دەستەی گشتی بۆ ڕەسەندن و ڕێكخستن لە تەندروستی (GAHAR) ، لەگەڵ ڕەسەندنی نێودەوڵەتی کۆمسیۆنی هاوبەش نێودەوڵەتی (JCI) چاودێری دەکرێت."
       ]
     },
     "old-money-heritage": {
@@ -2515,7 +2755,10 @@
             "1869",
             "گیزا",
             "کۆشکێکی پێشووی ڕاوکاری خدیویال لە ٤٠ دۆنم باخچەیەکدا کە ڕووبەڕووی پیرامیدی مەزنە دەبێتەوە"
-          ]
+          ],
+          "name_fr": "Maison Marriott Mena, au Caire",
+          "name_tr": "Marriott Mena House, Kahire",
+          "name_ckb": "ماڵی ماریۆت مینا، قاهیرە"
         },
         {
           "name_en": "Sofitel Winter Palace Luxor",
@@ -2545,7 +2788,10 @@
             "1886",
             "لێکسۆر",
             "هۆتێلێکی کۆشکی ویکتۆریایی لە بەردەم نیل بەناوبانگ بوو وەک بنکەی هاوارد کارتەر لە کاتی دۆزینەوەی توتانخامون"
-          ]
+          ],
+          "name_fr": "Palais d'hiver Sofitel Luxor",
+          "name_tr": "Sofitel Kış Sarayı Luxor",
+          "name_ckb": "کۆشکی زستانى سۆفیتێل لوکسۆر"
         },
         {
           "name_en": "Sofitel Legend Old Cataract Aswan",
@@ -2575,7 +2821,10 @@
             "1899",
             "ئاسوان",
             "کۆشکی ویکتۆریایی سەدەی نۆزدەهەم کە سەرووی کاتاراکتی یەکەمی نیل و دوورگەی فیلەکانە"
-          ]
+          ],
+          "name_fr": "Légende de Sofitel Vieille cataracte Aswan",
+          "name_tr": "Sofitel Efsanesi Eski Katarak Aswan",
+          "name_ckb": "ئەفسانەی سۆفیتیل کاتاراکتی کۆن ئاسوان"
         },
         {
           "name_en": "Cairo Opera House",
@@ -2605,7 +2854,10 @@
             "1869 (ئەرجیناڵ) / 1988 (گزیرا)",
             "زامالەک، قاهیرە",
             "سەنتەری نیشتمانیی سمفۆنی، بالێت، ئۆپەرا و مۆسیقای کلاسیک عەرەبی لە دوورگەی گێزیرە"
-          ]
+          ],
+          "name_fr": "L'Opéra du Caire",
+          "name_tr": "Kahire Opera Binası",
+          "name_ckb": "ئۆپەرای قاهیرە"
         },
         {
           "name_en": "Gezira Sporting Club",
@@ -2635,7 +2887,10 @@
             "1882",
             "زامالەک، قاهیرە",
             "کۆنترین یانەی چەندین وەرزشی میسر کە یاریگایەکی مێژوویی بۆ گۆڵف، پۆلو، سواری سوار و تێنس هەیە"
-          ]
+          ],
+          "name_fr": "Le club sportif de Gezira",
+          "name_tr": "Gezira Spor Kulübü",
+          "name_ckb": "یانەی گێزیرای وەرزشی"
         },
         {
           "name_en": "Royal Jewelry Museum",
@@ -2665,7 +2920,10 @@
             "کۆشکی ١٩١٩ / مۆسیۆمی ١٩٨٦",
             "زیزینیا، ئەسکەندریا",
             "کۆشکی پێشووی خانمەزادە فەتما ئەلزاهرا کە جواهراتەکانی بنەماڵەی محەممەد عەلی و هونەری شاڵی تێدا نمایش دەکرێت"
-          ]
+          ],
+          "name_fr": "Musée des bijoux royaux",
+          "name_tr": "Kraliyet Müze",
+          "name_ckb": "میوزیمى جواهرى شاڵى"
         },
         {
           "name_en": "Azza Fahmy Jewellery",
@@ -2695,7 +2953,10 @@
             "1969",
             "قاهیرە",
             "دیارترین خانووی زێڕەکانی میسر کە تێکەڵکاری کاری فەڕاییۆن، ئیسلام و کاری کاری کاریگراف دەکات"
-          ]
+          ],
+          "name_fr": "Jeu de la famille Azza Fahmy",
+          "name_tr": "Azza Fahmy Mücevherleri",
+          "name_ckb": "زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە زەویە"
         }
       ],
       "facts_en": [
@@ -2791,6 +3052,18 @@
           "title": "ئەندامێتی یانەی تایبەت",
           "text": "یانە وەرزشییە مێژووییەکانی میسر وەک یانەی گێزیرە وەرزشی و یانەی ئەسکەندریا وەرزشی وەک دامەزراوەی ئەندامانی چەندین نەوەی کار دەکەن."
         }
+      ],
+      "intro_fr": [
+        "Le patrimoine social et architectural de l'Égypte du XIXe et du début du XXe siècle - qui couvre les palais khédivials, les grands hôtels de la Belle Époque le long du Nil et les clubs sportifs privés - reste parmi les plus historiques du Moyen-Orient.",
+        "Des monuments tels que la maison Marriott Mena (originellement une maison de chasse royale construite en 1869), Sofitel Legend Old Cataract Aswan (1899), Sofitel Winter Palace Luxor (1886), et l'Opéra du Caire préservent des siècles de mécontentement cosmopolite, des arts classiques et de la tradition équestre."
+      ],
+      "intro_tr": [
+        "Mısır'ın 19. ve 20. yüzyılın başlarında inşa edilmiş sosyal ve mimari mirası - Khedivial sarayları, Nil boyunca Belle Époque büyük oteller ve özel spor kulüpleri - Ortadoğu'nun en ünlü kulüplerinden biri olarak kalıyor.",
+        "Marriott Mena House (aslında 1869'da inşa edilmiş kraliyet avcılık kulübesidir), Sofitel Legend Old Cataract Aswan (1899), Sofitel Winter Palace Luxor (1886) ve Kahire Opera House gibi yerler, yüzyıllar boyunca kozmopolit patronluğun, klasik sanatların ve atcılık geleneğinin korunmasını sağlıyor."
+      ],
+      "intro_ckb": [
+        "میراتی کۆمەڵایەتی و بیناسازیی میسر لە سەدەی ١٩ و سەرەتای سەدەی ٢٠ - کە لە کۆشکەکانی خدیڤیال، هۆتێلەکانی گەورەی سەردەمی بێل لە کەناری نیل و یانە تایبەتەکانی وەرزشی گرتووە - لە ناو بەناوبانگترین یانەکانی ڕۆژهەڵاتی ناوەڕاستدا ماوەتەوە.",
+        "شوێنەوارەکانی وەک خانووی ماریۆت مینا (لە سەرەتادا خانووی ڕاوکردنی شاڵەیە کە لە ساڵی ١٨٦٩ دروستکرا) ، سۆفیتێل لیژەندی کۆن کاتاراکت ئەسوان (١٨٩٩) ، سۆفیتێل زستانە قەڵای لوکسۆر (١٨٨٦) ، و ئۆپەرای قاهیرە سەدەهاکانی پاڵەوانێتی گەردوونی، هونەری کلاسیک و نەریتەکانی ئەسپارەوانیان پاراستووە."
       ]
     },
     "luxury-private-services": {
@@ -2847,7 +3120,10 @@
             "هۆتێلێکی نایاب",
             "شاری باخ، قاهیرە",
             "هۆتێلێکی سەرکردایەتی لە بەردەم نیل لەگەڵ سویتی نیشتەجێبوون و سپا و خواردنەوەیەکی نایاب"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Cairo à Nile Plaza",
+          "name_tr": "Four Seasons Hotel Cairo Nile Plaza'da",
+          "name_ckb": "هۆتێلی چوار وەرز قاهیرە لە نیل پلازا"
         },
         {
           "name_en": "The St. Regis Cairo",
@@ -2877,7 +3153,10 @@
             "هۆتێلێکی نایاب",
             "کۆڕنیش ئیل نیل، قاهیرە",
             "شوێنەوارێکی دیزاینکراوی مایکڵ گرێڤس کە خزمەتگوزاری و نیشتەجێبوونەکانی سینت رێجیس پێشکەش دەکات"
-          ]
+          ],
+          "name_fr": "Le Caire Saint-Régis",
+          "name_tr": "St. Regis Kahire",
+          "name_ckb": "سەنت رێجیس قاھیرۆ"
         },
         {
           "name_en": "Four Seasons Resort Sharm El Sheikh",
@@ -2907,7 +3186,10 @@
             "ئاوەدانگەیەکی نایاب لە دەریای سوور",
             "شارم ئەل شێخ، باشووری سینای",
             "کۆڕۆرتێکی تایبەت لە کەنار دەریاکەدا لەگەڵ سەنتەری هەڵدان و بەلەم و ڤیلای سەر تەڕ"
-          ]
+          ],
+          "name_fr": "Four Seasons Resort Sharm El Sheikh",
+          "name_tr": "Four Seasons Resort Sharm El Sheikh",
+          "name_ckb": "چار وەرز ریزۆرتی شارم ئەل شێخ"
         },
         {
           "name_en": "The Oberoi Beach Resort, Sahl Hasheesh",
@@ -2937,7 +3219,10 @@
             "کۆڕۆژی نایاب",
             "ساهڵ هاشێش، دەریای سوور",
             "پەنابەری هەموو ژوورەکانی دەریای سوور لە کەنارێکی تایبەتدا کە دەزگایەکە ٨٥٠ مەتری"
-          ]
+          ],
+          "name_fr": "Le complexe de plage d'Oberoi, Sahl Hasheesh",
+          "name_tr": "Oberoi Beach Resort, Sahl Hasheesh",
+          "name_ckb": "کۆڕۆتی کەناری ئۆبێرۆی، سه ڵ هاشێش"
         },
         {
           "name_en": "Abu Tig Marina (El Gouna)",
@@ -2967,7 +3252,10 @@
             "مارینا سوپر یات",
             "ئیل گۆنا، دەریای سوور",
             "دەروازەی دەریای سوور کە بەلەمەکانی تا ٥٠ تا ٦٠ مەتر جێگیر دەکات"
-          ]
+          ],
+          "name_fr": "Le président de la République",
+          "name_tr": "Abu Tig Marina (El Gouna)",
+          "name_ckb": "ئەبو تیگ مارینا (ئێل گۆنا)"
         },
         {
           "name_en": "CIB Private Banking",
@@ -2997,7 +3285,10 @@
             "بانکی تایبەت",
             "قاهیرە و لە ئاستی وڵاتدا",
             "بەڕێوەبردنی سامانی و بەشی بانکی تایبەت لە گەورەترین بانکی کەرتی تایبەت لە میسر"
-          ]
+          ],
+          "name_fr": "Banque privée de la CIB",
+          "name_tr": "CIB Özel Bankacılık",
+          "name_ckb": "بانکی تایبەت CIB"
         },
         {
           "name_en": "Cairo Airport Company (VIP & Executive Terminals)",
@@ -3027,7 +3318,10 @@
             "فڕۆکەوانی / FBO",
             "فڕۆکەخانەی نێودەوڵەتی قاهیرە (CAI)",
             "مەرزی تایبەت بۆ فڕۆکە تایبەتەکان (ترمیناڵ 4) بۆ فڕۆکە کارگێڕییەکان و مۆڵەتی VIP"
-          ]
+          ],
+          "name_fr": "Compagnie de l'aéroport du Caire (VIP & Terminals exécutifs)",
+          "name_tr": "Kahire Havaalanı Şirketi (VIP ve Yönetim Terminalleri)",
+          "name_ckb": "کۆمپانیای فڕۆکەخانەی قاهیرە (VIP & Executive Terminals)"
         }
       ],
       "facts_en": [
@@ -3132,6 +3426,18 @@
           "title": "یاسای بانکی",
           "text": "هەموو بانکە تایبەتەکان و بەڕێوەبەرانی سامانی لەژێر چاودێری بانکی ناوەندی میسر و دەسەڵاتی چاودێری دارایی کاردەکەن."
         }
+      ],
+      "intro_fr": [
+        "L'hôtellerie de luxe et les services privés de l'Égypte couvrent les bâtiments phares urbains du Nil au Caire, les stations balnéaires de la mer Rouge à Sharm El Sheikh et El Gouna, les marines d'été méditerranéennes sur la côte nord et la banque privée de richesse réglementée par la Banque centrale d'Égypte.",
+        "Les mouvements d'aviation privée opèrent à travers l'aéroport international du Caire (CAI), l'aéroport international de Sphinx (SPX, près de Gizeh), Sharm El Sheikh (SSH), Hurghada (HRG) et El Alamein (DBB)."
+      ],
+      "intro_tr": [
+        "Mısır'ın lüks konukseverliği ve özel hizmetleri Kahire'deki Nil'in önündeki şehirlerin bayrak gemilerini, Sharm El Sheikh ve El Gouna'daki Kızıl Deniz kurort mülklerini, Kuzey Kıyısında Akdeniz'in yaz limanlarını ve Mısır Merkez Bankası tarafından düzenlenen özel servet bankacılığını kapsar.",
+        "Özel havacılık hareketi Kahire Uluslararası Havaalanı (CAI), Sphinx Uluslararası Havaalanı (SPX, Giza yakınları), Sharm El Sheikh (SSH), Hurghada (HRG) ve El Alamein (DBB) üzerinden faaliyet gösterir."
+      ],
+      "intro_ckb": [
+        "میوانپەروەری و خزمەتگوزارییە تایبەتەکانی میسر لە کەشتییە شارستانییەکانی قاهیرە لە بەردەم نیل، کۆریتوەری دەریای سوور لە شارم شێخ و ئەل گونا، دەروازە هاوینییەکانی ناوەراست لە کەناری باکوور و بانکداری تایبەت بە دەوڵەمەندییەکان کە لەلایەن بانکی ناوەندی میسرەوە ڕێژی دەکرێت.",
+        "بزووتنەوەی فڕۆکەخانەی تایبەت لە ڕێگەی فڕۆکەخانەی نێودەوڵەتی قاهیرە (CAI) ، فڕۆکەخانەی نێودەوڵەتی سپینکس (SPX، نزیک گیزە) ، شارم ئەل شێخ (SSH) ، هورغادا (HRG) و ئەل ئالامین (DBB)ەوە کاردەکەن."
       ]
     },
     "cities-neighbourhoods": {
@@ -3188,7 +3494,10 @@
             "ناوەندی قاهیرە",
             "ناوچەی دیپلۆماسی و کولتووریی دوورگەی لەیف نیل",
             "باڵیۆزخانەکان، ئۆپەرای قاهیرە، یانەی گێزیرە وەرزشی، گالری هونەری و کافێ"
-          ]
+          ],
+          "name_fr": "Zamalek (île de Gezira)",
+          "name_tr": "Zamalek (Gezira Adası)",
+          "name_ckb": "زامالەک (زاپای گیزیرە)"
         },
         {
           "name_en": "Maadi",
@@ -3218,7 +3527,10 @@
             "باشووری قاهیرە",
             "گەڕەکی نیشتەجێبوون و کۆچبەرانی دارە",
             "کۆلێژی ئەمریکی قاهیرە، لیسێی فەڕەنسی دو قاهیرە، پارێزگای وادی دێگلا"
-          ]
+          ],
+          "name_fr": "Maadi",
+          "name_tr": "Maadi",
+          "name_ckb": "مەعدی"
         },
         {
           "name_en": "New Cairo (Fifth Settlement)",
@@ -3248,7 +3560,10 @@
             "ڕۆژهه ڵاتی قاھیرە",
             "بازرگانی مۆدێرن، زانکۆ و ناوەندی کۆمەڵگەی داخراو",
             "کامپاسی (AUC) ی قاهیرەی نوێ، شاری فێستیڤاڵی قاهیرە، بارەگای سەرەکی کۆمپانیاکان"
-          ]
+          ],
+          "name_fr": "Nouveau Caire (cinquième établissement)",
+          "name_tr": "Yeni Kahire (Beşinci yerleşim)",
+          "name_ckb": "قاهیرەی نوێ (ئاڵۆزی پێنجەم)"
         },
         {
           "name_en": "Sheikh Zayed City",
@@ -3278,7 +3593,10 @@
             "ڕۆژئاوای قاهیرە (جیزە)",
             "ناوەندی شارستانی ڕۆژئاوایی",
             "BISC، ئەرکان پلازا، پارکی زێد، نزیک بوونی مۆسیۆمی گەورەی میسر و فڕۆکەخانەی سفیکس"
-          ]
+          ],
+          "name_fr": "La ville de Sheikh Zayed",
+          "name_tr": "Şeyh Zayed Şehri",
+          "name_ckb": "شاری شێخ زاید"
         },
         {
           "name_en": "Alexandria",
@@ -3308,7 +3626,10 @@
             "کەناری دەریای ناوەڕاست",
             "دەروازەی مێژوویی و دووەم گەورەترین شار",
             "کتێبخانەی ئەسکەندرینا، قەڵای قەیتبای، کۆرنیش و بەندەری ئەسکەندرینا"
-          ]
+          ],
+          "name_fr": "Alexandrie",
+          "name_tr": "İskenderiye",
+          "name_ckb": "ئەسکەندریا"
         },
         {
           "name_en": "Luxor",
@@ -3338,7 +3659,10 @@
             "میسرى سەرەوە",
             "سەرمایەی میراتی فیرعەون لە ئاسمانی کراوەتەوە",
             "کارناک، پەرستگای لوکسۆر، دۆڵی پاشاکان، کەناری ڕۆژئاوا، و دەریای نیل"
-          ]
+          ],
+          "name_fr": "Le Luxor",
+          "name_tr": "Luxor",
+          "name_ckb": "لێکسۆر"
         },
         {
           "name_en": "Aswan",
@@ -3368,7 +3692,10 @@
             "میسرى سەرەوە",
             "شارى فەرهەنگیى نیل و شارى قەڵەوى نیل",
             "پەرستگای فیلا، دەروازەی ئەبو سمبیل، کاتاراکتی کۆن و بەنداوی ئاسوان"
-          ]
+          ],
+          "name_fr": "Aswan",
+          "name_tr": "Aswan",
+          "name_ckb": "ئاسوان"
         },
         {
           "name_en": "Sharm El Sheikh",
@@ -3398,7 +3725,10 @@
             "باشووری سینای (ده ریا سوور)",
             "پێشەنگین بۆ هەڵکێشانی ئاو، وەرزشی و شاری کۆنفرانس",
             "پارکی نەتەوەیی ڕاس محەمەد، قەڵای نااما، ناوەندی کۆنفرانسی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Sharm El Sheikh",
+          "name_tr": "Sharm El Sheikh",
+          "name_ckb": "شارم ئەل شێخ"
         }
       ],
       "facts_en": [
@@ -3494,6 +3824,18 @@
           "title": "پەیوەندی هاتوچۆی شار",
           "text": "میترۆی قاهیرە (هێڵەکانی ١-٣) ، هاتوچۆی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی هێڵی"
         }
+      ],
+      "intro_fr": [
+        "La population égyptienne de plus de 110 millions d'habitants est concentrée le long de la vallée du Nil, du delta du Nil et des côtes de la Méditerranée et de la mer Rouge. Le Grand Caire est la plus grande région métropolitaine du monde arabe, combinant des quartiers historiques d'îles et de jardins (Zamalek, Maadi, Heliopolis) avec de vastes nouvelles extensions urbaines à l'est (Nouveau Caire, Nouvelle capitale administrative) et à l'ouest (Cheikh Zayed, 6 octobre).",
+        "En dehors du Caire, Alexandrie est la capitale commerciale et culturelle de la Méditerranée, Luxor et Aswan sont l'ancre du patrimoine archéologique de l'Egypte supérieure, et Sharm El Sheikh et Hurghada/El Gouna sont les principaux touristes de la mer Rouge."
+      ],
+      "intro_tr": [
+        "Mısır'ın 110 milyondan fazla nüfuslu nüfusu Nil Vadisi, Nil Delta'si ve Akdeniz ve Kızıl Deniz kıyılarında yoğunlaşmıştır. Büyük Kahire, Arap dünyasının en büyük metropoliten bölgesidir, tarihi ada ve bahçe bölgelerini (Zamalek, Maadi, Heliopolis) doğuya (Yeni Kahire, Yeni Yönetim Başkenti) ve batıya (Şeikh Zayed, 6 Ekim) geniş yeni kent genişlemeleri ile birleştirir.",
+        "Kahire dışında İskenderiye Akdeniz'in ticari ve kültürel başkenti olarak hizmet vermektedir, Luxor ve Aswan Yüksek Mısır'ın arkeolojik mirasını demirleştiriyor ve Sharm El Sheikh ve Hurghada/El Gouna Kızıl Deniz turizminin liderlerini oluşturuyor."
+      ],
+      "intro_ckb": [
+        "دانیشتوانی میسر کە زیاتر لە ١١٠ ملیۆن کەسن، لە دەوری دۆڵی نیل و دلتا نیل و کەنارەکانی دەریای ناوەڕاست و دەریای سووردا کۆبوونەتەوە. قاهیرەی گەورە گەورەترین ناوچەی شارەوانی جیهانی عەرەبییە، کە ناوچەی مێژووی دوورگ و باخچەی (زەمالەک، مەدی، هلیۆپۆڵیس) لەگەڵ درێژکردنەوەی شارستانی نوێ و بەرفراوان لە ڕۆژهەڵات (قاهیرەی نوێ، پایتەختی نوێی ئیداری) و ڕۆژئاوا (شێخ زاید، 6ی ئۆکتۆبەر) پێکەوە دەبەستێت.",
+        "لە دەرەوەی قاهیرە، ئەسکەندریا وەک پایتەختی بازرگانی و فەرهەنگیی ناوەراستیە، لوکسۆر و ئەسوان کەڵکی شوێنەواریی میسرە، شارم ئەل شێخ و هەورگادا/ئەل گونا سەرکردایەتی گەشتوگوزاری دەریای سوورن."
       ]
     },
     "boutiques-shopping": {
@@ -3548,7 +3890,10 @@
             "بازاڕی ناوچەیی",
             "قاهیرەی نوێ",
             "مۆڵتی ئاڵتەری فۆتاییم لەگەڵ 300+ دوکانە نێودەوڵەتییەکان، IKEA، و گوندێکی کانیاوەی سەما لە دەرەوە"
-          ]
+          ],
+          "name_fr": "Le centre commercial du festival du Caire",
+          "name_tr": "Kahire Festivali Şehri Mall",
+          "name_ckb": "بازاڕی شاری فیستیڤاڵی قاهیرە"
         },
         {
           "name_en": "Mall of Egypt",
@@ -3578,7 +3923,10 @@
             "بازاڕی ناوچەیی",
             "6ی ئۆکتۆبەر شار، گیزە",
             "مۆڵەکانی مەجید الفاتیم کە مۆڵەکانی مۆدی نێودەوڵەتی، سکی میسر و سینەمای VOX تێدابەخشێن"
-          ]
+          ],
+          "name_fr": "Centre commercial de l'Égypte",
+          "name_tr": "Mısır'ın alışveriş merkezi",
+          "name_ckb": "مۆڵ لە میسر"
         },
         {
           "name_en": "City Centre Almaza",
@@ -3608,7 +3956,10 @@
             "بازاڕی ناوچەیی",
             "هلیۆپۆڵیس / شێراتۆن، قاهیرە",
             "مەجید الفاتیم شوێنی خڕ و خواردن و فرۆشتن لە ڕۆژهەڵاتی قاهیرە"
-          ]
+          ],
+          "name_fr": "Centre de la ville Almaza",
+          "name_tr": "Şehir Merkezi Almaza",
+          "name_ckb": "سەنتەری شار Almaza"
         },
         {
           "name_en": "First Mall (Four Seasons First Residence)",
@@ -3638,7 +3989,10 @@
             "گالری بوتیک لوکس",
             "گیزا",
             "کاتژمێرە نایابەکان، زیوەری بەرز و بوتیکەکانی دیزاینەر کە ڕوویان لە باخچەی زانکۆی قاهیرە"
-          ]
+          ],
+          "name_fr": "Première boutique (première résidence de Four Seasons)",
+          "name_tr": "İlk Maalese (Dört Mevsim İlk Konut)",
+          "name_ckb": "یەکەم مۆڵ (سەرەتا نیشتەجێبوون)"
         },
         {
           "name_en": "Citystars Heliopolis",
@@ -3668,7 +4022,10 @@
             "بازاڕی بەکارھێنانی تێکەڵ",
             "شاری نەسر / هلیۆپۆڵیس",
             "یەکێک لە گەورەترین کۆلێکسەکانی کڕینی قاهیرە کە زیاتر لە 650 کڕیاری هەیە و هۆتێلەکانی ئینتەر کانتیننتاڵە"
-          ]
+          ],
+          "name_fr": "Étoiles de la ville Héliopolis",
+          "name_tr": "Şehir yıldızları Heliopolis",
+          "name_ckb": "ئەستێرەکانی شار هلیۆپۆڵیس"
         },
         {
           "name_en": "Arkan Plaza",
@@ -3698,7 +4055,10 @@
             "پلازا بۆ شێوازی ژیانی کراوەیی",
             "شێخ زاید، گیزە",
             "خواردنەوەی باشووری ڕۆژئاوای قاهیرە، بوتیکەکانی دیزاینەری ناوخۆیی و دەروازەی ژیانی هاوچەرخ"
-          ]
+          ],
+          "name_fr": "Arkan Plaza",
+          "name_tr": "Arkan Plaza",
+          "name_ckb": "پلەیزا ئەرکان"
         },
         {
           "name_en": "Khan el-Khalili",
@@ -3728,7 +4088,10 @@
             "بازاری مێژوویی (سەدەی ١٤)",
             "قاھیرەی مێژوویی",
             "سۆکێکی نموونەیی سەردەمی ماملۆک بۆ کاری تەخت و دەزگاو و مۆز و زیو و دەستکارییەکانی میسر"
-          ]
+          ],
+          "name_fr": "Khan el-Khalili",
+          "name_tr": "Khan el-Khalili",
+          "name_ckb": "خان ئەل خەلیلی"
         }
       ],
       "facts_en": [
@@ -3824,6 +4187,15 @@
           "title": "کاتەکانی بازرگانی",
           "text": "مۆڵەکانی سەرەکی قاهیرە بە شێوەیەکی ئاسایی لە کاتژمێر ١٠:٠٠ی بەیانی تا کاتژمێر ١٠:٠٠ی ئێوارە یان نیوانی شەو، لەگەڵ کاتژمێرەکانی ئێوارەی درێژکراو لە ڕۆژی پێنجشەممە، هەینی و لە کاتی ڕەمەزاندا."
         }
+      ],
+      "intro_fr": [
+        "Le commerce de détail dans le Grand Caire comprend les centres commerciaux régionaux phares développés par Majid Al Futtaim et Al-Futtaim Group, les galeries hôtelières de luxe telles que le First Mall à Gizeh, les destinations de style de vie en plein air à Sheikh Zayed et au Nouveau Caire, et les marchés artisanaux séculaires dirigés par Khan el-Khalili au Caire historique."
+      ],
+      "intro_tr": [
+        "Büyük Kahire'deki perakende, Majid Al Futtaim ve Al-Futtaim Grubu tarafından geliştirilen önde gelen bölgesel alışveriş merkezlerini, Giza'daki First Mall gibi lüks otel galerilerini, Şeyh Zayed ve Yeni Kahire'deki açık hava yaşam tarzı destinasyonlarını ve Tarihi Kahire'deki Khan el-Khalili tarafından yönetilen yüzyıllarlık zanaatçı pazarlarını kapsar."
+      ],
+      "intro_ckb": [
+        "فرۆشتنی خەسڵەت لە قاهیرە گەورەکە لە ناوەندەکانی بازاڕەکانی ناوچەی سەرەکی کە لەلایەن مەجید الفوطیم و گروپی الفوطیمەوە گەشە پێکراوە، گالری هۆتێلەکانی لوکس وەک یەکەم مۆڵ لە قەزا، شوێنی ژیانی کراوەیی لە شێخ زاید و قاهیرە نوێک و بازاڕەکانی پیشەسازی سەدە ساڵانی بە سەرۆکایەتی خان ئەل خەلی لە قاهیرە مێژووییەکە."
       ]
     },
     "city-guidelines": {
@@ -3880,7 +4252,10 @@
             "کۆچ و ڤیزاکان",
             "لە سەرانسەری وڵاتدا",
             "دەروازەی فەرمی وەزارەتی ناوخۆ بۆ ڤیزای تاک و چەند هاتنە گەشتوگوزاری"
-          ]
+          ],
+          "name_fr": "Portel officiel du visa électronique pour l'Egypte",
+          "name_tr": "Mısır E-Visa Ofisyel Portalı",
+          "name_ckb": "پۆرتالی فەرمی ڤیزای ئەلیکترۆنی میسر"
         },
         {
           "name_en": "Central Bank of Egypt (CBE)",
@@ -3910,7 +4285,10 @@
             "دراو و بانکی",
             "لە سەرانسەری وڵاتدا",
             "نرخەکانی ئاڵوگۆڕی فەرمی EGP، یاساکانی بانکی و سنووری ڕاگەیاندنی دراوەکانی گومرگی"
-          ]
+          ],
+          "name_fr": "Banque centrale d'Égypte (BCE)",
+          "name_tr": "Mısır Merkez Bankası (CBE)",
+          "name_ckb": "بانکی ناوەندی میسر (CBE)"
         },
         {
           "name_en": "Cairo Metro (ECM)",
@@ -3940,7 +4318,10 @@
             "هاتوچۆی گشتی",
             "قاهیرەی گەورە",
             "سێ هێڵی میترۆی کارپێکراو کە گرێدانەوەیان لەگەڵ گیزە، ناوەندی شار، هلیۆپۆڵیس و شارەکانی دەرەوەی شار هەیە؛ ئۆتۆمبێلەکان تەنها بۆ ژنان بەردەستن"
-          ]
+          ],
+          "name_fr": "Le métro du Caire (ECM)",
+          "name_tr": "Kahire Metro (ECM)",
+          "name_ckb": "میترۆی قاهیرە (ECM)"
         },
         {
           "name_en": "National Telecom Regulatory Authority (NTRA)",
@@ -3970,7 +4351,10 @@
             "تەلەفۆن و کارتی سیم",
             "لە سەرانسەری وڵاتدا",
             "ڕێكخەری كاربەدەستانی مۆبایل لە میسر (ڤۆدافۆن، ئۆرەنژ، ئی& میسر، WE) و تۆماركردنی سیمای گەشتیاری"
-          ]
+          ],
+          "name_fr": "Autorités nationales de réglementation des télécommunications (NTRA)",
+          "name_tr": "Ulusal Telekom Düzenleme Kuruluşu (NTRA)",
+          "name_ckb": "دەسەڵاتی نیشتمانیی چاودێریی پەیوەندییەکان (NTRA)"
         },
         {
           "name_en": "Egyptian Tourism Authority (Experience Egypt)",
@@ -4000,7 +4384,10 @@
             "زانیاری گەشتوگوزار",
             "لە سەرانسەری وڵاتدا",
             "ڕێبەری فەرمی شوێنی گەشتیاری، ڕۆژژمێری کولتووری و ڕاوێژکاری گەشتیاری مۆڵەت پێدراو"
-          ]
+          ],
+          "name_fr": "Autorités égyptiennes du tourisme (Expérience Egypte)",
+          "name_tr": "Mısır Turizm Kurumu (Mısır Deneyim)",
+          "name_ckb": "دەستەی گەشتیاری میسر (ئەزمانی میسر)"
         },
         {
           "name_en": "EgyptAir",
@@ -4030,7 +4417,10 @@
             "هەڵگری ئاڵای نیشتمانی",
             "کارەبای قاهیرە و تۆڕی ناوخۆیی",
             "فڕۆکەخانەی ستێر هاوپەیمانی کە قاهیرای (CAI) لەگەڵ لوکسۆر، ئەسوان، شارم ئەل شێخ، هەورگادا و ناوەندەکانی جیهانی دەبەستێتەوە"
-          ]
+          ],
+          "name_fr": "EgyptAir",
+          "name_tr": "EgyptAir",
+          "name_ckb": "EgyptAir"
         }
       ],
       "facts_en": [
@@ -4135,6 +4525,18 @@
           "title": "یاساکانی فڕۆکە بێ فڕۆکەوانییەکان و وێنەگرتن",
           "text": "هاوردە کردن یان کارکردنی فڕۆکە بێ فڕۆکەوانییە مەدەنییەکان بەبێ مۆڵەتی پێشووی وەزارەتی بەرگری و فڕۆکەخانەی مەدەنی بە توندی لەژێر یاسای میسر قەدەغەیە. وێنەگرتنی مۆبایلە زیرەکەکان لە شەقامەکانی گشتی بەخۆڕایی بە پێی ڕێنماییەکانی وەزارەتی گەشتوگوزار لە ساڵی 2022 ڕێگە پێدراوە، جگە لە نزیک شوێنی سەربازی، پۆلیس، یان قەدەغەکراو."
         }
+      ],
+      "intro_fr": [
+        "Les visiteurs et les expatriés arrivant en Egypte doivent compter sur des portails officiels pour les visas, les transports et les télécommunications. Les nationalités admissibles peuvent postuler en ligne via le portail officiel de visa électronique de l'Egypte (visa2egypt.gov.eg) au moins sept jours avant le voyage, ou obtenir un visa à l'arrivée dans les principaux aéroports internationaux, si cela est permis.",
+        "La monnaie officielle est la livre égyptienne (PEG), réglementée par la Banque centrale d'Égypte."
+      ],
+      "intro_tr": [
+        "Mısır'a gelen ziyaretçiler ve göçmenler vize, ulaşım ve telekomünikasyon için resmi portallara güvenmelidir.Eğitmenli vatandaşlar, seyahatten en az yedi gün önce Mısır'ın resmi e-Visa portalı (visa2egypt.gov.eg) üzerinden çevrimiçi olarak başvuruda bulunabilir veya izin verdiği yerlerde büyük uluslararası havaalanlarına varışta vize alabilirler.",
+        "Resmi para birimi Mısır Merkez Bankası tarafından düzenlenen Mısır Pundi (EGP). Büyük oteller, alışveriş merkezleri ve yolculuk uygulamaları uluslararası kartları kabul ederken, tarihi soklar, bahşişler ve küçük mekanlar için nakit hâlâ gereklidir."
+      ],
+      "intro_ckb": [
+        "گەشتیار و کۆچبەرانی گەیشتووەتە میسر پێویستە پشت بە پۆرتاڵی فەرمی ببەستنەوە بۆ ڤیزە و گواستنەوە و پەیوەندی. هاوڵاتیانی شایستەی دەتوانن لە ڕێگەی ئۆنلاینەوە لە ڕێگەی پۆرتالی فەرمی ڤیزەی میسرەوە (visa2egypt.gov.eg) لانیکەم حەوت ڕۆژ پێش گەشتکردن، یان لە کاتی گەیشتن بە فڕۆکەخانەکانی نێودەوڵەتی گەورە دەتوانن ڤیزەیەک بەدەستبهێنن.",
+        "دراوى فەرمى پوندى میسر (EGP) یە، کە لەلایەن بانكى ناوەندی میسرەوە ڕێكخراوە. هۆتێل و مۆڵ و ئەپەکانى هاتووچۆى نێودەوڵەتى کارتى نێودەوڵەتى وەردەگرن، لەکاتێکدا پارەى نەقووسى لە بارى سوک و تىپ و شوێنی بچووکدا زۆر گرنگە."
       ]
     },
     "robotics": {
@@ -4191,7 +4593,10 @@
             "زانکۆی توێژینەوە",
             "بۆرگ ئیل عەرەبی نوێ، ئەسکەندریا",
             "بەشی تایبەت بە ئەندازیاری میکاترانکس و ڕۆبۆتیک لەگەڵ هاوبەشییە ئەکادیمییەکانی ژاپۆن"
-          ]
+          ],
+          "name_fr": "Université égyptienne-japonaise de science et de technologie (E-JUST)",
+          "name_tr": "Mısır-Japonya Bilim ve Teknoloji Üniversitesi (E-JUST)",
+          "name_ckb": "زانکۆی زانستی و تەکنەلۆژی میسر- ژاپۆن (E-JUST)"
         },
         {
           "name_en": "Nile University – Robotics & Smart Systems",
@@ -4221,7 +4626,10 @@
             "زانکۆی توێژینەوە",
             "شێخ زاید، گیزە",
             "میوانداری تاقیگەی ڕۆبۆتیک نەرمی بایۆ هیبریدی و سەنتەری توێژینەوەی سیستەمی ئەندازیاری زیرەک"
-          ]
+          ],
+          "name_fr": "Université du Nil - Robotique et systèmes intelligents",
+          "name_tr": "Nil Üniversitesi - Robotik ve Akıllı Sistemler",
+          "name_ckb": "زانکۆی نیل - ڕۆبۆتیک و سیستەمی زیرەک"
         },
         {
           "name_en": "Zewail City of Science, Technology and Innovation",
@@ -4251,7 +4659,10 @@
             "کۆلێکسی توێژینەوەی نیشتمانی",
             "6ی ئۆکتۆبەر شار، گیزە",
             "تاقیگەى ئەندازیاریى فڕۆکە و ئاسمانی و پەیوەندی و سیستەمى خۆبەڕێوەبەری"
-          ]
+          ],
+          "name_fr": "La ville de la science, de la technologie et de l'innovation de Zewail",
+          "name_tr": "Zewail Bilim, Teknoloji ve Yenilik Şehri",
+          "name_ckb": "شاری زانستە و تەکنەلۆژیا و داهێنانەکانی زێویل"
         },
         {
           "name_en": "The American University in Cairo (AUC)",
@@ -4281,7 +4692,10 @@
             "زانکۆی تایبەت بۆ توێژینەوە",
             "قاهیرەی نوێ",
             "توێژینەوەی ڕۆبۆتیکی ئەندازیاری مەکانیکی و کۆمپیوتەر و تیمەکانی ڕۆبۆتیکی سەربەخۆی خوێندکار"
-          ]
+          ],
+          "name_fr": "L'Université américaine du Caire (AUC)",
+          "name_tr": "Kahire'deki Amerikan Üniversitesi (AUC)",
+          "name_ckb": "زانکۆی ئەمریکی لە قاهیرە (AUC)"
         },
         {
           "name_en": "Arab Academy for Science, Technology & Maritime Transport (AASTMT)",
@@ -4311,7 +4725,10 @@
             "زانکۆی هەرێم",
             "ئەسکەندریا و قاهیرە",
             "پێشەنگ و پێشبڕکێی پێشەنگ لە میسر لە میانی MATE Underwater Robotics (ROV) و RoboCup"
-          ]
+          ],
+          "name_fr": "Académie arabe des sciences, de la technologie et des transports maritimes (AASTMT)",
+          "name_tr": "Arap Bilim, Teknoloji ve Deniz Taşıma Akademisi (AASTMT)",
+          "name_ckb": "ئەکادیمیای عەرەبی زانست و تەکنەلۆژیا و گواستنەوەی دەریایی (AASTMT)"
         },
         {
           "name_en": "Cairo University – Faculty of Engineering",
@@ -4341,7 +4758,10 @@
             "زانکۆی توێژینەوەی گشتی",
             "گیزا",
             "زانکۆی ئەندازیاری مێژوویی بەرهەمهێنانی ئۆتۆماتیزمی پیشەسازی، کۆنترۆڵ و توێژینەوەی میکاترانکس"
-          ]
+          ],
+          "name_fr": "Université du Caire - Faculté d'ingénierie",
+          "name_tr": "Kahire Üniversitesi - Mühendislik Fakültesi",
+          "name_ckb": "زانکۆی قاهیرە - فاکۆلتی ئەندازیاری"
         }
       ],
       "facts_en": [
@@ -4437,6 +4857,18 @@
           "title": "وەرگرتنی پیشەسازی",
           "text": "بڵاوکردنەوەی ڕۆبۆتەکان لە میسر لە کۆکردنەوەی ئۆتۆمبێل، دەرمان، کارەساتکردنی خۆراک و لۆجستیکی بەندەری کەناڵی سوێز چڕکراوە."
         }
+      ],
+      "intro_fr": [
+        "L'Égypte a construit l'un des écosystèmes de robotique et de mécatronique universitaires les plus actifs en Afrique et au Moyen-Orient, ancré par les facultés d'ingénierie du Caire et d'Alexandrie et une forte participation des étudiants aux compétitions internationales de ROV sous-marins (MATE) et de véhicules autonomes.",
+        "Les centres de recherche phares comprennent l'Université égyptienne-japonaise de la science et de la technologie (E-JUST) à Borg El Arab, le laboratoire de robotique douce biohybride de l'Université du Nil, la ville de la science et de la technologie de Zewail, l'Université américaine du Caire (AUC) et l'Académie arabe des sciences, de la technologie et du transport maritime (AASTMT)."
+      ],
+      "intro_tr": [
+        "Mısır, Kahire ve İskenderiye'deki mühendislik fakültetleri ve uluslararası sualtı ROV (MATE) ve otonom araç yarışlarında güçlü öğrenci katılımıyla bağlantılı olarak Afrika ve Ortadoğu'daki en aktif akademik robotik ve mekatronik ekosistemlerinden birini inşa etti.",
+        "En önemli araştırma merkezleri arasında, Borg El Arab'daki Mısır-Japonya Bilim ve Teknoloji Üniversitesi (E-JUST), Nil Üniversitesi'nin Biyolojik Hibrit Yumuşak Robotik Laboratuvarı, Zewail Bilim ve Teknoloji Şehri, Kahire'deki Amerikan Üniversitesi (AUC) ve Arap Bilim, Teknoloji ve Deniz Taşıma Akademisi (AASTMT) yer almaktadır."
+      ],
+      "intro_ckb": [
+        "میسر یەکێک لە چالاکترین سیستەمەکانی ڕۆبۆتیک و میکاترۆنیکی ئەکادیمی لە ئەفریقا و ڕۆژهەڵاتی ناوەڕاست دروستکردووە، کە لە لایەن زانکۆیە ئەندازیارییەکان لە قاهیرە و ئەسکەندریاوە و بەشدارییەکی بەهێزی خوێندکارانی لە کێبڕکێی نێودەوڵەتی ROV ژێرئاو (MATE) و ئۆتۆمبێلی خۆبەڕێوەبەرییەوە بەستراوە.",
+        "ناوەندەکانی توێژینەوەی سەرەکی بریتین لە زانکۆی زانستی و تەکنەلۆژی میسر- ژاپۆن (E-JUST) لە بۆرگ ئەلب، تاقیگەی بایۆ هیبریدی ڕۆبۆتیک نەرمی زانکۆی نیل، شاری زانکۆی زێواڵ و تەکنەلۆژیا، زانکۆی ئەمریکی لە قاهیرە (AUC) و ئەکادیمیای عەرەبی بۆ زانست و تەکنەلۆژیا و گواستنەوەی دەریایی (AASTMT)."
       ]
     },
     "embodied-ai": {
@@ -4496,7 +4928,10 @@
             "توێژینەوە و گەشەپێدانی جیهانی بۆ ئوتومبێل",
             "گوندێکی زیرەک، گیزە",
             "یەکێک لە گەورەترین ناوەندەکانی بەرنامەی جیهانیی کۆمپانیای ڤالیۆ بۆ سیستەمی ADAS، هەستکردن بە شۆفێری خۆبەڕێوەبەری و سیستەمی جێگیرکراو"
-          ]
+          ],
+          "name_fr": "Valeo Egypte (centre de R&D du village intelligent)",
+          "name_tr": "Valeo Mısır (Akıllı Köy Araştırma ve Gelişim Merkezi)",
+          "name_ckb": "ڤالیۆ میسر (سەنتەری توێژینەوە و گەشەپێدانی شارە زیرەکەکان)"
         },
         {
           "name_en": "ITIDA – Information Technology Industry Development Agency",
@@ -4526,7 +4961,10 @@
             "ئاژانسی حکومی",
             "گوندێکی زیرەک، گیزە",
             "پشتگیری لە سیستەمی جێگیرکراو، دیزاینکردنی ئەلیکترۆنی و ژینگەی هەناردەی توێژینەوە و گەشەپێدانی ئۆتۆمبێل لە میسر دەکات"
-          ]
+          ],
+          "name_fr": "ITIDA - Agence de développement de l'industrie des technologies de l'information",
+          "name_tr": "ITIDA - Bilgi Teknolojisi Sanayi Geliştirme Ajansı",
+          "name_ckb": "ئیتیدا - ئاژانسی گەشەپێدانی پیشەسازی تەکنەلۆژیای زانیاری"
         },
         {
           "name_en": "E-JUST Mechatronics & Robotics Research",
@@ -4556,7 +4994,10 @@
             "توێژینەوەی ئەکادیمی",
             "ئەسکەندریا",
             "توێژینەوە لە ڕۆبۆتانی ئۆتۆنۆمی گواستنەوە، بینینی کۆمپیوتەر و کۆنترۆڵکردنی زیرەک"
-          ]
+          ],
+          "name_fr": "E-JUST Méchatronics et recherche en robotique",
+          "name_tr": "E-JUST Mekatronik ve Robotik Araştırmaları",
+          "name_ckb": "E-JUST Mechatronics & Robotics Research"
         }
       ],
       "facts_en": [
@@ -4655,6 +5096,18 @@
           "title": "هیچ بەرهەمهێنەرێکی بازرگانیی مرۆڤایەتیە",
           "text": "لە مانگی 12ی 2026دا، هیچ کۆمپانیایەکی میسری ڕۆبۆتێکی بازرگانی مرۆڤایانە بەرهەم نایێنێت؛ پرۆتۆپای ئامێرەکان بە شێوەیەکی سەرەکی ئەکادیمیی دەمێننەوە."
         }
+      ],
+      "intro_fr": [
+        "Plutôt que de fabriquer des robots humanoïdes domestiques, la contribution pratique de l'Égypte à l'IA incarnée réside dans le logiciel de perception du monde physique, les systèmes automobiles intégrés et la recherche universitaire sur la théorie du contrôle.",
+        "Les fournisseurs mondiaux de catégorie 1 automobile et les sociétés de semi-conducteurs exploitent de grands centres de R&D dans le Smart Village et le Maadi Technology Park du Caire, développant des algorithmes de fusion de capteurs, de perception radar/caméra et de stationnement autonome déployés dans les véhicules dans le monde entier."
+      ],
+      "intro_tr": [
+        "Mısır'ın insanüstü robot üretimi yerine, bedenleşmiş AI'ye pratik katkısı fiziksel dünya algılama yazılımında, gömülü otomobil sistemlerinde ve üniversite kontrol teorisi araştırmalarında yer almaktadır.",
+        "Küresel otomobil Tier-1 tedarikçileri ve yarı iletken şirketleri, Kahire'nin Akıllı Köyü ve Maadi Teknoloji Parkında büyük araştırma ve geliştirme merkezlerini işletmektedirler."
+      ],
+      "intro_ckb": [
+        "لەبری بەرهەمهێنانی ڕۆبۆتی مرۆڤایەنە ناوخۆیی، بەشداریی کردەیی میسر بۆ هوشیاری بەرجەستە لە بەرنامەی هەستکردن بە دنیای فیزیکی، سیستەمی ئۆتۆمبیل و توێژینەوەی تیۆری کۆنترۆڵکردنی زانکۆدا هەیە.",
+        "دابینکەری جیهانی جۆری یەک و کۆمپانیاکانی نیمچەهاوسەر ناوەندێکی گەورەی توێژینەوە و گەشەپێدان لە شارۆچکەی زیرەکی قاهیرە و پارکی تەکنەلۆژی مەعدی کاردەکەن، کە گەشەپێدانی هەستەوەری و تێکەڵکردن، رادار/کامێرا و ئەلگۆریزمەکانی پارککردنی خۆبەڕێوەبەری لە ئۆتۆمبێلەکاندا لە جیهاندا بەکاردەهێنن."
       ]
     },
     "lab-grown-diamonds": {
@@ -4714,7 +5167,10 @@
             "تاقیگەی نێودەوڵەتی پێناسە",
             "ستانداردی جیهانی",
             "ستانداردی سەرەکیی سەربەخۆی پێناسە کە لەلایەن جواهرکارانی میسرەوە بۆ جیاکردنەوەی ئەڵماسە سروشتییەکان و ئەڵماسە تاقیگەییەکان بەکاردەهێنرێت"
-          ]
+          ],
+          "name_fr": "GIA (Institut géologique américain)",
+          "name_tr": "GIA (Amerikan Gemolojik Enstitüsü)",
+          "name_ckb": "GIA (ئینستیتۆی جیمۆلۆژی ئەمریکا)"
         },
         {
           "name_en": "IGI (International Gemological Institute)",
@@ -4744,7 +5200,10 @@
             "تاقیگەی نێودەوڵەتی پێناسە",
             "ستانداردی جیهانی",
             "دەزگایەکی زۆر بەکاردێت بۆ بڕوانامەی بەر diamants لە تاقیگەکان لە جیهاندا و لە MENA"
-          ]
+          ],
+          "name_fr": "IGI (Institut géomologique international)",
+          "name_tr": "Uluslararası Gemoloji Enstitüsü (IGI)",
+          "name_ckb": "IGI (ئەنستیتۆی نێودەوڵەتی جەومیۆلۆژی)"
         },
         {
           "name_en": "Ministry of Supply and Internal Trade (Assay Oversight)",
@@ -4774,7 +5233,10 @@
             "وەزارەتی نیشتمانی",
             "میسر",
             "وەزارەتی دایک و باوک چاودێری دەسەڵاتی سەختکردن و کێشکردنی میسر دەکات بۆ پێناسەی مۆری مەتالە گرانبەهاکان"
-          ]
+          ],
+          "name_fr": "Ministère de l'approvisionnement et du commerce intérieur (surveillance des essais)",
+          "name_tr": "Tedarik ve İç Ticaret Bakanlığı (Başlamalı Denetim)",
+          "name_ckb": "وەزارەتی دابینکردن و بازرگانی ناوخۆ (سەرپەرشتیی پشکنین)"
         }
       ],
       "facts_en": [
@@ -4873,6 +5335,18 @@
           "title": "کولتووری دووبارە فرۆشتنەوە",
           "text": "لەبەرئەوەی کڕایانی زیوەری میسر زۆر حەز لە مایعبوون لە فرۆشتنی دووبارە دەکەنەوە - بەتایبەتی لە زێڕ 21k - بەردە بەرهەمهێنراوەکانی تاقیگ لە ئێستادا بەشێکی زۆر کەمی فرۆشی ناوخۆیی پێکدێنن."
         }
+      ],
+      "intro_fr": [
+        "En Égypte, l'achat de bijoux est historiquement lié à l'or en tant que magasin de valeur domestique, ainsi que des pièces de mariée en diamants naturels vendues dans le quartier de Sagha, Zamalek, Heliopolis et les grands centres commerciaux du Caire.",
+        "Les métaux précieux et les pierres précieuses sont soumis à l'autorité chargée de l'évaluation des poids (affiliée au ministère de l'approvisionnement et du commerce intérieur), tandis que la certification internationale de la GIA ou de l'IGI est la norme pour les diamants de plus haute valeur, qu'ils soient naturels ou cultivés en laboratoire."
+      ],
+      "intro_tr": [
+        "Mısır'da mücevher satın almak, tarihi olarak, Kahire'nin Sagha bölgesinde, Zamalek, Heliopolis ve büyük alışveriş merkezlerinde satılan doğal elmaslı gelin parçaları ile birlikte, evlilik değerleri depo olarak altınla bağlantılıdır.",
+        "Değerli metaller ve değerli taşlar hallmarking, Assay ve Weights Authority (Bazımlık ve İç Ticaret Bakanlığı'na bağlı) kapsamına girerken, GIA veya IGI'den uluslararası sertifika, doğal veya laboratuvarda yetiştirilmiş daha yüksek değerli elmaslar için standarttır."
+      ],
+      "intro_ckb": [
+        "لە میسر، کڕینی زیوەری مێژوویی بە زێڕەوە بەستراوە وەک کۆگایەکی ماڵی بەهای لە پاڵ پارچە مێردانی ئەڵماسە سروشتییەکان کە لە ناوچەی ساگە، زامالەک، هلیۆپۆڵیس و ناوەندەکانی بازاڕی سەرەکی قاهیرە فرۆشراون.",
+        "مۆری زێڕە گرانبەهاکان و بەردە گرانبەهاکان لەژێر دەسەڵاتی تاقیکردنەوەو کێشەکان (بە وەزارەتی دابینکردن و بازرگانی ناوخۆەوە سەر بە) دا دەکەوێت، لەکاتێکدا بڕوانامەی نێودەوڵەتی لە لایەن GIA یان IGI بۆ ئەڵماسە بەهای بەرزەکان، چ سروشتییەکان یان بەرهەمهێنراوەکانی تاقیگەی."
       ]
     },
     "sovereign-ai": {
@@ -4929,7 +5403,10 @@
             "خزمەتگوزاری سەرکردە",
             "پایتەختی نوێی ئیداری / گوندێکی زیرەک",
             "پێشەنگایەتیکردنی میسر دیجیتاڵی و ستراتیژی نیشتمانیی میسر بۆ داهێنانی داهاتی چێن (2025-2030)"
-          ]
+          ],
+          "name_fr": "Ministère des communications et des technologies de l'information (MCIT)",
+          "name_tr": "İletişim ve Bilgi Teknolojisi Bakanlığı (MCIT)",
+          "name_ckb": "وەزارەتی پەیوەندییەکان و تەکنەلۆژیای زانیاری (MCIT)"
         },
         {
           "name_en": "National Council for Artificial Intelligence (NCAI)",
@@ -4959,7 +5436,10 @@
             "دەستەی حکومڕانی نیشتمانی",
             "قاهیرە",
             "ئۆرگانی نێوان وەزارەتەکان چاودێریکردنی بەڕێوەبردنی هوشیاری ئەهلی، چارتی میسری بۆ هوشیاری ئەهلی بەرپرسیار و جێبەجێکردنی ستراتیژی"
-          ]
+          ],
+          "name_fr": "Conseil national de l'intelligence artificielle (NCAI)",
+          "name_tr": "Yapay zeka için Ulusal Konseyi (NCAI)",
+          "name_ckb": "ئەنجومەنی نیشتمانی بۆ زیرەکی دەستکرد (NCAI)"
         },
         {
           "name_en": "Applied Innovation Center (AIC)",
@@ -4989,7 +5469,10 @@
             "تاقیگەی نیشتمانی توێژینەوە و گەشەپێدانی هوشیاری",
             "گوندێکی زیرەک، گیزە",
             "ناوەندی توێژینەوەی MCIT کە دروستکردنی ئەپڵیکەیشنەکانی NLP عەرەبی، تەندروستی و کشتوکاڵ"
-          ]
+          ],
+          "name_fr": "Centre d'innovation appliquée (CIA)",
+          "name_tr": "Uygulamalı Yenilik Merkezi (AIC)",
+          "name_ckb": "سەنتەری داهێنانی کاری (AIC)"
         },
         {
           "name_en": "Telecom Egypt (Subsea Cables & Regional Data Hub)",
@@ -5019,7 +5502,10 @@
             "ژێرخانی نیشتمانی پەیوەندی و زانیاری",
             "قاهیرە و وێستگەكانى دەریاى",
             "کاربەدەستانی دەروازەی نێودەوڵەتی کەبڵی ژێرئاو لە میسر و ناوەندی زانیاری ناوچەیی (RDH) لە Smart Village"
-          ]
+          ],
+          "name_fr": "Telecom Egypte (cables sous-marins et centre de données régional)",
+          "name_tr": "Telecom Egypt (Denizaltı Kablolar ve Bölgesel Veri Merkezi)",
+          "name_ckb": "تەلەلیکام میسر (کابلەکانی ژێر دەریا و ناوەندی داتای هەرێم)"
         },
         {
           "name_en": "Raya Data Center",
@@ -5049,7 +5535,10 @@
             "سەنتەری داتای بازرگانیی پلەی سێیەم",
             "6ی ئۆکتۆبەر شار، گیزە",
             "دامەزراوەی کۆلۆکاسیۆنی بازرگانی و کۆڵۆگیکردنی هەوری کە بڕوانامەی (Tier III) ی پەیمانگای Uptime Institute هەیە"
-          ]
+          ],
+          "name_fr": "Centre de données Raya",
+          "name_tr": "Raya Veri Merkezi",
+          "name_ckb": "سەنتەری داتای ڕیا"
         },
         {
           "name_en": "Digital Egypt (Egypt's National e-Government Platform)",
@@ -5079,7 +5568,10 @@
             "خزمەتگوزارییە دیجیتاڵییە نیشتمانییەکان",
             "لە سەرانسەری وڵاتدا",
             "ناسنامەی یەکگرتووی دیجیتاڵی و دەروازەی خزمەتگوزاری گشتی کە پشتگیری لە بەڕێوەبردنی بە زانیاری لە میسر دەکات"
-          ]
+          ],
+          "name_fr": "L'Egypte numérique (plateforme nationale de gouvernement électronique de l'Egypte)",
+          "name_tr": "Dijital Mısır (Mısır'ın Ulusal E-Hükümet Platformu)",
+          "name_ckb": "میسر دیجیتاڵی (پلتفۆرمی نیشتمانی حکومەتی ئەلیکترۆنی میسر)"
         }
       ],
       "facts_en": [
@@ -5184,6 +5676,18 @@
           "title": "پەیمانی میسر بۆ هوشیاری بەرپرسیار",
           "text": "لە ساڵی 2023 لەلایەن NCAIەوە بڵاوکراوەتەوە وەک ڕێنمایی ئەخلاقی و کاراکاری بۆ سیستەمی ئەژمارکردنى ئەژمارکردنى ئینسان لەسەر بنەماکانی گشتی و تایبەت."
         }
+      ],
+      "intro_fr": [
+        "L'Égypte a lancé la deuxième édition de sa Stratégie nationale d'intelligence artificielle (2025-2030) en janvier 2025 sous le Conseil national pour l'intelligence artificielle (NCAI) et le ministère des communications et des technologies de l'information (MCIT), en se concentrant sur six piliers: gouvernance, technologie, données, infrastructure, écosystème et talent.",
+        "Géographiquement, l'Égypte est également l'un des corridors de câbles sous-marins les plus critiques au monde - reliant l'Europe, l'Afrique, le Moyen-Orient et l'Asie via le corridor de Suez - soutenu par l'infrastructure sous-marine de Telecom Egypt et les centres de données neutres pour les transporteurs commerciaux au Caire."
+      ],
+      "intro_tr": [
+        "Mısır, Ulusal Sanal Zekilik Konseyi (NCAI) ve İletişim ve Bilgi Teknolojisi Bakanlığı (MCIT) kapsamında Ocak 2025'te Ulusal Sanal Zekilik Stratejisi (2025-2030)'nin ikinci baskısını başlattı ve altı direk üzerinde odaklandı: yönetim, teknoloji, veri, altyapı, ekosistem ve yetenek.",
+        "Coğrafi olarak, Mısır aynı zamanda dünyanın en kritik denizaltı kablo koridorlarından biridir - Avrupa, Afrika, Orta Doğu ve Asya'yı Suez koridoru üzerinden bağlar - Mısır'ın denizaltı altyapısı ve Kahire'deki ticari taşıyıcı tarafsız veri merkezleri tarafından desteklenir."
+      ],
+      "intro_ckb": [
+        "میسر لە مانگی کانوونی دووەمی ساڵی 2025دا لەژێر دەستەی ئەنجومەنی نیشتمانی بۆ زیرەکی دەستکرد (NCAI) و وەزارەتی پەیوەندییەکان و تەکنەلۆژیای زانیاری (MCIT) ، چاپی دووەمی ستراتیژیی نیشتمانیی زیرەکی دەستکردی (2025-2030) ی خۆی دەستپێکرد، کە گرنگی بە شەش کۆڵەک دەدات: حوکمڕانی، تەکنەلۆژیا، داتاکان، ژێرخان، ژینگەپارێزی و بەهرەمەند.",
+        "لە ڕووی جوگرافییەوە، میسر یەکێکە لە گرنگترین کۆریدۆرەکانی کەبلە ژێر دەریایەکانی جیهان - کە ئەوروپا، ئەفریقا، ڕۆژهەڵاتی ناوەڕاست و ئاسیا بە ڕێگای کۆریدۆری سوێزەوە دەبەستێتەوە - کە لەلایەن ژێرخانی ژێر دەریای میسر و ناوەندەکانی داتای بێلایەن لە قاهیرە پشتگیری دەکرێت."
       ]
     },
     "camel-racing": {
@@ -5240,7 +5744,10 @@
             "رێگای پێشبڕکێی باڵا",
             "شارم ئەل شێخ، باشووری سینای",
             "6 کیلۆمەتر پۆڵەی ستاندارد نێودەوڵەتی لەگەڵ ستاند و کلینیکی ڤێتێرینیری و گوندێکی میراتە بێدووینییەکان کە پاڵەوانێتییە عەرەبییەکانی ساڵانە بەڕێوە دەبات"
-          ]
+          ],
+          "name_fr": "Charm El Sheikh piste internationale de course de chameaux",
+          "name_tr": "Sharm El Sheikh Uluslararası Devel Yarışı pistü",
+          "name_ckb": "شارمی ئیل شێخ ڕەوتی نێودەوڵەتی ڕەوتی تۆپ"
         },
         {
           "name_en": "Ministry of Youth and Sports (Egypt)",
@@ -5270,7 +5777,10 @@
             "چاودێریی حکومەت",
             "قاهیرە / لە ئاستی وڵاتدا",
             "وەزارەتی وەرزشی نیشتمانی چاودێری فیدراسیۆنی پێشبڕکێی تۆپی پێ و فێستیڤاڵەکانی میراتە هەرێمایەتییەکان دەکات"
-          ]
+          ],
+          "name_fr": "Ministère de la Jeunesse et du Sport (Égypte)",
+          "name_tr": "Gençlik ve Spor Bakanlığı (Mısır)",
+          "name_ckb": "وەزارەتی لاو و وەرزش (مێسر)"
         },
         {
           "name_en": "South Sinai Governorate – Annual Camel Racing Festival",
@@ -5300,7 +5810,10 @@
             "میوانداری هەرێم",
             "باشووری سینای",
             "هاوڕێکخستنی فێستیڤاڵی شارم ئەل شێخی نێودەوڵەتی ڕیزکردن و میراتی کملەکان لە زستاندا لەگەڵ شاندی لە سەرانسەری جیهانی عەرەبی"
-          ]
+          ],
+          "name_fr": "Gouvernement du Sinaï du Sud - Festival annuel de course de chameaux",
+          "name_tr": "Güney Sina Hükümeti - Yıllık Devel Yarışı Festivali",
+          "name_ckb": "پارێزگای باشووری سینای - فێستیڤاڵی ساڵانەی ڕکابەری تۆڕ"
         },
         {
           "name_en": "Arab Camel Racing Federation (Egypt Member)",
@@ -5330,7 +5843,10 @@
             "فیدراسیۆنی هەرێم",
             "پانعەرەبی (لە میسر چالاک)",
             "کۆئوردیناسی بازنەکانی پێشبڕکێی جامی عەرەبی لە سنورەکان، لەوانە فێستیڤاڵە هاوبەشەکانی میسر و ئیمارات لە شارم شێخ و ئالەمین"
-          ]
+          ],
+          "name_fr": "Fédération arabe de course de chameaux (membre égyptien)",
+          "name_tr": "Arap Develer Yarışması Federasyonu (Mısır Üyesi)",
+          "name_ckb": "فیدراسیۆنی ڕکابەری تۆپی عەرەبی ( ئەندامێکی میسر)"
         }
       ],
       "facts_en": [
@@ -5435,19 +5951,37 @@
           "title": "هاوبەشی ئیمارات و میسر",
           "text": "فێستیڤاڵە هاوبەشەکان لەگەڵ فیدراسیۆنی ڕەسەنەکانی کملەکانی ئیمارات، دامەزراوە ریزەکانی شارم ئەل شێخ، پاڵپشتیی ڤێتێرناری و کۆمەڵی خەڵاتەکانی نێودەوڵەتییان بەرزکردەوە."
         }
+      ],
+      "intro_fr": [
+        "Le camel racing (سِباق الهُجن) est un sport actif du patrimoine bédouin en Égypte, concentré dans le Sinaï du Sud, le Sinaï du Nord, Ismailia, Marsa Matrouh et la Nouvelle Vallée.",
+        "Les courses sont organisées par la Fédération égyptienne de course à chameaux sous l'égide du ministère de la Jeunesse et des Sports et de la Fédération arabe de course à chameaux, avec des jockeys robots utilisés dans des compétitions formelles."
+      ],
+      "intro_tr": [
+        "Devasa yarış (سِباق الهُجن) Mısır'da aktif bir Bedüin miras sporudur. Güney Sina, Kuzey Sina, İsmailia, Marsa Matrouh ve Yeni Vadide yoğunlaşmaktadır.",
+        "Yarışlar, Mısır Devasa Yarış Federasyonu tarafından gençlik ve spor bakanlığı ve Arap Devasa Yarış Federasyonu çetesi altında düzenlenir."
+      ],
+      "intro_ckb": [
+        "پێشبڕکێی تۆڕ (سِباق الهُجن) وەرزشێکی چالاکە لە میراتدا، کە لە باشووری سینای، باکوری سینای، ئیسماعیلیە، مارسا ماتروح و دۆڵی نوێدا کۆکراوە. شوێنی سەرەکیی پێشبڕکێی تۆڕەکانی تۆڕەکانی شارم ئەل شێخە، کە بە پشتیوانی ئیمارات گەشەپێدرابوو و توانای پێشوازیکردن لە پاڵەوانێتییە عەرەبییەکان هەیە.",
+        "پێشبڕکێیەکان لەلایەن فیدراسیۆنی پێشبڕکێی تۆڕەکانی میسرەوە بەڕێوەدەبرێن لەژێر چەتری وەزارەتی لاو و وەرزش و فیدراسیۆنی پێشبڕکێی تۆڕەکانی عەرەبی، لەگەڵ یاریزانانی ڕۆبۆت کە لە ڕکابەرییە ڕەسمییەکاندا بەکاردەهێنرێن."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Égypte",
-    "capital": "Le Caire"
+    "capital": "Le Caire",
+    "intro": "L'Égypte couvre le nord-est de l'Afrique et la péninsule du Sinaï, et sa capitale est le Caire.",
+    "photo": "Les pyramides de Gizeh"
   },
   "country_meta_tr": {
     "name": "Mısır",
-    "capital": "Kahire"
+    "capital": "Kahire",
+    "intro": "Mısır, Afrika'nın kuzeydoğu köşesini ve Sina Yarımadasını kapsıyor ve başkenti Kahire'dir.",
+    "photo": "Giza Piramitleri"
   },
   "country_meta_ckb": {
     "name": "میسر",
-    "capital": "قاهیرە"
+    "capital": "قاهیرە",
+    "intro": "میسر لە باکووری ڕۆژهەڵاتی ئەفریقا و نیمچە دوورگەی سینا تێدایه و پایتەختیشی قاهیرەیە.",
+    "photo": "پیرامیدەکانی گیزە"
   }
 }

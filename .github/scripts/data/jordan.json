@@ -56,7 +56,10 @@
             "میراتی جیهانیی یونیسکۆ (1985)",
             "پارێزگای مەعەن",
             "پایتەختی بەردەم هەڵکەندراوی ناباتایی کە سیق، ئەلخەزنە (خەزنەو) و خانووی ئەددیر تێدایە"
-          ]
+          ],
+          "name_fr": "Petra",
+          "name_tr": "Petra",
+          "name_ckb": "پێترا"
         },
         {
           "name_en": "Wadi Rum Protected Area",
@@ -86,7 +89,10 @@
             "میراتی تێکەڵی یونیسکۆ (2011)",
             "پارێزگای عەقەبا",
             "چۆڵەوانی ٧٤٠٠٠ هێکتار بە بەرد و ٢٥٠٠٠ پارچە بەرد و نووسراوەکانی ناباتایی"
-          ]
+          ],
+          "name_fr": "Zone protégée du Wadi Rum",
+          "name_tr": "Wadi Rum Korunmuş Bölgesi",
+          "name_ckb": "ناوچەی پارێزراوی وادی ڕۆم"
         },
         {
           "name_en": "Baptism Site 'Bethany Beyond the Jordan' (Al-Maghtas)",
@@ -116,7 +122,10 @@
             "میراتی جیهانیی یونیسکۆ (2015)",
             "پارێزگای بالقا (ڕەزایی ئوردن)",
             "شوێنەواری سەرپێچییە شوێنەوارەکان لە کەناری ڕۆژهەڵاتی ڕووباری ئوردن"
-          ]
+          ],
+          "name_fr": "Le lieu du baptême \"Bethanie au delà du Jourdain \" (Al-Maghtas)",
+          "name_tr": "Vaftiz Alanı 'Yordan Irmağı'nın Ötesindeki Beytanya' (Al-Maghtas)",
+          "name_ckb": "شوێنی تعمۆدنی \"بیتانی لە دەرەوەی ئوردن\" (ال ماغتاس)"
         },
         {
           "name_en": "As-Salt – The Place of Tolerance and Urban Hospitality",
@@ -146,7 +155,10 @@
             "میراتی جیهانیی یونیسکۆ (2021)",
             "پارێزگای بالقا",
             "شارۆچکەی زەردەی بەردی گەردیلەکانی کۆتایی عوسمانی بە هۆی خانووی بازرگانی و پێکەوەژیانەکەی بەناوبانگ بوو"
-          ]
+          ],
+          "name_fr": "As-Salt: lieu de tolérance et d'hospitalité urbaine",
+          "name_tr": "As-Salt - Tahammül ve Şehir Misafirperverliği Yeri",
+          "name_ckb": "ئاس سالت - شوێنی لێبوردەیی و میوانداریی شار"
         },
         {
           "name_en": "Umm Al-Jimāl",
@@ -176,7 +188,10 @@
             "میراتی جیهانیی یونیسکۆ (2024)",
             "پارێزگای مەفرەقی",
             "نیشتەجێبوونە گوندەکانی ڕەشبەزەڵتی ڕۆمانی، بیزانسی و سەرەتایی ئیسلامی لە باکووری ئوردن"
-          ]
+          ],
+          "name_fr": "Umm Al-Jimāl",
+          "name_tr": "Umm Al-Jimāl",
+          "name_ckb": "ئوم جمال"
         },
         {
           "name_en": "Quseir Amra",
@@ -206,7 +221,10 @@
             "میراتی جیهانیی یونیسکۆ (1985)",
             "پارێزگای زارقە",
             "خانووی حمامێکی بیابانی ئومایاد لە سەرەتای سەدەی هەشتەمدا بەناوبانگ بوو بۆ وێنەکانی سەرشەک و کۆمەڵی زۆدیاک"
-          ]
+          ],
+          "name_fr": "Quseir Amra",
+          "name_tr": "Quseir Amra",
+          "name_ckb": "قوسیر عەمرە"
         },
         {
           "name_en": "Um er-Rasas (Kastrom Mefa'a)",
@@ -236,7 +254,10 @@
             "میراتی جیهانیی یونیسکۆ (2004)",
             "پارێزگای عەممان",
             "شوێنەی ئیسلامی رومی-بيزانتینی سەرەتایی بەناوبانگ بوو بەهۆی زەوی مۆزایکی سەدەی هەشتەمی کلیسای سینت ستێفەن"
-          ]
+          ],
+          "name_fr": "Le président de la Commission a été informé que le gouvernement de la République a été informé de la décision de la Commission.",
+          "name_tr": "Um er-Rasas (Kastrom Mefa'a)",
+          "name_ckb": "ئومەر ڕاساس (کاسترۆم مفا)"
         },
         {
           "name_en": "The Jordan Museum",
@@ -266,7 +287,10 @@
             "مۆزەخانەی نیشتمانی",
             "ڕاس ئەل عەین، عەممان",
             "پەیکەرەکانی ئاین گازال کە ٩٠٠٠ ساڵانە و پەرتووکی مساری پەرتووکی دەریای مردوو"
-          ]
+          ],
+          "name_fr": "Le musée de la Jordanie",
+          "name_tr": "Ürdün Müzesi",
+          "name_ckb": "مۆزەخانەی ئوردن"
         },
         {
           "name_en": "Jerash Archaeological Site (Gerasa)",
@@ -296,7 +320,10 @@
             "پارکی شوێنەواری نیشتمانی",
             "پارێزگای جێراش",
             "یەکێک لە باشترین پارێزراوەکانی دیکاپۆلی یۆنانی و ڕۆمانی لە لاوانت، لەگەڵ پلازای ئۆڤاڵ و کاردۆ ماکسیمس"
-          ]
+          ],
+          "name_fr": "Site archéologique de Jerash (Gerasa)",
+          "name_tr": "Jerash Arkeolojik Sitesi (Gerasa)",
+          "name_ckb": "شوێنەواری جێراش (جێراسا)"
         }
       ],
       "facts_en": [
@@ -401,6 +428,18 @@
           "title": "ڕووباری دەروازەی ئوردن",
           "text": "پاسی فەرمی ئوردن ڕێگا بۆ چوونە ژوورەوە بۆ پێترا، جێراش، قەڵای عەممان، وادی رەم و زیاتر لە 40 شوێن بە دوورخستنەوەی ڤیزای ڤیزا بۆ گەشتکردن بۆ هەر سێ شەو لەدوای یەک."
         }
+      ],
+      "intro_fr": [
+        "La Jordanie préserve sept propriétés inscrites sur la liste du patrimoine mondial de l'UNESCO, dont Umm Al-Jimāl (inscrit en juillet 2024), la ville nabateenne taillée dans le rocher de Petra, la réserve naturelle-culturelle mixte du désert de Wadi Rum et la ville historique d'As-Salt.",
+        "La conservation des antiquités est supervisée par le Département des antiquités de la Jordanie (ministère du tourisme et des antiquités), aux côtés de l'Autorité de la région du développement et du tourisme de Petra (PDTRA) et du Musée de la Jordanie à Amman."
+      ],
+      "intro_tr": [
+        "Ürdün, Umm Al-Jimāl ( Temmuz 2024'te kayalık kazılmış Nabatean şehri Petra, karışık doğal-kültürel çöl rezervasyonu Wadi Rum ve tarihi As-Salt kasabası dahil olmak üzere UNESCO Dünya Mirası Listesi'ne kaydedilen yedi mülkiyeti koruyor.",
+        "Antiklik koruma, Petra Geliştirme ve Turizm Bölgesi Yetkiliği (PDTRA) ve Amman'daki Jordan Müzesi ile birlikte İordaniya Antiklik Departmanı (Turizm ve Antiklik Bakanlığı) tarafından denetlenir."
+      ],
+      "intro_ckb": [
+        "ئوردن حەوت موڵکى لە لیستى میراتى جیهانى یونێسكۆدا تۆمارکراوە، لەوانە ئوم ئەلجیمال (لە تەمووزى ٢٠٢٤دا تۆمارکراوە) ، شارى بەردەکەنراوى ناباتیانى پەترا، پارێزگاى چۆڵى سروشتی و کولتووریى تێکەڵى وادی رۆم و شارۆچکەى مێژووییى ئاس سالت.",
+        "پاراستنی كۆنە لەلایەن وەزارەتی كۆنە و شوێنەواری ئوردن (وەزارەتی گەشتوگوزار و كۆنە) ، لەگەڵ دەسەڵاتی ناوچەی پەرەپێدان و گەشتوگوزار لە پەترا (PDTRA) و مۆزەخانەی ئوردن لە عەممانەوە چاودێری دەکرێت."
       ]
     },
     "international-schools": {
@@ -457,7 +496,10 @@
             "ئامریكی AP / باردێری و ڕۆژی (پلە 7-12)",
             "مادابا (باشووری عەممان)",
             "دامەزراوە لە ساڵی 2007 لەسەر مۆدێلی ئەکادیمیای دێرفیلد؛ NEASC و CIS مۆدێلی"
-          ]
+          ],
+          "name_fr": "L'Académie du Roi",
+          "name_tr": "Kral Akademisi",
+          "name_ckb": "ئەکادیمیای پاشا"
         },
         {
           "name_en": "Amman Baccalaureate School (ABS)",
@@ -487,7 +529,10 @@
             "درێژەی IB (PYP، MYP، DP)",
             "دابوک، عەممان",
             "دامەزراوە ١٩٨١، خوێندنی دوو زمانی IB World School کە بە سندەی CIS و NEASC"
-          ]
+          ],
+          "name_fr": "École de baccalauréat d'Amman (ABS)",
+          "name_tr": "Amman Lisans Okulu (ABS)",
+          "name_ckb": "قوتابخانەی بەکالۆریەتی عەممان (ABS)"
         },
         {
           "name_en": "American Community School in Amman (ACS)",
@@ -517,7 +562,10 @@
             "دیپلۆما ئەمریکی / IB / AP",
             "ئەل جەنداویل، عەممان",
             "دامەزراوە لە ساڵی ١٩٥٧، قوتابخانەی KG-12 کە بەھۆی مۆڵەتی MSA مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_fr": "École communautaire américaine à Amman (ACS)",
+          "name_tr": "Amman'daki Amerikan Toplum Okulları (ACS)",
+          "name_ckb": "قوتابخانەی کۆمەڵگەی ئەمریکی لە عەممان (ACS)"
         },
         {
           "name_en": "International Academy – Amman (IAA)",
@@ -547,7 +595,10 @@
             "درێژەی IB (PYP، MYP، DP)",
             "دابوک، عەممان",
             "دامەزراوە لە ساڵی ٢٠٠٤، قوتابخانەی جیهانیی ئای بی بە سندەی CIS و NEASC"
-          ]
+          ],
+          "name_fr": "Académie internationale - Amman (AIA)",
+          "name_tr": "Uluslararası Akademie - Amman (IAA)",
+          "name_ckb": "ئەکادیمیای نێودەوڵەتی - عەممان (IAA)"
         },
         {
           "name_en": "International Community School (ICS Amman)",
@@ -577,7 +628,10 @@
             "بەریتانی (IGCSE، ئاستی A، BTEC)",
             "نەعور / رێگای فڕۆکەخانە، ئامان",
             "دامەزراوە لە ساڵی ١٩٥٣، قوتابخانەی بەریتانی بە سندەی COBIS و BSO"
-          ]
+          ],
+          "name_fr": "École communautaire internationale (ICS Amman)",
+          "name_tr": "Uluslararası Topluluk Okulu (ICS Amman)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی کۆمەڵگە (ICS Amman)"
         },
         {
           "name_en": "Amman Academy (Nord Anglia)",
@@ -607,7 +661,10 @@
             "درێژەی IB (PYP، MYP، DP)",
             "خالدە، عەممان",
             "دامەزراوە لە ساڵی ١٩٩١، قوتابخانەی جیهانی (IB) ی پەروەردەی (Nord Anglia Education)"
-          ]
+          ],
+          "name_fr": "Académie d'Amman (Angleterre du Nord)",
+          "name_tr": "Amman Akademisi (Kuzey Anglia)",
+          "name_ckb": "ئەکادیمیای عەممان (شمالی ئەنگلیا)"
         },
         {
           "name_en": "Lycée Français International d'Amman (LFIA)",
@@ -637,7 +694,10 @@
             "نیشتمانیی فەڕەنسی (باکالۆریات)",
             "دێر گبار، عەممان",
             "قوتابخانەی پرۆگرامی فەرەنسی سەربە AEFE کە خزمەتگوزاری دایک دەکات لە ڕێگەی Terminale"
-          ]
+          ],
+          "name_fr": "Le lycée français international d'Amman (LFIA)",
+          "name_tr": "Lycée Français International d'Amman (LFIA)",
+          "name_ckb": "لیكسیۆی فەرەنسی نێودەوڵەتی عەممان (LFIA)"
         }
       ],
       "facts_en": [
@@ -742,6 +802,18 @@
           "title": "کۆمەڵی ڕۆژئاوای عەممان",
           "text": "زۆربەی کامپۆزە نێودەوڵەتییەکان لە ڕۆژئاوای عەممان (دابوق، عەبدوون، دێر گبار، خڵدا) یان لە درێژەی رێگای فڕۆکەخانە و مادابە دانراون."
         }
+      ],
+      "intro_fr": [
+        "Amman et Madaba voisines accueillent un groupe fort d'écoles internationales à but non lucratif et accréditées desservant les familles diplomatiques, expatriées et jordaniennes, offrant des cours de BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA, BA",
+        "Les écoles sont gérées par le ministère jordanien de l'Éducation et sont accréditées par NEASC, CIS, IB, COBIS et AEFE."
+      ],
+      "intro_tr": [
+        "Amman ve yakınlarındaki Madaba, diplomatik, göçmen ve Ürdün aileleri hizmet veren kâr amacı gütmeyen ve akredite uluslararası okulların güçlü bir kümesini evlendirir ve IB, American AP, British IGCSE/A-Level ve French Baccalauréat yollarını sunar.",
+        "Okullar, NEASC, CIS, IB, COBIS ve AEFE'den uluslararası akreditasyonla birlikte Ürdün Eğitim Bakanlığı'nın yönetimi altında çalışmaktadır."
+      ],
+      "intro_ckb": [
+        "عەممان و ماداباى نزیک کۆمەڵی بەهێزى قوتابخانەکانى نێودەوڵەتییە بێ قازانج و مۆڵەتدار کە خزمەتیان بە خێزانە دیپلۆماسییەکان و کۆچبەران و ئوردنەکان دەکات، کە رێگەکانى IB، APى ئەمریکی، IGCSE/A-Levelى بەریتانیا و Baccalauréatى فەڕەنسی پێشکەش دەکەن.",
+        "قوتابخانەکان لەژێر وەزارەتی پەروەردەی ئوردن کاردەکەن لەگەڵ مۆڵەتی نێودەوڵەتیی NEASC، CIS، IB، COBIS، و AEFE."
       ]
     },
     "property-communities": {
@@ -798,7 +870,10 @@
             "ناوچەی شارستانیی بە بەکارهێنانی تێکەڵ",
             "عەممانی ناوەندی",
             "384,000 مەتر چوارگۆشەی پلانی سەرەكی بۆ كاروباری نیشتەجێبوون و فرۆشتن و ناوەندی پزیشكی لەوانە بووێڤارد"
-          ]
+          ],
+          "name_fr": "Le Abdali (Nouveau centre-ville d'Amman)",
+          "name_tr": "Abdali (Amman'ın Yeni Merkezi)",
+          "name_ckb": "عەبدالی (شاری نوێی عەممان)"
         },
         {
           "name_en": "Ayla Oasis",
@@ -828,7 +903,10 @@
             "کۆمەڵی ئاوەڕۆژی",
             "ئەقەبا (بحەری سوور)",
             "4.3 ملیۆن مەتر چوارگۆشەی لاگۆن لەگەڵ دەریاگەی مارینا، گۆڵفگەڵەی گرێگ نورمان، نیشتەجێبوون و هۆتێل"
-          ]
+          ],
+          "name_fr": "Oasis d'Ayla",
+          "name_tr": "Ayla Oasis",
+          "name_ckb": "ئاییلا ئۆاسیس"
         },
         {
           "name_en": "Saraya Aqaba",
@@ -858,7 +936,10 @@
             "كۆمەڵگای لاگۆن و بەکارهێنانی تێکەڵ",
             "ئەقەبا",
             "کۆمەڵگای لاگوانی دەریاچەی دەریاچەی دەستکرد کە لەلایەن ئایدل هیڵز جوردنەوە گەشەپێدراوە و خاوەن نیشتەجێبوون و پارکی ئاوییە"
-          ]
+          ],
+          "name_fr": "Saraya Aqaba",
+          "name_tr": "Saraya Aqaba",
+          "name_ckb": "سارە ئەقەبا"
         },
         {
           "name_en": "Al Ma'abar / Marsa Zayed (Eagle Hills Jordan)",
@@ -888,7 +969,10 @@
             "پرۆژەی سەرەكی دەریا",
             "ئەقەبا",
             "ئاوەدانکردنەوەی چەندین قۆناغی کەنار دەریای سوور کە تێیدا نیشتەجێبوون و terminala cruise"
-          ]
+          ],
+          "name_fr": "Al Ma'abar / Marsa Zayed (Étoile des collines de la Jordanie)",
+          "name_tr": "Al Ma'abar / Marsa Zayed (Eagle Hills Jordan)",
+          "name_ckb": "ئەل مەعبار / مارسا زاید (ئێرڵ هیڵز ئوردن)"
         },
         {
           "name_en": "Aqaba Development Corporation (ADC)",
@@ -918,7 +1002,10 @@
             "گەشەپێدەرى زیرەکارى سەرکردە",
             "ناوچەی ئابووری تایبەتی عەقبە",
             "دەستەی گەشەپێدانی دەوڵەتی ئاسێزا کە زەوی و بەندەر و ناوچەکانی گەشتیاری ستراتیژی بەڕێوەبردووە"
-          ]
+          ],
+          "name_fr": "Société de développement d'Aqaba (ADC)",
+          "name_tr": "Aqaba Gelişim Kurumu (ADC)",
+          "name_ckb": "كۆمپانیای گەشەپێدانی عەقبە (ADC)"
         },
         {
           "name_en": "Department of Land and Survey (DLS)",
@@ -948,7 +1035,10 @@
             "تۆمارکردنی حکومەت",
             "لە سەرانسەری وڵاتدا",
             "تۆمارکردنی سندوقی فەرمی خاوەندارێتی (Kushan) و دەسەڵاتی چاودێریکردنی پەسەندکردنی موڵکەکانی دەرەوەی ئوردن"
-          ]
+          ],
+          "name_fr": "Département des terres et des enquêtes (DLS)",
+          "name_tr": "Toprak ve Arazi Departmanı (DLS)",
+          "name_ckb": "وەزارەتی زەوی و توێژینەوە (DLS)"
         }
       ],
       "facts_en": [
@@ -1053,6 +1143,18 @@
           "title": "ڕێژیمی تایبەتی عەقەبا",
           "text": "لە ناو ناوچەی ئابووری تایبەتی عەقبە (ASEZ) دا، هاندانە تایبەتەکانی باج و گومرگی بۆ گەشەپێدانی نیشتەجێبوون و موڵک وەرگرتن جێبەجێ دەکرێت."
         }
+      ],
+      "intro_fr": [
+        "Les principaux centres immobiliers urbains et de stations balnéaires de Jordanie se trouvent dans les quartiers résidentiels de l'ouest d'Amman (Abdoun, Dabouq, Sweifieh, Deir Ghbar), le quartier mixte Abdali au centre-ville d'Amman et les communautés de la lagune de la mer Rouge à Aqaba telles que Ayla Oasis et Saraya Aqaba.",
+        "L'enregistrement immobilier est administré par le Département des terres et des enquêtes (DLS), la propriété étrangère étant autorisée en vertu de la loi n° 13 de 2019 (loi sur la propriété immobilière) sous réserve de règles de réciprocité et d'approbation du Cabinet."
+      ],
+      "intro_tr": [
+        "Ürdün'ün en iyi kent ve tatil mülkiyeti Batı Amman'ın yasayisel mahallelerinde (Abdoun, Dabouq, Sweifieh, Deir Ghbar), Amman'ın merkezinde karışık kullanımlı Abdali şehir merkezi bölgesinde ve Ayla Oasis ve Saraya Aqaba gibi Aqaba'daki Kızıl Deniz lagun topluluklarında merkezlidir.",
+        "Emlak kayıtları Toprak ve Araştırma Bakanlığı (DLS) tarafından yönetilir ve 2019 yılının 13 numaralı Kanunu (Emirlik Emlak Kanunu) uyarınca yabancı mülkiyetlere karşılıklılık ve Bakanlık onay kurallarına tabi olarak izin verilir."
+      ],
+      "intro_ckb": [
+        "ناوەندی سەرەکیی شاری ئوردن و شوێنی نیشتەجێبوونی ئوردن لە گەڕەکی نیشتەجێبوونی ڕۆژئاوای عەممان (عەبدون، دابووق، سوئیفیه، دێر گبار) ، ناوچەی ناوەندی شاری عەبدالی بە بەکارهێنانی تێکەڵ لە ناوەندی عەممان و کۆمەڵگاکانی لاگوینی دەریای سوور لە عەقبە وەک ئایدیا ئۆاسیس و سارە عەقبە.",
+        "تۆمارکردنی خانووەکان لەلایەن وەزارەتی زەوی و لێکۆڵینەوە (DLS) بەڕێوەدەچێت، خاوەنێتی بیانی بە پێی یاسای ژمارە 13ی ساڵی 2019 ( یاسای خانووەکان) مۆڵەت پێدراوە و بەپێی یاساکانی یەکتربوون و پەسەندکردنی کابینەکە."
       ]
     },
     "fine-dining": {
@@ -1109,7 +1211,10 @@
             "لڤانتین لە کێڵگەیەک بۆ مێز",
             "جەبال عەممان",
             "ژمارە 26 لە 50 باشترین رستۆرانتەکانی ناوچەی MENA 2026 و باشترین رستۆرانت لە ئوردن 2026"
-          ]
+          ],
+          "name_fr": "Shams Al Balad",
+          "name_tr": "Shams Al Balad",
+          "name_ckb": "شامس ئەل بالاد"
         },
         {
           "name_en": "Alee",
@@ -1139,7 +1244,10 @@
             "مێنووى چێژدانى هاوچەرخى لاوانتین",
             "جەبال عەممان",
             "ژمارە 28 لە 50 باشترین رستۆرانتەکانی ناوچەی ناوەڕاست و ڕۆژهەڵاتی ناوەڕاست ٢٠٢٦، دامەزراوە لەلایەن شاف عەلی غزاوی"
-          ]
+          ],
+          "name_fr": "- Je suis désolé.",
+          "name_tr": "Alee",
+          "name_ckb": "ئەلی"
         },
         {
           "name_en": "Dara Dining by Sara Aqel",
@@ -1169,7 +1277,10 @@
             "ناوەندی ناوەڕاست- لیڤانتین",
             "جەبال عەممان (دوا بازنەی)",
             "ژمارە 30 لە 50 باشترین رستۆرانتەکانی ناوچەی مینای ناوەڕاست 2026; لە ڤیلایەکی بەردین لە ساڵانی 1940 دا نیشتەجێ کراوە"
-          ]
+          ],
+          "name_fr": "Dara Dining par Sara Aqel",
+          "name_tr": "Dara yemekleri Sara Aqel",
+          "name_ckb": "دارا نانخواردنی لەلایەن سارا ئەکیل"
         },
         {
           "name_en": "Fakhreldin Restaurant",
@@ -1199,7 +1310,10 @@
             "کلاسیک لوبنانی و لڤانتینی",
             "جەبال عەممان (سەرۆکە ی یەکەم)",
             "ڤیلایەکی دیاری لە نیشتەجێبوونی پێشووتری فاوزی ئەلمولکی سەرۆک وەزیران"
-          ]
+          ],
+          "name_fr": "Résultat de la réception",
+          "name_tr": "Fakhreldin Restoransı",
+          "name_ckb": "رستۆران فاخرالدین"
         },
         {
           "name_en": "Sufra Restaurant",
@@ -1229,7 +1343,10 @@
             "ئوردنیای ئەنماوە",
             "شەقامی قوسە باران، جەبال عەممان",
             "ڤیلا مۆڵەتی تایبەت بە مانساف، چێشتخانەی گڵ و میزز"
-          ]
+          ],
+          "name_fr": "Restaurant de la soufre",
+          "name_tr": "Sufra Restoransı",
+          "name_ckb": "ڕیستۆرانتی سۆفرا"
         },
         {
           "name_en": "La Capitale (Four Seasons Hotel Amman)",
@@ -1259,7 +1376,10 @@
             "بەرازیاری فەڕەنسی",
             "بازنەی پێنجەم، عەممان",
             "بەرگێکی چاکە لە فڕەنسی لە هۆتێلێکی نایاب و ئاڵۆز لە عەممان"
-          ]
+          ],
+          "name_fr": "La Capitale (Hôtel quatre saisons Amman)",
+          "name_tr": "La Capitale (Dört Mevsim Oteli Amman)",
+          "name_ckb": "لا کیپیتال (فۆت سیزۆن هۆتێل عەممان)"
         }
       ],
       "facts_en": [
@@ -1355,6 +1475,18 @@
           "title": "ناوچەکانی خواردنەوە",
           "text": "جەبال عەممان (١ەم و ٣ەم بازنەو شەقامی قەشقەوان) ، جەبال ئەلویبدەح و عەبدوون زۆرینەی شوێنی خواردنەوەی جوان لە عەممان کۆدەکەنەوە."
         }
+      ],
+      "intro_fr": [
+        "Amman est devenue l'une des capitales gastronomiques contemporaines les plus distinctes du Levant, plaçant trois restaurants sur les 50 meilleurs restaurants du Moyen-Orient et de l'Afrique du Nord en 2026: Shams Al Balad (#26, Meilleur restaurant de Jordanie), Alee (#28), et Dara Dining de Sara Aqel (#30).",
+        "En plus de cette vague de chefs à Jabal Amman et Abdoun, des salles de restauration traditionnelles du Levant comme Fakhreldin et Sufra restent des institutions d'Amman."
+      ],
+      "intro_tr": [
+        "Amman, Levant'ın en belirgin çağdaş yemek başkentlerinden biri olarak ortaya çıktı ve Orta Doğu ve Kuzey Afrika'nın 2026'da 50 En İyi Restoranları arasında üç restoran yerleştirdi: Shams Al Balad (#26, İordana'daki En İyi Restoran), Alee (#28) ve Sara Aqel'in Dara Dining (#30).",
+        "Jabal Amman ve Abdoun'da şef tarafından yönlendirilmiş bu dalga ile birlikte Fakhreldin ve Sufra gibi Levantin yemek odaları da Amman kurumlarında kalıcıdır."
+      ],
+      "intro_ckb": [
+        "عەممان وەک یەکێک لە دیارترین پایتەختی خۆراک و خواردنەکانی سەردەمی ڕۆژھەڵاتی levant دەرکەوتووە، سێ ڕێستۆرانت لە 50 باشترین ڕێستۆرانتەکانی ڕۆژهەڵاتی ناوەڕاست و باکووری ئەفریقا لە ساڵی 2026 دانراون: شامس ئەل بالاد (#26, باشترین ڕێستۆرانت لە ئوردن), ئەلی (#28) و دارا داینینگ لەلایەن سارا ئەکیل (#30).",
+        "لە پاڵ ئەم شەپۆلە لە لایەن شیرینی چێشت لە جەبال عەممان و عەبدوون، ژووری خواردنەوەی شوێنەواری لاوانتی وەک فەخرڵدین و سوپرا بەردەوامن لە دامەزراوە عەممانییەکان."
       ]
     },
     "free-zones": {
@@ -1411,7 +1543,10 @@
             "دەستەی سەربەخۆ",
             "ئەقەبا (بحەری سوور)",
             "375 کلومێتر چوارگۆشەی ناوچەی بێ گومرگ لەگەڵ 5% باج لەسەر داهاتی کۆمپانیاکان لەسەر چالاکییە گونجاوەکان، بەندەرەکان و لۆجستیک"
-          ]
+          ],
+          "name_fr": "Autorités de la zone économique spéciale d'Aqaba (ASEZA)",
+          "name_tr": "Aqaba Özel Ekonomik Bölge Yetkililiği (ASEZA)",
+          "name_ckb": "دەزگای ناوچەی تایبەتی ئابووری عەقبە (ASEZA)"
         },
         {
           "name_en": "King Hussein Business Park (KHBP)",
@@ -1441,7 +1576,10 @@
             "ناوچەی گەشەپێدان",
             "ڕۆژئاوای عەممان",
             "ناوەندی سەرەکی گەشەپێدانی ICT، بەرنامە، فینتەک و بارەگای ناوچەیی عەممانی"
-          ]
+          ],
+          "name_fr": "Le parc d'affaires King Hussein (KHBP)",
+          "name_tr": "King Hussein İş Parkı (KHBP)",
+          "name_ckb": "پارکی بازرگانی پاشای حوسێن (KHBP)"
         },
         {
           "name_en": "Ministry of Investment (Invest Jordan)",
@@ -1471,7 +1609,10 @@
             "وەزارەتی نیشتمانی",
             "عەممان",
             "بەڕێوەبردنی یاسای مۆڵەتی یەک پەنجەرە، پاراستنی و پاراستنی و ژینگەی وەبەرهێنان (2022)"
-          ]
+          ],
+          "name_fr": "Ministère de l'investissement (Invest Jordanie)",
+          "name_tr": "Yatırım Bakanlığı (Invest Jordan)",
+          "name_ckb": "وەزارەتی وەبەرهێنان (یوردانیەی وەبەرهێنان)"
         },
         {
           "name_en": "Jordan Free and Development Zones Group (JFDZ)",
@@ -1501,7 +1642,10 @@
             "گروپی دەوڵەتی",
             "زەرقە، سەهاب، فڕۆکەخانەی شاژن عەلیە و دەریای مردوو",
             "ناوچە ئازادەکانی گشتی ئوردن (بەخۆیان ناوچە ئازادەکانی زەرقە) و ناوچە گەشەپێدانی دەریای مردوو بەڕێوە دەبات"
-          ]
+          ],
+          "name_fr": "Groupe des zones libres et de développement de Jordanie (JFDZ)",
+          "name_tr": "Ürdün Özgür ve Gelişim Bölgeleri Grubu (JFDZ)",
+          "name_ckb": "گروپی ناوچەکانی ئازاد و گەشەپێدانی ئوردن (JFDZ)"
         },
         {
           "name_en": "Jordan Industrial Estates Company (JIEC)",
@@ -1531,7 +1675,10 @@
             "گەشەپێدەرانی زەوی و سامانە پیشەسازییەکان",
             "سەحاب، حەسەن (ئیربید) ، عەقبە و لە ئاستی نیشتمانی",
             "بەڕێوەبردنی ناوچەی پیشەسازی ئوردن کە سوودمەند دەبن لە ڕێکەوتنە بازرگانییەکانی نێوان ئەمریکا و ئوردن و یەکێتی ئەوروپا و ئوردن"
-          ]
+          ],
+          "name_fr": "Société Jordanienne des domaines industriels (JIEC)",
+          "name_tr": "İordana Endüstriyel Servis Şirketi (JIEC)",
+          "name_ckb": "کۆمپانیای ئوردن ئیستاتز ئیندستریال (JIEC)"
         },
         {
           "name_en": "Companies Control Department (CCD)",
@@ -1561,7 +1708,10 @@
             "تۆمارکردنی بازرگانی",
             "عەممان / ئۆنلاین",
             "پورتالی فەرمی تۆمارکردنی کۆمپانیاکانی ئەلیکترۆنی بۆ کۆمپانیاکانی تایبەت و تایبەت و سەر بە وڵاتانی دەرەوە و فەرمانگە هەرێمایەتیەکان"
-          ]
+          ],
+          "name_fr": "Département de contrôle des entreprises (DCC)",
+          "name_tr": "Şirket Kontrol Departmanı (CCD)",
+          "name_ckb": "بەشی چاودێری کۆمپانیاکان (CCD)"
         }
       ],
       "facts_en": [
@@ -1657,6 +1807,18 @@
           "title": "سەقامگیری دراو",
           "text": "دیناری ئوردن لە ساڵی 1995وە بە دۆلاری ئەمریکی بە نزیکەی 0.709 دیناری ئوردن لە هەر دۆلارێکەوە گرێدراوە و بەمەش سەرمایەی وڵاتەکەی دەگەڕێتەوە سەر سنوورەکان."
         }
+      ],
+      "intro_fr": [
+        "La Jordanie offre des environnements commerciaux exempts de droits et à taux réduit dirigés par l'Autorité de la zone économique spéciale d'Aqaba (ASEZA) - avec un taux d'impôt sur le revenu des sociétés de 5% sur les entreprises enregistrées admissibles - aux côtés du groupe des zones libres et de développement de Jordanie (JFDZ) et des zones de développement axées sur la technologie telles que le King Hussein Business Park (KHBP) à Amman.",
+        "Les licences et incitations aux investissements étrangers sont coordonnées par le ministère des Investissements (Invest Jordanie) en vertu de la loi n° 21 de 2022 sur l'environnement des investissements."
+      ],
+      "intro_tr": [
+        "Ürdün, Aqaba Özel Ekonomik Bölgesi Yetkililiği (ASEZA) tarafından yönetilen vergi dışı ve vergisi azaltılmış işletme ortamları sunmaktadır. Bu, uygun kayıtlı işletmelere 5%'lik bir kurumsal gelir vergisi oranıyla birlikte Ürdün Özgür ve Gelişim Bölgeleri Grubu (JFDZ) ve Amman'daki King Hussein Business Park (KHBP) gibi teknoloji odaklı Gelişim Bölgeleri ile birlikte.",
+        "Yabancı yatırımların lisanslanması ve teşvikleri, Yatırım Bakanlığı (Invest Jordan) tarafından 2022 yılı 21 numaralı Yatırım Çevre Yasası çerçevesinde koordine edilir."
+      ],
+      "intro_ckb": [
+        "ئوردن ژینگەی بازرگانیی بێ باج و کەمکراو بە باج پێشکەش دەکات کە لەلایەن دەزگای ناوچەی ئابووری تایبەت لە عەقبە (ASEZA) - بە ڕێژەی یەکسان 5% لە باج لەسەر داهات کۆمپانیاکان لەسەر کۆمپانیاکانی تۆمارکراو کە مافی پێوەردانیان هەیە - لەگەڵ گروپی ناوچەکانی ئازاد و گەشەپێدان لە ئوردن (JFDZ) و ناوچەکانی گەشەپێدان کە تایبەتن بە تەکنەلۆژیا وەک پارکێکی بازرگانیی پاشا حوسێن (KHBP) لە عەممان.",
+        "مۆڵەت و هاندانەکانی بۆ وەبەرهێنانی بیانی لەلایەن وەزارەتی وەبەرهێنانەوە (یوردن وەبەرهێنان)ەوە ڕێک دەخرێن بەپێی یاسای ژینگەی وەبەرهێنان ژمارە 21 لە ساڵی 2022."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1713,7 +1875,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
             "عەبدالی، عەممان",
             "نەخۆشخانەی تایبەتمەندییە هەمەجۆرییەکانی 200 جێگا کە لەلایەن JCIەوە بڕوانامەی پێدراوە و خاوەن پسپۆڕانی پێست و بنیاتنانی مۆڵەتدراو"
-          ]
+          ],
+          "name_fr": "Hôpital Abdali - Dermatologie et chirurgie plastique",
+          "name_tr": "Abdali Hastanesi - Dermatoloji & Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی عەبدالی - دەرما و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "The Specialty Hospital – Dermatology & Plastic Surgery",
@@ -1743,7 +1908,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و لیزەر",
             "شمیسان، عەممان",
             "نەخۆشخانەێکی بڕوانامەی (JCI) کە خزمەتگوزاری نەخۆشانی گەشتوگوزاری پزیشکی ناوخۆیی و ناوچەیی دەکات"
-          ]
+          ],
+          "name_fr": "L'hôpital spécialisé en dermatologie et chirurgie plastique",
+          "name_tr": "Özel Hastane - Dermatoloji ve Plastik Cerrahi",
+          "name_ckb": "نەخۆشخانەی تایبەت - دەرما و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Jordan Hospital – Dermatology & Aesthetic Surgery",
@@ -1773,7 +1941,10 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری",
             "شەقامی شاژن نور، عەممان",
             "دامەزراندنی نەخۆشخانەی خوێندنی و خوێندنی باڵا بە سندی JCI لە ناوەندی عەممان"
-          ]
+          ],
+          "name_fr": "Hôpital de Jordanie - Dermatologie et chirurgie esthétique",
+          "name_tr": "Jordan Hastanesi - Dermatoloji ve Estetik Cerrahi",
+          "name_ckb": "نەخۆشخانەی ئوردن - پزیشکی دەرمی و نەشتەرگەری جوانکاری"
         },
         {
           "name_en": "Dead Sea Medical Center (Mövenpick / Zara Spa Zone)",
@@ -1803,7 +1974,10 @@
             "کەشوهەوا و دەرماتۆلۆژی",
             "سوئیمە، دەریای مردوو",
             "دامەزراوەی تایبەت بە دەرگی دەرگی کەشوهەوا بۆ سۆریاز، ڤیتیلیگۆ و دەرگی ئەتۆپی"
-          ]
+          ],
+          "name_fr": "Centre médical de la mer Morte (Mövenpick / ZARA Spa Zone)",
+          "name_tr": "Ölü Deniz Tıp Merkezi (Mövenpick / Zara Spa Bölgesi)",
+          "name_ckb": "سەنتەری پزیشکی دەریای مردوو (Mövenpick / Zara Spa Zone)"
         },
         {
           "name_en": "Ma'in Hot Springs Resort & Spa",
@@ -1833,7 +2007,10 @@
             "تەندروستی گەرمی کانزەیی",
             "پارێزگای مادابا",
             "ئاوەڕەی سروشتی ماددی گەرمی زیاد کە بۆ چارەسەری باڵن و چاککردنەوەی ماسولۆکۆسکێلێت بەکاردەهێنرێت"
-          ]
+          ],
+          "name_fr": "Ma'in Hot Springs Resort & Spa",
+          "name_tr": "Ma'in Hot Springs Resort & Spa",
+          "name_ckb": "مایین هۆت سپرینگ رزۆرت و سپا"
         }
       ],
       "facts_en": [
@@ -1929,6 +2106,18 @@
           "title": "کەشوهەواى دەریای مردوو",
           "text": "لە نزیکەى 430 مەتر لەژێر ئاستی دەریا، چینى کەشوهەواى دەریای مردوو تیشکى تیشکى UVB دەکات و ئاوى زۆرى ماددی میگنیزیمى برۆمید پشتگیریی پڕۆتۆکۆڵە دەروونییەکان دەکات."
         }
+      ],
+      "intro_fr": [
+        "Jordanie associe la dermatologie hospitalière et la chirurgie reconstructive à Amman - réglementée par le ministère de la Santé et l'Association médicale de Jordanie - à la climatothérapie de la mer Morte étudiée à l'échelle internationale, où une salinité minérale élevée et des rayons UV filtrés soutiennent les soins dermatologiques naturels du psoriasis et de l'eczéma.",
+        "Les patients qui recherchent une esthétique médicale à Amman doivent vérifier que les fournisseurs sont des dermatologues certifiés ou des chirurgiens plasticiens pratiquant dans des établissements agréés par le ministère de la Santé."
+      ],
+      "intro_tr": [
+        "Jordan, sağlık Bakanlığı ve İordana Tıp Birliği tarafından düzenlenen Amman'daki hastane tabanlı dermatoloji ve rekonstrüksiyon cerrahiyi, yüksek mineral tuzlulığı ve filtreli UV radyasyonunun doğal psoriasis ve ekzem için dermatolojik bakımı desteklediği uluslararası düzeyde çalışılan Ölü Deniz iklim terapisi ile eşleştirir.",
+        "Amman'da tıbbi estetik amaçlı araştırma yapan hastalar, sağlayıcıların sağlık bakanlığı tarafından lisanslı tesislerde çalışmakta olan, kurul tarafından onaylanmış dermatologlar veya plastik cerrahlar olup olmadığını kontrol etmelidirler."
+      ],
+      "intro_ckb": [
+        "ئوردن جووتکاریی پزیشکی دەرگی و نەشتەرگەری بنیاتنانەوەی نەخۆشخانە لە عەممان دەکات - کە لەلایەن وەزارەتی تەندروستی و کۆمەڵەی پزیشکی ئوردنەوە ڕێکخرێت - لەگەڵ کەشوهەرمی دەریای مردوو کە بە شێوەیەکی نێودەوڵەتی لێکۆڵینەوەی تێدا دەکرێت، کە تێیدا ڕێژەی بەرز لە خوێ و تیشکی UV فیلتر کراوە پشتگیریی چاودێری دەرگی سروشتی بۆ نەخۆشی پسیاریاز و ئیزێما دەکەن.",
+        "نەخۆشانی کە بەدوای جوانکاری پزیشکی لە عەمماندا دەگەڕێن پێویستە دڵنیاببنەوە کە پێشکەشکارەکان پزیشکی دەروونناس یان جراحانی پلاستیکی سندە درەن کە لە دامەزراوەکانی وەزارەتی تەندروستی کاردەکەن."
       ]
     },
     "surgeons-hospitals": {
@@ -1985,7 +2174,10 @@
             "JCI + Magnet دیاریکراو",
             "جوبەیحە، عەممان",
             "سەنتەری سەرکردەی نە قازانج بۆ توشبووان و منداڵانی ئۆنکۆلۆژی و گواستنەوەی مێشکی ئێسکی هەرێم"
-          ]
+          ],
+          "name_fr": "Centre du cancer du roi Hussein (KHCC)",
+          "name_tr": "Kral Hüseyin Kanser Merkezi (KHCC)",
+          "name_ckb": "سەنتەری شێرپەنجەی پاشای حوسێن (KHCC)"
         },
         {
           "name_en": "Abdali Hospital",
@@ -2015,7 +2207,10 @@
             "پێدانی مۆڵەتی (جدید)",
             "عەبدالی، عەممان",
             "نەخۆشخانەی سێهەمی 200 جێگا کە لەلایەن دامەزرێنەرانی سەنتەری پزیشکی کلیمانسو دامەزراوە؛ نەخۆشییەکانی دڵ، بڕبڕ، نەخۆشییەکانی دەست و نەخۆشان و ئۆنکۆلۆژیا"
-          ]
+          ],
+          "name_fr": "Hôpital Abdali",
+          "name_tr": "Abdali Hastanesi",
+          "name_ckb": "نەخۆشخانەی عەبدالی"
         },
         {
           "name_en": "The Specialty Hospital",
@@ -2045,7 +2240,10 @@
             "پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی",
             "شمیسان، عەممان",
             "نەخۆشخانەی تایبەت بە چەندین تایبەتمەندی لەگەڵ بەشی تایبەت بە نەخۆشانی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "L'hôpital spécialisé",
+          "name_tr": "Özel Hastane",
+          "name_ckb": "نەخۆشخانەی تایبەت"
         },
         {
           "name_en": "Jordan Hospital",
@@ -2075,7 +2273,10 @@
             "پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی",
             "عەممان",
             "نەخۆشخانەی تایبەتی و سەرەكی تایبەت بۆ پزیشكیەكانی پزیشكی دڵ و جەڵتەی خوێن و توڕەیی"
-          ]
+          ],
+          "name_fr": "Hôpital de Jordanie",
+          "name_tr": "Jordan Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئوردن"
         },
         {
           "name_en": "Arab Medical Center (AMC)",
@@ -2105,7 +2306,10 @@
             "پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی",
             "بازنەی پێنجەم، عەممان",
             "نەخۆشخانەی تایبەتی سێهەم کە بۆ نەخۆشییەکانی دڵ، نەشتەرگەری دڵ و دەردی و منداڵبوون ناسراوە"
-          ]
+          ],
+          "name_fr": "Centre médical arabe (AMC)",
+          "name_tr": "Arap Tıp Merkezi (AMC)",
+          "name_ckb": "سەنتەری پزیشکی عەرەبی (AMC)"
         },
         {
           "name_en": "Istishari Hospital",
@@ -2135,7 +2339,10 @@
             "پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی پێدانی مۆڵەتی",
             "شەقامی ئەلکەندی، عەممان",
             "نەخۆشخانەی تایبەت بۆ نەشتەرگەری تایبەت بە چەندین تایبەتمەندی لەگەڵ خزمەتگوزاریی بەهێز بۆ نەخۆشانی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Hôpital d'Istishari",
+          "name_tr": "Istishari Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئیستیشارى"
         }
       ],
       "facts_en": [
@@ -2240,6 +2447,18 @@
           "title": "ناردنی فریاکەوتن",
           "text": "ژمارەی یەکگرتووی فریاکەوتنەکانی ئوردن بۆ فریاکەوتنی، پۆلیس و بەرگری شارستانی 911یە."
         }
+      ],
+      "intro_fr": [
+        "La Jordanie figure régulièrement parmi les principales destinations de tourisme médical au Moyen-Orient et en Afrique du Nord, attirant des patients de tout le Levant, de l'Irak, du Golfe et de l'Afrique du Nord pour l'oncologie, la cardiologie, l'orthopédie, la fertilité et la chirurgie complexe.",
+        "Les hôpitaux sont accrédités par la Commission mixte internationale (JCI) et le Conseil jordanien d'accréditation des soins de santé (HCAC)."
+      ],
+      "intro_tr": [
+        "Ürdün, Orta Doğu ve Kuzey Afrika'daki en iyi tıbbi turizm yerleri arasında sürekli olarak yer almaktadır. Onkoloji, kardiyoloji, ortopedi, doğurganlık ve karmaşık cerrahi alanlarda Levant, Irak, Körfez ve Kuzey Afrika'dan hastaları çeker.",
+        "Hastaneler, hem Ortak Uluslararası Komisyon (JCI) hem de Ürdün Sağlık Bakım Akreditasyon Konseyi (HCAC) tarafından akredite edilmiştir."
+      ],
+      "intro_ckb": [
+        "ئوردن بەردەوام لە نێو ئەو شوێنانەی سەرکردایەتی گەشتیاری پزیشکی لە ڕۆژهەڵاتی ناوەڕاست و باکوری ئەفریقا دانراوە، نەخۆشانی لە هەموو ناوچەکانی لیڤانت، عێراق، کەنداو و باکوری ئەفریقا بۆ ئۆنکۆلۆژیا، دڵناسی، ورۆتۆپیدیا، زێدەبوون و نەشتەرگەری ئاڵۆز ڕاکێشێت.",
+        "نەخۆشخانەکان خاوەنی بڕوانامەی هەردوو کۆمسیۆنی نێودەوڵەتی هاوبەش (JCI) و ئەنجومەنی ڕەسەندنی چاودێری تەندروستی ئوردن (HCAC) بوون."
       ]
     },
     "old-money-heritage": {
@@ -2296,7 +2515,10 @@
             "1993 (ڤیلای ساڵانی 1920- 1930)",
             "جەبال ئەلویبدە، عەممان",
             "شەش بینای مێژوویی بەردەم کە لە سنوری سنوری شەشەمدا ڕووخساری بیزانسیی دەوروبەر بوون، کە هونەرێکی هاوچەرخی عەرەبی نمایش دەکەن"
-          ]
+          ],
+          "name_fr": "Darat al Funun (la fondation Khalid Shoman)",
+          "name_tr": "Darat al Funun (Khalid Shoman Vakfı)",
+          "name_ckb": "دارات الفونون (زانستەی خالید شۆمان)"
         },
         {
           "name_en": "Jordan National Gallery of Fine Arts",
@@ -2326,7 +2548,10 @@
             "1980",
             "جەبال ئەلویبدە، عەممان",
             "یەکێک لە گەورەترین کۆکراوەکانی هونەرى مۆدێرن و هاوچەرخ لە جیهانی عەرەبی و ئیسلامی هەڵگرتووە"
-          ]
+          ],
+          "name_fr": "Galerie nationale des beaux-arts de Jordanie",
+          "name_tr": "İordana Ulusal Güzel Sanatlar Galerisi",
+          "name_ckb": "گالری نیشتمانیی هونەرە جوانەکانی ئوردن"
         },
         {
           "name_en": "The Royal Automobile Museum",
@@ -2356,7 +2581,10 @@
             "2003",
             "پارکەکەی شا حوسێن، عەممان",
             "کۆلێکسیۆنی ئۆتۆمبێلی مێژوویی پاشا حوسێن پارێزراوە، کە مێژووی مۆدێرن ی ئوردن لە ساڵی ١٩١٦ەوە دەگەڕێتەوە"
-          ]
+          ],
+          "name_fr": "Le musée royal de l'automobile",
+          "name_tr": "Kraliyet Otomobili Müzesi",
+          "name_ckb": "مۆسیۆمی شاڵەی ئۆتۆمبێل"
         },
         {
           "name_en": "Jordan River Foundation (JRF) Craft Showroom",
@@ -2386,7 +2614,10 @@
             "1995",
             "جەبال عەممان",
             "پێستکردنی ئەنجوومەنی بنی حەمیدا، سەبەتەکانی وادی الریان و کەرەستەی ئوردن پارێزراوە"
-          ]
+          ],
+          "name_fr": "Salle d'exposition artisanale de la Fondation Jordan River (JRF)",
+          "name_tr": "Jordan River Vakfı (JRF) Sanat Salon",
+          "name_ckb": "شانۆی کاری هونەری دەزگای ڕووباری ئوردن (JRF)"
         },
         {
           "name_en": "The Tiraz Centre (Widad Kawar Home for Arab Dress)",
@@ -2416,7 +2647,10 @@
             "2014 (60 ساڵ زیاتر ئەرشیڤ)",
             "عەبدوون، عەممان",
             "گەورەترین ئەرشیفی تایبەتی جیهان لە بەرگی تەوبە مێژووییە فەلەستینییەکان، ئوردنەکان و لاوانتییەکان"
-          ]
+          ],
+          "name_fr": "Le centre Tiraz (Widad Kawar, foyer des vêtements arabes)",
+          "name_tr": "Tiraz Merkezi (Widad Kawar Arap Elbise Ev)",
+          "name_ckb": "سەنتەری تراز (ویدا کاوەر ماڵ بۆ جلوبەرگی عەرەبی)"
         },
         {
           "name_en": "Royal Society for the Conservation of Nature (RSCN) – Wild Jordan",
@@ -2446,7 +2680,10 @@
             "1966",
             "جەبال عەمەن و پارێزگا لە سەرتاسەری وڵات",
             "ڕێکخراوی پێشەنگ بۆ پاراستنی ژینگە کە بەڕێوەبەری پارێزگای دانا و فەینان ئیکۆلۆج و ئازڕاکە"
-          ]
+          ],
+          "name_fr": "Société royale pour la conservation de la nature (RSCN) - Jordanie sauvage",
+          "name_tr": "Kraliyet Doğa Koruma Derneği (RSCN) - Vahşi Ürdün",
+          "name_ckb": "كۆمەڵی پاشایەتیی پاراستنی سروشت (RSCN) - ئوردنیی دڕند"
         }
       ],
       "facts_en": [
@@ -2551,6 +2788,18 @@
           "title": "میراتی ئەسپەکانی عەرەبی",
           "text": "کۆشکەکانی شاڵ لە عەممان، خولی سپیی ئەسپە عەرەبیەکان (Asil) پارێزگاریان کردووە کە بە نزیکەوە پەیوەندی بە میراتە هاشمییەکانی ئوردنەوە هەیە."
         }
+      ],
+      "intro_fr": [
+        "L'héritage et la culture de patrimoine de la Jordanie mélangent les traditions équestres et désertiques haschémites avec l'architecture de villas en pierre levantines du début du 20e siècle à travers Jabal Amman, Jabal Al-Weibdeh et As-Salt.",
+        "La préservation culturelle est ancrée par des institutions d'art et d'artisanat à but non lucratif telles que Darat al Funun (fondation Khalid Shoman), la Jordanie National Gallery of Fine Arts, le Royal Automobile Museum et les coopératives artisanales de la Jordan River Foundation."
+      ],
+      "intro_tr": [
+        "Ürdün'ün mirası ve patronluk kültürü, Haşemit atlı ve çöl geleneklerini, Jabal Amman, Jabal Al-Weibdeh ve As-Salt'ın genelinde 20. yüzyılın başlarında Levantin taş villa mimarisi ile birleştirir.",
+        "Kültürel koruma, Darat al Funun (Khalid Shoman Vakfı), İordana Ulusal Güzel Sanatlar Galerisi, Kraliyet Otomobili Müzesi ve Jordan Nehri Vakfı gibi kar amacı gütmeyen sanat ve zanaat kurumları tarafından desteklenir."
+      ],
+      "intro_ckb": [
+        "کەلتووری میراتی ئوردن و پاراستنەکەی، نەریتەکانی ئەسپ و بیابانەکەی هاشمیتی لەگەڵ تەلارسازیی دارستانی بەردەمەکانی ئەسپ لە سەرەتای سەدەی بیستەم لە سەرانسەری جەبال عەممان، جەبال ئەلویبدە و ئەس سالت تێکەڵ دەکات.",
+        "پاراستنی کولتووری لەلایەن دامەزراوە هونەری و دەستکارییە قازانجگەورەکانی وەک دارات ئەل فوونون (بەزگای خالید شۆمان) ، گالری نیشتمانی هونەری جوان لە ئوردن، موزێوی شاڵەی ئۆتۆمبێل و هاوکارییە هونەرییەکانی دەزگای ڕووباری ئوردنەوە بەستراوە."
       ]
     },
     "luxury-private-services": {
@@ -2607,7 +2856,10 @@
             "هۆتێلێکی نایاب",
             "بازنەی پێنجەم، عەممان",
             "هۆتێلێکی باڵادەست لە سەر شاخەوە کە سەرووی ڕۆژئاوای عەمانە و هۆتێلێکی سپا و مەلەوانگە داخراو و دەرەکی و لا کیپیتال"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Amman",
+          "name_tr": "Four Seasons Hotel Amman",
+          "name_ckb": "هۆتێلی چوار وەرز عەممان"
         },
         {
           "name_en": "The Ritz-Carlton, Amman",
@@ -2637,7 +2889,10 @@
             "هۆتێل و نیشتەجێبوونە نایابەکان",
             "بازنەی پێنجەم، عەممان",
             "هۆتێلێکی دوو تاوەر و نیشتەجێبوونە بەناوبانگەکان لەگەڵ کڵوب لاونج و رستۆرانی ڕۆبێرتۆ"
-          ]
+          ],
+          "name_fr": "Le Ritz-Carlton, à Amman",
+          "name_tr": "Ritz-Carlton, Amman",
+          "name_ckb": "ڕیتز کارلتون، ئامان"
         },
         {
           "name_en": "The St. Regis Amman",
@@ -2667,7 +2922,10 @@
             "هۆتێلێکی نایاب",
             "عەبدوون، عەممان",
             "هۆتێلێکی لوکسە ١٧ نهۆمی کە خزمەتگوزاری ست رێجیس و ئیریدیم سپای تێدایە"
-          ]
+          ],
+          "name_fr": "Le Saint-Régis Amman",
+          "name_tr": "St. Regis Amman",
+          "name_ckb": "سەنت رێجیس عەممان"
         },
         {
           "name_en": "Kempinski Hotel Ishtar Dead Sea",
@@ -2697,7 +2955,10 @@
             "کۆڕۆیەکی خەزێنەیی لوکس",
             "سوئیمە، دەریای مردوو",
             "ریزۆرتی پێنج ئەستێرەی دەریای مردوو لەگەڵ کەناراوێکی تایبەت، مەلەوانگە و یەکێک لە گەورەترین سپای ناوچەکە"
-          ]
+          ],
+          "name_fr": "Hôtel Kempinski Ishtar Mer Morte",
+          "name_tr": "Kempinski Oteli İshtar Ölü Deniz",
+          "name_ckb": "هۆتێل کامپینسکی ئشتار دەریای مردوو"
         },
         {
           "name_en": "Feynan Ecolodge (EcoHotels / RSCN)",
@@ -2727,7 +2988,10 @@
             "خانووی ژینگەپارێزی خەڵات بەدەست هێنا",
             "پارێزگای بایۆسفیری دانا",
             "کۆشکێکی بیابان بە کارەبای خۆر، بە مۆمباران، بە هاوبەشی لەگەڵ RSCN و کۆمەڵگای خۆجێیی بێدووین"
-          ]
+          ],
+          "name_fr": "Feynan Ecolodge (ÉcoHotels / RSCN)",
+          "name_tr": "Feynan Ecolodge (EcoHotels / RSCN)",
+          "name_ckb": "Feynan Ecolodge (EcoHotels / RSCN)"
         },
         {
           "name_en": "Arab Bank – Elite & Private Banking",
@@ -2757,7 +3021,10 @@
             "بانکی تایبەت",
             "عەممان (سەرکەوتی جیهانی)",
             "تۆڕی بانکی تایبەتە سەرەکی گەورەترین دەزگای دارایی ئوردن"
-          ]
+          ],
+          "name_fr": "Banque arabe - Elite & Private Banking",
+          "name_tr": "Arab Bankası - Elite & Private Banking",
+          "name_ckb": "بانکی عەرەبی - بانکی نایاب و تایبەت"
         }
       ],
       "facts_en": [
@@ -2853,6 +3120,18 @@
           "title": "کەشتیکردن لە عەقەبا",
           "text": "ئەیلا مارینا و یانەی یەختی شاڵەی ئوردن لە ئەقەبا جێگەیان بۆ دەریای سوور و دەرکردنی گومرگیان بۆ یەختی سەردان دابین دەکەن."
         }
+      ],
+      "intro_fr": [
+        "L'hôtellerie de luxe de la Jordanie se trouve sur le corridor du 5e cercle d'Amman-ouest - où se trouvent Four Seasons, le Ritz-Carlton et le St. Regis à quelques minutes l'un de l'autre - aux côtés de stations de spa minières cinq étoiles sur la mer Morte, de ports de marina de la mer Rouge à Aqaba et de camps de désert écologiques de luxe à Wadi Rum et Feynan.",
+        "La gestion privée des richesses est dirigée par la Banque arabe (basée à Amman) et par les banques régionales supervisées par la Banque centrale de Jordanie."
+      ],
+      "intro_tr": [
+        "Ürdün'ün lüks konukseverliği, Batı Amman'ın 5. Dairesi koridoru üzerinde - dört mevsim, Ritz-Carlton ve St. Regis'in birbirinden birkaç dakika uzakta oturduğu - ölü deniz üzerindeki beş yıldızlı mineral spa kurortları, Kızıldeniz limanı mülkleri Aqaba'da ve çevresel lüks çöl kampları Wadi Rum ve Feynan'da.",
+        "Özel servet yönetimi Arap Bankası (Amman merkezli) ve Ürdün Merkez Bankası tarafından denetlenen bölgesel bankalar tarafından yönetilir."
+      ],
+      "intro_ckb": [
+        "میوانپەروەرییەکی نایاب لە ئوردن لە کۆریۆری پێنجەم بازنەی ڕۆژئاوای عەممان - کە تێیدا چوار وەرز و ریتز کارلتون و سینت رژیس لە چەند خولەکێک لە یەکترەوە دانیشتوون - لەگەڵ پەنجا ئەستێرەی مەنەرال-سپا لە دەریای مردوو، نیشتیمانگا مارینەکانی دەریای سوور لە عەقبە، و کەمپەکانی بیابانێکی ژینگەپارێزی لە وادی رۆم و فەینان.",
+        "بەڕێوەبردنی سامانی تایبەت لەلایەن بانکی عەرەبی (بە بارەگای لە عەمەن) و بانکی ناوچەیی بەسەرپەرشتی بانکی ناوەندی ئوردن بەڕێوەدەچێت."
       ]
     },
     "cities-neighbourhoods": {
@@ -2909,7 +3188,10 @@
             "عەممانی ناوەندی",
             "ناوچە مێژووییەکانی تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و تپه و ت",
             "1920-40 مۆڵگە بەردینەکان، شامس ئەل بالاد، ئەلی، دارا دینینگ و دەزگای ڕووباری ئوردن"
-          ]
+          ],
+          "name_fr": "Jabal Amman et rue Arrow",
+          "name_tr": "Jabal Amman & Rainbow Street",
+          "name_ckb": "شەقامی جەبال عەممان و شانی بارانبارین"
         },
         {
           "name_en": "Jabal Al-Weibdeh",
@@ -2939,7 +3221,10 @@
             "عەممانی ناوەندی",
             "گەڕەکی هونەری و گالری بۆهمی",
             "دارات الفونون، گالری نیشتمانیی هونەرە جوانەکانی ئوردن، کافێەکانی بازنەی پاریس"
-          ]
+          ],
+          "name_fr": "Le président de la République",
+          "name_tr": "Jabal Al-Weibdeh",
+          "name_ckb": "جەبال ئەلویبدە"
         },
         {
           "name_en": "Abdoun & 5th Circle",
@@ -2969,7 +3254,10 @@
             "ڕۆژئاوای عەممان",
             "ناوەندی دیبلۆماسی و نیشتەجێبوون و هۆتێلەکانی لوکس",
             "باڵیۆزخانەکان، چوار وەرز، ڕیتز کارلتون، سینت رێجیس، و سەنتەری ژیان تاج"
-          ]
+          ],
+          "name_fr": "Abdoun et le 5ème cercle",
+          "name_tr": "Abdoun & 5th Circle",
+          "name_ckb": "ئابدوون و بازنەی پێنجەم"
         },
         {
           "name_en": "Dabouq",
@@ -2999,7 +3287,10 @@
             "ڕۆژئاوای عەممان",
             "ڤیلای کەمی چڕی و ناوچەی قوتابخانەی نێودەوڵەتی",
             "قوتابخانەی بەکالۆریەتی عەممان، ئەکادیمیای نێودەوڵەتی عەممان، پارکەکەی پاشا حوسێن"
-          ]
+          ],
+          "name_fr": "Le député",
+          "name_tr": "Dabouq",
+          "name_ckb": "دابوک"
         },
         {
           "name_en": "Aqaba",
@@ -3029,7 +3320,10 @@
             "باشووری ئوردن (ده ریای سووری)",
             "شارى بەندەر و ژوربوون و ناوچەی ئابووری تایبەت",
             "ناوچەی ئازاد لە باجەکانی ئاسێزا، ئیاڵی ئۆازیس، شەمنگەکانی دەریای سوور و دەروازەی وادەی رۆم"
-          ]
+          ],
+          "name_fr": "Aqaba",
+          "name_tr": "Aqaba",
+          "name_ckb": "ئەقەبا"
         },
         {
           "name_en": "Wadi Musa (Petra)",
@@ -3059,7 +3353,10 @@
             "پارێزگای مەعەن",
             "دەروازەی شارۆچکەی باخچەی شوێنەواری پەترا",
             "سەنتەری سەردانیکەرانی پەترا، مۆزەخانەی پەترا و کۆریۆری میوانپەرستن"
-          ]
+          ],
+          "name_fr": "Wadi Musa (Petra)",
+          "name_tr": "Wadi Musa (Petra)",
+          "name_ckb": "وادی موسا (پێترا)"
         },
         {
           "name_en": "Madaba",
@@ -3089,7 +3386,10 @@
             "ئوردن ناوەندی (باشووری عەممان)",
             "شاری مۆسیاکەکان",
             "نەخشەی مۆزیکی مادابای سەدەی شەشەمی خاکی پیرۆز، چیای نیبو و ئەکادیمیای پاشا"
-          ]
+          ],
+          "name_fr": "Madaba",
+          "name_tr": "Madaba",
+          "name_ckb": "مادابا"
         }
       ],
       "facts_en": [
@@ -3185,6 +3485,18 @@
           "title": "تۆڕی گواستنەوە",
           "text": "هاتوچۆی پاسە خێرایەکانی عەممان ناوچەکانی ناوەندی دەبەستێتەوە، لەکاتێکدا کارەبا و گەشتە ناوخۆییەکانی جەت لە عەممان بە عەقبە و پەترا دەبەستێتەوە."
         }
+      ],
+      "intro_fr": [
+        "La géographie compacte de la Jordanie permet de se rendre de la capitale Amman à la mer Morte en moins d'une heure, de Petra en trois heures et du port de la mer Rouge d'Aqaba en quatre heures sur la route du désert.",
+        "À Amman, des collines historiques telles que Jabal Amman et Jabal Al-Weibdeh forment des arts et des restaurants, tandis qu'Abdoun, Dabouq et Abdali abritent des missions diplomatiques, des écoles internationales et des bureaux d'entreprises modernes."
+      ],
+      "intro_tr": [
+        "Ürdün'ün yoğun coğrafi alanı, tepe başkenti Amman'dan Ölü Denize bir saatten az bir süre içinde, Petra'ya üç saatte ve Çöl Otoyolu'nun boyunca Kızıl Deniz limanı olan Aqaba'ya dört saatte ulaşabilmeyi mümkün kılar.",
+        "Amman'da, Jabal Amman ve Jabal Al-Weibdeh gibi tarihi tepeler sanat ve yemekleri desteklerken, Abdoun, Dabouq ve Abdali'de diplomatik görevler, uluslararası okullar ve modern şirket ofisleri bulunmaktadır."
+      ],
+      "intro_ckb": [
+        "جوگرافیای کەم و کەمی ئوردن، وادەکات لە عەممان، پایتەختی تپه که وه، بە کەمتر لە کاتژمێرێک گەشت بکرێت بۆ دەریای مردوو، بۆ پەترا لە سێ کاتژمێردا، و بۆ دەریای سوور لە ئەقەبا لە چوار کاتژمێردا بە درێژایی ڕێگای چۆڵەوانی.",
+        "لە ناو شاری عەمماندا، گردە مێژووییەکان وەک جەبال عەممان و جەبال ئەلویبدە هونەری و خواردنەکان دەبەستن، لە کاتێکدا عەبدوون، دابووق و عەبدالیش نێردەی دیپلۆماسی، قوتابخانە نێودەوڵەتییەکان و ئۆفیسە کۆمپانیاییە مۆدێرنەکان تێدایە."
       ]
     },
     "boutiques-shopping": {
@@ -3239,7 +3551,10 @@
             "مۆڵگای بازاڕ",
             "عەبدوون، عەممان",
             "مۆڵی ستایل ژیانی ڕۆژئاوای عەممان لەگەڵ مۆدی نێودەوڵەتی، سینەماو تێراسی خواردنەوە"
-          ]
+          ],
+          "name_fr": "Centre de style de vie TAJ",
+          "name_tr": "TAJ Yaşam Tarzı Merkezi",
+          "name_ckb": "سەنتەری شێوازی ژیان TAJ"
         },
         {
           "name_en": "Abdali Mall",
@@ -3269,7 +3584,10 @@
             "مۆڵگای شارستانی کراوەیی",
             "عەبدالی، عەممانی ناوەندی",
             "مۆڵێکی دیزاینکردنی بایۆکلیماسی کراوەی لە ناوەندی نوێی عەممان بە فرۆشتنی خەسڵەت و خواردنەوەی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Le centre commercial Abdali",
+          "name_tr": "Abdali Mall",
+          "name_ckb": "بازاڕی عەبدالی"
         },
         {
           "name_en": "The Boulevard (Abdali)",
@@ -3299,7 +3617,10 @@
             "ڕێپێوان بۆ پیادەکان",
             "عەبدالی، عەممان",
             "فرۆشتنی پێشیار و کافێ و دەروازەی کولتووری ٣٧٠ مەتری کە بازاڕەکانی وەرزی تێدا دەکرێت"
-          ]
+          ],
+          "name_fr": "Le boulevard (Abdali)",
+          "name_tr": "Bulvar (Abdali)",
+          "name_ckb": "بولێڤارد (عەبدالی)"
         },
         {
           "name_en": "City Mall Amman",
@@ -3329,7 +3650,10 @@
             "بازاڕی ناوچەیی",
             "شەقامی شا عەبدوڵڵا دووەم، ئامان",
             "مۆڵێکی سەرەکی خێزان کە مۆڵەکانی مۆدی نێودەوڵەتی، کارفۆر و سینەمای گەورە تێدایە"
-          ]
+          ],
+          "name_fr": "Centre commercial de la ville d'Amman",
+          "name_tr": "Şehir Mall Amman",
+          "name_ckb": "شاری عەمەن"
         },
         {
           "name_en": "Mecca Mall",
@@ -3359,7 +3683,10 @@
             "بازاڕی ناوچەیی",
             "شەقامی مەککە، عەممان",
             "یەکێک لە گەورەترین کۆلێکسەکانی بازاڕەکانی عەممان کە 450+ دوکانێکی خەزێنەیی هەیە"
-          ]
+          ],
+          "name_fr": "Le centre commercial de La Mecque",
+          "name_tr": "Mekke Mall",
+          "name_ckb": "مۆڵ مەکە"
         },
         {
           "name_en": "Wild Jordan Center & JRF Artisan Showrooms",
@@ -3389,7 +3716,10 @@
             "بوتیکەکانی ھەنەرتیسان و میراتی",
             "جەبال عەممان",
             "دوکانەکانی کۆمپانیای کۆمەڵایەتی کە کۆسماتیک و سیرامیک و دەزگای تەبلیغی ئەنجوومەنی لە دەریای مردوو فرۆشەن"
-          ]
+          ],
+          "name_fr": "Wild Jordan Center et les salles d'exposition des artisans de la JRF",
+          "name_tr": "Wild Jordan Center & JRF Sanatçı Gösteri odaları",
+          "name_ckb": "سەنتەری جۆردانی دڕند و هۆڵی نمایشکاری کاری هونەریی JRF"
         }
       ],
       "facts_en": [
@@ -3485,6 +3815,15 @@
           "title": "سوک جارا",
           "text": "كۆمه ڵه ی دانیشتوانی جەبال عامه ن (JARA) له هه ینی مانگ له مانگی ئایار تا مانگی سێبه ر بازاڕی ده ره وه ی ده ره وه ی سوق جاره ی ده ره وه ی ده ره وه ی ده ره وه ی ده ره وه ی ده ست به كار ده كات."
         }
+      ],
+      "intro_fr": [
+        "Les centres commerciaux modernes d'Amman sur les centres commerciaux d'Amman occidental - dirigés par le Taj Lifestyle Center à Abdoun, Abdali Mall et The Boulevard dans le centre d'Amman, et City Mall - complétés par des boutiques de design jordaniennes sur Rainbow Street et des marchés saisonniers de l'artisanat à ciel ouvert tels que Souk JARA."
+      ],
+      "intro_tr": [
+        "Amman'ın Batı Amman merkezlerinde modern perakende merkezleri - Abdoun'daki Taj Lifestyle Center, Abdali Mall ve Amman merkezinde The Boulevard ve City Mall tarafından yönetilen - Rainbow Street'teki kurate edilmiş İordanyalı tasarım butikleri ve Souk JARA gibi mevsimsel açık hava el arabası pazarları ile tamamlanmıştır."
+      ],
+      "intro_ckb": [
+        "ناوەندە مۆدێرنەکانی فرۆشتنی خەسڵەتەکانی عەممانی لە مۆڵەکانی ڕۆژئاوای عەممانی - بە سەرکردایەتی ناوەندی ژیانی تاج لە عەبدوون، مۆڵەکەی عەبدالی و بولێڤارد لە ناوەندی عەممانی و مۆڵەکەی شار - لەگەڵ بوتیکەکانی دیزاینکردنی ئوردنی کە لە شەقامی ڕاینبۆو و بازاڕەکانی دەرەکی کراوەی وەرزی وەک سوک جارا تەواوکراون."
       ]
     },
     "city-guidelines": {
@@ -3541,7 +3880,10 @@
             "ڤیزا و هاتنی شوێنەوار",
             "لە سەرانسەری وڵاتدا",
             "پۆرتاڵی فەرمی مۆتا کە پێڕەی پێترا + ٤٠ شوێنەواری شوێنەواری و لێخۆشبوون لە ڤیزای ڤیزە بۆ ٣ شەو زیاتر"
-          ]
+          ],
+          "name_fr": "Pass officiel de la Jordanie (ministère du tourisme)",
+          "name_tr": "Resmi İordana Geçit (Turizm Bakanlığı)",
+          "name_ckb": "دەروازەی فەرمی ئوردن (وەزارەتی گەشتوگوزار)"
         },
         {
           "name_en": "Central Bank of Jordan (CBJ)",
@@ -3571,7 +3913,10 @@
             "دراو و بانکی",
             "لە سەرانسەری وڵاتدا",
             "نرخەکانی ئاڵوگۆڕی فەرمی JOD (بە USD) و چاودێری بانکی"
-          ]
+          ],
+          "name_fr": "Banque centrale de Jordanie (CBJ)",
+          "name_tr": "Ürdün Merkez Bankası (CBJ)",
+          "name_ckb": "بانکی ناوەندی ئوردن (CBJ)"
         },
         {
           "name_en": "Royal Jordanian Airlines",
@@ -3601,7 +3946,10 @@
             "هەڵگری ئاڵای نیشتمانی",
             "فڕۆکەخانەی نێودەوڵەتی شاژن عەلی (AMM)",
             "فڕۆکە هەڵگری هاوپەیمانیی oneworld کە عەممانی بە عەقەبا، ڕۆژهەڵاتی ناوەڕاست، ئەوروپا و ئەمریکای باکوور دەبەستێتەوە"
-          ]
+          ],
+          "name_fr": "Royal Jordanian Airlines",
+          "name_tr": "Royal Jordanian Airlines",
+          "name_ckb": "ڕۆیێل ئەردۆندا"
         },
         {
           "name_en": "JETT (Jordan Express Tourist Transport)",
@@ -3631,7 +3979,10 @@
             "کارەبا لەنێوان شارەکان",
             "عەممان، پەترا، عەقەبا و دەریای مردوو",
             "پاسە ئاسمانییەکانی نێوان شارەکان لە نێوان عەممان، پەترا، وادیرم، دەریای مردوو و عەقبە"
-          ]
+          ],
+          "name_fr": "JETT (Jordan Express Transport touristique)",
+          "name_tr": "JETT (Jordan Express Turistik Taşımacılığı)",
+          "name_ckb": "جێت (جۆردانیای ئێكسپریس بۆ گواستنەوەی گەشتیاران)"
         },
         {
           "name_en": "Telecommunications Regulatory Commission (TRC)",
@@ -3661,7 +4012,10 @@
             "تەلەفۆن و سیمای مۆبایل",
             "لە سەرانسەری وڵاتدا",
             "ڕێكخەری تۆڕەكانی مۆبایل لە ئوردن (زەین، ئۆرەنج ئوردن، ئومنیاه)"
-          ]
+          ],
+          "name_fr": "Commission de réglementation des télécommunications (TRC)",
+          "name_tr": "Telekomünikasyon Düzenleme Komisyonu (TRC)",
+          "name_ckb": "کۆمیسیۆنی چاودێریی پەیوەندییەکان (TRC)"
         },
         {
           "name_en": "Visit Jordan (Jordan Tourism Board)",
@@ -3691,7 +4045,10 @@
             "دەروازەی فەرمی گەشتوگوزار",
             "لە سەرانسەری وڵاتدا",
             "زانیاری فەرمی بۆ مەبەست، ئۆپەراتۆری گەشتکردن بە مۆڵەت و ڕاوێژکاری گەشتکردن"
-          ]
+          ],
+          "name_fr": "Visiter la Jordanie (Office du tourisme de la Jordanie)",
+          "name_tr": "Ürdün'e (Ürdün Turizm Kurulu)",
+          "name_ckb": "سەردانی ئوردن (ئیدارەی گەشتیاری ئوردن)"
         }
       ],
       "facts_en": [
@@ -3787,6 +4144,18 @@
           "title": "ڕێگریکردن لە فڕۆکە بێ فڕۆکەوانەکان",
           "text": "هێنانە ناو یان فڕینی فڕۆکە بێ فڕۆکەوانییەکانی وەرزش بۆ ئوردن پێویستی بە ڕەزامەندی نووسراوی پێشوەختەی کۆمیسیۆنی چاودێری فڕۆکەوانی مەدەنی (CARC) هەیە؛ فڕۆکە بێ فڕۆکەوانییە ڕەزامەندی پێنەدراوە لە گومرگی دەخرێن."
         }
+      ],
+      "intro_fr": [
+        "De nombreuses nationalités sont admissibles à un visa à l'arrivée à l'aéroport international de la reine Alia (AMM) ou via le portail des services électroniques du ministère jordanien de l'Intérieur. Les visiteurs séjournant au moins trois nuits consécutives bénéficient de manière significative de l'achat du Jordan Pass officiel avant leur arrivée, qui renonce aux frais de visa touristique et comprend Petra et plus de 40 sites du patrimoine.",
+        "La Jordanie utilise le dinar jordanien (JOD), lié au dollar américain."
+      ],
+      "intro_tr": [
+        "Birçok vatandaş, Kraliçe Alia Uluslararası Havaalanı (AMM) veya İordana İçişleri Bakanlığı e-Hizmeti portalı üzerinden gelince vize alabilir. En az üç gece ardıcıl kalmış ziyaretçiler, gelenmeden önce resmi İordana Geçit'ini satın almanın önemli bir şekilde yararlanırlar.",
+        "Ürdün, ABD Doları'na bağlanan İordanian Dinar (JOD) kullanıyor. Kart ödemeleri Amman ve Aqaba otellerinde, alışveriş merkezlerinde ve araba bağlantı uygulamalarında yaygın olarak kabul edilir."
+      ],
+      "intro_ckb": [
+        "زۆرێک لە نەتەوەکان مافی وەرگرتنی ڤیزایان هەیە لە کاتی هاتنە سەر فڕۆکەخانەی نێودەوڵەتی شاژن عەلی (AMM) یان لە ڕێگەی دەروازەی خزمەتگوزارییە ئەلیکترۆنییەکانی وەزارەتی ناوخۆی ئوردن. ئەو سەردانانەی کە لانیکەم سێ شەو لەدوای یەک دەمێننەوە، سوودێکی بەرچاویان لە کڕینی پاسی فەرمی ئوردن لە پێش هاتنەوەیان دەبێت، کە تێچووی ڤیزای گەشتیاری لە لێ وەردەگیرێت و پەترا و زیاتر لە 40 شوێنە شوێنەوارییەکانی تێدایە.",
+        "ئوردن دیناری ئوردن (JOD) بەکاردەهێنێت، کە بە دۆلاری ئەمریکی بەستراوە. پارەدان بە کارتی بە شێوەیەکی بەرفراوان لە هۆتێل و مۆڵەکانی عەممان و عەقەبا و ئەپەکانی هاتوچۆ پەسەند دەکرێت."
       ]
     },
     "robotics": {
@@ -3843,7 +4212,10 @@
             "زانکۆی تەکنیکی بێ قازانج",
             "ئەلبوەیحە، عەممان",
             "خاوەندارێتی کۆمەڵەی زانستی شاڵ؛ تاقیگە سەرەکییەکانی ڕۆبۆتیک، ئەندازیاری ئەژمارە دانەیی/ کۆمپیوتەر و کێبڕکێیەکی نەتەوەیی ڕۆبۆتیک"
-          ]
+          ],
+          "name_fr": "Université de technologie de la princesse Sumaya (PSUT)",
+          "name_tr": "Prenses Sumaya Teknoloji Üniversitesi (PSUT)",
+          "name_ckb": "زانکۆی پرنسێس سۆمایا بۆ تەکنەلۆژیا (PSUT)"
         },
         {
           "name_en": "Jordan University of Science and Technology (JUST)",
@@ -3873,7 +4245,10 @@
             "زانکۆی توێژینەوەی گشتی",
             "ئیربید",
             "کەمپۆزی گەورەی ئەندازیاری لەگەڵ لێکۆڵینەوەی میکاترانکس، بایۆمەدیکی و سیستەمی خۆبەڕێوەبەری"
-          ]
+          ],
+          "name_fr": "Université de la science et de la technologie de Jordanie (JUST)",
+          "name_tr": "İordana Bilim ve Teknoloji Üniversitesi (JUST)",
+          "name_ckb": "زانکۆی زانستە و تەکنەلۆژیای ئوردن (JUST)"
         },
         {
           "name_en": "German Jordanian University (GJU)",
@@ -3903,7 +4278,10 @@
             "زانکۆی زانستە کارییەکان",
             "مادابا",
             "مۆدێلی Fachhochschule ئەڵمانی کە ئەندازیاری میکاتڕۆنیک پێشکەش دەکات لەگەڵ ساڵی کاری ئیجابی لە ئەڵمانیا"
-          ]
+          ],
+          "name_fr": "Université allemande jordanienne (GJU)",
+          "name_tr": "Alman İordans Üniversitesi (GJU)",
+          "name_ckb": "زانکۆی ئوردنی ئەڵمانی (GJU)"
         },
         {
           "name_en": "The University of Jordan – School of Engineering",
@@ -3933,7 +4311,10 @@
             "زانکۆی توێژینەوەی گشتی",
             "عەممان",
             "پێشکەشکردنی بڕوانامەی ئەندازیاری میکاترانکس و تاقیگە توێژینەوەیەکانی ئۆتۆماتیزمی پیشەسازی"
-          ]
+          ],
+          "name_fr": "L'université de Jordanie - École d'ingénierie",
+          "name_tr": "Ürdün Üniversitesi - Mühendislik Fakültesi",
+          "name_ckb": "زانکۆی ئوردن - قوتابخانەی ئەندازیاری"
         },
         {
           "name_en": "Royal Scientific Society (RSS)",
@@ -3963,7 +4344,10 @@
             "دامەزراوەی نەتەوەیی بۆ توێژینەوەی بەکارهێنراو",
             "عەممان",
             "گەورەترین دامەزراوەی توێژینەوەی کاری لە ئوردن کە پشتگیری لە تەکنەلۆژیای پیشەسازی و تاقیکردنەوەو داهێنان دەکات"
-          ]
+          ],
+          "name_fr": "Société scientifique royale (RSS)",
+          "name_tr": "Kraliyet Bilimsel Kurumu (RSS)",
+          "name_ckb": "كۆمەڵی زانستی شا (RSS)"
         }
       ],
       "facts_en": [
@@ -4068,6 +4452,18 @@
           "title": "ڕۆبۆتی گەنج",
           "text": "کۆمەڵەی ڕۆبۆتی عەرەبی، کە لە عەممان دامەزراوە، پاڵەوانێتییە هەرێمییەکانی ڕۆبۆتی لاوانی ساڵانە لە وڵاتانی عەرەبی ڕێکدەخات."
         }
+      ],
+      "intro_fr": [
+        "La Jordanie dépasse sa taille dans les compétitions d'éducation et de robotique STEM à travers le Levant, menées par l'Université de technologie de la princesse Sumaya (PSUT), l'Université de science et de technologie de Jordanie (JUST), l'Université de Jordanie et l'Université jordanienne allemande (GJU).",
+        "Les équipes étudiantes jordaniennes accueillent et participent régulièrement à des événements du championnat arabe de robotique, à des tournois SUMO/Line-Follower et à des défis internationaux en génie."
+      ],
+      "intro_tr": [
+        "İordana, Levant'ın her yerinde Prenses Sumaya Teknoloji Üniversitesi (PSUT), İordana Bilim ve Teknoloji Üniversitesi (JUST), İordana Üniversitesi ve Alman İordana Üniversitesi (GJU) tarafından yönetilen STEM eğitim ve robotik yarışlarında büyüklüğünden üstündür.",
+        "Ürdün öğrenci takımları düzenli olarak Arap Robotik Şampiyonası etkinliklerini, SUMO/Line-Follower turnuvalarını ve uluslararası mühendislik zorluklarını evlendirir ve yarışır."
+      ],
+      "intro_ckb": [
+        "ئوردن لە کێبڕکێیەکانی پەروەردەی STEM و ڕۆبۆتیک لە هەموو ناوچەکانی لاوانتدا لە سەرکردایەتی زانکۆی پرنسێس سۆمایا بۆ تەکنەلۆژیا (PSUT) ، زانکۆی زانستە و تەکنەلۆژیا لە ئوردن (JUST) ، زانکۆی ئوردن و زانکۆی ئوردنی ئەڵمانی (GJU) ، لە ئاستی خۆی بەرزتر دەبێت.",
+        "تیپەکانی خوێندکاری ئوردن بە شێوەیەکی ئاسایی میوانداری و کێبڕکێی لە پاڵەوانێتی ڕۆبۆتیک عەرەبی، خولەکانی SUMO/Line-Follower و ئاستەنگەکانی ئەندازیاری نێودەوڵەتی دەکەن."
       ]
     },
     "embodied-ai": {
@@ -4127,7 +4523,10 @@
             "کۆمەڵەی پیشەسازی",
             "عەممان",
             "نوێنەرایەتی کۆمپانیاکانی ICT، ئەندازیاری بەرنامە و خزمەتگوزاریەکانی ئەژدۆندا دەکات"
-          ]
+          ],
+          "name_fr": "int@j - Association des technologies de l'information et des communications de Jordanie",
+          "name_tr": "int@j - İordana Bilgi ve İletişim Teknolojisi Derneği",
+          "name_ckb": "int@j - کۆمەڵەی تەکنەلۆژیای زانیاری و پەیوەندی ئوردن"
         },
         {
           "name_en": "Princess Sumaya University for Technology (PSUT) – AI & Robotics",
@@ -4157,7 +4556,10 @@
             "توێژینەوەی ئەکادیمی",
             "عەممان",
             "توێژینەوەی سەرەتایی و دەرچوو لە بواری بینینی کۆمپیوتەر، فێربوونی ئامێر و سیستەمی خۆبەڕێوەبەری"
-          ]
+          ],
+          "name_fr": "Université de technologie de la princesse Sumaya (PSUT) - IA et robotique",
+          "name_tr": "Prenses Sumaya Teknoloji Üniversitesi (PSUT) - AI & Robotik",
+          "name_ckb": "زانکۆی پرنسێس سۆمایا بۆ تەکنەلۆژیا (PSUT) - AI & Robotics"
         }
       ],
       "facts_en": [
@@ -4236,6 +4638,18 @@
           "title": "سیستەمی ژینگەیی بەرنامە - یەکەم",
           "text": "کەرتی تەکنەلۆژیای عەممان لە بەراورد بە ئامێری فیزیکی مرۆڤایەتیدا، گرنگی بە بەرنامەی کۆمپانیایی، هوشیاری عەڕەبی، یاری و ناوەندی ئەندازیاری ناوچەیی دەدات."
         }
+      ],
+      "intro_fr": [
+        "L'avantage comparatif de la Jordanie en matière de technologie réside dans l'ingénierie logicielle, le traitement des langues naturelles arabes et les services TIC plutôt que dans la fabrication de matériel robotique lourd.",
+        "La recherche en navigation autonome, l'intégration des capteurs et la vision automatique se déroule principalement dans les écoles d'ingénierie universitaires et les unités de recherche appliquée soutenues par la Royal Scientific Society et int@j (Association des TIC de Jordanie)."
+      ],
+      "intro_tr": [
+        "Jordan'ın teknolojide karşılaştırmalı avantajı ağır robotik donanım üretimine göre yazılım mühendisliği, Arap doğal dil işleme ve BTİ hizmetlerinde bulunmaktadır.",
+        "Otonom navigasyon, sensör entegrasyonu ve makine görüşü alanındaki araştırmalar öncelikle üniversite mühendislik okulları ve Kraliyet Bilimsel Toplum ve int@j (İordanya'nın BTİ Derneği) tarafından desteklenen uygulanan araştırma birimleri içinde gerçekleşiyor."
+      ],
+      "intro_ckb": [
+        "سوودێکی بەراوردی ئوردن لە بواری تەکنەلۆژیا لە ئەندازیاری بەرنامە، کارپێکردنی زمانی سروشتی عەرەبی و خزمەتگوزارییەکانی ICT لەبری دروستکردنی ئامێرە قورسەکانی ڕۆبۆتیکدایە.",
+        "توێژینەوە لە ناو ناو ناوەرۆی خۆبەڕێوەبەری، تێکەڵکردنی هەستەوەری و بینینی ئامێرەکان بە شێوەیەکی سەرەکی لە ناو قوتابخانەکانی ئەندازیاری زانکۆ و یەکەکانی توێژینەوەی بەکارهێنراودا ئەنجام دەدرێت کە لەلایەن کۆمەڵەی زانستی شا و int@j (کۆمەڵەی ICT ی ئوردن) پشتیوانی دەکرێت."
       ]
     },
     "lab-grown-diamonds": {
@@ -4295,7 +4709,10 @@
             "دەستەی نیشتمانیی پێناسەی خانوو",
             "ئوردن",
             "دەزگای فەرمی بەرپرس لە پشکنینی و پێناسەی مەتالە گرانبەهاکان و پاراستنی بەکاربەران"
-          ]
+          ],
+          "name_fr": "Organisation jordanienne des normes et des mesures (JSMO)",
+          "name_tr": "Ürdün Standart ve Metroloji Örgütü (JSMO)",
+          "name_ckb": "ڕێکخراوی ستانداردی ئوردن و مترۆلۆژی (JSMO)"
         },
         {
           "name_en": "Gemological Institute of America (GIA)",
@@ -4325,7 +4742,10 @@
             "ستانداردی نێودەوڵەتی پێناسە",
             "جیهانی",
             "بڕوانامەی سەربەخۆیی سەرەتایی لەلایەن جواهردارانی ئوردنەوە داوا دەکرێت بۆ ئەڵماسە سروشتییەکان یان تاقیگەیەکان"
-          ]
+          ],
+          "name_fr": "Institut géologique américain (GIA)",
+          "name_tr": "Amerika Gemological Institute (GIA)",
+          "name_ckb": "پەیمانگای جیمۆلۆژی ئەمریکا (GIA)"
         }
       ],
       "facts_en": [
@@ -4404,6 +4824,18 @@
           "title": "ڕاوێژکاری بۆ چێکردن",
           "text": "هەر کڕێکارێک ئەڵماسێکی تاقیگەی لە ئوردن دەکڕێت پێویستە پێویستی بە ئاشکراکردنی نووسراوێکی ڕوون هەبێت لەسەر فاکتورەکە و دۆسیەیەکی سەربەخۆی پۆلێنکردنی جی ئای ئەی."
         }
+      ],
+      "intro_fr": [
+        "Le commerce des bijoux en Jordanie - centré sur le centre-ville d'Amman, le Gold Souk et les boutiques haut de gamme d'Amman-Occident à Abdoun et Sweifieh - reste fortement axé sur les lingots d'or et les bijoux traditionnels en diamants naturels.",
+        "L'évaluation et le marquage des métaux précieux sont réglementés par l'Organisation jordanienne des normes et des mesures (JSMO), tandis que les diamants naturels et cultivés en laboratoire sont vérifiés à l'aide de rapports géologiques internationaux tels que GIA."
+      ],
+      "intro_tr": [
+        "İordana'nın mücevher ticaretinin merkezi Amman'ın tarihi Altın Souk ve Abdoun ve Sweifieh'deki yüksek kaliteli Batı Amman butikleri.",
+        "Değerli metallerin değerlendirilmesi ve hallmarking, İordana Standart ve Metroloji Örgütü (JSMO) tarafından düzenlenirken, doğal ve laboratuvarda yetiştirilen elmaslar GIA gibi uluslararası gemolojik raporlar kullanarak doğrulanır."
+      ],
+      "intro_ckb": [
+        "بازرگانی جواهرەکانی ئوردن - کە لە ناوەندی شاری ئاممان بە سونگی زێڕین و بوتیکەکانی باڵادەستی ڕۆژئاوای ئامن لە عەبدون و سوئیفیهە - سەرقاڵییە - زۆر بە زێڕ و ئەڵماسە سروشتییە.",
+        "پشکنین و پێناسەی مەتالە گرانبەهاکان لەلایەن ڕێکخراوی ستانداردی و مترۆلۆژی ئوردن (JSMO)ەوە ڕێک دەخرێن، لەکاتێکدا ئەڵماسە سروشتییەکان و تاقیگەکان بە بەکارهێنانی ڕاپۆرتی جیمۆگرافی نێودەوڵەتی وەک GIA، پشتڕاست دەکرێنەوە."
       ]
     },
     "sovereign-ai": {
@@ -4460,7 +4892,10 @@
             "خزمەتگوزاری سەرکردە",
             "عەممان",
             "پێشەنگایەتی ستراتیژی ئیتلاعاتی ئەلیکترۆنی ئیرۆدنی 2023-2027, ناسنامەی دیجیتاڵی ساناد و دەستپێشخەرییە نەتەوەییەکانی هەورییەکان"
-          ]
+          ],
+          "name_fr": "Ministère de l'économie numérique et de l'entrepreneuriat (MoDEE)",
+          "name_tr": "Dijital Ekonomi ve Girişimcilik Bakanlığı (MoDEE)",
+          "name_ckb": "وەزارەتی ئابووری دیجیتاڵ و بازرگانیدا (MODEE)"
         },
         {
           "name_en": "Jordanian AI Strategy & Implementation Plan (2023–2027)",
@@ -4490,7 +4925,10 @@
             "سیاسەتی نیشتمانی",
             "لە سەرانسەری وڵاتدا",
             "نەخشەی ڕێڕەوی پێنج ساڵەی بەڕێوەبردن، توێژینەوە و گەشەپێدانی ئای ئای عەرەبی، بەهرە و بڵاوکردنەوەی کەرتی گشتی"
-          ]
+          ],
+          "name_fr": "Stratégie et plan de mise en œuvre de l'IA en Jordanie (2023-2027)",
+          "name_tr": "İordana'nın Yapay zeka stratejisi ve uygulama planı (2023-2027)",
+          "name_ckb": "ستراتیژی و پلانی جێبەجێکردنی ئیتلاعاتی ئەهلی ئیرۆدنی (2023-2027)"
         },
         {
           "name_en": "National Cyber Security Center (NCSC Jordan)",
@@ -4520,7 +4958,10 @@
             "ڕێكخەری پاراستنی سایبری",
             "عەممان",
             "پاراستنی ژێرخانی رەقەمەنی هەستیاری نیشتمانی و دانانی یاساکانی پابەندبوون بە سەلامەتی سایبری"
-          ]
+          ],
+          "name_fr": "Centre national de cybersécurité (CNSJ Jordanie)",
+          "name_tr": "Ulusal Siber Güvenlik Merkezi (NCSC Jordan)",
+          "name_ckb": "سەنتەری نیشتمانیی ئەمنییەتی سایبری (NCSC Jordan)"
         },
         {
           "name_en": "Aqaba Digital Hub (NaiTel / Aqaba DC)",
@@ -4550,7 +4991,10 @@
             "دەروازەی ژێر دەریا و ناوەندی داتای قۆناغی سێیەم",
             "ئەقەبا",
             "وێستگەی نەوەی کەلوپەلەکانی ژێر دەریا کە بێ لایەن بوون لە هەڵگر و سەنتەری زانیاری ئامادەی فرە بەرزی پلەی سێیەم لە دەریای سوور"
-          ]
+          ],
+          "name_fr": "Le centre numérique d'Aqaba (NaiTel / Aqaba DC)",
+          "name_tr": "Aqaba Dijital Merkezi (NaiTel / Aqaba DC)",
+          "name_ckb": "ناوەندی دیجیتاڵی عەقەبا (نائیتیل / عەقەبا دی سی)"
         },
         {
           "name_en": "National Center for Innovation (NCI / HCST)",
@@ -4580,7 +5024,10 @@
             "دەزگای نیشتمانیی داهێنان",
             "عەممان",
             "کۆئوردیناسی توێژینەوە و گەشەپێدان و گواستنەوەی تەکنەلۆژیا لە چوارچێوەی ئەنجومەنی باڵای زانست و تەکنەلۆژیا"
-          ]
+          ],
+          "name_fr": "Centre national d'innovation (CNI / HCST)",
+          "name_tr": "Ulusal Yenilik Merkezi (NCI / HCST)",
+          "name_ckb": "ناوەندی نیشتمانیی بۆ داهێنان (NCI / HCST)"
         }
       ],
       "facts_en": [
@@ -4685,6 +5132,18 @@
           "title": "ناسنامەی دیجیتاڵی ساناد",
           "text": "پلتفۆرمی حکومەتی ئەلیکترۆنیی نیشتمانیی ئوردن ساناد ناسنامەی دیجیتاڵی یەکگرتووی و دەستکەوت بە سەدان خزمەتگوزاری گشتی دابین دەکات."
         }
+      ],
+      "intro_fr": [
+        "La Jordanie a approuvé sa stratégie et son plan de mise en œuvre de l'intelligence artificielle jordanienne (2023-2027) sous le ministère de l'économie numérique et de l'entrepreneuriat (MoDEE), en combinaison avec un code national d'éthique et de protection des données personnelles sur l'IA n ° 24 de 2023 (effectif en mars 2024).",
+        "En matière d'infrastructure, Aqaba sert de passerelle d'atterrissage sous-marine de la mer Rouge en Jordanie - ancrée par le hub numérique d'Aqaba - reliant le Levant et le golfe à l'Europe et à l'Asie."
+      ],
+      "intro_tr": [
+        "Ürdün, dijital ekonomi ve girişimcilik bakanlığı (MoDEE) kapsamında 2023 tarihli 24 numaralı ulusal AI Etik ve Kişisel Veriler Koruma Kanunu ile birlikte, Ürdün Yapay zeka Stratejisi ve Uygulama Planı (2023-2027) 'nı onayladı.",
+        "Altyapı açısından, Aqaba, Levant ve Körfezi Avrupa ve Asya'ya bağlayan Aqaba Dijital Merkezi ile demirlenen Ürdün'ün Kızıl Deniz alt deniz kabloları ile iniş kapısı olarak hizmet vermektedir."
+      ],
+      "intro_ckb": [
+        "ئوردن ستراتیژی و پلانی جێبەجێکردنی ئیتلاعاتی دەستکردی ئوردن (2023-2027) ی لەژێر وەزارەتی ئابووری دیجیتاڵ و بازرگانیدا پەسەند کرد، لەگەڵ یاسای نەتەوەیی ئیتالی ئیتالی ئیتالی و پاراستنی داتای کەسی ژمارە 24 ی ساڵی 2023 (لە مانگی ئازاری 2024دا جێبەجێ دەبێت).",
+        "لە ژێرخانی ژێرخانی، عەقەبا وەک دەروازەی دەروازەی دەروازەی ژێر دەریای سوور لە ئوردن کاردەکات - لە لایەن ناوەندی دیجیتاڵی عەقەبا بەستراوە - کە لاوان و کەنداو بە ئەوروپا و ئاسیا دەبەستێتەوە."
       ]
     },
     "camel-racing": {
@@ -4741,7 +5200,10 @@
             "رێگای پێشبڕکێی تۆپی پێ",
             "وادی دیساخ / وادی رۆم، پارێزگای عەقەبا",
             "رێگای پێشبڕکێی چۆڵەوانیی باڵادەستی ئوردن میوانداری فێستیڤاڵی ساڵانەی شیخ زاید جامی پێشبڕکێی دەکات"
-          ]
+          ],
+          "name_fr": "La piste de course de chameaux de Sheikh Zayed bin Sultan Al Nahyan (Wadi Disah)",
+          "name_tr": "Şeyh Zayed bin Sultan Al Nahyan Devel Yarış pistleri (Wadi Disah)",
+          "name_ckb": "شێخ زاید بن سوڵتان ئەل نەهیان پۆڵەتیک بۆ یاریکردن بە تۆڵ (وادی دیسا)"
         },
         {
           "name_en": "Jordan Olympic Committee (Heritage Sports Oversight)",
@@ -4771,7 +5233,10 @@
             "چەتری وەرزشی نیشتمانی",
             "عەممان",
             "دەزگای وەرزشی چەتری کە چاودێری لیژنەی نیشتمانیی ڕەسەندکراو دەکات لەوانە لیژنەی ڕەسەندنی تۆپی جۆران"
-          ]
+          ],
+          "name_fr": "Comité olympique de Jordanie (surveillance du patrimoine sportif)",
+          "name_tr": "Ürdün Olimpiyat Komitesi (Müriyet Sporları İzleme)",
+          "name_ckb": "کۆمیتەی ئۆڵۆمپی ئوردن (سەرپەرشتی وەرزشی میراتی)"
         },
         {
           "name_en": "Wadi Rum Protected Area (ASEZA)",
@@ -4801,7 +5266,10 @@
             "وێبگەی گەشتوگوزاری میراتی و بیابان",
             "پارێزگای عەقەبا",
             "چۆڵاییەکی سەربە میراتی جیهانیی یونیسکۆ، ماڵی خێڵەکانی بێدووینی تۆڵەبەرانی باشووری ئوردن"
-          ]
+          ],
+          "name_fr": "Zone protégée du Wadi Rum (ASEZA)",
+          "name_tr": "Wadi Rum Korunmuş Bölgesi (ASEZA)",
+          "name_ckb": "ناوچەی پارێزراوی وادی ڕۆم (ASEZA)"
         }
       ],
       "facts_en": [
@@ -4897,19 +5365,37 @@
           "title": "یاساکانی سەردەم",
           "text": "پێشبڕکێی فەرمی لە پۆڵەتیکەکەی شێخ زاید بە پێی یاساکانی فیدراسیۆنی پێشبڕکێی جامی عەرەبی، لە نێویاندا یاریزانانی ڕۆبۆتی کۆنترۆڵکراو لە دوورەوە."
         }
+      ],
+      "intro_fr": [
+        "La course aux chameaux est une tradition du patrimoine bédouin vivant dans le sud de la Jordanie, ancrée sur la piste de course aux chameaux Sheikh Zayed bin Sultan Al Nahyan à Wadi Disah (adjacente à Wadi Rum dans la gouvernance d'Aqaba).",
+        "Le festival annuel de course aux chameaux Sheikh Zayed - organisé avec le soutien de la Fédération des chameaux des Émirats arabes unis et du Comité de course aux chameaux de la Jordanie, sous le Comité olympique jordanien - rassemble des propriétaires tribaux du sud de la Jordanie et des États arabes voisins utilisant des jockeys robots."
+      ],
+      "intro_tr": [
+        "Devel yarışları, Güney Ürdün'de yaşayan bir Bedüin miras geleneğidir. Bu, Wadi Disah'daki Şeyh Zayed bin Sultan Al Nahyan Devel yarış pistinde (Aqaba Valiliği'ndeki Wadi Rum'a bitişik) yer almaktadır.",
+        "Her yıl düzenlenen Şeyh Zayed Kamel Yarış Festivali, BAE Kamel Yarış Federasyonu ve Ürdün Olimpiyat Komitesi'nin yönetimindeki Ürdün Kamel Yarış Komitesi'nden destek alınarak, güney Ürdün ve komşu Arap ülkelerinden gelen kabile sahiplerini bir araya getirir."
+      ],
+      "intro_ckb": [
+        "ڕەسابەری تۆڕی تۆڕ، نەریتێکی زیندووی میراتی بێدووینییە لە باشووری ئوردن، لە رێگای ڕەسابەری تۆڕی تۆڕەکانی شێخ زاید بن سوڵتان ئەل نەهیان لە وادی دیسا (لە نزیک وادی رۆم لە پارێزگای عەقبە).",
+        "فێستیڤاڵی ساڵانەی شەیخ زاید بە پاڵەوانی فیدراسیۆنی پاڵەوانیی باڵندەی ئیمارات و کۆمیتەی باڵندەیی باڵندەی ئوردن لەژێر دەستەی ئۆڵۆمپی ئوردن بەڕێوەدەچێت، خاوەن خێڵەکانی باشووری ئوردن و وڵاتانی عەرەبی دراوسێ بە بەکارهێنانی ڕۆبۆت جۆکی کۆدەکاتەوە."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Jordanie",
-    "capital": "Amman"
+    "capital": "Amman",
+    "intro": "La Jordanie est située dans le Levant, et sa capitale est Amman.",
+    "photo": "Al-Khazneh, Petra"
   },
   "country_meta_tr": {
     "name": "Ürdün",
-    "capital": "Amman"
+    "capital": "Amman",
+    "intro": "Ürdün Levant bölgesinde yer almaktadır ve başkenti Amman'dır.",
+    "photo": "Al-Khazneh, Petra"
   },
   "country_meta_ckb": {
     "name": "ئوردن",
-    "capital": "عەممان"
+    "capital": "عەممان",
+    "intro": "ئوردن لە رۆژهەڵاتی خۆرئاوا و عەممان پایتەختییە.",
+    "photo": "ئەلخازنە، پەترا"
   }
 }
