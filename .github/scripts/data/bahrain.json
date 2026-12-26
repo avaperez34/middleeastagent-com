@@ -1,0 +1,2606 @@
+{
+  "country": "bahrain",
+  "updated": "2026-12-26",
+  "topics": {
+    "local-heritage": {
+      "short_blurb_en": "8 heritage sites & museums · 3 UNESCO sites & Pearling Path",
+      "short_blurb_ar": "8 مواقع تراثية ومتاحف · 3 مواقع لليونسكو ومسار اللؤلؤ",
+      "meta_desc_en": "Verified guide to Bahrain's heritage and identity: Qal'at al-Bahrain, the Pearling Path in Muharraq, Dilmun Burial Mounds (UNESCO), Bahrain National Museum, and Bab Al Bahrain.",
+      "meta_desc_ar": "دليل موثّق للتراث والهوية البحرينية: قلعة البحرين، مسار اللؤلؤ بالمحرق، تلال مدافن دلمون (اليونسكو)، متحف البحرين الوطني وباب البحرين.",
+      "intro_en": [
+        "Bahrain is an island kingdom with over 4,000 years of recorded history as the heart of the ancient Dilmun civilisation and the historic centre of the Arabian Gulf's natural pearl trade. Despite its compact size, Bahrain holds three UNESCO World Heritage Sites, overseen by the Bahrain Authority for Culture and Antiquities (BACA).",
+        "The Pearling Path in Muharraq links 17 historic merchant houses, oyster beds, and fortresses into a walking cultural trail celebrating Bahrain's pre-oil maritime identity. On the northern coast, Qal'at al-Bahrain preserves layered Dilmun, Tylos, Islamic, and Portuguese fortifications, while thousands of Bronze Age Dilmun Burial Mounds dot the island's interior.",
+        "Complemented by the Bahrain National Museum, Shaikh Ebrahim Center for Culture and Research, and Bab Al Bahrain at the entrance to Manama Souq, the island's heritage remains deeply integrated into everyday community life."
+      ],
+      "intro_ar": [
+        "تتمتع مملكة البحرين بتاريخ يمتد لأكثر من 4,000 عام كقلب حضارة دلمون القديمة والمركز التاريخي لتجارة اللؤلؤ الطبيعي في الخليج العربي. ورغم صغر مساحتها الجغرافية، تضم البحرين ثلاثة مواقع مسجلة على قائمة التراث العالمي لليونسكو تحت إشراف هيئة البحرين للثقافة والآثار.",
+        "يربط «مسار اللؤلؤ» في المحرق 17 بيتاً ومعلماً تاريخياً مرتبطاً باقتصاد اللؤلؤ في مسار ثقافي فريد، فيما توثّق قلعة البحرين على الساحل الشمالي تعاقب حضارات دلمون وتايلوس والعصور الإسلامية، وتنتشر تلال مدافن دلمون البرونزية في وسط الجزيرة.",
+        "وإلى جانب متحف البحرين الوطني ومركز الشيخ إبراهيم للثقافة والبحوث وباب البحرين، يظل التراث حاضراً بوضوح في الحياة اليومية للبحرين."
+      ],
+      "columns_en": [
+        "Heritage Site / Institution",
+        "Designation",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الموقع / المؤسسة",
+        "التصنيف",
+        "الموقع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Qal'at al-Bahrain (Bahrain Fort)",
+          "name_ar": "قلعة البحرين (موقع عاصمة دلمون)",
+          "cols_en": [
+            "UNESCO World Heritage (2005)",
+            "Karbabad, Northern Coast",
+            "Ancient harbour and capital of Dilmun; multi-era archaeological tell & site museum"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2005)",
+            "كرباباد، الساحل الشمالي",
+            "الميناء والعاصمة القديمة لحضارة دلمون ومتحف موقع القلعة"
+          ],
+          "url": "https://whc.unesco.org/en/list/1192/"
+        },
+        {
+          "name_en": "Pearling, Testimony of an Island Economy (Pearling Path)",
+          "name_ar": "مسار اللؤلؤ — شاهد على اقتصاد جزيرة",
+          "cols_en": [
+            "UNESCO World Heritage (2012)",
+            "Muharraq & Offshore Oyster Beds",
+            "3.5 km urban trail connecting 17 historic pearl-merchant houses, Siyadi Majlis & Bu Maher Fort"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2012)",
+            "المحرق ومغاصات اللؤلؤ",
+            "مسار ثقافي بطول 3.5 كم يربط 17 مبنى تاريخياً ومجلس سيادي وقلعة بوماهر"
+          ],
+          "url": "https://whc.unesco.org/en/list/1364/"
+        },
+        {
+          "name_en": "Dilmun Burial Mounds",
+          "name_ar": "تلال مدافن دلمون",
+          "cols_en": [
+            "UNESCO World Heritage (2019)",
+            "A'ali, Janabiyah & Western Bahrain",
+            "Early Bronze Age royal and community burial mounds (~2200–1750 BCE)"
+          ],
+          "cols_ar": [
+            "تراث عالمي لليونسكو (2019)",
+            "عالي والجنبية وغرب البحرين",
+            "تلال مدافن ملكية وتاريخية من العصر البرونزي المبكر"
+          ],
+          "url": "https://whc.unesco.org/en/list/1542/"
+        },
+        {
+          "name_en": "Bahrain National Museum",
+          "name_ar": "متحف البحرين الوطني",
+          "cols_en": [
+            "National Museum (BACA)",
+            "Manama Waterfront",
+            "Inaugurated 1988; 4,000 years of Dilmun, Tylos, Islamic & ethnographic collections"
+          ],
+          "cols_ar": [
+            "متحف وطني",
+            "واجهة المنامة البحرية",
+            "افتُتح عام 1988؛ يعرض 4,000 عام من آثار دلمون وتايلوس والتراث الشعبي"
+          ],
+          "url": "https://culture.gov.bh/"
+        },
+        {
+          "name_en": "Bab Al Bahrain & Manama Souq",
+          "name_ar": "باب البحرين وسوق المنامة",
+          "cols_en": [
+            "Historic Gateway & Market",
+            "Central Manama",
+            "1949 historic gateway opening into Manama's traditional gold, spice & textile souq"
+          ],
+          "cols_ar": [
+            "بوابة تاريخية وسوق شعبي",
+            "وسط المنامة",
+            "بوابة تاريخية (1949) تقود إلى سوق المنامة للذهب والتوابل والأقمشة"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Shaikh Ebrahim bin Mohammed Al Khalifa Center",
+          "name_ar": "مركز الشيخ إبراهيم بن محمد آل خليفة للثقافة والبحوث",
+          "cols_en": [
+            "Cultural Heritage Network",
+            "Muharraq",
+            "Restored traditional Bahraini houses dedicated to literature, music, crafts & coffee heritage"
+          ],
+          "cols_ar": [
+            "شبكة بيوت تراثية وثقافية",
+            "المحرق",
+            "بيوت بحرينية تقليدية مرممة مخصصة للأدب والموسيقى والحرف والقهوة"
+          ],
+          "url": "https://shaikhebrahimcenter.org/"
+        },
+        {
+          "name_en": "Al-Fatih Grand Mosque",
+          "name_ar": "جامع أحمد الفاتح الكبير",
+          "cols_en": [
+            "National Religious Landmark",
+            "Juffair, Manama",
+            "One of the largest mosques in the world, featuring a massive fibreglass dome & guided visitor tours"
+          ],
+          "cols_ar": [
+            "معلم ديني ومعماري وطني",
+            "الجفير، المنامة",
+            "من أكبر مساجد العالم ويستقبل الزوار بجولات تعريفية ثقافية منظمة"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Beit Al Quran",
+          "name_ar": "بيت القرآن",
+          "cols_en": [
+            "Islamic Manuscript Museum",
+            "Hoora, Manama",
+            "Rare historical Quranic manuscripts spanning the 7th century to modern calligraphy"
+          ],
+          "cols_ar": [
+            "متحف للمخطوطات الإسلامية",
+            "الحورة، المنامة",
+            "مجموعة نادرة من المصاحف والمخطوطات التاريخية والخط العربي"
+          ],
+          "url": "https://culture.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Three UNESCO World Heritage Sites",
+          "text": "Qal'at al-Bahrain (2005), Pearling Path (2012), and Dilmun Burial Mounds (2019) are all inscribed on UNESCO's World Heritage List."
+        },
+        {
+          "title": "BACA Governance",
+          "text": "The Bahrain Authority for Culture and Antiquities (culture.gov.bh) manages museums, archaeological digs, and the annual Spring of Culture festival."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ثلاثة مواقع في اليونسكو",
+          "text": "قلعة البحرين (2005)، مسار اللؤلؤ (2012)، وتلال مدافن دلمون (2019) مسجلة رسمياً في قائمة التراث العالمي لليونسكو."
+        },
+        {
+          "title": "هيئة البحرين للثقافة والآثار",
+          "text": "تشرف الهيئة (culture.gov.bh) على المتاحف والتنقيبات الأثرية ومهرجان ربيع الثقافة السنوي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Bahrain Authority for Culture and Antiquities (BACA)",
+          "title_ar": "هيئة البحرين للثقافة والآثار",
+          "url": "https://culture.gov.bh/",
+          "org": "BACA"
+        },
+        {
+          "title_en": "UNESCO World Heritage — Qal'at al-Bahrain",
+          "title_ar": "اليونسكو — قلعة البحرين",
+          "url": "https://whc.unesco.org/en/list/1192/",
+          "org": "UNESCO"
+        },
+        {
+          "title_en": "Shaikh Ebrahim Center for Culture and Research",
+          "title_ar": "مركز الشيخ إبراهيم للثقافة والبحوث",
+          "url": "https://shaikhebrahimcenter.org/",
+          "org": "Shaikh Ebrahim Center"
+        }
+      ]
+    },
+    "international-schools": {
+      "short_blurb_en": "7 BQA-reviewed schools · St Christopher's, BSB, IKNS & Bayan",
+      "short_blurb_ar": "7 مدارس مراجعة من BQA · سانت كريستوفر والبريطانية وابن خلدون",
+      "meta_desc_en": "Verified directory of accredited international schools in Bahrain: St Christopher's School, British School of Bahrain, Ibn Khuldoon National School, Bahrain Bayan School, and ASB.",
+      "meta_desc_ar": "دليل موثّق للمدارس الدولية المعتمدة في البحرين: مدرسة سانت كريستوفر، المدرسة البريطانية بالبحرين، مدرسة ابن خلدون الوطنية، مدرسة بيان البحرين، والمدرسة الأمريكية.",
+      "intro_en": [
+        "Bahrain enjoys one of the Gulf's most transparent school-inspection frameworks: alongside licensing by the Ministry of Education (MOE), the independent Education & Training Quality Authority (BQA) conducts and publishes public inspection reviews of private and international schools.",
+        "The sector is anchored by historic, high-achieving institutions—most notably St Christopher's School (founded 1961, rated Outstanding by BQA and BSO), British School of Bahrain (BSB), Ibn Khuldoon National School (IKNS), Bahrain Bayan School, and American School of Bahrain (ASB).",
+        "Families relocating to Manama, Saar, Riffa, or Amwaj Islands can review public BQA quality reports directly online alongside international accreditations from BSO, COBIS, CIS, MSA, and IBO."
+      ],
+      "intro_ar": [
+        "تتميز مملكة البحرين بواحد من أكثر أطر تفتيش المدارس شفافية في الخليج؛ فإلى جانب ترخيص وزارة التربية والتعليم، تتولى هيئة جودة التعليم والتدريب (BQA) مراجعة المدارس الخاصة والدولية ونشر تقارير جودتها للجمهور.",
+        "وتتصدر القطاع مدارس عريقة عالية الأداء مثل مدرسة سانت كريستوفر (تأسست 1961)، والمدرسة البريطانية في البحرين (BSB)، ومدرسة ابن خلدون الوطنية (IKNS)، ومدرسة بيان البحرين، والمدرسة الأمريكية في البحرين (ASB).",
+        "ويمكن لأولياء الأمور الاطلاع مباشرة على تقارير هيئة جودة التعليم والتدريب (bqa.gov.bh) إلى جانب اعتمادات BSO وCOBIS وCIS وIBO."
+      ],
+      "columns_en": [
+        "School",
+        "Curriculum",
+        "Accreditation / BQA",
+        "Area"
+      ],
+      "columns_ar": [
+        "المدرسة",
+        "المنهج",
+        "الاعتماد / BQA",
+        "المنطقة"
+      ],
+      "entries": [
+        {
+          "name_en": "St Christopher's School, Bahrain",
+          "name_ar": "مدرسة سانت كريستوفر، البحرين",
+          "cols_en": [
+            "British (EYFS to A-Level & IB Diploma)",
+            "BSO Outstanding, BQA Outstanding, COBIS, IBO · Founded 1961",
+            "Saar & Isa Town"
+          ],
+          "cols_ar": [
+            "بريطاني (A-Level وبكالوريا دولية)",
+            "تقييم ممتاز BSO وBQA، COBIS، IBO · تأسست 1961",
+            "سار ومدينة عيسى"
+          ],
+          "url": "https://www.st-chris.net/"
+        },
+        {
+          "name_en": "British School of Bahrain (BSB)",
+          "name_ar": "المدرسة البريطانية في البحرين (BSB)",
+          "cols_en": [
+            "British (IGCSE, A-Level & BTEC · Inspired Education)",
+            "BSO, COBIS, BQA reviewed",
+            "Hamala (Northern Governorate)"
+          ],
+          "cols_ar": [
+            "بريطاني (IGCSE وA-Level وBTEC)",
+            "BSO، COBIS، مراجعة BQA",
+            "الهملة (المحافظة الشمالية)"
+          ],
+          "url": "https://www.britishschoolbahrain.com/"
+        },
+        {
+          "name_en": "Ibn Khuldoon National School (IKNS)",
+          "name_ar": "مدرسة ابن خلدون الوطنية (IKNS)",
+          "cols_en": [
+            "Bilingual American & IB Diploma",
+            "MSA, IBO, BQA reviewed · Founded 1983",
+            "Isa Town"
+          ],
+          "cols_ar": [
+            "ثنائي اللغة أمريكي وبكالوريا دولية",
+            "MSA، IBO، مراجعة BQA · تأسست 1983",
+            "مدينة عيسى"
+          ],
+          "url": "https://www.ikns.edu.bh/"
+        },
+        {
+          "name_en": "Bahrain Bayan School (BBS)",
+          "name_ar": "مدرسة بيان البحرين (BBS)",
+          "cols_en": [
+            "Bilingual American & IB Diploma",
+            "MSA, IBO, BQA reviewed · Founded 1982",
+            "Isa Town"
+          ],
+          "cols_ar": [
+            "ثنائي اللغة أمريكي وبكالوريا دولية",
+            "MSA، IBO، مراجعة BQA · تأسست 1982",
+            "مدينة عيسى"
+          ],
+          "url": "https://www.bayanschool.edu.bh/"
+        },
+        {
+          "name_en": "American School of Bahrain (ASB)",
+          "name_ar": "المدرسة الأمريكية في البحرين (ASB)",
+          "cols_en": [
+            "American & IB Diploma (Esol Education)",
+            "MSA, WASC, IBO",
+            "Riffa (Wadi Al Sail)"
+          ],
+          "cols_ar": [
+            "أمريكي وبكالوريا دولية (إيسول للتعليم)",
+            "MSA، WASC، IBO",
+            "الرفاع (وادي السيل)"
+          ],
+          "url": "https://www.asb.bh/"
+        },
+        {
+          "name_en": "Riffa Views International School (RVIS)",
+          "name_ar": "مدرسة الرفاع فيوز الدولية (RVIS)",
+          "cols_en": [
+            "American & IB Diploma",
+            "CIS, NEASC, IBO",
+            "Riffa Views"
+          ],
+          "cols_ar": [
+            "أمريكي وبكالوريا دولية",
+            "CIS، NEASC، IBO",
+            "الرفاع فيوز"
+          ],
+          "url": "https://www.rvis.edu.bh/"
+        },
+        {
+          "name_en": "Lycée Français MLF de Bahreïn",
+          "name_ar": "المدرسة الفرنسية MLF في البحرين",
+          "cols_en": [
+            "French National Curriculum (Baccalauréat)",
+            "AEFE / MLF Accredited",
+            "Busaiteen, Muharraq"
+          ],
+          "cols_ar": [
+            "المنهج الفرنسي الوطني (البكالوريا الفرنسية)",
+            "معتمدة من AEFE / MLF",
+            "البسيتين، المحرق"
+          ],
+          "url": "https://www.lfmb.org/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Public BQA Inspection Reports",
+          "text": "The Education & Training Quality Authority (bqa.gov.bh) publishes independent quality reviews for Bahrain's private and international schools."
+        },
+        {
+          "title": "MOE Licensing",
+          "text": "All private schools are licensed by the Ministry of Education (moe.gov.bh), which also regulates tuition adjustments."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تقارير هيئة جودة التعليم والتدريب (BQA)",
+          "text": "تنشر هيئة جودة التعليم والتدريب (bqa.gov.bh) تقارير مراجعة مستقلة لجودة المدارس الخاصة والدولية في البحرين."
+        },
+        {
+          "title": "ترخيص وزارة التربية والتعليم",
+          "text": "تخضع المدارس الخاصة لترخيص وزارة التربية والتعليم وضوابط الرسوم الدراسية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Education & Training Quality Authority (BQA Bahrain)",
+          "title_ar": "هيئة جودة التعليم والتدريب — البحرين",
+          "url": "https://www.bqa.gov.bh/",
+          "org": "BQA Bahrain"
+        },
+        {
+          "title_en": "St Christopher's School Bahrain",
+          "title_ar": "مدرسة سانت كريستوفر البحرين",
+          "url": "https://www.st-chris.net/",
+          "org": "St Christopher's"
+        }
+      ]
+    },
+    "property-communities": {
+      "short_blurb_en": "7 RERA-regulated freehold zones · Amwaj, Reef & Bahrain Bay",
+      "short_blurb_ar": "7 مناطق تملك حر منظمة من RERA · أمواج والريف وخليج البحرين",
+      "meta_desc_en": "Verified guide to Bahrain freehold real estate zones regulated by RERA Bahrain: Amwaj Islands, Reef Island, Bahrain Bay, Diyar Al Muharraq, Seef, Juffair, and Golden Residency Visa.",
+      "meta_desc_ar": "دليل موثّق لمناطق التملك الحر في البحرين تحت إشراف مؤسسة التنظيم العقاري (RERA): جزر أمواج، جزيرة الريف، خليج البحرين، ديار المحرق، السيف والإقامة الذهبية.",
+      "intro_en": [
+        "Bahrain was the first Gulf country to open designated freehold property ownership to non-GCC foreign nationals (Legislative Decree No. 2 of 2001). Today, the sector is regulated by the Real Estate Regulatory Authority (RERA Bahrain), which licenses developers, brokers, owners' associations, and off-plan escrow accounts.",
+        "Foreign freehold ownership is permitted across designated investment and waterfront districts including Amwaj Islands, Reef Island, Bahrain Bay, Diyar Al Muharraq (including Marassi Al Bahrain), Durrat Al Bahrain, Seef, Juffair, and Riffa Views.",
+        "Qualifying property buyers can also obtain Bahrain's Golden Residency Visa (goldenresidency.gov.bh) when owning real estate in the Kingdom valued at BHD 200,000 (~USD 530,000) or more."
+      ],
+      "intro_ar": [
+        "كانت مملكة البحرين أول دولة خليجية تفتح التملك الحر للعقارات لغير الخليجيين في مناطق محددة بموجب المرسوم بقانون رقم 2 لسنة 2001. وتنظم السوق اليوم مؤسسة التنظيم العقاري (RERA) عبر ترخيص المطورين والوسطاء واتحادات الملاك وحسابات الضمان.",
+        "يُسمح بالتملك الحر للأجانب في مناطق استثمارية وبحرية أبرزها جزر أمواج، جزيرة الريف، خليج البحرين، ديار المحرق (ومراسي البحرين)، درة البحرين، السيف، الجفير والرفاع فيوز.",
+        "كما يتيح تملك عقار بقيمة لا تقل عن 200,000 دينار بحريني التقدم للحصول على تأشيرة الإقامة الذهبية في البحرين (goldenresidency.gov.bh)."
+      ],
+      "columns_en": [
+        "Community / Zone",
+        "Tenure (Foreign)",
+        "Governorate",
+        "Profile"
+      ],
+      "columns_ar": [
+        "المجمع / المنطقة",
+        "نظام التملك (للأجانب)",
+        "المحافظة",
+        "الطابع"
+      ],
+      "entries": [
+        {
+          "name_en": "Bahrain Bay",
+          "name_ar": "خليج البحرين (Bahrain Bay)",
+          "cols_en": [
+            "Freehold",
+            "Capital (Manama)",
+            "Master-planned waterfront financial & luxury residential district (Four Seasons, Onyx, The Avenues)"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "العاصمة (المنامة)",
+            "حي مالي وسكني فاخر على الواجهة البحرية (فورسيزونز والأفنيوز)"
+          ],
+          "url": "https://www.bahrainbay.com/"
+        },
+        {
+          "name_en": "Reef Island (Lulu Island)",
+          "name_ar": "جزيرة الريف",
+          "cols_en": [
+            "Freehold",
+            "Capital (Manama)",
+            "Gated luxury island enclave minutes from Seef and downtown Manama"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "العاصمة (المنامة)",
+            "جزيرة سكنية مسوّرة فاخرة قرب ضاحية السيف ووسط المنامة"
+          ],
+          "url": "https://www.rera.gov.bh/"
+        },
+        {
+          "name_en": "Amwaj Islands",
+          "name_ar": "جزر أمواج",
+          "cols_en": [
+            "Freehold",
+            "Muharraq",
+            "Reclaimed lagoon-island community with beachfront villas, apartments & Amwaj Marina"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "المحرق",
+            "مجمع جزر صناعية بفلل شاطئية وشقق ومارينا أمواج"
+          ],
+          "url": "https://www.rera.gov.bh/"
+        },
+        {
+          "name_en": "Diyar Al Muharraq & Marassi Al Bahrain",
+          "name_ar": "ديار المحرق ومراسي البحرين",
+          "cols_en": [
+            "Freehold (designated parcels)",
+            "Muharraq",
+            "Large-scale integrated coastal city featuring Marassi beachfront residences & Marassi Galleria"
+          ],
+          "cols_ar": [
+            "تملك حر (قطع محددة)",
+            "المحرق",
+            "مدينة ساحلية متكاملة تضم مساكن مراسي البحرين ومراسي جاليريا"
+          ],
+          "url": "https://www.diyar.bh/"
+        },
+        {
+          "name_en": "Seef District",
+          "name_ar": "ضاحية السيف",
+          "cols_en": [
+            "Freehold",
+            "Capital (Manama)",
+            "Prime commercial and high-rise residential district adjoining City Centre & Seef Mall"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "العاصمة (المنامة)",
+            "حي تجاري وسكني راقٍ بجوار سيتي سنتر ومجمع السيف"
+          ],
+          "url": "https://www.rera.gov.bh/"
+        },
+        {
+          "name_en": "Riffa Views",
+          "name_ar": "الرفاع فيوز",
+          "cols_en": [
+            "Freehold",
+            "Southern Governorate",
+            "Gated golf-course residential villa community with Royal Golf Club & RVIS"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "المحافظة الجنوبية",
+            "مجمع فلل مسوّر حول ملعب الغولف الملكي ومدرسة الرفاع فيوز الدولية"
+          ],
+          "url": "https://www.riffaviews.com/"
+        },
+        {
+          "name_en": "Durrat Al Bahrain",
+          "name_ar": "درة البحرين",
+          "cols_en": [
+            "Freehold",
+            "Southern Coast",
+            "Crescent-shaped resort island community of private waterfront villas & marina"
+          ],
+          "cols_ar": [
+            "تملك حر",
+            "الساحل الجنوبي",
+            "مجمع جزر سكنية ومنتجع فلل بحرية خاصة ومارينا"
+          ],
+          "url": "https://www.rera.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Golden Residency Visa (Property Route)",
+          "text": "Foreign nationals owning one or more properties in Bahrain with a combined value of BHD 200,000+ may apply for the renewable 10-year Golden Residency Visa via goldenresidency.gov.bh."
+        },
+        {
+          "title": "RERA Bahrain Oversight",
+          "text": "RERA (rera.gov.bh) maintains public registries of licensed developers, real-estate brokers, and approved owners' associations."
+        },
+        {
+          "title": "Title Registration Fee",
+          "text": "Property transfers are registered with the Survey and Land Registration Bureau (SLRB) with a standard 2% registration fee (reduced to 1.7% if paid within 60 days)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "تأشيرة الإقامة الذهبية عبر العقار",
+          "text": "يتيح تملك عقار أو أكثر في البحرين بقيمة إجمالية لا تقل عن 200,000 دينار بحريني التقدم للإقامة الذهبية عبر goldenresidency.gov.bh."
+        },
+        {
+          "title": "مؤسسة التنظيم العقاري (RERA)",
+          "text": "تنشر RERA سجلات عامة للمطورين المرخصين والوسطاء واتحادات الملاك المعتمدة."
+        },
+        {
+          "title": "رسوم التسجيل العقاري",
+          "text": "تُسجَّل الملكيات لدى جهاز المساحة والتسجيل العقاري برسم 2% (يُخفض إلى 1.7% عند السداد خلال 60 يوماً)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "RERA Bahrain — Real Estate Regulatory Authority",
+          "title_ar": "مؤسسة التنظيم العقاري — البحرين (RERA)",
+          "url": "https://www.rera.gov.bh/",
+          "org": "RERA Bahrain"
+        },
+        {
+          "title_en": "Bahrain Golden Residency — Property Ownership Route",
+          "title_ar": "الإقامة الذهبية بالبحرين — مسار التملك العقاري",
+          "url": "https://goldenresidency.gov.bh/wp-content/uploads/Property-Ownership.pdf",
+          "org": "NPRA Bahrain"
+        }
+      ]
+    },
+    "fine-dining": {
+      "short_blurb_en": "7 acclaimed venues · Fusions by Tala (MENA 50 Best #6) & CUT",
+      "short_blurb_ar": "7 مطاعم بارزة · فيوجنز باي تالا (المرتبة 6 في MENA 50 Best)",
+      "meta_desc_en": "Verified guide to fine dining in Bahrain: Fusions by Tala (No. 6 MENA's 50 Best 2025), CUT by Wolfgang Puck & re/ASIAN at Four Seasons Bahrain Bay, Masso, Mirai, and La Table Krug.",
+      "meta_desc_ar": "دليل موثّق للمطاعم الفاخرة في البحرين: فيوجنز باي تالا (المرتبة 6 في أفضل 50 مطعماً بالشرق الأوسط)، كات وولفغانغ باك في فورسيزونز، ماسو، وميراي.",
+      "intro_en": [
+        "Bahrain punches far above its geographical size in Gulf gastronomy, spearheaded by Bahraini Chef Tala Bashmi's Fusions by Tala at The Gulf Hotel Bahrain—ranked No. 6 on MENA's 50 Best Restaurants 2025 list for its modern, deeply researched reinterpretation of Bahraini and Khaleeji cuisine.",
+        "Five-star hotel dining is led by Four Seasons Hotel Bahrain Bay (housing Wolfgang Puck's CUT and re/ASIAN Cuisine) and The Ritz-Carlton, Bahrain (home to La Table Krug by Y and Primavera), while Adliya's Block 338 remains Manama's independent dining and art neighbourhood, anchored by Masso and Mirai.",
+        "Unlike Kuwait or Saudi Arabia, licensed five-star hotels and select licensed venues in Bahrain serve alcoholic beverages alongside strong zero-proof menus."
+      ],
+      "intro_ar": [
+        "تتجاوز البحرين مساحتها الجغرافية في عالم الطهي الخليجي، وتتصدر المشهد الشيف البحرينية تالا بشمي عبر مطعم «فيوجنز باي تالا» في فندق الخليج — المصنَّف في المرتبة السادسة ضمن قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2025 لتقديمه المطبخ البحريني والخليجي برؤية معاصرة.",
+        "وتبرز في الفنادق الكبرى مطاعم فندق فورسيزونز خليج البحرين (كات باي وولفغانغ باك وري/آسيان) وفندق ريتز كارلتون البحرين، فيما يشكل «بلوك 338» في العدلية حي المطاعم المستقلة والفنون الأبرز في المنامة بمطاعم مثل ماسو وميراي.",
+        "وتتنوع تجارب الطعام بين المطاعم الفندقية المرخصة والمطاعم المستقلة المميزة في المنامة والمحرق."
+      ],
+      "columns_en": [
+        "Restaurant",
+        "Recognition / Cuisine",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المطعم",
+        "التصنيف / المطبخ",
+        "الموقع",
+        "أبرز التفاصيل"
+      ],
+      "entries": [
+        {
+          "name_en": "Fusions by Tala",
+          "name_ar": "فيوجنز باي تالا (Fusions by Tala)",
+          "cols_en": [
+            "MENA's 50 Best 2025 (#6) · Modern Bahraini",
+            "The Gulf Hotel Bahrain, Adliya",
+            "Chef Tala Bashmi's acclaimed contemporary Bahraini & Gulf tasting menus"
+          ],
+          "cols_ar": [
+            "المرتبة 6 في MENA's 50 Best 2025 · بحريني معاصر",
+            "فندق الخليج البحرين، العدلية",
+            "قوائم تذوق بحرينية وخليجية معاصرة بإشراف الشيف تالا بشمي"
+          ],
+          "url": "https://www.theworlds50best.com/mena/en/the-list/Fusions-by-Tala.html"
+        },
+        {
+          "name_en": "CUT by Wolfgang Puck",
+          "name_ar": "كات باي وولفغانغ باك (CUT)",
+          "cols_en": [
+            "Fine Steakhouse & Grill",
+            "Four Seasons Hotel Bahrain Bay",
+            "Panoramic Manama skyline views, prime cuts & Wolfgang Puck service"
+          ],
+          "cols_ar": [
+            "ستيك هاوس فاخر",
+            "فندق فورسيزونز خليج البحرين",
+            "إطلالات بانورامية على المنامة وأجود قطع اللحوم العالمية"
+          ],
+          "url": "https://www.fourseasons.com/bahrain/dining/restaurants/cut_by_wolfgang_puck/"
+        },
+        {
+          "name_en": "re/ASIAN Cuisine by Wolfgang Puck",
+          "name_ar": "ري/آسيان كويزين (re/ASIAN)",
+          "cols_en": [
+            "Contemporary Pan-Asian",
+            "50th Floor, Four Seasons Bahrain Bay",
+            "High-altitude modern Asian fine dining with sweeping views across Bahrain Bay"
+          ],
+          "cols_ar": [
+            "آسيوي معاصر فاخر",
+            "الطابق 50، فورسيزونز خليج البحرين",
+            "مطبخ آسيوي حديث في الطابق الخمسين بإطلالة شاملة على الخليج"
+          ],
+          "url": "https://www.fourseasons.com/bahrain/dining/restaurants/re_asian_cuisine/"
+        },
+        {
+          "name_en": "Masso",
+          "name_ar": "ماسو (Masso)",
+          "cols_en": [
+            "Italian-Mediterranean · 50 Best Discovery",
+            "Palace Boutique Hotel, Adliya (Block 338)",
+            "Longstanding Adliya fine-dining fixture using seasonal Bahraini organic produce"
+          ],
+          "cols_ar": [
+            "إيطالي متوسطي · 50 Best Discovery",
+            "فندق بالاس البوتيكي، العدلية (بلوك 338)",
+            "مطعم راسخ في العدلية يعتمد على المنتجات المحلية الموسمية"
+          ],
+          "url": "https://www.theworlds50best.com/discovery/"
+        },
+        {
+          "name_en": "Mirai",
+          "name_ar": "ميراي (Mirai)",
+          "cols_en": [
+            "Contemporary Japanese",
+            "Block 338, Adliya, Manama",
+            "Bahrain's benchmark independent Japanese sushi & robata restaurant since 2002"
+          ],
+          "cols_ar": [
+            "ياباني معاصر",
+            "بلوك 338، العدلية، المنامة",
+            "أعرق مطعم ياباني مستقل للسوشي والروباتا في البحرين منذ 2002"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "La Table Krug by Y",
+          "name_ar": "لا تابل كروغ (La Table Krug)",
+          "cols_en": [
+            "French Haute Cuisine",
+            "The Ritz-Carlton, Bahrain (Seef)",
+            "Intimate 16-seat French tasting-menu dining room inside The Ritz-Carlton"
+          ],
+          "cols_ar": [
+            "مطبخ فرنسي راقٍ",
+            "فندق ريتز كارلتون البحرين (السيف)",
+            "قاعة طعام فرنسية حصرية من 16 مقعداً بقوائم تذوق مبتكرة"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/bahgz-the-ritz-carlton-bahrain/dining/"
+        },
+        {
+          "name_en": "Haji's Traditional Café",
+          "name_ar": "مقهى حاجي التراثي",
+          "cols_en": [
+            "Iconic Heritage Bahraini",
+            "Bab Al Bahrain / Manama Souq",
+            "Historic open-air Manama institution serving traditional Bahraini breakfast & grilled dishes since 1950"
+          ],
+          "cols_ar": [
+            "بحريني تراثي أصيل",
+            "باب البحرين / سوق المنامة",
+            "معلم شعبي تاريخي في قلب المنامة للفطور والأطباق البحرينية منذ 1950"
+          ],
+          "url": "https://www.bahrain.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "MENA's 50 Best Recognition",
+          "text": "Fusions by Tala was ranked No. 6 in MENA's 50 Best Restaurants 2025, making Bahrain one of the region's most celebrated culinary capitals."
+        },
+        {
+          "title": "Adliya Block 338",
+          "text": "Block 338 in Adliya is Manama's walkable fine-dining and art-gallery district, especially lively on Thursday and Friday evenings."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حضور في أفضل 50 مطعماً بالشرق الأوسط",
+          "text": "احتل مطعم فيوجنز باي تالا المرتبة السادسة في قائمة أفضل 50 مطعماً في الشرق الأوسط وشمال أفريقيا 2025."
+        },
+        {
+          "title": "بلوك 338 في العدلية",
+          "text": "يُعد بلوك 338 في العدلية حي المطاعم الفاخرة والمعارض الفنية الأبرز في المنامة."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "The World's 50 Best — Fusions by Tala (MENA #6, 2025)",
+          "title_ar": "أفضل 50 مطعماً — فيوجنز باي تالا (المرتبة 6 في الشرق الأوسط)",
+          "url": "https://www.theworlds50best.com/mena/en/the-list/Fusions-by-Tala.html",
+          "org": "World's 50 Best"
+        },
+        {
+          "title_en": "Four Seasons Hotel Bahrain Bay — Dining",
+          "title_ar": "فندق فورسيزونز خليج البحرين — المطاعم",
+          "url": "https://www.fourseasons.com/bahrain/dining/",
+          "org": "Four Seasons"
+        }
+      ]
+    },
+    "free-zones": {
+      "short_blurb_en": "6 zones & business bodies · Sijilat, EDB, CBB, BIIP & BLZ",
+      "short_blurb_ar": "6 مناطق وهيئات أعمال · سجلات وEDB والمركزي وBIIP وBLZ",
+      "meta_desc_en": "Verified guide to business setup and free zones in Bahrain: MOIC Sijilat 3.0, Bahrain EDB, Central Bank of Bahrain (FinTech), BIIP, Bahrain Logistics Zone, and 0% general corporate tax.",
+      "meta_desc_ar": "دليل موثّق للمناطق الحرة وتأسيس الأعمال في البحرين: منصة سجلات، مجلس التنمية الاقتصادية (EDB)، مصرف البحرين المركزي، BIIP، والمنطقة اللوجستية.",
+      "intro_en": [
+        "Bahrain is widely recognised as one of the most straightforward and cost-effective jurisdictions in the GCC for foreign company formation. Through the Ministry of Industry and Commerce's digital Sijilat 3.0 portal, 100% foreign ownership is permitted across the majority of commercial, tech, industrial, and service activities directly on the mainland—without requiring a separate free-zone wrapper.",
+        "Bahrain levies 0% personal income tax and 0% general corporate income tax (outside oil & gas, and subject to Bahrain's 15% Domestic Minimum Top-Up Tax for large multinational groups with EUR 750M+ global revenue under OECD Pillar Two), alongside 10% VAT.",
+        "For industrial manufacturing, logistics, and fintech, Bahrain complements mainland licensing with Bahrain International Investment Park (BIIP), Bahrain Logistics Zone (BLZ), and the Central Bank of Bahrain's pioneering FinTech Regulatory Sandbox."
+      ],
+      "intro_ar": [
+        "تُعد مملكة البحرين من أكثر البيئات التجارية سلاسة وفعالية من حيث التكلفة في الخليج لتأسيس الشركات الأجنبية. وتتيح منصة «سجلات 3.0» التابعة لوزارة الصناعة والتجارة التملك الأجنبي بنسبة 100% في معظم الأنشطة التجارية والتقنية والصناعية مباشرة دون الحاجة إلى كفيل محلي.",
+        "ولا تفرض البحرين ضريبة دخل شخصي أو ضريبة دخل شركات عامة (باستثناء قطاع النفط والغاز والحد الأدنى الضريبي للمجموعات العالمية الكبرى بإيرادات تتجاوز 750 مليون يورو)، مع تطبيق ضريبة قيمة مضافة بنسبة 10%.",
+        "وتدعم المملكة القطاعات الصناعية واللوجستية والتقنية المالية عبر منطقة البحرين العالمية للاستثمار (BIIP)، ومنطقة البحرين اللوجستية (BLZ)، والبيئة الرقابية التجريبية لمصرف البحرين المركزي."
+      ],
+      "columns_en": [
+        "Zone / Authority",
+        "Focus Sectors",
+        "Key Incentives / Rules",
+        "Location"
+      ],
+      "columns_ar": [
+        "المنطقة / الجهة",
+        "القطاعات المستهدفة",
+        "أبرز المزايا والضوابط",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "MOIC Sijilat 3.0 (Mainland WLL / SPC)",
+          "name_ar": "منصة سجلات 3.0 (وزارة الصناعة والتجارة)",
+          "cols_en": [
+            "Commercial, tech, consulting & services (100% foreign ownership in most sectors)",
+            "0% general corporate tax; online commercial registration (CR); single-owner WLL permitted",
+            "Nationwide (Online)"
+          ],
+          "cols_ar": [
+            "التجارة والتقنية والاستشارات والخدمات (تملك أجنبي 100% في معظم الأنشطة)",
+            "0% ضريبة شركات عامة؛ سجل تجاري إلكتروني؛ يُسمح بشركة ذات مسؤولية محدودة بمالك واحد",
+            "كافة أنحاء المملكة (إلكتروني)"
+          ],
+          "url": "https://www.sijilat.bh/"
+        },
+        {
+          "name_en": "Bahrain International Investment Park (BIIP)",
+          "name_ar": "منطقة البحرين العالمية للاستثمار (BIIP)",
+          "cols_en": [
+            "Export-oriented manufacturing & international services",
+            "100% foreign ownership; duty-free access to GCC & US FTA; 0% general corporate tax",
+            "Salman Industrial City, Hidd"
+          ],
+          "cols_ar": [
+            "التصنيع التصديري والخدمات الدولية",
+            "تملك أجنبي 100%؛ نفاذ معفى من الجمارك للخليج والولايات المتحدة (FTA)",
+            "مدينة سلمان الصناعية، الحد"
+          ],
+          "url": "https://www.moic.gov.bh/"
+        },
+        {
+          "name_en": "Bahrain Logistics Zone (BLZ)",
+          "name_ar": "منطقة البحرين اللوجستية (BLZ)",
+          "cols_en": [
+            "Import/export, re-export, warehousing & value-added logistics",
+            "Adjacent to Khalifa Bin Salman Port; customs-free transit & 100% foreign ownership",
+            "Hidd (next to KBSP Port)"
+          ],
+          "cols_ar": [
+            "الاستيراد وإعادة التصدير والتخزين واللوجستيات",
+            "بجوار ميناء خليفة بن سلمان؛ عبور معفى من الجمارك وتملك أجنبي 100%",
+            "الحد (بجوار ميناء خليفة)"
+          ],
+          "url": "https://www.bahrainedb.com/"
+        },
+        {
+          "name_en": "Central Bank of Bahrain (CBB) & Bahrain FinTech Bay",
+          "name_ar": "مصرف البحرين المركزي وخليج البحرين للتقنية المالية",
+          "cols_en": [
+            "Banking, crypto-assets, open banking, payments & insurance",
+            "Single financial regulator; pioneering FinTech Regulatory Sandbox & crypto licensing framework",
+            "Manama"
+          ],
+          "cols_ar": [
+            "المصارف والأصول الرقمية والمصرفية المفتوحة والمدفوعات والتأمين",
+            "منظّم مالي موحد؛ بيئة رقابية تجريبية رائدة للتقنية المالية والأصول المشفرة",
+            "المنامة"
+          ],
+          "url": "https://www.cbb.gov.bh/"
+        },
+        {
+          "name_en": "Bahrain Economic Development Board (EDB)",
+          "name_ar": "مجلس التنمية الاقتصادية البحريني (EDB)",
+          "cols_en": [
+            "FDI attraction & investor facilitation across all priority sectors",
+            "Free government investment advisory supporting foreign companies entering Bahrain",
+            "Bahrain Bay, Manama"
+          ],
+          "cols_ar": [
+            "استقطاب الاستثمار الأجنبي وتسهيل التأسيس",
+            "استشارات استثمارية حكومية مجانية لدعم الشركات العالمية الداخلة إلى البحرين",
+            "خليج البحرين، المنامة"
+          ],
+          "url": "https://www.bahrainedb.com/"
+        },
+        {
+          "name_en": "Bahrain International Airport — Logistics & Cargo Zone",
+          "name_ar": "منطقة الشحن واللوجستيات بمطار البحرين الدولي",
+          "cols_en": [
+            "Air cargo, express logistics & aviation maintenance",
+            "Fast sea-to-air multimodal link with Khalifa Bin Salman Port and King Fahd Causeway to KSA",
+            "Muharraq"
+          ],
+          "cols_ar": [
+            "الشحن الجوي واللوجستيات السريعة وصيانة الطيران",
+            "ربط سريع بين الميناء والمطار وجسر الملك فهد نحو السعودية",
+            "المحرق"
+          ],
+          "url": "https://www.bahrainedb.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "US–Bahrain Free Trade Agreement (FTA)",
+          "text": "Bahrain is one of only two GCC states (alongside Oman) with a bilateral Free Trade Agreement with the United States, enabling duty-free qualifying exports."
+        },
+        {
+          "title": "Direct Causeway to Eastern Saudi Arabia",
+          "text": "The 25 km King Fahd Causeway links Bahrain directly to Saudi Arabia's Eastern Province, making Bahrain a strategic logistics and corporate base."
+        },
+        {
+          "title": "VAT & Pillar Two DMTT",
+          "text": "Standard VAT is 10% (administered by NBR — nbr.gov.bh); 15% Domestic Minimum Top-Up Tax applies only to large MNE groups exceeding EUR 750M annual global revenue."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "اتفاقية التجارة الحرة مع الولايات المتحدة",
+          "text": "تُعد البحرين إحدى دولتين خليجيتين فقط (مع عُمان) تربطهما اتفاقية تجارة حرة ثنائية مع الولايات المتحدة."
+        },
+        {
+          "title": "الربط البري المباشر مع شرق السعودية",
+          "text": "يربط جسر الملك فهد (25 كم) البحرين مباشرة بالمنطقة الشرقية السعودية مما يعزز موقعها اللوجستي والتجاري."
+        },
+        {
+          "title": "ضريبة القيمة المضافة والحد الأدنى العالمي",
+          "text": "تبلغ ضريبة القيمة المضافة 10%، فيما يُطبّق الحد الأدنى الضريبي 15% فقط على المجموعات متعددة الجنسيات الكبرى فوق 750 مليون يورو."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Bahrain Economic Development Board (EDB)",
+          "title_ar": "مجلس التنمية الاقتصادية — البحرين",
+          "url": "https://www.bahrainedb.com/",
+          "org": "Bahrain EDB"
+        },
+        {
+          "title_en": "Sijilat — Ministry of Industry and Commerce Bahrain",
+          "title_ar": "منصة سجلات — وزارة الصناعة والتجارة البحرينية",
+          "url": "https://www.sijilat.bh/",
+          "org": "MOIC Bahrain"
+        },
+        {
+          "title_en": "Central Bank of Bahrain (CBB)",
+          "title_ar": "مصرف البحرين المركزي",
+          "url": "https://www.cbb.gov.bh/",
+          "org": "CBB"
+        }
+      ]
+    },
+    "aesthetics-anti-aging": {
+      "short_blurb_en": "5 NHRA-regulated hospitals & wellness centres",
+      "short_blurb_ar": "5 مستشفيات ومراكز تجميل مرخصة من NHRA",
+      "meta_desc_en": "Verified guide to NHRA-licensed aesthetics, dermatology and medical wellness in Bahrain: Bahrain Specialist Hospital, Royal Bahrain Hospital, American Mission Hospital, and NHRA verification.",
+      "meta_desc_ar": "دليل موثّق لمراكز وعيادات التجميل والجلدية المرخصة من الهيئة الوطنية لتنظيم المهن والخدمات الصحية (NHRA) في البحرين.",
+      "intro_en": [
+        "Aesthetic medicine, dermatology, and plastic surgery in Bahrain are strictly regulated by the National Health Regulatory Authority (NHRA), which licenses every clinic, hospital, medical device, and individual healthcare professional.",
+        "Clinical dermatology and reconstructive aesthetics are concentrated within NHRA-accredited private hospitals in Manama, Juffair, Salmaniya, and A'ali—including Bahrain Specialist Hospital, Royal Bahrain Hospital, American Mission Hospital (whose three centres earned NHRA Diamond accreditation), and Ibn Al-Nafees Hospital.",
+        "Patients can verify any clinic or aesthetic practitioner's active Bahraini licence directly through the NHRA online registry before booking procedures."
+      ],
+      "intro_ar": [
+        "تخضع خدمات الطب التجميلي والأمراض الجلدية وجراحة التجميل في مملكة البحرين لرقابة صارمة من الهيئة الوطنية لتنظيم المهن والخدمات الصحية (NHRA) المسؤولة عن ترخيص المنشآت والممارسين والأجهزة الطبية.",
+        "وتتركز خدمات الجلدية والتجميل السريري داخل المستشفيات الخاصة المعتمدة مثل مستشفى البحرين التخصصي، ومستشفى رويال البحرين، ومستشفى الإرسالية الأمريكية (الحاصل على الاعتماد الماسي من NHRA)، ومستشفى ابن النفيس.",
+        "ويتيح الموقع الرسمي لهيئة NHRA للمراجعين التحقق الإلكتروني من سريان ترخيص أي طبيب أو مركز تجميل قبل الحجز."
+      ],
+      "columns_en": [
+        "Hospital / Authority",
+        "Specialty",
+        "Location",
+        "Regulatory / Clinical Note"
+      ],
+      "columns_ar": [
+        "المستشفى / الجهة",
+        "التخصص",
+        "الموقع",
+        "ملاحظة تنظيمية / طبية"
+      ],
+      "entries": [
+        {
+          "name_en": "Bahrain Specialist Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى البحرين التخصصي — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Dermatology, laser & aesthetic/reconstructive surgery",
+            "Juffair, Manama",
+            "JCI & NHRA accredited private tertiary hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والليزر وجراحة التجميل والترميم",
+            "الجفير، المنامة",
+            "مستشفى خاص معتمد من JCI وNHRA"
+          ],
+          "url": "https://www.bahrainspecialisthospital.com/"
+        },
+        {
+          "name_en": "Royal Bahrain Hospital — Dermatology & Aesthetics",
+          "name_ar": "مستشفى رويال البحرين — الجلدية والتجميل",
+          "cols_en": [
+            "Clinical dermatology, aesthetic procedures & plastic surgery",
+            "Salmaniya, Manama",
+            "NHRA-accredited multi-specialty private hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية والتجميل الطبي وجراحة التجميل",
+            "السلمانية، المنامة",
+            "مستشفى خاص متعدد التخصصات معتمد من NHRA"
+          ],
+          "url": "https://www.royalbahrainhospital.com/"
+        },
+        {
+          "name_en": "American Mission Hospital (King Hamad AMH) — Dermatology",
+          "name_ar": "مستشفى الإرسالية الأمريكية — قسم الجلدية",
+          "cols_en": [
+            "Medical dermatology & outpatient laser/skin care",
+            "A'ali & Manama",
+            "NHRA Diamond accredited healthcare system (founded 1903)"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية السريرية والليزر",
+            "عالي والمنامة",
+            "منظومة صحية عريقة (تأسست 1903) حاصلة على الاعتماد الماسي من NHRA"
+          ],
+          "url": "https://www.amh.org.bh/"
+        },
+        {
+          "name_en": "Ibn Al-Nafees Hospital — Dermatology & Plastic Surgery",
+          "name_ar": "مستشفى ابن النفيس — الجلدية وجراحة التجميل",
+          "cols_en": [
+            "Dermatology, reconstructive & cosmetic surgery",
+            "Manama",
+            "NHRA-licensed private hospital"
+          ],
+          "cols_ar": [
+            "الأمراض الجلدية وجراحة التجميل والترميم",
+            "المنامة",
+            "مستشفى خاص مرخص من NHRA"
+          ],
+          "url": "https://www.ibnalnafees.com/"
+        },
+        {
+          "name_en": "NHRA Practitioner & Facility Registry",
+          "name_ar": "سجل الممارسين والمنشآت الصحية (NHRA)",
+          "cols_en": [
+            "Official Verification Registry",
+            "Nationwide (Online)",
+            "Verify active licences for dermatologists, plastic surgeons & aesthetic clinics in Bahrain"
+          ],
+          "cols_ar": [
+            "السجل الرسمي للتحقق من التراخيص",
+            "كافة أنحاء المملكة (إلكتروني)",
+            "التحقق من سريان تراخيص أطباء الجلدية والتجميل والعيادات في البحرين"
+          ],
+          "url": "https://www.nhra.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "NHRA Strict Oversight",
+          "text": "NHRA (nhra.bh) inspects aesthetic clinics, approves medical advertising, and maintains an online licence lookup for every practising physician."
+        },
+        {
+          "title": "Medical Device Registration",
+          "text": "All aesthetic lasers and injectables require NHRA Medical Devices Regulation clearance before clinical use in Bahrain."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "رقابة هيئة NHRA",
+          "text": "تتولى الهيئة الوطنية لتنظيم المهن والخدمات الصحية تفتيش العيادات والموافقة على الإعلانات الطبية والتحقق من تراخيص الأطباء."
+        },
+        {
+          "title": "ترخيص الأجهزة والمستحضرات",
+          "text": "تخضع جميع أجهزة الليزر ومواد الحقن التجميلية لاعتماد إدارة الأجهزة الطبية في NHRA قبل استخدامها."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "National Health Regulatory Authority (NHRA Bahrain)",
+          "title_ar": "الهيئة الوطنية لتنظيم المهن والخدمات الصحية (NHRA)",
+          "url": "https://www.nhra.bh/",
+          "org": "NHRA Bahrain"
+        },
+        {
+          "title_en": "GOV.UK — List of Medical Facilities in Bahrain",
+          "title_ar": "قائمة المنشآت الطبية في البحرين",
+          "url": "https://www.gov.uk/government/publications/bahrain-list-of-medical-facilities-and-practitioners/list-of-medical-facilities-in-bahrain",
+          "org": "UK FCDO"
+        }
+      ]
+    },
+    "surgeons-hospitals": {
+      "short_blurb_en": "7 NHRA Diamond & JCI hospitals · KHUH, BDF, AMH & BSH",
+      "short_blurb_ar": "7 مستشفيات معتمدة · الملك حمد والعسكري والإرسالية والتخصصي",
+      "meta_desc_en": "Verified directory of major hospitals in Bahrain: King Hamad University Hospital, BDF Hospital, Salmaniya Medical Complex, American Mission Hospital, Bahrain Specialist, and Royal Bahrain.",
+      "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في البحرين: مستشفى الملك حمد الجامعي، المستشفى العسكري، مجمع السلمانية، الإرسالية الأمريكية، البحرين التخصصي ورويال البحرين.",
+      "intro_en": [
+        "Bahrain's healthcare system is regulated by the National Health Regulatory Authority (NHRA) and blends major public and academic hospitals with internationally accredited private facilities. Public tertiary care is led by King Hamad University Hospital (KHUH) in Busaiteen, the Bahrain Defence Force (BDF) Royal Medical Services Hospital, and Salmaniya Medical Complex.",
+        "Both KHUH and BDF Hospital—as well as American Mission Hospital's three centres—hold NHRA Diamond Accreditation, the Kingdom's highest clinical quality tier. Private tertiary surgery is anchored by Bahrain Specialist Hospital (JCI accredited), King Hamad American Mission Hospital in A'ali, Royal Bahrain Hospital, and Al Kindi Hospital.",
+        "Bahrain is also home to the historic American Mission Hospital—the oldest modern hospital in the Arabian Gulf, founded in 1903."
+      ],
+      "intro_ar": [
+        "تخضع المنظومة الصحية في البحرين لإشراف الهيئة الوطنية لتنظيم المهن والخدمات الصحية (NHRA)، وتجمع بين مستشفيات حكومية وأكاديمية كبرى ومستشفيات خاصة معتمدة دولياً. ويتصدر القطاع العام مستشفى الملك حمد الجامعي، والمستشفى العسكري، ومجمع السلمانية الطبي.",
+        "وتحمل كل من مستشفى الملك حمد الجامعي والمستشفى العسكري ومراكز مستشفى الإرسالية الأمريكية الثلاثة «الاعتماد الماسي» من هيئة NHRA. وفي القطاع الخاص تبرز مستشفى البحرين التخصصي ومستشفى رويال البحرين ومستشفى الكندي.",
+        "كما تحتضن البحرين مستشفى الإرسالية الأمريكية العريق — أقدم مستشفى حديث في الخليج العربي منذ تأسيسه عام 1903."
+      ],
+      "columns_en": [
+        "Hospital",
+        "Sector & Specialty",
+        "Accreditation",
+        "Location"
+      ],
+      "columns_ar": [
+        "المستشفى",
+        "القطاع والتخصص",
+        "الاعتماد",
+        "الموقع"
+      ],
+      "entries": [
+        {
+          "name_en": "King Hamad University Hospital (KHUH)",
+          "name_ar": "مستشفى الملك حمد الجامعي",
+          "cols_en": [
+            "Public Academic · Tertiary, Oncology & Surgery",
+            "NHRA Diamond Accredited · RCSI Bahrain teaching hospital",
+            "Busaiteen, Muharraq"
+          ],
+          "cols_ar": [
+            "حكومي أكاديمي · الأورام والجراحة والرعاية الثلاثية",
+            "الاعتماد الماسي من NHRA · مستشفى تعليمي لـ RCSI",
+            "البسيتين، المحرق"
+          ],
+          "url": "https://www.khuh.org.bh/"
+        },
+        {
+          "name_en": "Bahrain Defence Force (BDF) Hospital",
+          "name_ar": "مستشفى قوة دفاع البحرين (المستشفى العسكري)",
+          "cols_en": [
+            "Military / Public · Cardiac (MKCC) & Tertiary Surgery",
+            "NHRA Diamond Accredited",
+            "Riffa"
+          ],
+          "cols_ar": [
+            "عسكري / عام · مركز محمد بن خليفة للقلب والجراحة",
+            "الاعتماد الماسي من NHRA",
+            "الرفاع"
+          ],
+          "url": "https://www.bdfmedical.org/"
+        },
+        {
+          "name_en": "Salmaniya Medical Complex (SMC)",
+          "name_ar": "مجمع السلمانية الطبي",
+          "cols_en": [
+            "Public · National Trauma, Emergency & Multi-Specialty",
+            "Government Hospitals Bahrain (NHRA regulated)",
+            "Manama"
+          ],
+          "cols_ar": [
+            "حكومي · الطوارئ والحوادث والتخصصات العامة",
+            "المستشفيات الحكومية البحرينية",
+            "المنامة"
+          ],
+          "url": "https://www.moh.gov.bh/"
+        },
+        {
+          "name_en": "American Mission Hospital (AMH & King Hamad AMH)",
+          "name_ar": "مستشفى الإرسالية الأمريكية",
+          "cols_en": [
+            "Not-for-Profit Private · General & Surgical",
+            "NHRA Diamond Accredited (3 centres) · Founded 1903",
+            "A'ali, Manama, Saar & Amwaj"
+          ],
+          "cols_ar": [
+            "خاص غير ربحي · جراحة ورعاية عامة",
+            "الاعتماد الماسي من NHRA (3 مراكز) · تأسس 1903",
+            "عالي والمنامة وسار وأمواج"
+          ],
+          "url": "https://www.amh.org.bh/"
+        },
+        {
+          "name_en": "Bahrain Specialist Hospital (BSH)",
+          "name_ar": "مستشفى البحرين التخصصي",
+          "cols_en": [
+            "Private · Multi-Specialty Tertiary & Surgery",
+            "JCI Accredited & NHRA Accredited",
+            "Juffair, Manama"
+          ],
+          "cols_ar": [
+            "خاص · رعاية ثلاثية وجراحة متعددة التخصصات",
+            "معتمد من JCI وNHRA",
+            "الجفير، المنامة"
+          ],
+          "url": "https://www.bahrainspecialisthospital.com/"
+        },
+        {
+          "name_en": "Royal Bahrain Hospital (RBH)",
+          "name_ar": "مستشفى رويال البحرين",
+          "cols_en": [
+            "Private · Multi-Specialty & Orthopaedics",
+            "NHRA Accredited",
+            "Salmaniya, Manama"
+          ],
+          "cols_ar": [
+            "خاص · متعدد التخصصات وجراحة العظام",
+            "معتمد من NHRA",
+            "السلمانية، المنامة"
+          ],
+          "url": "https://www.royalbahrainhospital.com/"
+        },
+        {
+          "name_en": "Al Kindi Hospital",
+          "name_ar": "مستشفى الكندي",
+          "cols_en": [
+            "Private · General, Maternity & Surgery",
+            "NHRA Accredited",
+            "Manama (Zinj)"
+          ],
+          "cols_ar": [
+            "خاص · جراحة عامة وولادة وتخصصات متعددة",
+            "معتمد من NHRA",
+            "المنامة (الزنج)"
+          ],
+          "url": "https://www.alkindihospital.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Emergency Number 999",
+          "text": "Dial 999 anywhere in Bahrain for Ambulance, Police, and Fire emergency services."
+        },
+        {
+          "title": "NHRA Diamond Standard",
+          "text": "NHRA Diamond Accreditation is Bahrain's highest national clinical-quality award, earned by KHUH, BDF Hospital, and American Mission Hospital."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "رقم الطوارئ 999",
+          "text": "اتصل على 999 في جميع أنحاء البحرين للإسعاف والشرطة والدفاع المدني."
+        },
+        {
+          "title": "الاعتماد الماسي من NHRA",
+          "text": "يمثل الاعتماد الماسي أعلى درجة جودة سريرية وطنية في البحرين، وحاز عليه مستشفى الملك حمد والمستشفى العسكري والإرسالية الأمريكية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "NHRA Bahrain",
+          "title_ar": "الهيئة الوطنية لتنظيم المهن والخدمات الصحية",
+          "url": "https://www.nhra.bh/",
+          "org": "NHRA Bahrain"
+        },
+        {
+          "title_en": "American Mission Hospital — NHRA Diamond Accreditation",
+          "title_ar": "مستشفى الإرسالية الأمريكية — الاعتماد الماسي",
+          "url": "https://www.amh.org.bh/About%20Us/Overview/",
+          "org": "AMH Bahrain"
+        }
+      ]
+    },
+    "old-money-heritage": {
+      "short_blurb_en": "6 heritage pillars · Natural pearls, Muharraq houses & equestrianism",
+      "short_blurb_ar": "6 ركائز للتراث العريق · اللؤلؤ الطبيعي وبيوت المحرق والفروسية",
+      "meta_desc_en": "Independent guide to Bahrain's heritage elegance and quiet luxury: natural Bahraini pearls (DANAT), Muharraq's historic merchant houses, Bahraini goldsmithing, and Rashid Equestrian Club.",
+      "meta_desc_ar": "دليل مستقل للعراقة وأناقة التراث في البحرين: اللؤلؤ البحريني الطبيعي (دانات)، بيوت التجار بالمحرق، صياغة الذهب البحريني، ونادي راشد للفروسية.",
+      "intro_en": [
+        "Bahrain's heritage elegance is uniquely defined by the natural Arabian Gulf pearl. For millennia—and still protected by law today—Bahrain has guarded the authenticity of natural pearls fished from its northern oyster beds, prohibiting the commercial trade of cultured pearls inside the Kingdom under Legislative Decree No. 10 of 1990.",
+        "Beyond pearling, quiet heritage style thrives in Muharraq's restored 19th-century coral-stone merchant houses (the Shaikh Ebrahim Center network), traditional Bahraini 21K goldsmithing in Manama Souq, and Arabian horse racing at the Rashid Equestrian and Horseracing Club in Sakhir.",
+        "Bahrain's historic cosmopolitanism—linking Gulf Arab families with centuries of maritime trade—gives its heritage culture an understated, intellectual, and community-centred character."
+      ],
+      "intro_ar": [
+        "تتفرّد أناقة التراث البحريني بارتباطها العميق باللؤلؤ البحريني الطبيعي؛ إذ تحمي المملكة بقوة القانون (المرسوم بقانون رقم 10 لسنة 1990) أصالة اللؤلؤ الطبيعي المستخرج من هيراتها وتمنع تداول اللؤلؤ المزروع تجارياً داخل البلاد.",
+        "وإلى جانب اللؤلؤ، تتجسد العراقة في بيوت تجار اللؤلؤ المرممة بالمحرق (شبكة مركز الشيخ إبراهيم)، وحرف صياغة الذهب البحريني عيار 21 في سوق المنامة، وسباقات الخيل الأصيلة في نادي راشد للفروسية وسباق الخيل بالصخير.",
+        "ويضفي التاريخ البحري العريق للبحرين طابعاً ثقافياً هادئاً ومتجذراً على مفهوم الفخامة التراثية فيها."
+      ],
+      "columns_en": [
+        "Institution / Tradition",
+        "Heritage Domain",
+        "Location",
+        "Significance"
+      ],
+      "columns_ar": [
+        "المؤسسة / التقليد",
+        "مجال التراث",
+        "الموقع",
+        "الأهمية"
+      ],
+      "entries": [
+        {
+          "name_en": "DANAT (Bahrain Institute for Pearls & Gemstones)",
+          "name_ar": "معهد البحرين للؤلؤ والأحجار الكريمة (دانات)",
+          "cols_en": [
+            "Natural Pearl Certification & Heritage",
+            "World Trade Center, Manama",
+            "World-leading laboratory certifying authentic natural Bahraini pearls and gemstones"
+          ],
+          "cols_ar": [
+            "شهادات اللؤلؤ الطبيعي والأحجار الكريمة",
+            "مركز البحرين التجاري العالمي، المنامة",
+            "مختبر عالمي رائد لفحص وتوثيق اللؤلؤ البحريني الطبيعي"
+          ],
+          "url": "https://www.danat.bh/"
+        },
+        {
+          "name_en": "Muharraq Pearl Merchant Houses (Pearling Path)",
+          "name_ar": "بيوت تجار اللؤلؤ بالمحرق (مسار اللؤلؤ)",
+          "cols_en": [
+            "Coral-Stone Gulf Architecture & Patronage",
+            "Old Muharraq",
+            "Restored 19th-century estates (Siyadi, Bin Matar, Kurar House) celebrating traditional craft"
+          ],
+          "cols_ar": [
+            "العمارة البحرينية التقليدية ورعاية الحرف",
+            "المحرق القديمة",
+            "بيوت تاريخية مرممة (سيادي وبن مطر وبيت الكورار) تحفظ التراث المعماري والحرفي"
+          ],
+          "url": "https://shaikhebrahimcenter.org/"
+        },
+        {
+          "name_en": "Kurar House (Traditional Gold-Thread Embroidery)",
+          "name_ar": "بيت الكورار (تطريز الخيوط الذهبية التقليدي)",
+          "cols_en": [
+            "Bahraini Artisanal Embroidery",
+            "Muharraq",
+            "Preserves the endangered art of hand-braided gold-thread (kurar) garment trim"
+          ],
+          "cols_ar": [
+            "التطريز اليدوي البحريني بالزري",
+            "المحرق",
+            "يحفظ حرفة تطريز الكورار اليدوية الأصيلة للأزياء البحرينية التراثية"
+          ],
+          "url": "https://shaikhebrahimcenter.org/"
+        },
+        {
+          "name_en": "Rashid Equestrian & Horseracing Club (REHC)",
+          "name_ar": "نادي راشد للفروسية وسباق الخيل",
+          "cols_en": [
+            "Thoroughbred & Arabian Racing",
+            "Sakhir, Southern Bahrain",
+            "Host of the Bahrain International Trophy (Group 2) and winter racing season"
+          ],
+          "cols_ar": [
+            "سباقات الخيل الأصيلة والمهجنة",
+            "الصخير، جنوب البحرين",
+            "مستضيف كأس البحرين الدولي للفروسية وموسم السباقات الشتوية"
+          ],
+          "url": "https://www.bahrainturfclub.com/"
+        },
+        {
+          "name_en": "Manama Gold City & Traditional Goldsmiths",
+          "name_ar": "مدينة الذهب وسوق المنامة للصاغة",
+          "cols_en": [
+            "Heritage 21K Gold & Natural Pearl Jewellery",
+            "Central Manama",
+            "Generational Bahraini jewellers crafting traditional natural-pearl & 21K gold heirlooms"
+          ],
+          "cols_ar": [
+            "صياغة الذهب البحريني عيار 21 واللؤلؤ",
+            "وسط المنامة",
+            "صاغة بحرينيون متوارثون لمجوهرات اللؤلؤ الطبيعي والذهب التراثي"
+          ],
+          "url": "https://www.danat.bh/"
+        },
+        {
+          "name_en": "Bahraini Arabic Coffee & Majlis Craft (Al Jasra Crafts Centre)",
+          "name_ar": "مركز الجسرة للحرف اليدوية",
+          "cols_en": [
+            "Pottery, Weaving & Dhow Model Craft",
+            "Al Jasra, Western Bahrain",
+            "Official BACA crafts centre preserving A'ali pottery, basketry & traditional woodcarving"
+          ],
+          "cols_ar": [
+            "الفخار والنسيج وصناعة نماذج السفن",
+            "الجسرة، غرب البحرين",
+            "مركز تابع لهيئة الثقافة لصون فخار عالي والسلال والحفر التقليدي"
+          ],
+          "url": "https://culture.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Natural Pearl Law (Decree No. 10 of 1990)",
+          "text": "Bahrain legally prohibits the commercial import and sale of cultured pearls to safeguard the integrity of its natural pearl heritage."
+        },
+        {
+          "title": "Bahrain International Trophy",
+          "text": "Held each November at Rashid Equestrian & Horseracing Club, attracting international Group-level thoroughbred trainers and owners."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "قانون حماية اللؤلؤ الطبيعي (مرسوم 10 لسنة 1990)",
+          "text": "يحظر القانون البحريني استيراد وتداول اللؤلؤ المزروع تجارياً حفاظاً على أصالة اللؤلؤ البحريني الطبيعي."
+        },
+        {
+          "title": "كأس البحرين الدولي للفروسية",
+          "text": "يُقام سنوياً في نوفمبر بنادي راشد للفروسية بمشاركة دولية واسعة من نخبة ملاك ومدربي الخيل."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "DANAT — Bahrain Institute for Pearls & Gemstones",
+          "title_ar": "معهد البحرين للؤلؤ والأحجار الكريمة (دانات)",
+          "url": "https://www.danat.bh/",
+          "org": "DANAT"
+        },
+        {
+          "title_en": "Bahrain Turf Club — Rashid Equestrian & Horseracing Club",
+          "title_ar": "نادي راشد للفروسية وسباق الخيل",
+          "url": "https://www.bahrainturfclub.com/",
+          "org": "REHC"
+        }
+      ]
+    },
+    "luxury-private-services": {
+      "short_blurb_en": "7 verified resorts, private banks & private aviation",
+      "short_blurb_ar": "7 منتجعات ومصارف خاصة وطيران تنفيذي موثّقة",
+      "meta_desc_en": "Verified guide to luxury and private services in Bahrain: Four Seasons Bahrain Bay, Raffles Al Areen Palace, The Ritz-Carlton Bahrain, Address Beach Resort Marassi, NBB & BBK Private Banking, and BIA Private Aviation.",
+      "meta_desc_ar": "دليل موثّق للخدمات الفاخرة والخاصة في البحرين: فورسيزونز خليج البحرين، رافلز قصر العرين، ريتز كارلتون، المصرفية الخاصة في NBB وBBK، ومبنى الطيران الخاص.",
+      "intro_en": [
+        "Bahrain offers an intimate, resort-and-finance driven luxury landscape. Ultra-luxury hospitality is anchored by Four Seasons Hotel Bahrain Bay (on its own private island in Manama), the all-villa Raffles Al Areen Palace Bahrain in Sakhir, The Ritz-Carlton, Bahrain in Seef, and Address Beach Resort Bahrain in Marassi.",
+        "As the Gulf's oldest international financial centre, Bahrain hosts deeply experienced private banking and wealth management desks—led by National Bank of Bahrain (NBB Private Wealth), Bank of Bahrain and Kuwait (BBK Al-Wajaha), Al Salam Bank, and CBB-licensed international private banks and investment firms.",
+        "Private aviation is served by Bahrain International Airport's dedicated Private Aviation Terminal (managed by Bahrain Airport Company with MENA Aerospace / Texel FBO support)."
+      ],
+      "intro_ar": [
+        "تقدم البحرين مشهداً للخدمات الفاخرة يجمع بين المنتجعات الخاصة والخبرة المصرفية العريقة. وتتصدر الضيافة الفاخرة كل من فندق فورسيزونز خليج البحرين (على جزيرة خاصة)، ومنتجع رافلز قصر العرين للفلل الخاصة بالصخير، وفندق ريتز كارلتون البحرين، وعنوان منتجع الشاطئ في مراسي.",
+        "وبوصفها أقدم مركز مالي دولي في الخليج، تضم البحرين خدمات مصرفية خاصة راسخة عبر بنك البحرين الوطني (NBB)، وبنك البحرين والكويت (الوجاهة)، ومصرف السلام، والمؤسسات المالية المرخصة من مصرف البحرين المركزي.",
+        "ويخدم الطيران الخاص مبنى الطيران الخاص المستقل في مطار البحرين الدولي."
+      ],
+      "columns_en": [
+        "Provider / Resort",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "المزود / المنتجع",
+        "الفئة",
+        "الموقع",
+        "أبرز المزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Four Seasons Hotel Bahrain Bay",
+          "name_ar": "فندق فورسيزونز خليج البحرين",
+          "cols_en": [
+            "Private-Island Luxury Hotel",
+            "Bahrain Bay, Manama",
+            "Private island with beach, spa, Wolfgang Puck dining & water-taxi access"
+          ],
+          "cols_ar": [
+            "فندق فاخر على جزيرة خاصة",
+            "خليج البحرين، المنامة",
+            "جزيرة خاصة بشاطئ وسبا ومطاعم وولفغانغ باك وتاكسي مائي"
+          ],
+          "url": "https://www.fourseasons.com/bahrain/"
+        },
+        {
+          "name_en": "Raffles Al Areen Palace Bahrain",
+          "name_ar": "رافلز قصر العرين البحرين",
+          "cols_en": [
+            "All-Villa Ultra-Luxury Palace Resort",
+            "Zallaq / Sakhir",
+            "78 private pool villas with Raffles Butler Service & wellness spa near BIC"
+          ],
+          "cols_ar": [
+            "منتجع فلل قصور فائقة الفخامة",
+            "الزلاق / الصخير",
+            "78 فيلا بمسابح خاصة مع خدمة الخادم الشخصي وسبا متكامل"
+          ],
+          "url": "https://www.raffles.com/bahrain/"
+        },
+        {
+          "name_en": "The Ritz-Carlton, Bahrain",
+          "name_ar": "فندق ريتز كارلتون، البحرين",
+          "cols_en": [
+            "Beachfront Luxury Resort & Private Villas",
+            "Seef, Manama",
+            "Private lagoon island, 23 beachfront villas, Royal Beach Club & marina"
+          ],
+          "cols_ar": [
+            "منتجع شاطئي فاخر وفلل خاصة",
+            "السيف، المنامة",
+            "جزيرة خاصة و23 فيلا شاطئية ونادٍ شاطئي ومارينا"
+          ],
+          "url": "https://www.ritzcarlton.com/en/hotels/bahgz-the-ritz-carlton-bahrain/overview/"
+        },
+        {
+          "name_en": "Address Beach Resort Bahrain",
+          "name_ar": "عنوان منتجع الشاطئ البحرين",
+          "cols_en": [
+            "Luxury Beachfront Resort",
+            "Marassi Al Bahrain, Diyar Al Muharraq",
+            "Direct access to Marassi beach & Marassi Galleria luxury retail"
+          ],
+          "cols_ar": [
+            "منتجع شاطئي فاخر",
+            "مراسي البحرين، ديار المحرق",
+            "وصول مباشر لشاطئ مراسي ومجمع مراسي جاليريا الفاخر"
+          ],
+          "url": "https://www.addresshotels.com/en/resorts/address-beach-resort-bahrain/"
+        },
+        {
+          "name_en": "NBB Private Wealth (National Bank of Bahrain)",
+          "name_ar": "بنك البحرين الوطني — إدارة الثروات الخاصة",
+          "cols_en": [
+            "Private Banking & Wealth Management",
+            "Manama",
+            "Kingdom's flagship commercial bank offering bespoke private banking & investment advisory"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة وإدارة الثروات",
+            "المنامة",
+            "البنك الوطني الرائد في البحرين؛ خدمات مصرفية خاصة واستشارات استثمارية"
+          ],
+          "url": "https://www.nbbonline.com/"
+        },
+        {
+          "name_en": "BBK Al-Wajaha Private Banking",
+          "name_ar": "بنك البحرين والكويت — الوجاهة للمصرفية الخاصة",
+          "cols_en": [
+            "Private Banking",
+            "Manama",
+            "Dedicated relationship management, global wealth & concierge services"
+          ],
+          "cols_ar": [
+            "المصرفية الخاصة",
+            "المنامة",
+            "مدراء علاقات مخصصون وإدارة ثروات وخدمات كونسيرج عالمية"
+          ],
+          "url": "https://www.bbkonline.com/"
+        },
+        {
+          "name_en": "Bahrain International Airport — Private Aviation Terminal",
+          "name_ar": "مبنى الطيران الخاص — مطار البحرين الدولي",
+          "cols_en": [
+            "Private Jet FBO & VIP Terminal",
+            "Muharraq (BAH)",
+            "Dedicated private aviation terminal with fast customs/immigration & VIP lounges"
+          ],
+          "cols_ar": [
+            "صالة الطيران الخاص وكبار الشخصيات",
+            "المحرق (BAH)",
+            "مبنى مستقل للطيران الخاص مع إجراءات سفر سريعة وصالات فاخرة"
+          ],
+          "url": "https://www.bahrainairport.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Formula 1 Paddock Hospitality",
+          "text": "Each spring, the Formula 1 Bahrain Grand Prix at Bahrain International Circuit (Sakhir) drives peak private-jet, superyacht, and luxury-villa demand."
+        },
+        {
+          "title": "CBB Financial Regulation",
+          "text": "All private banks and investment advisors in Bahrain are licensed and supervised by the Central Bank of Bahrain (cbb.gov.bh)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضيافة سباق الفورمولا 1",
+          "text": "يشهد سباق جائزة البحرين الكبرى للفورمولا 1 في حلبة البحرين الدولية بالصخير ذروة الطلب على الطيران الخاص والضيافة الفاخرة."
+        },
+        {
+          "title": "رقابة مصرف البحرين المركزي",
+          "text": "تخضع جميع البنوك الخاصة وشركات إدارة الثروات لترخيص وإشراف مصرف البحرين المركزي."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Four Seasons Hotel Bahrain Bay",
+          "title_ar": "فندق فورسيزونز خليج البحرين",
+          "url": "https://www.fourseasons.com/bahrain/",
+          "org": "Four Seasons"
+        },
+        {
+          "title_en": "Raffles Al Areen Palace Bahrain",
+          "title_ar": "رافلز قصر العرين البحرين",
+          "url": "https://www.raffles.com/bahrain/",
+          "org": "Raffles Hotels"
+        },
+        {
+          "title_en": "Bahrain International Airport — Private Aviation",
+          "title_ar": "مطار البحرين الدولي — الطيران الخاص",
+          "url": "https://www.bahrainairport.bh/",
+          "org": "Bahrain Airport Company"
+        }
+      ]
+    },
+    "cities-neighbourhoods": {
+      "short_blurb_en": "7 governorates & districts · Manama, Muharraq, Seef & Riffa",
+      "short_blurb_ar": "7 محافظات ومناطق رئيسية · المنامة والمحرق والسيف والرفاع",
+      "meta_desc_en": "Guide to Bahrain's four governorates and key districts: Manama (Bahrain Bay, Seef, Adliya, Juffair), Muharraq (Amwaj, Diyar Al Muharraq), Saar, Riffa, and Sakhir.",
+      "meta_desc_ar": "دليل محافظات البحرين الأربع وأبرز المناطق: المنامة (خليج البحرين، السيف، العدلية، الجفير)، المحرق (أمواج، ديار المحرق)، سار، الرفاع والصخير.",
+      "intro_en": [
+        "Bahrain is organized into four governorates—Capital, Muharraq, Northern, and Southern—spanning an archipelago connected by modern causeways and bridges. Because of its compact island scale, commuting between the financial skyline of Manama, the historic pearl houses of Muharraq, the suburban family villas of Saar, and the desert racetrack at Sakhir takes 15 to 35 minutes.",
+        "Manama (Capital Governorate) houses Bahrain Financial Harbour, Bahrain Bay, Seef District, Adliya (Block 338), and Juffair. Muharraq Island hosts Bahrain International Airport, the UNESCO Pearling Path, Amwaj Islands, and Diyar Al Muharraq.",
+        "The Northern Governorate (Saar, Janabiyah, Budaiya) is favoured by international school families, while the Southern Governorate covers Riffa, Isa Town, Sakhir (Bahrain International Circuit), and Durrat Al Bahrain."
+      ],
+      "intro_ar": [
+        "تنقسم مملكة البحرين إدارياً إلى أربع محافظات: العاصمة، المحرق، الشمالية، والجنوبية، وتربط جزرها شبكة حديثة من الجسور. ويتيح الحجم المدمج للجزيرة التنقل بين المنامة والمحرق وسار والرفاع والصخير خلال 15 إلى 35 دقيقة.",
+        "تضم محافظة العاصمة مرفأ البحرين المالي وخليج البحرين وضاحية السيف والعدلية والجفير. وتحتضن جزيرة المحرق مطار البحرين الدولي ومسار اللؤلؤ وجزر أمواج وديار المحرق.",
+        "وتُعد المحافظة الشمالية (سار والجنبية والبديع) وجهة مفضلة للعائلات قرب المدارس الدولية، فيما تضم المحافظة الجنوبية الرفاع ومدينة عيسى وحلبة البحرين الدولية بالصخير ودرة البحرين."
+      ],
+      "columns_en": [
+        "District / City",
+        "Governorate",
+        "Character",
+        "Key Landmarks"
+      ],
+      "columns_ar": [
+        "المنطقة / المدينة",
+        "المحافظة",
+        "الطابع",
+        "أبرز المعالم"
+      ],
+      "entries": [
+        {
+          "name_en": "Manama (Bahrain Bay, Financial Harbour & Bab Al Bahrain)",
+          "name_ar": "المنامة (خليج البحرين والمرفأ المالي وباب البحرين)",
+          "cols_en": [
+            "Capital",
+            "National capital, banking & historic souq core",
+            "Bahrain World Trade Center, Bahrain Bay, Moda Mall & Manama Souq"
+          ],
+          "cols_ar": [
+            "العاصمة",
+            "العاصمة الوطنية والمركز المصرفي والسوق التاريخي",
+            "مركز البحرين التجاري العالمي، خليج البحرين، مودا مول وسوق المنامة"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Seef District",
+          "name_ar": "ضاحية السيف",
+          "cols_en": [
+            "Capital",
+            "Modern commercial, mall & high-rise residential district",
+            "City Centre Bahrain, Seef Mall, The Ritz-Carlton & Qal'at al-Bahrain nearby"
+          ],
+          "cols_ar": [
+            "العاصمة",
+            "حي تجاري وسكني حديث ومجمعات كبرى",
+            "سيتي سنتر البحرين، مجمع السيف وريتز كارلتون وقرب قلعة البحرين"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Adliya (Block 338) & Juffair",
+          "name_ar": "العدلية (بلوك 338) والجفير",
+          "cols_en": [
+            "Capital",
+            "Dining, arts & cosmopolitan high-rise neighbourhoods",
+            "Block 338 restaurants/galleries, Al-Fatih Grand Mosque & Bahrain Specialist Hospital"
+          ],
+          "cols_ar": [
+            "العاصمة",
+            "حي المطاعم والفنون والأبراج السكنية الحديثة",
+            "مطاعم ومعارض بلوك 338، جامع الفاتح ومستشفى البحرين التخصصي"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Muharraq, Amwaj Islands & Diyar Al Muharraq",
+          "name_ar": "المحرق وجزر أمواج وديار المحرق",
+          "cols_en": [
+            "Muharraq",
+            "Historic cultural heart + modern waterfront island cities",
+            "Pearling Path (UNESCO), Bahrain International Airport & Marassi Al Bahrain"
+          ],
+          "cols_ar": [
+            "المحرق",
+            "القلب التراثي التاريخي ومدن الجزر الساحلية الحديثة",
+            "مسار اللؤلؤ (اليونسكو)، مطار البحرين الدولي ومراسي البحرين"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Saar & Janabiyah",
+          "name_ar": "سار والجنبية",
+          "cols_en": [
+            "Northern",
+            "Leafy villa suburbs popular with expat & Bahraini families",
+            "St Christopher's School, Dilmun Club, Rugby Club & King Fahd Causeway access"
+          ],
+          "cols_ar": [
+            "الشمالية",
+            "ضواحي فلل هادئة مفضلة للعائلات",
+            "مدرسة سانت كريستوفر وقرب جسر الملك فهد نحو السعودية"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Riffa & Riffa Views",
+          "name_ar": "الرفاع والرفاع فيوز",
+          "cols_en": [
+            "Southern",
+            "Historic residential plateau & premier golf-villa community",
+            "Riffa Fort, Royal Golf Club, BDF Hospital & American School of Bahrain"
+          ],
+          "cols_ar": [
+            "الجنوبية",
+            "منطقة سكنية تاريخية ومجمع فلل الغولف",
+            "قلعة الرفاع، النادي الملكي للغولف، المستشفى العسكري والمدرسة الأمريكية"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Sakhir & Zallaq",
+          "name_ar": "الصخير والزلاق",
+          "cols_en": [
+            "Southern",
+            "Desert motorsport, equestrian, wildlife & resort district",
+            "Bahrain International Circuit (F1), Exhibition World Bahrain, Al Areen & Raffles"
+          ],
+          "cols_ar": [
+            "الجنوبية",
+            "منطقة رياضة السيارات والفروسية والمنتجعات الصحراوية",
+            "حلبة البحرين الدولية (F1)، مركز البحرين العالمي للمعارض ومحمية العرين"
+          ],
+          "url": "https://www.bahraingp.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Four Governorates",
+          "text": "Bahrain consists of the Capital, Muharraq, Northern, and Southern Governorates, connected across islands by causeways."
+        },
+        {
+          "title": "King Fahd Causeway",
+          "text": "Links Bahrain's Jasra coast directly to Al-Khobar in Saudi Arabia's Eastern Province (25 km)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أربع محافظات",
+          "text": "تتألف مملكة البحرين من محافظات العاصمة والمحرق والشمالية والجنوبية المرتبطة بشبكة جسور حديثة."
+        },
+        {
+          "title": "جسر الملك فهد",
+          "text": "يربط ساحل الجسرة بالبحرين مباشرة بمدينة الخبر في المنطقة الشرقية السعودية (25 كم)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Bahrain Tourism and Exhibitions Authority (BTEA)",
+          "title_ar": "هيئة البحرين للسياحة والمعارض",
+          "url": "https://www.bahrain.com/",
+          "org": "BTEA"
+        },
+        {
+          "title_en": "Bahrain National Portal (bahrain.bh)",
+          "title_ar": "البوابة الوطنية لمملكة البحرين",
+          "url": "https://www.bahrain.bh/",
+          "org": "iGA Bahrain"
+        }
+      ]
+    },
+    "boutiques-shopping": {
+      "short_blurb_en": "6 luxury malls & souqs · Marassi Galleria, Moda Mall & The Avenues",
+      "short_blurb_ar": "6 مجمعات فاخرة وأسواق · مراسي جاليريا ومودا مول والأفنيوز",
+      "meta_desc_en": "Verified guide to luxury boutiques and shopping in Bahrain: Marassi Galleria, Moda Mall (Bahrain World Trade Center), City Centre Bahrain, The Avenues Bahrain, and Manama Souq.",
+      "meta_desc_ar": "دليل موثّق للبوتيكات والتسوق الفاخر في البحرين: مراسي جاليريا، مودا مول (مركز التجارة العالمي)، سيتي سنتر، الأفنيوز البحرين وسوق المنامة.",
+      "intro_en": [
+        "Bahrain's luxury shopping scene was elevated in 2024 with the opening of Marassi Galleria on the waterfront of Diyar Al Muharraq—now the Kingdom's largest concentration of international haute-couture and luxury watch maisons alongside beachside dining.",
+        "In central Manama, Moda Mall at the base of the iconic twin-turbine Bahrain World Trade Center remains Bahrain's classic luxury-boutique and fine-jewellery address, complemented by The Avenues Bahrain along Bahrain Bay and City Centre Bahrain in Seef.",
+        "For authentic Bahraini natural pearls, 21K gold, spices, and textiles, Manama Souq and Gold City behind Bab Al Bahrain remain essential stops."
+      ],
+      "intro_ar": [
+        "شهد التسوق الفاخر في البحرين نقلة بارزة مع افتتاح «مراسي جاليريا» على الواجهة البحرية في ديار المحرق، ليصبح أكبر تجمع لدور الأزياء والساعات العالمية الفاخرة في المملكة.",
+        "وفي قلب المنامة، يظل «مودا مول» في قاعدة مركز البحرين التجاري العالمي العنوان الكلاسيكي للعلامات الفاخرة والمجوهرات، إلى جانب الأفنيوز البحرين على خليج البحرين وسيتي سنتر البحرين في السيف.",
+        "ولقتناء اللؤلؤ البحريني الطبيعي والذهب عيار 21 والتوابل، يظل سوق المنامة ومدينة الذهب خلف باب البحرين الوجهة الأصيلة."
+      ],
+      "columns_en": [
+        "Destination",
+        "Category",
+        "Location",
+        "Highlights"
+      ],
+      "columns_ar": [
+        "الوجهة",
+        "الفئة",
+        "الموقع",
+        "أبرز العلامات والمزايا"
+      ],
+      "entries": [
+        {
+          "name_en": "Marassi Galleria",
+          "name_ar": "مراسي جاليريا (Marassi Galleria)",
+          "cols_en": [
+            "Waterfront Ultra-Luxury Mall",
+            "Marassi Al Bahrain, Diyar Al Muharraq",
+            "Flagship international luxury fashion & watch maisons directly on Marassi Beach"
+          ],
+          "cols_ar": [
+            "مجمع فائق الفخامة على الشاطئ",
+            "مراسي البحرين، ديار المحرق",
+            "أكبر تجمع للعلامات الفاخرة والساعات العالمية مباشرة على شاطئ مراسي"
+          ],
+          "url": "https://www.marassigalleria.bh/"
+        },
+        {
+          "name_en": "Moda Mall (Bahrain World Trade Center)",
+          "name_ar": "مودا مول (مركز البحرين التجاري العالمي)",
+          "cols_en": [
+            "Classic Luxury Boutique Mall",
+            "Manama Waterfront",
+            "Haute horlogerie, fine jewellery & European fashion houses inside the BWTC landmark"
+          ],
+          "cols_ar": [
+            "مجمع بوتيكات فاخرة كلاسيكي",
+            "واجهة المنامة البحرية",
+            "الساعات السويسرية والمجوهرات الراقية ودور الأزياء الأوروبية في البرجين"
+          ],
+          "url": "https://www.modamall.com/"
+        },
+        {
+          "name_en": "The Avenues – Bahrain",
+          "name_ar": "الأفنيوز — البحرين",
+          "cols_en": [
+            "Waterfront Lifestyle & Retail Mall",
+            "Bahrain Bay, Manama",
+            "1.5 km seafront promenade with international retail, dining & water-taxi pier"
+          ],
+          "cols_ar": [
+            "مجمع تسوق وترفيه بحري",
+            "خليج البحرين، المنامة",
+            "واجهة بحرية بطول 1.5 كم تضم متاجر ومطاعم عالمية وتاكسي مائي"
+          ],
+          "url": "https://www.the-avenues.com/bahrain"
+        },
+        {
+          "name_en": "City Centre Bahrain",
+          "name_ar": "سيتي سنتر البحرين",
+          "cols_en": [
+            "Major Regional Mall",
+            "Seef District, Manama",
+            "340+ international fashion, department store, dining & family entertainment venues"
+          ],
+          "cols_ar": [
+            "مجمع إقليمي رئيسي",
+            "ضاحية السيف، المنامة",
+            "أكثر من 340 متجراً عالمياً للأزياء والمطاعم والترفيه العائلي"
+          ],
+          "url": "https://www.citycentrebahrain.com/"
+        },
+        {
+          "name_en": "Seef Mall",
+          "name_ar": "مجمع السيف",
+          "cols_en": [
+            "Established Shopping Mall",
+            "Seef District, Manama",
+            "Longstanding Manama retail, cinema & dining landmark"
+          ],
+          "cols_ar": [
+            "مجمع تجاري راسخ",
+            "ضاحية السيف، المنامة",
+            "وجهة تسوق وترفيه ومطاعم عريقة في ضاحية السيف"
+          ],
+          "url": "https://www.seef.com.bh/"
+        },
+        {
+          "name_en": "Manama Souq & Gold City",
+          "name_ar": "سوق المنامة ومدينة الذهب",
+          "cols_en": [
+            "Traditional Market & Jewellery Hub",
+            "Bab Al Bahrain, Manama",
+            "Natural Bahraini pearls (DANAT-certified), 21K gold, Bahraini halwa & textiles"
+          ],
+          "cols_ar": [
+            "سوق تقليدي ومركز للذهب واللؤلؤ",
+            "باب البحرين، المنامة",
+            "اللؤلؤ البحريني الطبيعي الموثق من دانات والذهب عيار 21 والحلوى البحرينية"
+          ],
+          "url": "https://www.bahrain.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "VAT (10%) & Tourist Refunds",
+          "text": "Bahrain applies 10% standard VAT; check National Bureau for Revenue (nbr.gov.bh) for current tourist VAT refund procedures at Bahrain International Airport."
+        },
+        {
+          "title": "Natural Pearl Guarantee",
+          "text": "Ask for a DANAT certificate when purchasing natural Bahraini pearls in Manama Souq or Jewellery Arabia."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ضريبة القيمة المضافة (10%)",
+          "text": "تطبق البحرين ضريبة قيمة مضافة بنسبة 10%، مع مراجعة الجهاز الوطني للإيرادات (nbr.gov.bh) لإجراءات السياح."
+        },
+        {
+          "title": "شهادة اللؤلؤ الطبيعي",
+          "text": "اطلب شهادة معهد دانات (DANAT) عند شراء اللؤلؤ البحريني الطبيعي في سوق المنامة أو معرض الجواهر العربية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Marassi Galleria Bahrain",
+          "title_ar": "مراسي جاليريا البحرين",
+          "url": "https://www.marassigalleria.bh/",
+          "org": "Marassi Galleria"
+        },
+        {
+          "title_en": "Moda Mall Bahrain",
+          "title_ar": "مودا مول البحرين",
+          "url": "https://www.modamall.com/",
+          "org": "Moda Mall"
+        }
+      ]
+    },
+    "city-guidelines": {
+      "short_blurb_en": "7 essential rules · Dress, licensed venues, privacy & 999",
+      "short_blurb_ar": "7 قواعد أساسية · اللباس والخصوصية و999",
+      "meta_desc_en": "Practical visitor and resident guidelines for Bahrain: modest dress code, alcohol licensing rules, photography & privacy laws, Ramadan etiquette, and 999 emergency number.",
+      "meta_desc_ar": "دليل عملي لقواعد المدن وآدابها في البحرين: قواعد اللباس المحتشم، ضوابط الأماكن المرخصة، قوانين التصوير، آداب رمضان ورقم الطوارئ 999.",
+      "intro_en": [
+        "Bahrain is known across the Gulf for its warm, approachable hospitality and relaxed yet respectful public atmosphere. Visitors who observe modest attire in traditional souqs and public institutions, follow alcohol and zero-tolerance driving laws, and respect personal privacy find Manama easy and welcoming.",
+        "Official resident and visitor guidance is maintained via the Bahrain National Portal (bahrain.bh) and Bahrain Tourism and Exhibitions Authority (bahrain.com).",
+        "Below are the seven practical essentials for visitors and residents."
+      ],
+      "intro_ar": [
+        "تُعرف مملكة البحرين في الخليج بضيافتها الدافئة وأجوائها المرحّبة والمنظمة. ويسهل على الزوار والمقيمين التعايش بسلاسة عند مراعاة الحشمة في الأسواق التقليدية والمؤسسات العامة والالتزام بقوانين المرور والخصوصية.",
+        "وتُنشر الإرشادات الرسمية عبر البوابة الوطنية لمملكة البحرين (bahrain.bh) وهيئة البحرين للسياحة والمعارض.",
+        "يُلخّص الجدول أدناه سبعة محاور عملية أساسية."
+      ],
+      "columns_en": [
+        "Topic",
+        "Rule / Custom in Bahrain",
+        "Key Details",
+        "Reference"
+      ],
+      "columns_ar": [
+        "المحور",
+        "القاعدة / العرف في البحرين",
+        "تفاصيل مهمة",
+        "المرجع"
+      ],
+      "entries": [
+        {
+          "name_en": "Dress Code",
+          "name_ar": "قواعد اللباس",
+          "cols_en": [
+            "Smart-casual and modest attire in malls, souqs, Muharraq & government buildings",
+            "Cover shoulders and knees in traditional neighbourhoods and mosques; swimwear for hotel pools/beaches only",
+            "BTEA / bahrain.com"
+          ],
+          "cols_ar": [
+            "لباس أنيق محتشم في المجمعات والأسواق والمحرق والدوائر الحكومية",
+            "تغطية الكتفين والركبتين في الأحياء التراثية والمساجد؛ ملابس السباحة للمسابح والشواطئ الخاصة فقط",
+            "هيئة السياحة"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Alcohol & Zero-Tolerance Driving",
+          "name_ar": "ضوابط الكحول والقيادة",
+          "cols_en": [
+            "Served legally in licensed hotels, clubs & designated restaurants (age 21+)",
+            "Public intoxication is illegal and Bahrain enforces zero tolerance for drink-driving",
+            "MOI Bahrain"
+          ],
+          "cols_ar": [
+            "يقتصر تقديمها على الفنادق والمنشآت المرخصة (21 عاماً فأكثر)",
+            "السكر العلني والقيادة تحت تأثير الكحول مخالفات جسيمة يعاقب عليها القانون بصرامة",
+            "وزارة الداخلية"
+          ],
+          "url": "https://www.bahrain.bh/"
+        },
+        {
+          "name_en": "Photography & Privacy",
+          "name_ar": "التصوير والخصوصية",
+          "cols_en": [
+            "Do not photograph people without consent, or royal palaces, military, diplomatic or oil sites",
+            "Respect personal privacy on social media under Bahrain's cybercrime & privacy statutes",
+            "MOI Bahrain"
+          ],
+          "cols_ar": [
+            "يُمنع تصوير الأشخاص دون إذنهم أو القصور والمواقع العسكرية والدبلوماسية والنفطية",
+            "احترام الخصوصية على وسائل التواصل بموجب قوانين الجرائم الإلكترونية",
+            "وزارة الداخلية"
+          ],
+          "url": "https://www.bahrain.bh/"
+        },
+        {
+          "name_en": "Ramadan Etiquette",
+          "name_ar": "آداب شهر رمضان",
+          "cols_en": [
+            "Avoid eating, drinking or smoking in public during daylight fasting hours",
+            "Many hotels offer discreet indoor daytime dining; evenings are festive across Manama & Muharraq",
+            "BTEA"
+          ],
+          "cols_ar": [
+            "الامتناع عن الأكل والشرب والتدخين علناً خلال ساعات الصيام النهارية",
+            "تنشط المجالس والمطاعم والفعاليات التراثية مساءً بعد الإفطار",
+            "هيئة السياحة"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Emergency & Official Numbers",
+          "name_ar": "أرقام الطوارئ",
+          "cols_en": [
+            "999 (Police, Ambulance & Civil Defence); 199 (Traffic Accidents)",
+            "24/7 bilingual Arabic/English response nationwide",
+            "MOI Bahrain"
+          ],
+          "cols_ar": [
+            "999 (الشرطة والإسعاف والدفاع المدني)؛ 199 (الحوادث المرورية)",
+            "استجابة ثنائية اللغة على مدار الساعة في كافة أنحاء المملكة",
+            "وزارة الداخلية"
+          ],
+          "url": "https://www.bahrain.bh/"
+        },
+        {
+          "name_en": "Currency, Payments & Workweek",
+          "name_ar": "العملة وأسبوع العمل",
+          "cols_en": [
+            "Bahraini dinar (BHD) pegged at BHD 0.376 = USD 1 (1,000 fils); BenefitPay & cards universal",
+            "Official weekend is Friday–Saturday; Saudi riyals are also widely accepted at 1:10 (10 SAR = 1 BHD)",
+            "CBB"
+          ],
+          "cols_ar": [
+            "الدينار البحريني (مربوط بالدولار عند 0.376 دينار)؛ بنفت باي والبطاقات مقبولة في كل مكان",
+            "العطلة الرسمية الجمعة والسبت؛ والريال السعودي مقبول على نطاق واسع",
+            "مصرف البحرين المركزي"
+          ],
+          "url": "https://www.cbb.gov.bh/"
+        },
+        {
+          "name_en": "Electricity & Telecoms",
+          "name_ar": "الكهرباء والاتصالات",
+          "cols_en": [
+            "Type G (UK three-pin) sockets, 230V / 50Hz",
+            "Nationwide 5G coverage via Batelco, Zain Bahrain, and stc Bahrain",
+            "TRA Bahrain"
+          ],
+          "cols_ar": [
+            "مقابس نوع G (الثلاثية البريطانية) بجهد 230 فولت / 50 هرتز",
+            "تغطية 5G شاملة عبر بتلكو وزين وstc البحرين",
+            "هيئة تنظيم الاتصالات"
+          ],
+          "url": "https://www.tra.org.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Bahraini Dinar & Saudi Riyal",
+          "text": "The Bahraini dinar is pegged to the US dollar (1 BHD ≈ USD 2.65), and many retail venues accept Saudi riyals seamlessly due to King Fahd Causeway traffic."
+        },
+        {
+          "title": "eVisa Access",
+          "text": "Eligible visitors can apply online via Bahrain's official eVisa portal (evisa.gov.bh) prior to arrival."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الدينار البحريني والريال السعودي",
+          "text": "الدينار البحريني مربوط بالدولار الأمريكي، وتقبل العديد من المتاجر الريال السعودي بسلاسة نظراً لحركة جسر الملك فهد."
+        },
+        {
+          "title": "التأشيرة الإلكترونية",
+          "text": "يمكن للجنسيات المؤهلة التقدم إلكترونياً عبر بوابة التأشيرة الإلكترونية الرسمية (evisa.gov.bh)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Bahrain National Portal",
+          "title_ar": "البوابة الوطنية لمملكة البحرين",
+          "url": "https://www.bahrain.bh/",
+          "org": "iGA Bahrain"
+        },
+        {
+          "title_en": "Bahrain Tourism (bahrain.com)",
+          "title_ar": "هيئة البحرين للسياحة والمعارض",
+          "url": "https://www.bahrain.com/",
+          "org": "BTEA"
+        }
+      ]
+    },
+    "robotics": {
+      "short_blurb_en": "5 verified academic & STEM hubs · UoB, Bahrain Polytechnic & Tamkeen",
+      "short_blurb_ar": "5 مراكز أكاديمية وتقنية موثّقة · جامعة البحرين والبوليتكنك وتمكين",
+      "meta_desc_en": "Verified guide to robotics in Bahrain: University of Bahrain mechatronics & robotics labs, Bahrain Polytechnic, Nasser Artificial Intelligence Research & Development Centre, and Tamkeen.",
+      "meta_desc_ar": "دليل موثّق للروبوتات في البحرين: مختبرات الميكاترونكس والروبوتات بجامعة البحرين، بوليتكنك البحرين، مركز ناصر للأبحاث، وصندوق العمل تمكين.",
+      "intro_en": [
+        "Robotics in Bahrain is focused on university engineering education, STEM talent development, and industrial/port automation rather than domestic robotics manufacturing. Academic work is anchored at the University of Bahrain (College of Engineering & IT) and Bahrain Polytechnic's engineering and mechatronics programmes.",
+        "Applied AI and robotics innovation is further supported by the Nasser Artificial Intelligence Research & Development Centre (NAIRDC) and national workforce funding from Tamkeen (Labour Fund), which subsidises technical training and enterprise digitalisation.",
+        "Major industrial employers—such as Aluminium Bahrain (Alba) and APM Terminals Bahrain at Khalifa Bin Salman Port—deploy imported industrial automation and safety-inspection robotics."
+      ],
+      "intro_ar": [
+        "يرتكز مجال الروبوتات في البحرين على التعليم الهندسي الجامعي وتأهيل المواهب التقنية والأتمتة الصناعية والمينائية. وتقود الأبحاث الأكاديمية جامعة البحرين (كلية الهندسة وتقنية المعلومات) وبوليتكنك البحرين.",
+        "كما يدعم مركز ناصر لأبحاث وتطوير الذكاء الاصطناعي (NAIRDC) وصندوق العمل «تمكين» برامج التدريب التقني والتحول الرقمي للمؤسسات.",
+        "وتعتمد المنشآت الصناعية الكبرى مثل شركة ألمنيوم البحرين (ألبا) وميناء خليفة بن سلمان أنظمة الأتمتة الصناعية الحديثة."
+      ],
+      "columns_en": [
+        "Institution",
+        "Domain",
+        "Location",
+        "Verified Activity"
+      ],
+      "columns_ar": [
+        "المؤسسة",
+        "المجال",
+        "الموقع",
+        "النشاط الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "University of Bahrain (UoB) — College of Engineering",
+          "name_ar": "جامعة البحرين — كلية الهندسة وتقنية المعلومات",
+          "cols_en": [
+            "Academic Mechatronics, Control & Robotics",
+            "Sakhir & Isa Town",
+            "National university robotics, embedded systems & AI engineering programmes"
+          ],
+          "cols_ar": [
+            "الميكاترونكس والتحكم والروبوتات الأكاديمية",
+            "الصخير ومدينة عيسى",
+            "برامج هندسة الروبوتات والأنظمة المدمجة والذكاء الاصطناعي"
+          ],
+          "url": "https://www.uob.edu.bh/"
+        },
+        {
+          "name_en": "Bahrain Polytechnic — School of Engineering",
+          "name_ar": "بوليتكنك البحرين — كلية الهندسة",
+          "cols_en": [
+            "Applied Mechatronics & Industrial Automation",
+            "Isa Town",
+            "Hands-on problem-based engineering, PLC automation & robotics labs"
+          ],
+          "cols_ar": [
+            "الميكاترونكس التطبيقية والأتمتة الصناعية",
+            "مدينة عيسى",
+            "مختبرات هندسية تطبيقية للأتمتة الصناعية والروبوتات"
+          ],
+          "url": "https://www.polytechnic.bh/"
+        },
+        {
+          "name_en": "Nasser Artificial Intelligence Research & Development Centre (NAIRDC)",
+          "name_ar": "مركز ناصر لأبحاث وتطوير الذكاء الاصطناعي",
+          "cols_en": [
+            "Applied AI & Autonomous Tech Research",
+            "Jaw / Southern Bahrain",
+            "Dedicated national AI & applied-tech R&D centre linked with Nasser Vocational Training Centre"
+          ],
+          "cols_ar": [
+            "أبحاث الذكاء الاصطناعي والتقنيات التطبيقية",
+            "جو / المحافظة الجنوبية",
+            "مركز أبحاث وتطوير متخصص في الذكاء الاصطناعي والتقنيات الحديثة"
+          ],
+          "url": "https://www.nvtc.edu.bh/"
+        },
+        {
+          "name_en": "Tamkeen (Labour Fund Bahrain)",
+          "name_ar": "صندوق العمل (تمكين)",
+          "cols_en": [
+            "Enterprise Tech & Robotics Training Grants",
+            "Manama",
+            "Funds Bahraini engineering upskilling and SME digital/automation adoption"
+          ],
+          "cols_ar": [
+            "منح التدريب التقني وأتمتة المؤسسات",
+            "المنامة",
+            "يموّل تأهيل الكوادر البحرينية والتحول الرقمي والأتمتة في الشركات"
+          ],
+          "url": "https://www.tamkeen.bh/"
+        },
+        {
+          "name_en": "Bahrain National Space Science Agency (NSSA)",
+          "name_ar": "الهيئة الوطنية لعلوم الفضاء (NSSA)",
+          "cols_en": [
+            "Satellite & Autonomous Earth-Observation Systems",
+            "Manama",
+            "Develops Bahraini satellite engineering, remote sensing & AI geospatial analytics"
+          ],
+          "cols_ar": [
+            "الأقمار الصناعية والاستشعار عن بُعد",
+            "المنامة",
+            "تطوّر الكفاءات البحرينية في هندسة الأقمار الصناعية والتحليل الجغرافي بالذكاء الاصطناعي"
+          ],
+          "url": "https://www.nssa.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Focus on Talent & Industrial Automation",
+          "text": "Bahrain focuses on training mechatronics engineers and deploying industrial automation in aluminium smelting, logistics, and fintech rather than domestic robot manufacturing."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "التركيز على الكفاءات والأتمتة الصناعية",
+          "text": "تركز البحرين على تأهيل مهندسي الميكاترونكس وتطبيق الأتمتة في صناعة الألمنيوم واللوجستيات والتقنية المالية."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "University of Bahrain",
+          "title_ar": "جامعة البحرين",
+          "url": "https://www.uob.edu.bh/",
+          "org": "UoB"
+        },
+        {
+          "title_en": "Bahrain Polytechnic",
+          "title_ar": "بوليتكنك البحرين",
+          "url": "https://www.polytechnic.bh/",
+          "org": "Bahrain Polytechnic"
+        },
+        {
+          "title_en": "Tamkeen Bahrain",
+          "title_ar": "صندوق العمل تمكين",
+          "url": "https://www.tamkeen.bh/",
+          "org": "Tamkeen"
+        }
+      ]
+    },
+    "embodied-ai": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Cloud-first & fintech AI hub, no local humanoid OEMs",
+      "short_blurb_ar": "دليل سياقي · تركيز على السحابة والتقنية المالية دون تصنيع محلي للروبوتات البشرية",
+      "meta_desc_en": "Honest context guide to embodied AI and humanoids in Bahrain: cloud-first AI strategy (AWS Bahrain & Amazon Bedrock), iGA, and regional context.",
+      "meta_desc_ar": "دليل سياقي موضوعي حول الذكاء الاصطناعي المجسّد في البحرين: استراتيجية السحابة أولاً (AWS البحرين وAmazon Bedrock) والسياق الإقليمي.",
+      "context_note_en": "Editorial note: Bahrain does not host domestic humanoid-robot manufacturers or large embodied-AI hardware labs. Its national AI advantage lies in cloud-first software, fintech AI, and AWS's Middle East (Bahrain) Region.",
+      "context_note_ar": "ملاحظة تحريرية: لا تحتضن البحرين مصانع محلية للروبوتات البشرية، بل تكمن ميزتها التنافسية في سياسة «السحابة أولاً» والذكاء الاصطناعي المالي ومنطقة AWS البحرين.",
+      "intro_en": [
+        "Embodied AI and humanoid robotics are not domestically manufactured in Bahrain. As an agile island financial and cloud hub, Bahrain has deliberately concentrated its national AI investments on software, fintech, public-sector generative AI, and hyperscale cloud infrastructure.",
+        "The Information & eGovernment Authority (iGA) pioneered the GCC's Cloud-First Policy, anchored by AWS Middle East (Bahrain) Region (`me-south-1`), which expanded to launch Amazon Bedrock generative AI services in partnership with iGA.",
+        "Any near-term physical or embodied AI deployments in Bahrain are expected to come via imported industrial inspection, port automation, or hospitality service pilots rather than domestic hardware manufacturing."
+      ],
+      "intro_ar": [
+        "لا توجد صناعة محلية للروبوتات البشرية أو الذكاء الاصطناعي المجسّد في مملكة البحرين؛ إذ اختارت المملكة بوعي تركيز استثماراتها في الذكاء الاصطناعي البرمجي والتقنية المالية والحوسبة السحابية.",
+        "وقادت هيئة المعلومات والحكومة الإلكترونية (iGA) سياسة «السحابة أولاً» في الخليج، مدعومة بمنطقة AWS الشرق الأوسط (البحرين) التي أطلقت خدمات Amazon Bedrock للذكاء الاصطناعي التوليدي بالشراكة مع الهيئة.",
+        "ويُتوقع أن تقتصر تطبيقات الذكاء الفيزيائي في البحرين على المدى القريب على الأنظمة الصناعية والمينائية والخدمية المستوردة."
+      ],
+      "columns_en": [
+        "Ecosystem Pillar",
+        "Role",
+        "Location",
+        "Status"
+      ],
+      "columns_ar": [
+        "الركيزة",
+        "الدور",
+        "الموقع",
+        "الوضع الحالي"
+      ],
+      "entries": [
+        {
+          "name_en": "Information & eGovernment Authority (iGA) — Cloud-First & AI",
+          "name_ar": "هيئة المعلومات والحكومة الإلكترونية (iGA)",
+          "cols_en": [
+            "National Cloud-First Policy & public-sector AI governance",
+            "Isa Town / Manama",
+            "Active national digital authority"
+          ],
+          "cols_ar": [
+            "سياسة السحابة أولاً وحوكمة الذكاء الاصطناعي الحكومي",
+            "مدينة عيسى / المنامة",
+            "جهة رقمية وطنية فاعلة"
+          ],
+          "url": "https://www.iga.gov.bh/"
+        },
+        {
+          "name_en": "AWS Middle East (Bahrain) Region & Amazon Bedrock",
+          "name_ar": "منطقة AWS الشرق الأوسط (البحرين) وAmazon Bedrock",
+          "cols_en": [
+            "First hyperscale cloud region in the Middle East + generative AI platform",
+            "Bahrain (me-south-1)",
+            "Live since 2019; Bedrock launched with iGA"
+          ],
+          "cols_ar": [
+            "أول منطقة سحابية كبرى في الشرق الأوسط ومنصة ذكاء توليدي",
+            "البحرين (me-south-1)",
+            "تعمل منذ 2019 مع إطلاق Bedrock بالشراكة مع iGA"
+          ],
+          "url": "https://www.iga.gov.bh/en/article/aws-bahrain-launches-amazon-bedrock-in-partnership-with-information-and-egovernment-authority"
+        },
+        {
+          "name_en": "Bahrain FinTech Bay & EDB Tech Ecosystem",
+          "name_ar": "خليج البحرين للتقنية المالية ومجلس التنمية الاقتصادية",
+          "cols_en": [
+            "Applied AI startup incubation (primarily financial & enterprise AI)",
+            "Manama",
+            "Active regional fintech & AI hub"
+          ],
+          "cols_ar": [
+            "احتضان شركات التقنية المالية والذكاء الاصطناعي المؤسسي",
+            "المنامة",
+            "مركز إقليمي نشط للتقنية المالية"
+          ],
+          "url": "https://www.bahrainfintechbay.com/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Software & Cloud First",
+          "text": "Bahrain's comparative advantage in AI is regulatory agility, open banking, and low-latency AWS cloud compute rather than robotics hardware manufacturing."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "الأولوية للبرمجيات والسحابة",
+          "text": "تكمن الميزة التنافسية للبحرين في المرونة التنظيمية والمصرفية المفتوحة والحوسبة السحابية عبر AWS."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "iGA Bahrain — AWS Bahrain Launches Amazon Bedrock",
+          "title_ar": "هيئة المعلومات والحكومة الإلكترونية — إطلاق Amazon Bedrock في البحرين",
+          "url": "https://www.iga.gov.bh/en/article/aws-bahrain-launches-amazon-bedrock-in-partnership-with-information-and-egovernment-authority",
+          "org": "iGA Bahrain"
+        }
+      ]
+    },
+    "lab-grown-diamonds": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Natural-pearl capital, DANAT lab & Decree 10/1990",
+      "short_blurb_ar": "دليل سياقي · عاصمة اللؤلؤ الطبيعي ومعهد دانات",
+      "meta_desc_en": "Honest context guide to lab-grown diamonds and gemstones in Bahrain: DANAT gemological institute, Jewellery Arabia, natural pearl protection law (Decree No. 10 of 1990), and MOIC disclosure rules.",
+      "meta_desc_ar": "دليل سياقي حول الألماس المزروع مخبرياً والأحجار الكريمة في البحرين: معهد دانات، معرض الجواهر العربية، وقانون حماية اللؤلؤ الطبيعي.",
+      "context_note_en": "Editorial note: Bahrain is historically the Gulf's natural-pearl capital (where cultured pearls are banned by law) and hosts Jewellery Arabia each November. Lab-grown diamonds are a very small niche, while DANAT provides world-class gemstone and diamond testing in Manama.",
+      "context_note_ar": "ملاحظة تحريرية: تُعد البحرين تاريخياً عاصمة اللؤلؤ الطبيعي في الخليج (مع حظر قانوني للؤلؤ المزروع) وتستضيف معرض الجواهر العربية سنوياً. يظل الألماس المزروع مخبرياً شريحة محدودة جداً، فيما يوفّر معهد دانات فحوصات عالمية للأحجار الكريمة والألماس.",
+      "intro_en": [
+        "Bahrain's jewellery identity is uniquely anchored by natural Arabian Gulf pearls and the annual Jewellery Arabia exhibition at Exhibition World Bahrain—one of the Middle East's most prestigious luxury watch and natural-diamond trade shows. Under Legislative Decree No. 10 of 1990, Bahrain strictly prohibits the commercial import and sale of cultured pearls to protect its natural pearling heritage.",
+        "For diamonds, Bahrain's fine-jewellery buyers strongly favour natural diamonds and hallmarked 21K gold. Lab-grown diamonds are not illegal, but they occupy a very small retail niche and must be transparently disclosed on invoices under Ministry of Industry and Commerce (MOIC) Precious Metals & Gemstones Testing regulations.",
+        "Bahrain also hosts DANAT (the Bahrain Institute for Pearls & Gemstones), a globally respected laboratory in Manama offering independent testing for natural pearls, natural diamonds, and synthetic/lab-grown diamond screening."
+      ],
+      "intro_ar": [
+        "ترتبط هوية المجوهرات في البحرين تاريخياً باللؤلؤ الطبيعي ومعرض «الجواهر العربية» السنوي في مركز البحرين العالمي للمعارض. وبموجب المرسوم بقانون رقم 10 لسنة 1990، يُحظر استيراد وتداول اللؤلؤ المزروع تجارياً حمايةً لإرث اللؤلؤ البحريني.",
+        "أما في سوق الألماس، فيفضل المشترون الألماس الطبيعي والذهب عيار 21 المدموغ؛ ولا يُعد الألماس المزروع مخبرياً محظوراً لكنه محدود التداول جداً ويخضع لإفصاح إلزامي صريح وفق لوائح وزارة الصناعة والتجارة.",
+        "كما تحتضن المنامة معهد البحرين للؤلؤ والأحجار الكريمة (دانات)، أحد أبرز المختبرات العالمية لفحص اللؤلؤ الطبيعي والألماس والتمييز بين الطبيعي والمخبري."
+      ],
+      "columns_en": [
+        "Institution / Event",
+        "Role in Bahrain's Gemstone Sector",
+        "Location",
+        "Key Note"
+      ],
+      "columns_ar": [
+        "الجهة / الفعالية",
+        "الدور في قطاع الأحجار الكريمة",
+        "الموقع",
+        "ملاحظة أساسية"
+      ],
+      "entries": [
+        {
+          "name_en": "DANAT (Bahrain Institute for Pearls & Gemstones)",
+          "name_ar": "معهد البحرين للؤلؤ والأحجار الكريمة (دانات)",
+          "cols_en": [
+            "World-Leading Pearl & Diamond Testing Lab",
+            "Bahrain World Trade Center, Manama",
+            "Independent certification of natural pearls, coloured stones & natural vs. lab-grown diamonds"
+          ],
+          "cols_ar": [
+            "مختبر عالمي لفحص اللؤلؤ والألماس",
+            "مركز البحرين التجاري العالمي، المنامة",
+            "فحص وتوثيق مستقل للؤلؤ الطبيعي والأحجار الكريمة والتمييز بين الألماس الطبيعي والمخبري"
+          ],
+          "url": "https://www.danat.bh/"
+        },
+        {
+          "name_en": "Jewellery Arabia",
+          "name_ar": "معرض الجواهر العربية (Jewellery Arabia)",
+          "cols_en": [
+            "Premier Annual Luxury Jewellery Exhibition",
+            "Exhibition World Bahrain, Sakhir · November",
+            "Hundreds of global haute-joaillerie, watch & natural-diamond houses"
+          ],
+          "cols_ar": [
+            "المعرض السنوي الأبرز للمجوهرات والساعات",
+            "مركز البحرين العالمي للمعارض، الصخير · نوفمبر",
+            "يجمع مئات دور المجوهرات الراقية والساعات والألماس الطبيعي عالمياً"
+          ],
+          "url": "https://www.jewelleryarabia.com/"
+        },
+        {
+          "name_en": "MOIC — Precious Metals & Gemstones Testing Directorate",
+          "name_ar": "وزارة الصناعة والتجارة — إدارة فحص المعادن والأحجار الكريمة",
+          "cols_en": [
+            "Assay, Hallmarking & Decree 10/1990 Enforcement",
+            "Manama",
+            "Enforces gold hallmarking, cultured-pearl ban & truthful gemstone disclosure"
+          ],
+          "cols_ar": [
+            "الفحص والدمغ وتطبيق مرسوم 10/1990",
+            "المنامة",
+            "تتولى دمغ المعادن الثمينة وتطبيق حظر اللؤلؤ المزروع والرقابة على الفواتير"
+          ],
+          "url": "https://www.moic.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Cultured Pearl Ban (Decree No. 10/1990)",
+          "text": "Bahrain prohibits the commercial trade and import of cultured pearls; every pearl sold legally in Bahrain must be natural."
+        },
+        {
+          "title": "Independent Diamond Screening at DANAT",
+          "text": "Buyers in Bahrain can submit loose or mounted diamonds to DANAT in Manama to verify natural vs. lab-grown origin."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "حظر اللؤلؤ المزروع (مرسوم 10/1990)",
+          "text": "يحظر القانون البحريني استيراد وتداول اللؤلؤ المزروع تجارياً؛ ويجب أن يكون كل لؤلؤ مباع في المملكة طبيعياً."
+        },
+        {
+          "title": "الفحص المستقل لدى دانات",
+          "text": "يمكن للمشترين فحص الألماس لدى معهد دانات بالمنامة للتحقق من كونه طبيعياً أم مزروعاً مخبرياً."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "DANAT — Bahrain Institute for Pearls & Gemstones",
+          "title_ar": "معهد البحرين للؤلؤ والأحجار الكريمة (دانات)",
+          "url": "https://www.danat.bh/",
+          "org": "DANAT"
+        },
+        {
+          "title_en": "FAOLEX — Bahrain Legislative Decree No. 10 of 1990 (Pearls & Precious Stones)",
+          "title_ar": "المرسوم بقانون رقم 10 لسنة 1990 بشأن الرقابة على اللؤلؤ والأحجار الكريمة",
+          "url": "https://www.fao.org/faolex/en/documents/LEX-FAOC072202/legislative-decree-no-10-of-1990-concerning-the-control-on-p-bhr-1990",
+          "org": "FAOLEX"
+        }
+      ]
+    },
+    "sovereign-ai": {
+      "short_blurb_en": "5 national pillars · AWS me-south-1, Bedrock, iGA & PDPL",
+      "short_blurb_ar": "5 ركائز وطنية · AWS البحرين وBedrock وiGA وقانون حماية البيانات",
+      "meta_desc_en": "Verified guide to sovereign AI and cloud governance in Bahrain: AWS Middle East (Bahrain) Region, Amazon Bedrock with iGA, Personal Data Protection Law (Law No. 30 of 2018), and CBB.",
+      "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي وحوكمة السحابة في البحرين: منطقة AWS البحرين، Amazon Bedrock مع iGA، وقانون حماية البيانات الشخصية رقم 30 لسنة 2018.",
+      "intro_en": [
+        "Bahrain was the first country in the Middle East to adopt a formal national Cloud-First Policy and host a global hyperscale cloud region—AWS Middle East (Bahrain) (`me-south-1`), launched in 2019. Rather than building a standalone sovereign LLM, Bahrain's sovereign AI model emphasises in-country cloud data residency, modern data-protection law, and regulated financial/public-sector AI.",
+        "The Information & eGovernment Authority (iGA) partnered with AWS to launch Amazon Bedrock generative AI services inside the Bahrain region, enabling ministries and enterprises to run foundation models without data leaving the Kingdom.",
+        "Data sovereignty and privacy are anchored by Bahrain's Personal Data Protection Law (PDPL, Law No. 30 of 2018), enforced by the Personal Data Protection Authority (PDPA), alongside the Data Jurisdiction Law (Law No. 56 of 2018) enabling cloud-hosted foreign data to be governed under its home jurisdiction."
+      ],
+      "intro_ar": [
+        "كانت مملكة البحرين أول دولة في الشرق الأوسط تعتمد سياسة وطنية رسمية لـ «السحابة أولاً» وتستضيف منطقة سحابية عالمية كبرى عبر منطقة AWS الشرق الأوسط (البحرين) منذ عام 2019. ويرتكز نموذج الذكاء الاصطناعي السيادي في البحرين على توطين البيانات داخل المملكة والتشريعات المتقدمة وتطبيقات القطاع العام والمالي.",
+        "وقد أطلقت هيئة المعلومات والحكومة الإلكترونية (iGA) بالشراكة مع AWS خدمات Amazon Bedrock للذكاء الاصطناعي التوليدي داخل منطقة البحرين، مما يتيح تشغيل النماذج المتقدمة مع بقاء البيانات داخل حدود المملكة.",
+        "ويحمي سيادة البيانات قانون حماية البيانات الشخصية (القانون رقم 30 لسنة 2018) تحت إشراف هيئة حماية البيانات الشخصية، إلى جانب القانون رقم 56 لسنة 2018 الخاص بتقديم خدمات الحوسبة السحابية لأطراف أجنبية."
+      ],
+      "columns_en": [
+        "Authority / Infrastructure",
+        "Layer",
+        "Operator",
+        "Verified Scope"
+      ],
+      "columns_ar": [
+        "الجهة / البنية التحتية",
+        "الطبقة",
+        "المشغّل",
+        "النطاق الموثّق"
+      ],
+      "entries": [
+        {
+          "name_en": "AWS Middle East (Bahrain) Region (me-south-1) & Amazon Bedrock",
+          "name_ar": "منطقة AWS الشرق الأوسط (البحرين) وAmazon Bedrock",
+          "cols_en": [
+            "In-Country Hyperscale Cloud & GenAI",
+            "Amazon Web Services / iGA partnership",
+            "3 Availability Zones in Bahrain; hosts Amazon Bedrock for local sovereign GenAI workloads"
+          ],
+          "cols_ar": [
+            "سحابة كبرى داخل المملكة وذكاء توليدي",
+            "AWS / شراكة هيئة iGA",
+            "3 نطاقات توافر في البحرين؛ تستضيف Amazon Bedrock لتطبيقات الذكاء التوليدي محلياً"
+          ],
+          "url": "https://www.iga.gov.bh/en/article/aws-bahrain-launches-amazon-bedrock-in-partnership-with-information-and-egovernment-authority"
+        },
+        {
+          "name_en": "Information & eGovernment Authority (iGA)",
+          "name_ar": "هيئة المعلومات والحكومة الإلكترونية (iGA)",
+          "cols_en": [
+            "National Cloud-First & AI Strategy",
+            "Government of Bahrain",
+            "Leads national digital transformation, government cloud migration & AI governance"
+          ],
+          "cols_ar": [
+            "سياسة السحابة أولاً واستراتيجية الذكاء الاصطناعي",
+            "حكومة مملكة البحرين",
+            "تقود التحول الرقمي الوطني والانتقال السحابي وحوكمة الذكاء الاصطناعي الحكومي"
+          ],
+          "url": "https://www.iga.gov.bh/"
+        },
+        {
+          "name_en": "Personal Data Protection Authority (PDPA — Law No. 30/2018)",
+          "name_ar": "هيئة حماية البيانات الشخصية (قانون 30 لسنة 2018)",
+          "cols_en": [
+            "Data Privacy & Sovereignty Regulator",
+            "Ministry of Justice / PDPA Bahrain",
+            "Enforces Bahrain's GDPR-aligned Personal Data Protection Law and cross-border transfer rules"
+          ],
+          "cols_ar": [
+            "تنظيم خصوصية وسيادة البيانات",
+            "هيئة حماية البيانات الشخصية",
+            "تطبّق قانون حماية البيانات الشخصية وضوابط نقل البيانات عبر الحدود"
+          ],
+          "url": "https://www.pdp.gov.bh/"
+        },
+        {
+          "name_en": "Bahrain Cloud Data Jurisdiction Law (Law No. 56 of 2018)",
+          "name_ar": "قانون خدمات الحوسبة السحابية لأطراف أجنبية (56/2018)",
+          "cols_en": [
+            "Sovereign Cloud Legal Innovation",
+            "Kingdom of Bahrain",
+            "Allows foreign entities hosting data in Bahraini data centres to apply their home-country data laws"
+          ],
+          "cols_ar": [
+            "تشريع مبتكر للحوسبة السحابية السيادية",
+            "مملكة البحرين",
+            "يتيح للجهات الأجنبية المستضافة في مراكز بيانات البحرين تطبيق قوانين بلدانها على بياناتها"
+          ],
+          "url": "https://www.bahrainedb.com/"
+        },
+        {
+          "name_en": "National Cyber Security Centre (NCSC Bahrain)",
+          "name_ar": "المركز الوطني للأمن السيبراني — البحرين",
+          "cols_en": [
+            "National Cyber Resilience",
+            "NCSC Bahrain",
+            "Sets national cybersecurity standards for critical infrastructure, cloud & AI systems"
+          ],
+          "cols_ar": [
+            "الأمن السيبراني الوطني",
+            "المركز الوطني للأمن السيبراني",
+            "يضع معايير الأمن السيبراني للبنية التحتية الحساسة والأنظمة السحابية"
+          ],
+          "url": "https://www.ncsc.gov.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "First Middle East Hyperscale Cloud Region",
+          "text": "AWS launched its Middle East (Bahrain) Region in 2019, followed by local Amazon Bedrock generative AI availability with iGA."
+        },
+        {
+          "title": "PDPL & Cloud Sovereignty Laws",
+          "text": "Bahrain pairs Law No. 30 of 2018 (PDPL) with Law No. 56 of 2018 (Cloud Data Jurisdiction) to attract regional cloud workloads."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "أول منطقة سحابية كبرى في الشرق الأوسط",
+          "text": "أطلقت AWS منطقتها في البحرين عام 2019، وتبعها إطلاق Amazon Bedrock بالتعاون مع iGA."
+        },
+        {
+          "title": "تكامل تشريعات البيانات والسحابة",
+          "text": "تجمع البحرين بين قانون حماية البيانات الشخصية (30/2018) وقانون الحوسبة السحابية للأطراف الأجنبية (56/2018)."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "iGA Bahrain — AWS Bahrain Launches Amazon Bedrock",
+          "title_ar": "هيئة المعلومات والحكومة الإلكترونية — إطلاق Amazon Bedrock في البحرين",
+          "url": "https://www.iga.gov.bh/en/article/aws-bahrain-launches-amazon-bedrock-in-partnership-with-information-and-egovernment-authority",
+          "org": "iGA Bahrain"
+        },
+        {
+          "title_en": "Personal Data Protection Authority Bahrain (PDPA)",
+          "title_ar": "هيئة حماية البيانات الشخصية — البحرين",
+          "url": "https://www.pdp.gov.bh/",
+          "org": "PDPA Bahrain"
+        }
+      ]
+    },
+    "camel-racing": {
+      "is_context_page": true,
+      "short_blurb_en": "Context guide · Royal Camel Farm & Gulf heritage (horse racing leads)",
+      "short_blurb_ar": "دليل سياقي · مزرعة الجمال الملكية وتفوّق سباقات الخيل في البحرين",
+      "meta_desc_en": "Honest context guide to camel heritage and racing in Bahrain: Royal Camel Farm in Janabiyah, limited domestic camel racing compared to horse racing at Rashid Equestrian Club, and GCC context.",
+      "meta_desc_ar": "دليل سياقي حول تراث الإبل وسباقات الهجن في البحرين: مزرعة الجمال الملكية بالجنبية، ومحدودية سباقات الهجن مقارنة بسباقات الخيل والفروسية.",
+      "context_note_en": "Editorial note: Because Bahrain is a compact island without vast desert tracks, organised competitive camel racing is minimal compared to Qatar, Saudi Arabia, the UAE, or Oman—Bahrain's premier animal-racing heritage is thoroughbred and Arabian horse racing. This guide documents what genuinely exists for camel heritage on the island.",
+      "context_note_ar": "ملاحظة تحريرية: نظراً للطبيعة الجغرافية المدمجة للبحرين كجزيرة، فإن سباقات الهجن التنافسية محدودة للغاية مقارنة بقطر والسعودية والإمارات وعُمان، حيث تتصدر سباقات الخيل والفروسية المشهد الرياضي التراثي. توثّق هذه الصفحة ما يوجد فعلياً من تراث الإبل في البحرين.",
+      "intro_en": [
+        "While camels are part of Bahrain's broader Arabian heritage, the island kingdom does not host large-scale professional camel racing circuits comparable to Al Shahaniya (Qatar), Al Marmoom (UAE), or Taif (Saudi Arabia). Bahrain's signature heritage racing sport is horse racing—anchored by the Rashid Equestrian & Horseracing Club and the Bahrain Royal Equestrian and Endurance Federation (BREEF).",
+        "For visitors interested in Bahrain's camel heritage, the main verified destination is the Royal Camel Farm in Janabiyah (Northern Governorate), home to hundreds of Arabian camels maintained under royal patronage and open free to the public.",
+        "Bahraini camel owners and heritage enthusiasts who compete in large-scale camel racing typically participate in neighbouring Saudi Arabia's Eastern Province, Qatar, or UAE winter festivals."
+      ],
+      "intro_ar": [
+        "رغم حضور الإبل في التراث العربي والخليجي للبحرين، لا تضم المملكة ميادين سباقات هجن احترافية كبرى على غرار الشحانية في قطر أو المرموم في الإمارات أو الطائف في السعودية؛ بل تتصدر سباقات الخيل والقدرة الفروسية المشهد التراثي عبر نادي راشد للفروسية والاتحاد الملكي للفروسية وسباقات القدرة.",
+        "وتُعد «مزرعة الجمال الملكية» في منطقة الجنبية الوجهة الرئيسية الموثقة للتعرف على الإبل العربية في البحرين، وهي مفتوحة مجاناً للزوار.",
+        "أما ملاك الهجن البحرينيون المشاركون في السباقات الكبرى فيشاركون عادةً في المهرجانات الخليجية في السعودية وقطر والإمارات."
+      ],
+      "columns_en": [
+        "Destination / Body",
+        "Category",
+        "Location",
+        "Verified Details"
+      ],
+      "columns_ar": [
+        "الوجهة / الجهة",
+        "الفئة",
+        "الموقع",
+        "التفاصيل الموثّقة"
+      ],
+      "entries": [
+        {
+          "name_en": "Royal Camel Farm (Janabiyah)",
+          "name_ar": "مزرعة الجمال الملكية (الجنبية)",
+          "cols_en": [
+            "Camel Heritage Sanctuary",
+            "Janabiyah, Northern Governorate",
+            "Home to hundreds of Arabian camels; free public visiting hours for families & tourists"
+          ],
+          "cols_ar": [
+            "محمية ومزرعة تراثية للإبل",
+            "الجنبية، المحافظة الشمالية",
+            "تضم مئات من الإبل العربية ومفتوحة مجاناً لزيارات العائلات والسياح"
+          ],
+          "url": "https://www.bahrain.com/"
+        },
+        {
+          "name_en": "Rashid Equestrian & Horseracing Club (REHC)",
+          "name_ar": "نادي راشد للفروسية وسباق الخيل",
+          "cols_en": [
+            "Bahrain's Premier Heritage Racing Venue (Horses)",
+            "Sakhir, Southern Bahrain",
+            "Organises Bahrain's flagship winter thoroughbred & Arabian horse racing season"
+          ],
+          "cols_ar": [
+            "الميدان التراثي الرئيسي للسباقات (الخيل)",
+            "الصخير، جنوب البحرين",
+            "ينظم موسم سباقات الخيل الأصيلة والمهجنة وكأس البحرين الدولي"
+          ],
+          "url": "https://www.bahrainturfclub.com/"
+        },
+        {
+          "name_en": "Bahrain Royal Equestrian and Endurance Federation (BREEF)",
+          "name_ar": "الاتحاد الملكي للفروسية وسباقات القدرة",
+          "cols_en": [
+            "National Endurance & Equestrian Federation",
+            "Bahrain International Endurance Village, Sakhir",
+            "Oversees Bahrain's internationally acclaimed desert endurance riding championships"
+          ],
+          "cols_ar": [
+            "الاتحاد الوطني للفروسية والقدرة",
+            "قرية البحرين الدولية للقدرة، الصخير",
+            "يشرف على بطولات سباقات القدرة الصحراوية الشهيرة في البحرين"
+          ],
+          "url": "https://www.breef.bh/"
+        }
+      ],
+      "facts_en": [
+        {
+          "title": "Why Horse Racing Leads in Bahrain",
+          "text": "Bahrain's compact island geography naturally favoured thoroughbred and Arabian horse breeding and endurance riding over multi-kilometre desert camel racetracks."
+        },
+        {
+          "title": "Regional Camel Racing Access",
+          "text": "Visitors in Bahrain wishing to attend major camel racing can easily travel across the King Fahd Causeway to Saudi Arabia's Eastern Province or fly 40 minutes to Doha (Al Shahaniya)."
+        }
+      ],
+      "facts_ar": [
+        {
+          "title": "ريادة الفروسية في البحرين",
+          "text": "ساهمت الطبيعة الجغرافية المدمجة للبحرين في تركيز الرياضات التراثية على سباقات الخيل والقدرة."
+        },
+        {
+          "title": "الوصول لسباقات الهجن الإقليمية",
+          "text": "يمكن للراغبين بمشاهدة سباقات الهجن الكبرى التوجه بسهولة إلى المنطقة الشرقية السعودية عبر جسر الملك فهد أو إلى الشحانية في قطر."
+        }
+      ],
+      "sources": [
+        {
+          "title_en": "Bahrain Tourism (bahrain.com) — Royal Camel Farm & Heritage",
+          "title_ar": "هيئة البحرين للسياحة — مزرعة الجمال الملكية والتراث",
+          "url": "https://www.bahrain.com/",
+          "org": "BTEA"
+        },
+        {
+          "title_en": "Bahrain Royal Equestrian and Endurance Federation (BREEF)",
+          "title_ar": "الاتحاد الملكي للفروسية وسباقات القدرة",
+          "url": "https://www.breef.bh/",
+          "org": "BREEF"
+        }
+      ]
+    }
+  }
+}
