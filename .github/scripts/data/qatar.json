@@ -58,7 +58,10 @@
             "شوێنەواری جیهانیی یونیسکۆ",
             "ئەل شامال (شەوای قەتەر)",
             "نووسراو 2013؛ شارۆچکەی مرواری مێژوویی سەدەی ١٨-١٩ و قەڵای ١٩٣٨"
-          ]
+          ],
+          "name_fr": "Site archéologique d'Al Zubarah",
+          "name_tr": "Al Zubarah Arkeolojik Sitesi",
+          "name_ckb": "شوێنەواری ئەلبوڕاح"
         },
         {
           "name_en": "National Museum of Qatar (NMoQ)",
@@ -88,7 +91,10 @@
             "مۆزەخانەی نیشتمانی",
             "کۆڕنیشی دوحە",
             "دیزاینکراوی ژان نوڤڵ لە دەوری کۆشکی چاککراوەی شێخ عەبدوڵڵا بن جاسم ئەل تانی"
-          ]
+          ],
+          "name_fr": "Musée national du Qatar (NMOQ)",
+          "name_tr": "Katar Ulusal Müzesi (NMOQ)",
+          "name_ckb": "مۆزەخانەی نیشتمانی قەتەر (NMOQ)"
         },
         {
           "name_en": "Museum of Islamic Art (MIA)",
@@ -118,7 +124,10 @@
             "مۆزەخانەی هونەر و میراتی",
             "کۆڕنیشی دوحە",
             "دیزاینکراوی ئی.م.پێی؛ 1400 ساڵ هونەرێکی ئیسلامی لە سێ قەزا"
-          ]
+          ],
+          "name_fr": "Musée d'art islamique (MIA)",
+          "name_tr": "İslam Sanatı Müzesi (MIA)",
+          "name_ckb": "مۆزەخانەی هونەری ئیسلامی (MIA)"
         },
         {
           "name_en": "Msheireb Museums",
@@ -148,7 +157,10 @@
             "خانوو مێژووییەکان (4)",
             "شاری مشیرب ناوەندی دهۆک",
             "بن جەلموود، کۆمپانیای محەمەد بن جاسم و ماڵەکانی میراتی ڕادوانی"
-          ]
+          ],
+          "name_fr": "Musées de Msheireb",
+          "name_tr": "Msheireb Müzeleri",
+          "name_ckb": "مۆزەخانەکانی مشیریب"
         },
         {
           "name_en": "Souq Waqif",
@@ -178,7 +190,10 @@
             "بازاڕی مێژوویی",
             "ناوەندی دهۆک",
             "بازاری نەریتوی قەتەری بۆ میوە و دەزگاو و فاکۆنی و دەستی دەستی گەڕێندرا"
-          ]
+          ],
+          "name_fr": "Souq Waqif",
+          "name_tr": "Souq Waqif",
+          "name_ckb": "سوق وەقیف"
         },
         {
           "name_en": "Katara Cultural Village",
@@ -208,7 +223,10 @@
             "ناوچەی کولتووری",
             "وێست بەی / دهۆک",
             "ئامفیتیاتێر، مزگەوتە نەریتیە، گالری و فێستیڤاڵی ساڵانەی دۆ"
-          ]
+          ],
+          "name_fr": "Village culturel de Katara",
+          "name_tr": "Katara Kültür Kenti",
+          "name_ckb": "گوندێکی کولتووری کەتارا"
         },
         {
           "name_en": "Barzan Towers",
@@ -238,7 +256,10 @@
             "کۆڕەکانی مێژوویی",
             "ئوم سالال محەمەد",
             "تاوەرەکانی چاودێری بەرگری و ئەستێروناسی سەرەتای سەدەی بیستەم"
-          ]
+          ],
+          "name_fr": "Tour de Barzan",
+          "name_tr": "Barzan Kuleleri",
+          "name_ckb": "تاوەرەکانی بارزان"
         },
         {
           "name_en": "Al Koot Fort (Doha Fort)",
@@ -268,7 +289,10 @@
             "قەڵای مێژوویی",
             "سوق وەقیف، دهۆک",
             "لە ساڵی ١٩٢٧ دروستکرا؛ قەڵای سەربازیی چاککراو کە سەرووی سوق وەقیفە"
-          ]
+          ],
+          "name_fr": "Fort Al Koot (fort de Doha)",
+          "name_tr": "Al Koot Kalesi (Doha Kalesi)",
+          "name_ckb": "قەڵای ئەل کوت (قەڵای دهۆک)"
         },
         {
           "name_en": "Sheikh Faisal Bin Qassim Al Thani Museum",
@@ -298,7 +322,10 @@
             "مۆزەخانەی میراتە تایبەتەکان",
             "ئەل شاهینیا",
             "زیاتر لە ١٥ هەزار کەلوپەل کە سەر بە میراتی قەتەر، هونەری ئیسلامی و ئۆتۆمبێلی کلاسیک"
-          ]
+          ],
+          "name_fr": "Musée du cheikh Faisal Bin Qassim Al Thani",
+          "name_tr": "Şeyh Faisal Bin Qassim Al Thani Müzesi",
+          "name_ckb": "مۆزەخانەی شێخ فەیسەڵ بن قاسم ئەل تانی"
         },
         {
           "name_en": "Mathaf: Arab Museum of Modern Art",
@@ -328,7 +355,10 @@
             "مۆزەخانەی هونەری نوێ",
             "شاری پەروەردە، ئەل ڕەیان",
             "تایبەت بە هونەری مۆدێرن و هاوچەرخ لە جیهانی عەرەبی"
-          ]
+          ],
+          "name_fr": "Mathaf: Musée arabe d'art moderne",
+          "name_tr": "Mathaf: Arap Modern Sanat Müzesi",
+          "name_ckb": "ماتاف: مۆزەخانەی عەرەبی هونەری نوێ"
         }
       ],
       "facts_en": [
@@ -482,6 +512,21 @@
           "title": "گەیشتن بە سەردانیکەر",
           "text": "زۆربەی شوێنەکانی مۆزەخانەکانی قەتەر رێگەی چوونە ژوورەوەی خۆڕایی بۆ دانیشتوانی قەتەر و فرۆشتنی بلیتی هاتوچۆ لە ئینتەرنێت بۆ سەردانیکەرانی نێودەوڵەتی پێشکەش دەکەن."
         }
+      ],
+      "intro_fr": [
+        "L'identité culturelle du Qatar est ancrée dans son histoire maritime de plongée en perles, ses traditions bédouines du désert et ses études islamiques.",
+        "Le seul site du patrimoine mondial de l'UNESCO du pays, le site archéologique d'Al Zubarah sur la côte nord-ouest, préserve une ville côtière fortifiée du 18ème et 19ème siècle qui a prospéré comme centre de perle et de commerce du Golfe. À Doha, l'architecture traditionnelle qatarienne et le commerce vivant se rencontrent à Souq Waqif, tandis que les musées Msheireb occupent quatre maisons du patrimoine restaurées dans le cœur historique de la capitale.",
+        "Les principaux monuments architecturaux - y compris le Musée d'art islamique d'I. M. Pei et le Musée national du Qatar de Jean Nouvel - présentent l'histoire du Qatar aux visiteurs internationaux aux côtés d'institutions axées sur la communauté telles que le village culturel de Katara et le musée privé Sheikh Faisal Bin Qassim Al Thani."
+      ],
+      "intro_tr": [
+        "Katar'ın kültürel kimliği deniz inci dalış tarihi, çöl bedevi gelenekleri ve İslam bilimselliği ile bağlanmıştır.",
+        "Ülkenin tek UNESCO Dünya Mirası alanı olan kuzeybatı kıyısında bulunan Al Zubarah Arkeolojik Alanı, Körfez Mücevherleri ve Ticaret Merkezi olarak gelişen 18. ve 19. yüzyıllarda surlu bir kıyı kasabasını koruyor. Doha'da geleneksel Katar mimarisi ve canlı ticaret Souq Waqif'da buluşurken, Msheireb Müzeler başkentin tarihi kalbinde onarılmış dört miras evini ele alıyor.",
+        "I. M. Pei'nin İslam Sanatı Müzesi ve Jean Nouvel'in Çöl gülü Ulusal Müzesi de dahil olmak üzere önemli mimari yerler, Katara Kültür Köyü ve özel Şeyh Faisal Bin Qassim Al Thani Müzesi gibi topluluk odaklı kurumlarla birlikte Qatar'ın hikayesini uluslararası ziyaretçilere sunmaktadır."
+      ],
+      "intro_ckb": [
+        "ناسنامەی فەرهەنگی قەتەر لە مێژووی هەڵکوتانی مرواری دەریایی، نەریتەکانی بیابانەکانی بێدووین و زانستە ئیسلامییەکانی خۆیدا بەستراوە. ئەمڕۆ، ئەو میراتییە لەڕێگەی تۆڕێکی مۆزەخانەکانی دەوڵەتەوە، ناوچەی مێژوویی چاککراو و شوێنەواری شوێنەواری کە لەلایەن مۆزەخانەکانی قەتەرەوە بەڕێوەدەبرێت، پارێزراوە.",
+        "تاکە شوێنەواری جیهانیی ئەو وڵاتە کە لەلایەن یونیسکۆەوە ناسراوە، شوێنەواری ئەلبوبارا لە کەناری باکووری ڕۆژئاوا، شارۆچکەی کەناری بە دیوارەکانی سەدەی ١٨ و ١٩ی هەتاوی پاراستووە کە وەک سەنتەری مرواردە و بازرگانی کەنداو گەشەی کردووە. لە دهۆکادا، تەلارسازیی ئەنماڵی قەتەری و بازرگانیی ژیان لە سوق وەقیف یەکدەگرن، لە کاتێکدا مۆزەخانەکانی مشیرب چوار ماڵی شوێنەواریی چاککراو لە ناو دڵی مێژوویی پایتەختدا دەگرن.",
+        "شوێنەوارە سەرەکییەکانی تەلارسازی - لەوانە مۆزەخانەی هونەری ئیسلامی ئی.م.پێی و مۆزەخانەی نیشتمانیی چۆڵەوانیی جەن نوڤڵ لە قەتەر - چیرۆکی قەتەریان بۆ سەردانیکەرانی نێودەوڵەتی پێشکەش دەکەن لە پاڵ دامەزراوە کە لە سەر کۆمەڵگا سەرقاڵ بوون وەک قەزای کولتووری قەتارا و مۆزەخانەی تایبەتی شێخ فەیسەڵ بن قاسم ئەل ثانی."
       ]
     },
     "international-schools": {
@@ -540,7 +585,10 @@
             "بەریتانی (EYFS بۆ ئاستی A)",
             "BSO، COBIS، HPL",
             "ئەل واجبا، دهۆک"
-          ]
+          ],
+          "name_fr": "Collège de Doha",
+          "name_tr": "Doha Üniversitesi",
+          "name_ckb": "کۆلێژی دهۆک"
         },
         {
           "name_en": "American School of Doha (ASD)",
@@ -570,7 +618,10 @@
             "دیپلۆما ئەمریکی و IB / AP",
             "NEASC, IBO",
             "ئەل سوودان، دهۆک"
-          ]
+          ],
+          "name_fr": "École américaine de Doha (ASD)",
+          "name_tr": "Doha'daki Amerikan Okulu (ASD)",
+          "name_ckb": "قوتابخانەی ئەمریکی بۆ دهۆک (ASD)"
         },
         {
           "name_en": "Sherborne Qatar",
@@ -600,7 +651,10 @@
             "بەریتانی (لە قۆناغی پێش قوتابخانە بۆ قۆناغی شەشەم)",
             "BSO، COBIS، QNSA",
             "کامپوزەکانی بنی هاژەر و مۆڵ لە قەتەر"
-          ]
+          ],
+          "name_fr": "Sherborne Qatar",
+          "name_tr": "Sherborne Katar",
+          "name_ckb": "شێربورن قەتەر"
         },
         {
           "name_en": "ACS International School Doha",
@@ -630,7 +684,10 @@
             "خوێندنی بەردەوام (PYP، MYP، DP) و خوێندنی ئامادەیی ئەمریکا",
             "IBO، NEASC، CIS",
             "ئەل خیسە، دهۆک"
-          ]
+          ],
+          "name_fr": "École internationale de l'ACS Doha",
+          "name_tr": "ACS Uluslararası Okulu Doha",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی ACS دهۆک"
         },
         {
           "name_en": "Park House English School",
@@ -660,7 +717,10 @@
             "بەریتانی (EYFS بۆ ئاستی A)",
             "BSO (باڵ بە تایبەتمەندییە نایابەکان) ، COBIS",
             "ئەبو حەموور، دهۆک"
-          ]
+          ],
+          "name_fr": "École d'anglais de Park House",
+          "name_tr": "Park House İngilizce Okulu",
+          "name_ckb": "قوتابخانەی ئینگلیزی پارک هاوس"
         },
         {
           "name_en": "Swiss International School in Qatar (SISQ)",
@@ -690,7 +750,10 @@
             "درێژەی IB (PYP، MYP، DP)",
             "ئیبۆ، CIS، پەروەردەی سوئیس",
             "ئەل لوکتا، دهۆک"
-          ]
+          ],
+          "name_fr": "École internationale suisse au Qatar (SISQ)",
+          "name_tr": "Katar'daki İsviçre Uluslararası Okulu (SISQ)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی سوئیس لە قەتەر (SISQ)"
         },
         {
           "name_en": "Qatar Academy Doha (QAD)",
@@ -720,7 +783,10 @@
             "IB Continuum (بەزگای قەتەر)",
             "ئیبۆ، سی ئای ئێس، نیاسک",
             "شاری پەروەردە، ئەل ڕەیان"
-          ]
+          ],
+          "name_fr": "Académie du Qatar Doha (QAD)",
+          "name_tr": "Qatar Akademisi Doha (QAD)",
+          "name_ckb": "ئەکادیمیای قەتەر دوحە (QAD)"
         },
         {
           "name_en": "Lycée Bonaparte",
@@ -750,7 +816,10 @@
             "پرۆگرامی نیشتمانی فەرەنسی (باکالۆری)",
             "AEFE (ئاژانس بۆ خوێندن لە دەرەوەی وڵات)",
             "وێست بەی / ئۆنائزا، دهۆک"
-          ]
+          ],
+          "name_fr": "Lycée Bonaparte",
+          "name_tr": "Lycée Bonaparte",
+          "name_ckb": "لیكسیۆ بۆناپارتی"
         },
         {
           "name_en": "Compass International School Doha",
@@ -780,7 +849,10 @@
             "دیپلومی بەریتانی (IPC/IGCSE) و IB (شمالی ئەنگلیادا)",
             "IBO، CIS، COBIS",
             "مەدینات خەلیفە، گراففا و تیمەید"
-          ]
+          ],
+          "name_fr": "École internationale du Compass Doha",
+          "name_tr": "Compass Uluslararası Okulu Doha",
+          "name_ckb": "کۆمپاس فێرگەی نێودەوڵەتی دوحە"
         },
         {
           "name_en": "Newton International Academy",
@@ -810,7 +882,10 @@
             "بەریتانی (EYFS بۆ ئاستی A)",
             "مۆڵەتی MEHE، کامبریج / Edexcel",
             "شاری باروا و سماش، دهۆک"
-          ]
+          ],
+          "name_fr": "Académie internationale de Newton",
+          "name_tr": "Newton Uluslararası Akademisi",
+          "name_ckb": "ئەکادیمیای نێونەتەوەیی نیوتن"
         }
       ],
       "facts_en": [
@@ -964,6 +1039,21 @@
           "title": "کاتی وەرگرتنی وەرگرتن",
           "text": "قوتابخانەکانی پێشەنگی دهۆک زۆر جار لیستی چاوەڕوانکردنیان هەیە؛ داواکاریی وەرگرتنی وەرزش لە مانگی ئەیلولدا بە گشتی لە نێوان مانگی ئۆکتۆبەر و کانوونی یەکەمی ساڵی خوێندنی پێشوو دەکرێتەوە."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar possède un secteur scolaire international mature concentré à Doha, Al Rayyan (y compris la ville de l'éducation) et Lusail.",
+        "Les écoles britanniques de programmes scolaires forment le plus grand segment, avec plusieurs institutions détenant le statut d'inspection des écoles britanniques à l'étranger (BSO) reconnu par le ministère britannique de l'éducation, ainsi que l'adhésion au Conseil des écoles internationales britanniques (COBIS). Les écoles américaines, internationales de baccalauréat (IB), françaises (AEFE) et bilingues de la Fondation du Qatar offrent des itinéraires établis vers les universités du monde entier.",
+        "Les parents évaluant les écoles au Qatar doivent vérifier directement auprès du bureau d'admission de chaque école l'accréditation internationale (comme l'autorisation BSO, CIS, NEASC ou IBO) et les horaires de scolarité approuvés."
+      ],
+      "intro_tr": [
+        "Katar'ın Doha, Al Rayyan (Eğitim Şehri de dahil) ve Lusail'de yoğunlaşmış olgun bir uluslararası okul sektörü vardır. Özel ve uluslararası okullar, Katar Ulusal Okul Akreditasyonu (QNSA) çerçevesini de denetleyen Eğitim ve Yüksek Eğitim Bakanlığı (MEHE) tarafından lisanslandırılır ve denetlenir.",
+        "İngiliz kurikulum okulları en büyük bölümü oluşturur. İngiltere Eğitim Bakanlığı tarafından tanınan İngiliz Okulları Yurtdışında (BSO) denetim statüsünü tutan birkaç kurum ve British International Schools Council (COBIS) üyeliği ile birlikte. Amerikan, Uluslararası Lisans (IB), Fransızca (AEFE) ve iki dilli Katar Vakfı okulları dünya çapındaki üniversitelere giden kurulmuş yollar sunmaktadır.",
+        "Katar'daki okulları değerlendiren ebeveynler, mevcut MEHE lisansını, uluslararası akreditasyonunu (BSO, CIS, NEASC veya IBO yetkisi gibi) ve onaylanmış eğitim programlarını doğrudan her okulun kabul ofisi ile kontrol etmelidir."
+      ],
+      "intro_ckb": [
+        "قەتەر کەرتی خوێندنی نێودەوڵەتی بەتەمەن هەیە کە لە دوحە، ئەل ڕەیان (بە شمول شاری پەروەردە) و لوسەیل کۆکراوە. خوێندنگەکانی تایبەت و نێودەوڵەتی لەلایەن وەزارەتی پەروەردە و خوێندنی باڵاوە مۆڵەت پێدراون و چاودێری دەکرێت، کە هەروەها چاودێری چوارچێوەی ڕەسەندنی قوتابخانەکانی نەتەوەیی قەتەر دەکات.",
+        "قوتابخانەکانی پرۆگرامی بەریتانی گەورەترین بەش پێکدەهێنن، لەگەڵ چەند دامەزراوەیەک کە خاوەنی باری پشکنینی قوتابخانەکانی بەریتانی لە دەرەوەی وڵات (BSO) کە لەلایەن وەزارەتی پەروەردەی بەریتانیا ناسراوە و ئەندامەتی ئەنجومەنی قوتابخانەکانی نێودەوڵەتی بەریتانی (COBIS) . قوتابخانەکانی ئەمریکی و نێودەوڵەتی (IB) و فەڕەنسی (AEFE) و دوو زمانەکانی دامەزراوەی قەتەر رێگاکانی دامەزراوەیی بۆ زانکۆکان لە جیهاندا پێشکەش دەکەن.",
+        "دایک و باوک کە خوێندنگە لە قەتەر هەڵسەنگێنن، پێویستە ڕاستەوخۆ لەگەڵ فەرمانگەی وەرگرتنی وەرگرتنی وەرزش لە قوتابخانەدا، مۆڵەتی MEHE، مۆڵەتی نێودەوڵەتی (وەک مۆڵەتی BSO، CIS، NEASC، یان IBO) و خشتەی خوێندن پەسەند بکرێت."
       ]
     },
     "property-communities": {
@@ -1022,7 +1112,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "کۆمپانیای یەکگرتوو بۆ گەشەپێدان (UDC)",
             "دەریاچەمینەکان، شوقە، شارۆچکە و ڤیلای نایاب"
-          ]
+          ],
+          "name_fr": "L'île de Perles et l'île de Gewan",
+          "name_tr": "Pearl Adası ve Gewan Adası",
+          "name_ckb": "دوورگەی پرڵ و دوورگەی گێوان"
         },
         {
           "name_en": "Lusail City (Fox Hills, Marina, Waterfront)",
@@ -1052,7 +1145,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "ڕۆژنامەی قەتەری",
             "شارێکی زیرەک لە باکوری دهۆکەی پـڕوانراو؛ تاوەرە نیشتەجێبوونەکان، ڤیلا و تاوەرەکانی کەتارا"
-          ]
+          ],
+          "name_fr": "La ville de Lusail (Fox Hills, Marina, Waterfront)",
+          "name_tr": "Lusail City (Fox Hills, Marina, Waterfront)",
+          "name_ckb": "شاری لوسایل (فۆکس هیڵز، مارینا، ئاوبار)"
         },
         {
           "name_en": "West Bay Lagoon (Legtaifiya)",
@@ -1082,7 +1178,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "دۆحای باکوور",
             "کۆمەڵی ڤیلای دەریاخواز لە نزیک کاتارا و مەرگ"
-          ]
+          ],
+          "name_fr": "La lagune de la baie ouest (Legtaifiya)",
+          "name_tr": "Batı Körfezi Lagonu (Legtaifiya)",
+          "name_ckb": "لاقونەی خایەناتی ڕۆژئاوا (Legtaifiya)"
         },
         {
           "name_en": "Al Kharaij (Lusail)",
@@ -1112,7 +1211,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "دیاری قەتەری / لوسایل",
             "ناوچەی نیشتەجێبوونی کەم و مامناوەندی لەگەڵ یاریگای گۆڵفی لوسایل"
-          ]
+          ],
+          "name_fr": "Al Kharaij (Lusail)",
+          "name_tr": "Al Kharaij (Lusail)",
+          "name_ckb": "ئەلخاریج (لوسایل)"
         },
         {
           "name_en": "Al Qassar (Administrative Zone 60)",
@@ -1142,7 +1244,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "دهۆک",
             "ناوچەی باڵا دیپلۆماسی و کەناری لە تەنیشت وێست بەی و کەتارا"
-          ]
+          ],
+          "name_fr": "Al Qassar (zone administrative 60)",
+          "name_tr": "Al Qassar (Administratif Bölge 60)",
+          "name_ckb": "ئەل قەسەر (سنووری ئیداری ٦٠)"
         },
         {
           "name_en": "Al Dafna (Administrative Zones 60 & 61)",
@@ -1172,7 +1277,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "دهۆک",
             "کۆریۆری کۆلکەی بازرگانی و دیپلۆماسی لە درێژایی کۆنیش"
-          ]
+          ],
+          "name_fr": "Al Dafna (zones administratives 60 et 61)",
+          "name_tr": "Al Dafna (Yönetim Bölgeleri 60 & 61)",
+          "name_ckb": "ئەلفەفنا (زۆنە ئیدارییەکان 60 و 61)"
         },
         {
           "name_en": "Onaiza (Administrative Zone 63)",
@@ -1202,7 +1310,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "دهۆک",
             "ناوچەی نیشتەجێبوونی خێزانی دامەزراو لە نزیک وێست بەی"
-          ]
+          ],
+          "name_fr": "Onaiza (zone administrative 63)",
+          "name_tr": "Onaiza (Belirli Bölge 63)",
+          "name_ckb": "Onaiza ( ناوچەی ئیداری ٦٣)"
         },
         {
           "name_en": "Al Khor Resort Area",
@@ -1232,7 +1343,10 @@
             "خاوەندارێتی ئازاد ( یاسای 16/2018)",
             "شارەوانی ئەلفۆر",
             "کۆمەڵی ئارام و نیشتەجێبوونەکانی کەناراوەکانی باکوور"
-          ]
+          ],
+          "name_fr": "Zone de villégiature Al Khor",
+          "name_tr": "Al Khor Resort Bölgesi",
+          "name_ckb": "ناوچەی ئارامگەی ئەل خور"
         },
         {
           "name_en": "Msheireb Downtown Doha",
@@ -1262,7 +1376,10 @@
             "99 ساڵان Usufruct / Leasehold",
             "موڵکەکانی Msheireb",
             "ناوچەی ئاوەدانکردنەوەی شارەکانی ناوەندی مێژوویی دوحە بە بڕوانامەی LEED"
-          ]
+          ],
+          "name_fr": "Msheireb dans le centre-ville de Doha",
+          "name_tr": "Msheireb Doha Şehri",
+          "name_ckb": "شاری مشیرب ناوەندی دهۆک"
         }
       ],
       "facts_en": [
@@ -1416,6 +1533,21 @@
           "title": "ناوی تۆمارکردن",
           "text": "خاوەندارێتی و کارەساتەکانی خاوەندارێتی لە ماڵەوە لە ڕێگەی نوسینگەی وەزارەتی دادەوە تۆمار دەکرێت (moj.gov.qa) بۆ خاوەندارێتی لە ماڵەوە کە قەتەریی نییە."
         }
+      ],
+      "intro_fr": [
+        "La propriété étrangère d'immobilier au Qatar est régie par la loi n° 16 de 2018 sur le règlement de la propriété et de l'utilisation non qatariennes de l'immobilier, ainsi que par la décision du cabinet n° 28 de 2020. Le cadre désigne neuf zones où les non-qataris peuvent acquérir la propriété totale et seize zones supplémentaires où les droits d'usufruct (leasing) de 99 ans sont disponibles.",
+        "La surveillance du marché a été renforcée avec la création de l'Autorité de réglementation immobilière (Aqarat), qui supervise la délivrance de licences aux promoteurs, les comptes de fiducie, les ventes hors régime et la résolution des litiges. Les communautés master-planifiées de l'équipage phare sont dirigées par les principaux développeurs qataris, dont la United Development Company (UDC) à The Pearl Island et à Gewan Island, le Qatar Diar à Lusail City et les propriétés Msheireb à Msheireb Downtown Doha.",
+        "Les achats immobiliers admissibles par des non-Qataris peuvent également soutenir les permis de résidence en vertu de la décision du Cabinet no 28 de 2020, sous réserve des règles actuelles de valorisation et d'admissibilité du ministère de la Justice et du ministère de l'Intérieur."
+      ],
+      "intro_tr": [
+        "Katar'da emlakların yabancı mülkiyeti, 2018'deki 16 nömrəli Emlakların Katar dışı mülkiyetinin ve kullanımının düzenlemesiyle birlikte 2020'deki 28 nömrəli Bakanlık Kararı ile birlikte 2018'de 16 nömrəli Kanun tarafından yönetilir. Çerçeve, Katar dışı insanların tam mülkiyet sahibi olabileceği dokuz alan ve 99 yıllık kullanım hakkı (kiralık) bulunan on altı ek alan belirler.",
+        "Piyasa denetimi, geliştiricilerin lisanslarını, depo hesaplarını, plan dışı satışları ve anlaşmazlık çözümü denetleyen Emlak Dairesinin (Aqarat) kurulmasıyla güçlendirilmiştir. Bayraklı master planlı topluluklar, Pearl Adası ve Gewan Adasındaki Birleşik Kalkınma Şirketi (UDC) , Lusail Şehrinde Katar Diar ve Doha'nın Msheireb Downtown'daki Msheireb Mülkleri de dahil olmak üzere önemli Katar geliştiricileri tarafından yönetilir.",
+        "Katarlı olmayanların uygun gayrimenkul satın almaları, aynı zamanda, Adalet Bakanlığı ve İçişleri Bakanlığı'nın mevcut değerlendirme ve uygunluk kurallarına tabi olarak, 2020'deki 28 numaralı Bakanlık Kararı uyarınca da ikamet izni destekleyebilir."
+      ],
+      "intro_ckb": [
+        "خاوەندارێتی بیانی لە خانوو و سامانی قەتەر بە یاسای ژمارە 16ی ساڵی 2018 لە سەر یاسای خاوەندارێتی و بەکارهێنانی خانوو و سامانی نەناسە قەتەرییەکان و بڕیاری ژمارە 28ی ساڵی 2020ی کابینەکە، بە پێی چوارچێوەی یاساکە، نۆ ناوچەی دیاری دەکرێت کە نەناسە قەتەرییەکان دەتوانن خاوەندارێتی تەواو بەدەستبهێنن و شازدە ناوچەی دیکە کە مافی 99 ساڵەی سوود وەرگرتن (کرێگرتن) هەیە.",
+        "چاودێری بازاڕ لەگەڵ دامەزراندنی دەسەڵاتی چاودێریی ئیمتیاری (Aqarat) بەهێزتر بوو، کە چاودێری مۆڵەتی دانانی خاوەن پرۆژەکان، هەژمارە کۆمەڵییەکان، فرۆشی دەرەوەی پلان و چارەسەری کێشەکان دەکات. کۆمەڵگا سەرەکییەکانی کەڵک وەرگرتن لە بەرنامەی سەرکردایەتی لەلایەن گەشەپێدەرانی گەورەی قەتەر بەڕێوەدەبرێن لەوانە کۆمپانیای یەکگرتوو بۆ گەشەپێدان (UDC) لە دوورگەی پرڵ و دوورگەی گێوان، دیاری قەتەری لە شاری لوسایل و موڵکەکانی Msheireb لە ناوەندی شاری دهۆک.",
+        "هەروەها ئەو کەسانەی کە مافی کڕینی خانوو و خانوویان هەیە لەلایەن کەسانی غەیری قەتەرەوە دەتوانن پشتگیری مۆڵەتی نیشتەجێبوون بکەن لەژێر بڕیاری کابینەی ژمارە 28 لە ساڵی 2020دا، بە گوێرەی یاساکانی ئێستای وەزارەتی داد و وەزارەتی ناوخۆ بۆ هەڵسەنگاندن و مافی نیشتەجێبوون."
       ]
     },
     "fine-dining": {
@@ -1474,7 +1606,10 @@
             "ئەستێرەیەکی میخیلین (٢٠٢٦)",
             "ئیتاڵی",
             "ڕافڵس دهۆک، تاوەرزەکانی کەتارا، لوسایل"
-          ]
+          ],
+          "name_fr": "Alba",
+          "name_tr": "Alba",
+          "name_ckb": "ئەلبا"
         },
         {
           "name_en": "IDAM by Alain Ducasse",
@@ -1504,7 +1639,10 @@
             "ئەستێرەیەکی میخیلین (ڕەوانەکراوە)",
             "زمانی فەڕەنسی و ناوەڕاست لەگەڵ ڕادەی عەرەبی",
             "مۆزەخانەی هونەری ئیسلامی، دهۆک"
-          ]
+          ],
+          "name_fr": "IDAM par Alain Ducasse",
+          "name_tr": "IDAM , Alain Ducasse",
+          "name_ckb": "IDAM لەلایەن Alain Ducasse"
         },
         {
           "name_en": "Jamavar Doha",
@@ -1534,7 +1672,10 @@
             "ئەستێرەیەکی میخیلین (ڕەوانەکراوە)",
             "هیندی",
             "شێراتۆن گراند دهۆک ریزورت، وێست بەی"
-          ]
+          ],
+          "name_fr": "Jamavar Doha",
+          "name_tr": "Jamavar Doha",
+          "name_ckb": "جەماوەر دهۆک"
         },
         {
           "name_en": "Fenyal",
@@ -1564,7 +1705,10 @@
             "بیب گوڕمان (نوو 2026)",
             "ڕۆژهەڵاتی ناوەڕاست",
             "دوورگەی گیوان، دهۆک"
-          ]
+          ],
+          "name_fr": "Les phényades",
+          "name_tr": "Fenyal",
+          "name_ckb": "فینیال"
         },
         {
           "name_en": "Mila",
@@ -1594,7 +1738,10 @@
             "بیب گوڕمان (نوو 2026)",
             "ناوەندی ناوەڕاست و لڤانتین",
             "ڕۆزوود دهۆک، لوسایل"
-          ]
+          ],
+          "name_fr": "Mila, vous avez été très bien.",
+          "name_tr": "Mila .",
+          "name_ckb": "میلا"
         },
         {
           "name_en": "Berenjak",
@@ -1624,7 +1771,10 @@
             "بیب گوڕمان (نوو 2026)",
             "فارسی",
             "دوورگەی ئال ماھا، لوسایل"
-          ]
+          ],
+          "name_fr": "Berenjak",
+          "name_tr": "Berenjak",
+          "name_ckb": "بێرنژاک"
         },
         {
           "name_en": "Baron",
@@ -1654,7 +1804,10 @@
             "بیب گوڕمان (نوو 2026)",
             "ناوەندی ناوەڕاست",
             "دهۆک"
-          ]
+          ],
+          "name_fr": "Baron",
+          "name_tr": "Baron",
+          "name_ckb": "بارۆن"
         },
         {
           "name_en": "Jiwan",
@@ -1684,7 +1837,10 @@
             "بیب گوێرمان (ڕەوانەکراوە)",
             "قەتەری هاوچەرخ و ڕۆژهەڵاتی ناوەڕاست",
             "مۆزەخانەی نیشتمانی قەتەر، دهۆک"
-          ]
+          ],
+          "name_fr": "Jeanne",
+          "name_tr": "Jiwan",
+          "name_ckb": "جیوان"
         },
         {
           "name_en": "Argan",
@@ -1714,7 +1870,10 @@
             "بیب گوێرمان (ڕەوانەکراوە)",
             "مۆرکۆن",
             "هۆتێلێکی بوتیک ئەل جەسرا، سوق وەقیف"
-          ]
+          ],
+          "name_fr": "Le groupe Argan",
+          "name_tr": "Argan",
+          "name_ckb": "ئارگان"
         },
         {
           "name_en": "Isaan",
@@ -1744,7 +1903,10 @@
             "بیب گوێرمان (ڕەوانەکراوە)",
             "تایلەندی",
             "گراند هایات دهۆک، لاگۆنەکانی وێست بەی"
-          ]
+          ],
+          "name_fr": "Les États membres",
+          "name_tr": "İsan",
+          "name_ckb": "ئیران"
         },
         {
           "name_en": "Hoppers Doha",
@@ -1774,7 +1936,10 @@
             "بیب گوێرمان (ڕەوانەکراوە)",
             "سریلانکایی و هیندی باشوور",
             "شاری مشیرب ناوەندی دهۆک"
-          ]
+          ],
+          "name_fr": "Les chasseurs de Doha",
+          "name_tr": "Hoppers Doha",
+          "name_ckb": "هاپەرز دۆحا"
         }
       ],
       "facts_en": [
@@ -1899,6 +2064,21 @@
           "title": "رزەرفێنسی و کۆدی جلوبەرگ",
           "text": "جلوبەرگی زیرەک و جوان لە شوێنی خواردنەوەی جوان لە قەتەردا ئاساییە؛ پێشوەختە حجزەکان پێشنیار دەکرێت، بەتایبەتی ئێوارەکانی پێنجشەممە تا شەممە."
         }
+      ],
+      "intro_fr": [
+        "La scène gastronomique de Doha a obtenu un classement international formel avec le lancement du Guide MICHELIN Doha, dont la deuxième édition (MICHELIN Guide Doha 2026) a été annoncée le 11 décembre 2025.",
+        "Trois restaurants détiennent une étoile Michelin dans l'édition 2026: Alba à Raffles Doha (promise en décembre 2025 sous le chef Cristhian Serraino), IDAM par Alain Ducasse au Musée d'art islamique et Jamavar au Sheraton Grand Doha. Huit restaurants détiennent la distinction Bib Gourmand pour la cuisine de qualité à des prix abordables.",
+        "Les restaurants de qualité au Qatar couvrent des lieux culturels emblématiques (le Musée d'art islamique et le Musée national du Qatar), des destinations hôtelières cinq étoiles à West Bay et aux tours de Katara, et des îles de restauration au bord de l'eau telles que l'île Gewan et l'île Al Maha."
+      ],
+      "intro_tr": [
+        "Doha'nın güzel yemek sahnesinde, 11 Aralık 2025'te ikinci baskısı (MICHELIN Guide Doha 2026) duyurulan MICHELIN Guide Doha'nın piyasaya sürülmesiyle resmi uluslararası bir referans kazanmıştır. 2026 seçimi Katar başkenti ve Lusail'de 44 restoranın listesi.",
+        "2026 baskısında üç restoran One MICHELIN Star'ı elde ediyor: Alba at Raffles Doha (Aralık 2025'te Chef Cristhian Serraino tarafından tanıtılmıştır), Alain Ducasse tarafından İslam Sanatı Müzesi'nde IDAM ve Sheraton Grand Doha'da Jamavar. Sekiz restoran erişilebilir fiyatlarla kaliteli yemek pişirmek için Bib Gourmand ayrıcalığına sahip.",
+        "Katar'daki güzel yemekler önemli kültürel mekanları (İslam Sanatı Müzesi ve Katar Ulusal Müzesi), West Bay ve Katara Kuleleri'nde beş yıldızlı otel yerleri ve Gewan Adası ve Al Maha Adası gibi deniz kenarındaki yemekler adası kapsar."
+      ],
+      "intro_ckb": [
+        "پێشه نگی خواردن و خواردنەکانی دهۆک بە شێوەیەکی فەرمی بە پێوەرکردنی نێودەوڵەتی دەستکەوت لەگەڵ دەستپێکردنی مائیکلین گایدی دهۆک، کە چاپی دووەم (MICHELIN Guide Doha 2026) لە 11ی کانوونی یەکەمی 2025 ڕاگەیەندرا. هەڵبژاردنی 2026 لیستێکی 44 رستۆرانت لە سەرانسەری پایتەختی قەتەر و لوسایل دەکات.",
+        "سێ رستۆرانت خاوەنی ئەستێرەی یەک مایکلین لە ساڵی ٢٠٢٦: ئەلبا لە ڕافڵس دهۆک (لە مانگی 12ی ٢٠٢٥ لەژێر دەستی شاف کریستیان سێراینۆ پێشكەش کراوە) ، IDAM لەلایەن ئالاین دوکاس لە مۆزەخانەی هونەری ئیسلامی و Jamavar لە شێراتۆن گراند دهۆک. هەشت رستۆرانت خاوەنی جیاوازی Bib Gourmand بۆ پختنانی جۆری بە نرخێکی گونجاون.",
+        "خواردنەوەی جوان لە قەتەر لە شوێنە کلتورییە دیارەکان (متحەفەی هونەری ئیسلامی و مۆزەفەی نەتەوەیی قەتەر) ، شوێنی هۆتێل پێنج ئەستێرە لە وێست بەی و تاوەرزەکانی قەتارا و دوورگە نانخواردنی دەریا وەک دوورگەی گێوان و دوورگەی ئەل ماھا."
       ]
     },
     "free-zones": {
@@ -1957,7 +2137,10 @@
             "فڕۆکەخانە، لۆجستیک، تەکنۆلۆژی، دەرمان و بەرهەمهێنانی سووکتر",
             "100% خاوەندارێتی بیانی؛ مۆڵەتی 20 ساڵ لە بارەی باج لە بارەی توانا نوێکراوەکان؛ ئازادکردن لە گومرگی",
             "نزیک فڕۆکەخانەی نێودەوڵەتی حەماد"
-          ]
+          ],
+          "name_fr": "Zones libres du Qatar - Ras Bufontas (QFZ)",
+          "name_tr": "Katar Serbest Bölgeleri - Ras Bufontas (QFZ)",
+          "name_ckb": "ناوچەی ئازادەکانی قەتەر - ڕاس بۆفۆنتاس (QFZ)"
         },
         {
           "name_en": "Qatar Free Zones — Umm Alhoul (QFZ)",
@@ -1987,7 +2170,10 @@
             "لۆجستیکی دەریایی، قورس/پیتروشیمی، کارکردنی خۆراک و پیشەسازی",
             "100% خاوەندارێتی بیانی؛ گەیشتنە دەروازەی ڕاستەوخۆ؛ پشووی مالیاتی ٢٠ ساڵ",
             "نزیک بەندەری حەمەد، ئەل وەکرا"
-          ]
+          ],
+          "name_fr": "Zones libres du Qatar - Umm Alhoul (QFZ)",
+          "name_tr": "Katar Serbest Bölgeleri - Umm Alhoul (QFZ)",
+          "name_ckb": "ناوچەی ئازادەکانی قەتەر - ئوم ئەلخول (QFZ)"
         },
         {
           "name_en": "Qatar Financial Centre (QFC)",
@@ -2017,7 +2203,10 @@
             "خزمەتگوزاری دارایی، بەڕێوەبردنی دارایی، فینتەک، راوێژکاری، یاسایی و دیجیتاڵی",
             "دادگاکانی یاسایی گشتی ئینگلیزی (QICDRC) ؛ 100% خاوەندارێتی بیانی؛ 10% باج لەسەر قازانجی ناوخۆیی",
             "Msheireb & West Bay، دهۆک"
-          ]
+          ],
+          "name_fr": "Centre financier du Qatar (QFC)",
+          "name_tr": "Katar Finansal Merkezi (QFC)",
+          "name_ckb": "سەنتەری دارایی قەتەر (QFC)"
         },
         {
           "name_en": "Qatar Science & Technology Park (QSTP)",
@@ -2047,7 +2236,10 @@
             "توێژینەوە و گەشەپێدان، تەکنەلۆژیای قووڵ، ئیتلاعاتی زیرەک، ڕۆبۆتیک، تەکنەلۆژیای وزە و داهێنان لە بواری تەندروستی",
             "ناوچەی ئازاد لە دامەزراوەی قەتەر؛ 100% خاوەندارێتی بیانی؛ یاریدەدانی توێژینەوە و گەشەپێدان و هەڵگیرساندن",
             "شاری پەروەردە، ئەل ڕەیان"
-          ]
+          ],
+          "name_fr": "Le parc scientifique et technologique du Qatar (QSTP)",
+          "name_tr": "Katar Bilim ve Teknoloji Parkı (QSTP)",
+          "name_ckb": "پارکی زانستی و تەکنەلۆژیای قەتەر (QSTP)"
         },
         {
           "name_en": "Media City Qatar",
@@ -2077,7 +2269,10 @@
             "میدیا، پەخشکردن، بڵاوکردنەوەی دیجیتاڵ، یاریکردن و تەکنەلۆژیای داهێنان",
             "بە بڕیاری ژمارە 13ی ساڵی 2019ی ئەمیری دامەزراوە؛ ڕەوانە کردنی مۆڵەتی میدیا",
             "شاری مشیرب ناوەندی دهۆک"
-          ]
+          ],
+          "name_fr": "Cité des médias Qatar",
+          "name_tr": "Medya Şehri Katar",
+          "name_ckb": "میدیای شارۆچکەی قەتەر"
         },
         {
           "name_en": "MoCI Mainland & Single Window",
@@ -2107,7 +2302,10 @@
             "بازرگانی گشتی، گرێبەستکردن، خرده فروشتن، میوانپێوازی و بازرگانی LLC",
             "100% خاوەندارێتی بیانی لە زۆربەی کەرتەکان بە پێی یاسای ژمارە 1ی ساڵی 2019؛ 10% باج لەسەر کۆمپانیاکانی سەر بە وڵاتانی بیانی",
             "لە ئاستی وڵاتدا (بە شێوەی ئۆنلاین لە پەنجەرەی یەک)"
-          ]
+          ],
+          "name_fr": "MoCI Continental et une seule fenêtre",
+          "name_tr": "MoCI Kıta & Tek Pencere",
+          "name_ckb": "مۆسیۆمی ناوخۆ و پەنجەرەی یەک"
         }
       ],
       "facts_en": [
@@ -2270,6 +2468,21 @@
           "title": "وەبەرهێنان لە قەتەر",
           "text": "Invest Qatar (invest.qa) ڕێنماییەکانی کەرتی بڵاو دەکاتەوە و هاوکاریی لە سەر وەبەرهێنەرانی بیانی دەکات لە هەڵبژاردنی دەسەڵاتە یاساییەکان و بەرنامەکانی هاندەر."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar offre aux entreprises internationales plusieurs juridictions de licence distinctes, adaptées par secteur plutôt qu'un modèle de zone libre générique unique. Les investisseurs étrangers peuvent choisir entre l'Autorité des zones franches du Qatar (QFZ), le Centre financier du Qatar (QFC), le parc scientifique et technologique du Qatar (QSTP), la ville médiatique du Qatar ou l'enregistrement sur le continent par le ministère du Commerce et de l'Industrie (MoCI).",
+        "En vertu de la loi n° 1 de 2019 sur la réglementation de l'investissement de capitaux non qataris dans l'activité économique, la propriété étrangère à 100% est autorisée dans la plupart des secteurs continentaux ainsi qu'à l'intérieur des zones spécialisées, chacune offrant son propre cadre réglementaire, des règles fiscales et une concentration sectorielle.",
+        "Invest Qatar (l'Agence de promotion des investissements Qatar) est la porte d'entrée nationale pour les investissements directs étrangers, aidant les entreprises à comparer les voies de licence à travers la QFZ, la QFC, la QSTP, Media City Qatar et la plateforme Single Window du MoCI."
+      ],
+      "intro_tr": [
+        "Katar, uluslararası işletmelere tek genel serbest bölge modeli yerine sektörlere göre özel olarak çeşitli lisanslama yargılarını sunar. Yabancı yatırımcılar, Qatar Free Zones Authority (QFZ), Qatar Financial Centre (QFC), Qatar Science & Technology Park (QSTP), Media City Qatar veya Merkez Kayıtlamaları aracılığıyla Katar'ın Ticaret ve Sanayi Bakanlığı (MoCI) arasında seçim yapabilirler.",
+        "Ekonomik Aktivite'de Katar dışı sermaye yatırımını düzenlemeyle ilgili 2019'daki 1 sayılı Kanuna göre, çoğu kıta sektöründe ve her biri kendi düzenleyici çerçevesini, vergi kurallarını ve sektör odaklanmasını sunan uzmanlık alanları içindeki 100% yabancı mülkiyet izin verilir.",
+        "Invest Qatar (Yaplama Teşvik Ajansı Qatar) yabancı doğrudan yatırımlar için ulusal kapı olarak hizmet vermektedir. Şirketlerin QFZ, QFC, QSTP, Media City Qatar ve MoCI'nin Single Window platformu üzerinden lisans yollarını karşılaştırmasına yardımcı olur."
+      ],
+      "intro_ckb": [
+        "قەتەر چەندین دەسەڵاتی مۆڵەتی پێدانی مۆڵەتی تایبەت بە کەرتەکان بۆ کاروباری نێودەوڵەتی پێشکەش دەکات نەک مۆڵەتی یەک مۆڵەتی ناوچەی ئازاد. وەبەرهێنەرانی بیانی دەتوانن لە نێوان دەسەڵاتی ناوچەی ئازادەکانی قەتەر (QFZ) ، ناوەندی دارایی قەتەر (QFC) ، پارکی زانستی و تەکنەلۆژیای قەتەر (QSTP) ، میدیای شاری قەتەر، یان تۆمارکردنی ناوچە سەرەکییەکان لە ڕێگەی وەزارەتی بازرگانی و پیشەسازی (MoCI) دا هەڵبژێرن.",
+        "بەپێی یاسای ژمارە 1ی ساڵی 2019 لەسەر ڕێكخستنی وەبەرهێنانی سەرمایەی غەیری قەتەری لە بواری ئابووری، 100% خاوەندارێتی بیانی ڕێگە پێدراوە لە زۆربەی کەرتە براوەزیرانییەکان و هەروەها لەناوچەکانی تایبەتمەند، کە هەریەکە چوارچێوەی یاسایی و یاساکانی باج و گرنگیی کەرتەکانی خۆیەتی.",
+        "Invest Qatar (ئاژانسى هاندانى وەبەرهێنانى قەتەر) وەک دەرگای پێشەوەیى نیشتیمانی بۆ وەبەرهێنانى راستەوخۆى بیانی کاردەکات، یارمەتیدەرى کۆمپانیاکان دەکات ڕێگاى بەراوردى مۆڵەتدان لە QFZ، QFC، QSTP، Media City Qatar و پلاتفۆرمى پەنجەرەى یەکى MoCI."
       ]
     },
     "aesthetics-anti-aging": {
@@ -2328,7 +2541,10 @@
             "تەمەن درێژ، پزیشکی خۆپارێزی، TAIM & ئه ستێتیا پزیشکی",
             "ئەل ڕوائیس، باکوری قەتەر",
             "یەکەمین شوێنی باشبوونی سەرقاڵی سەرقاڵی ڕۆژهەڵاتی ناوەڕاست لەلایەن Chiva-Som & Msheireb Properties"
-          ]
+          ],
+          "name_fr": "Zulal Wellness Resort par Chiva-Som",
+          "name_tr": "Zulal Wellness Resort by Chiva-Som",
+          "name_ckb": "هۆڵخانەی خۆشگوزەرانی زولال لە شارۆچکەی چیڤا سوم"
         },
         {
           "name_en": "Hamad Medical Corporation — Dermatology & Venereology",
@@ -2358,7 +2574,10 @@
             "دەرگی دەرمانی، چاکسازی و چاودێری لیزەر",
             "نەخۆشخانەی ڕۆمائیلا، دهۆک",
             "تۆڕی نەخۆشخانەی گشتیی خوێندنی باڵا؛ ئاکرێدیتەی جەی سی ئای"
-          ]
+          ],
+          "name_fr": "Hamad Medical Corporation - Dermatologie et vénérologie",
+          "name_tr": "Hamad Tıp Kurumu - Dermatoloji & Venereoloji",
+          "name_ckb": "کۆڕپۆراسیۆنی پزیشکی \"حەماد\" - دەرما و ڤێنێرۆلۆژی"
         },
         {
           "name_en": "The View Hospital — Dermatology & Plastic Surgery",
@@ -2388,7 +2607,10 @@
             "دەرما، نەشتەرگەری جوانکاری و بنیاتنانی",
             "ئەلقوتافییا، دهۆک",
             "نەخۆشخانەی تایبەتی بە سەر بە سیدەرس-سینا؛ چاپی هەشتەمی جەی سی ئای مۆڵەتی پێدراوە"
-          ]
+          ],
+          "name_fr": "L'hôpital View - Dermatologie et chirurgie plastique",
+          "name_tr": "View Hastanesi - Dermatoloji ve Plastik Ameliyyat",
+          "name_ckb": "نەخۆشخانەی ڤیۆ - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Al-Ahli Hospital — Dermatology & Aesthetics",
@@ -2418,7 +2640,10 @@
             "دەرووناسی کلینیکی، ڕێوشوێنی جوانکاری و لیزەر",
             "وادی ئەل سیل، دهۆک",
             "نەخۆشخانەی گشتی تایبەت دامەزراو بە مۆڵەتی وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital Al-Ahli - Dermatologie et esthétique",
+          "name_tr": "Al-Ahli Hastanesi - Dermatoloji & Estetik",
+          "name_ckb": "نەخۆشخانەی ئەلفەلی - دەرما و جوانکاری"
         },
         {
           "name_en": "Aman Hospital — Aesthetic & Reconstructive Services",
@@ -2448,7 +2673,10 @@
             "دەرما، نەشتەرگەری پلاستیکی و بنیاتنانی",
             "فەریج ئەل سوودان، دهۆک",
             "نەخۆشخانەی تایبەت و لوکساری وەرزشی مۆڵەتی لەلایەن وەزارەتی تەندروستی"
-          ]
+          ],
+          "name_fr": "Hôpital Aman - Services esthétiques et reconstructifs",
+          "name_tr": "Aman Hastanesi - Estetik ve Yeniden Yapım Hizmetleri",
+          "name_ckb": "نەخۆشخانەی ئەمان - خزمەتگوزاری جوانکاری و ئاوەدانکردنەوە"
         },
         {
           "name_en": "Doha Clinic Hospital — Dermatology Department",
@@ -2478,7 +2706,10 @@
             "دەرمی دەرمانی و چارەسەری جوانکاریی دەرمانی",
             "فەریج ئەل میرقاب، دهۆک",
             "نەخۆشخانەی تایبەت بە مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆڵەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆلەتی مۆل"
-          ]
+          ],
+          "name_fr": "Hôpital clinique de Doha - département de dermatologie",
+          "name_tr": "Doha Klinik Hastanesi - Dermatoloji Departmanı",
+          "name_ckb": "نەخۆشخانەی کلینیکی دهۆک - بەشی دەرما"
         }
       ],
       "facts_en": [
@@ -2603,6 +2834,21 @@
           "title": "میراتی زولال تایم",
           "text": "هۆڵخانەی خۆشگوزەرانی زولال پزیشکی فەرمی عەرەبی و ئیسلامی (TAIM) لەگەڵ دیگنۆستکس و چارەسەری جوانکاریی نوێدا تێکەڵ دەکات."
         }
+      ],
+      "intro_fr": [
+        "La médecine esthétique, la dermatologie et les services de prévention de la longévité au Qatar sont strictement réglementés par le ministère de la Santé publique (MoPH) par le biais du Département des Professions de la Santé (DHP).",
+        "Le Qatar abrite l'une des destinations phares du Moyen-Orient pour la longévité et le bien-être holistique: le Zulal Wellness Resort by Chiva-Som sur la côte nord d'Al Ruwais, qui combine la médecine arabe et islamique traditionnelle (TAIM) avec la médecine préventive et esthétique moderne. À Doha et à Lusail, la dermatologie clinique et l'esthétique reconstructive sont concentrées dans les principaux hôpitaux accrédités.",
+        "Avant de réserver une intervention esthétique injectable, laser ou chirurgicale au Qatar, les patients doivent vérifier en ligne à la fois le permis de l'installation et l'enregistrement du médecin individuel sur le MoPH DHP."
+      ],
+      "intro_tr": [
+        "Katar'da estetik tıp, dermatoloji ve önleyici uzun ömür hizmetleri, Sağlık Meslekleri Bakanlığı (DHP) aracılığıyla Kamu Sağlığı Bakanlığı (MoPH) tarafından sıkı bir şekilde düzenlenir. Tüm dermatologlar, plastik cerrahlar, lazer uygulayıcılar ve klinikler aktif MoPH lisanslarına sahip olmalıdır.",
+        "Katar, Ortadoğu'nun en önemli uzun ömürlü ve bütünsel sağlık destinasyonlarından birisinin ev sahipliği yapmaktadır: Al Ruwais'in kuzey kıyısında bulunan Zulal Wellness Resort by Chiva-Som, Geleneksel Arap ve İslam Tıpını (TAIM) modern önleyici sağlık ve estetik tıp ile birleştirir. Doha ve Lusail'de klinik dermatoloji ve rekonstrüksiyon estetikleri büyük akredite hastanelerde yoğunlaşmaktadır.",
+        "Katar' da herhangi bir enjekte edilebilir, lazerli veya cerrahi estetik prosedür rezervasyonundan önce, hastalar tesis lisansı ve bireysel uygulayıcının MoPH DHP kayıtlarını çevrimiçi olarak kontrol etmelidirler."
+      ],
+      "intro_ckb": [
+        "خزمەتگوزارییەکانی پزیشکی جوانکاری، پێست و درێژخایەنی خۆپارێزی لە قەتەر لەلایەن وەزارەتی تەندروستی گشتی (MoPH) لەڕێگەی وەزارەتی پیشە تەندروستییەکان (DHP)ەوە بە توندی ڕێژیم دەکرێت. هەموو پزیشکانی پێست، جراحانی پلاستیک، پزیشکانی لیزەر و کلینیکەکان دەبێت مۆڵەتی چالاکانەی MoPHیان هەبێت.",
+        "قەتەر یەکێک لە مەرجەکانی دوورکەوتنەوە لە تەمەن و تەندروستیی سەرتاسەری ڕۆژهەڵاتی ناوەڕاستە: زولال Wellness Resort by Chiva-Som لە کەناراوەکانی باکووری ئەل ڕوائیس، کە پزیشکی فەرمی عەرەبی و ئیسلامی (TAIM) لەگەڵ تەندروستیی خۆپارێزیی و پزیشکی جوانکاریی مۆدێرن تێکەڵ دەکات. لە دهۆک و لوزایل، پزیشکی دەرگی و جوانکاریی بنیاتنانەوەیی لە ناو نەخۆشخانەکانی سەرەکی مۆڵەتی وەرگیراوە.",
+        "پێش ئەوەی هەر جۆرە جەلالێکی ئیندێکشن، لیزەر یان جراحیدا لە قەتەر بکڕێت، پێویستە نەخۆشەکان هەردوو مۆڵەتی دامەزراندن و تۆمارکردنی MoPH DHP ی پزیشکی تاکەکەسی لە ئینتەرنێتدا پشتڕاستبکەنەوە."
       ]
     },
     "surgeons-hospitals": {
@@ -2661,7 +2907,10 @@
             "گشتی · تۆڕی پزیشکی سێهەمی، توما و نەشتەرگەری",
             "سەنتەری پزیشکی ئەکادیمیی JCI (بە تەواوی سیستەم)",
             "دهۆک و وڵات"
-          ]
+          ],
+          "name_fr": "Hamad Medical Corporation (Hamad General & Network) est une société médicale de la région de Hamad.",
+          "name_tr": "Hamad Medical Corporation (Hamad General & Network)",
+          "name_ckb": "کۆڕپۆراسیۆنی پزیشکی (حەمەد گشتی و تۆڕ)"
         },
         {
           "name_en": "Sidra Medicine",
@@ -2691,7 +2940,10 @@
             "پسپۆڕی ئەکادیمی · نەخۆشخانەی ژنان و منداڵان",
             "پێدانی مۆڵەتی (بە دامەزراوەی قەتەر)",
             "شاری پەروەردە، ئەل ڕەیان"
-          ]
+          ],
+          "name_fr": "Médecine Sidra",
+          "name_tr": "Sidra Tıbbi",
+          "name_ckb": "دەرمانی سیدرا"
         },
         {
           "name_en": "Aspetar",
@@ -2721,7 +2973,10 @@
             "پسپۆڕ · پزیشکی ئاسایش و وەرزش",
             "سەنتەری پزیشکیی نایابەکانی فیفا؛ ئاکڕیداتی Canada Diamond",
             "ناوچەی ئاسپیر، ئەل ڕایان"
-          ]
+          ],
+          "name_fr": "Le gaz",
+          "name_tr": "Aspetar",
+          "name_ckb": "ئاسپێر"
         },
         {
           "name_en": "The View Hospital",
@@ -2751,7 +3006,10 @@
             "تایبەت · زۆر پسپۆڕی & نەشتەرگەری (بە سەر بە cedars-Sinai)",
             "چاپی هەشتەمی JCI (پیرەمین تایبەت لە قەتەر)",
             "ئەلقوتافییا، دهۆک"
-          ]
+          ],
+          "name_fr": "L'hôpital View",
+          "name_tr": "View Hastanesi",
+          "name_ckb": "نەخۆشخانەی ڤیۆ"
         },
         {
           "name_en": "Al-Ahli Hospital",
@@ -2781,7 +3039,10 @@
             "نەخۆشخانەی تایبەتی · نەخۆشخانەی گشتی و جراح",
             "مۆڵەتی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆفڵمانی مۆڵمانی مۆڵمانی مۆڵمانی مۆڵانی مۆڵمانی مۆڵمانی مۆڵانی مۆڵانی مۆڵانی مۆڵانی مۆڵانی مۆلانی مۆلانی مۆ",
             "وادی ئەل سیل، دهۆک"
-          ]
+          ],
+          "name_fr": "Hôpital Al-Ahli",
+          "name_tr": "Al-Ahli Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئەلفەلی"
         },
         {
           "name_en": "Aman Hospital",
@@ -2811,7 +3072,10 @@
             "نەخۆشخانەی تایبەت · نەخۆشخانەی سێهەمی تایبەتمەندییە",
             "مۆڵەتی مۆف",
             "فەریج ئەل سوودان، دهۆک"
-          ]
+          ],
+          "name_fr": "Hôpital d'Aman",
+          "name_tr": "Aman Hastanesi",
+          "name_ckb": "نەخۆشخانەی ئەمان"
         },
         {
           "name_en": "Turkish Hospital",
@@ -2841,7 +3105,10 @@
             "چاودێری تایبەت و گشتی و نەشتەرگەری",
             "مۆڵەتی مۆف",
             "ئەل میرکابى نوێ، دهۆک"
-          ]
+          ],
+          "name_fr": "Hôpital turc",
+          "name_tr": "Türk Hastanesi",
+          "name_ckb": "نەخۆشخانەی تورکی"
         },
         {
           "name_en": "Doha Clinic Hospital",
@@ -2871,7 +3138,10 @@
             "تایبەت · نەشتەرگەری گشتی و دەرەکی",
             "مۆڵەتی مۆف",
             "فەریج ئەل میرقاب، دهۆک"
-          ]
+          ],
+          "name_fr": "Hôpital de la clinique de Doha",
+          "name_tr": "Doha Klinik Hastanesi",
+          "name_ckb": "نەخۆشخانەی کلینیکی دهۆک"
         }
       ],
       "facts_en": [
@@ -3005,6 +3275,21 @@
           "title": "ناساندنی JCI",
           "text": "کۆڕپۆراسیۆنی پزیشکی حەمە یەکەم سیستەمی تەندروستی بوو لە جیهاندا کە هەموو نەخۆشخانەکانی لەژێر بەرنامەی سەنتەری پزیشکی ئەکادیمیی JCI دا مۆڵەتی پێدرا، نەخۆشخانەی دی ڤیو لە ساڵی 2025 دا مۆڵەتی وەرگرتووە."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar exploite un système de santé public-privé double réglementé par le ministère de la Santé publique (MoPH). Le système public est ancré par Hamad Medical Corporation (HMC) - le réseau primaire des hôpitaux tertiaires, traumatisants et universitaires du pays - aux côtés de la Primary Health Care Corporation (PHCC).",
+        "Le Qatar a également fortement investi dans des centres spécialisés reconnus dans le monde entier: Sidra Medicine est un hôpital universitaire tertiaire dédié aux femmes et aux enfants de Education City, tandis qu'Aspetar est le principal hôpital orthopédique et de médecine sportive du Golfe et un centre médical d'excellence de la FIFA.",
+        "Dans le secteur privé, des hôpitaux tels que The View Hospital (le premier hôpital privé au Qatar à obtenir l'accréditation de la 8e édition internationale de la Commission mixte), Al-Ahli Hospital, Aman Hospital et Turkish Hospital desservent à la fois les résidents et les patients internationaux."
+      ],
+      "intro_tr": [
+        "Katar, kamu sağlığı Bakanlığı (MoPH) tarafından düzenlenen ikili kamu-özel sağlık sistemi işletimektedir. Kamu sistemi, ülkenin ana terciyel, travma ve akademik hastane ağı olan Hamad Medical Corporation (HMC) ile birlikte Ana Sağlık Bakım Kurumu (PHCC) tarafından bağlanır.",
+        "Katar ayrıca küresel olarak tanınan uzman merkezlere büyük yatırımlar yaptı: Sidra Medicine, Eğitim Şehri'nde kadınlar ve çocuklar için özel bir yüksek lisans akademik hastanedir. Aspetar ise Körfez'in önde gelen ortopedi ve spor tıp hastanesi ve FIFA Tıp Mükemmellik Merkezi.",
+        "Özel sektörde, The View Hastanesi (Qatar'daki ilk özel hastanesi, Ortak Uluslararası Komisyon 8. Sürüm akreditasyonunu kazanmıştır), Al-Ahli Hastanesi, Aman Hastanesi ve Türk Hastanesi gibi hastaneler hem sakinlere hem de uluslararası hastalara hizmet vermektedir."
+      ],
+      "intro_ckb": [
+        "قەتەر سیستەمی تەندروستیی دووەمی گشتی و تایبەتی هەیە کە لەلایەن وەزارەتی تەندروستی گشتییەوە ڕێكخراوە. سیستەمی گشتی لەلایەن کۆمپانیای Hamad Medical Corporation (HMC) - تۆڕی نەخۆشخانەی سەرەتایی و traumatic و ئەکادیمیی وڵاتەکە - و کۆمپانیای تەندروستی سەرەتایی (PHCC) -ەوە بەستراوە.",
+        "قەتەر هەروەها وەبەرهێنانی زۆری کردووە لە ناوەندە پسپۆڕانەی جیهانی: Sidra Medicine نەخۆشخانەیەکی تایبەتە بۆ ژنان و منداڵان لە شاری پەروەردە، لە کاتێکدا Aspetar نەخۆشخانەی یەکەمی پزیشکی دەستپەری و وەرزش لە کەنداو و ناوەندی پزیشکی نایاب لە فیفا.",
+        "لە کەرتی تایبەتدا، نەخۆشخانەکان وەک نەخۆشخانەی دی ڤیو (پیرین نەخۆشخانەی تایبەت لە قەتەر کە بڕوانامەی کۆمیتەی نێودەوڵەتی هەشتەمین چاپی بەدەستهێناوە) ، نەخۆشخانەی ئەلئەهلی، نەخۆشخانەی ئەمان و نەخۆشخانەی تورکی خزمەتگوزاری دانیشتوان و نەخۆشانی نێودەوڵەتی دەکەن."
       ]
     },
     "old-money-heritage": {
@@ -3063,7 +3348,10 @@
             "خشتکاری ئەنەریی قەتەری",
             "سوق وەقیف، دهۆک",
             "کاری هونەریی نەوەیەکی زۆر دەستکاریی کاری مەراسیم و دەستکاریی"
-          ]
+          ],
+          "name_fr": "Souq Waqif Bisht & Thobe Tailleurs de coiffure",
+          "name_tr": "Souq Waqif Bisht & Thobe Tayyorları",
+          "name_ckb": "سوق وەقیف بیست و تۆب"
         },
         {
           "name_en": "Al Shaqab (Qatar Foundation)",
@@ -3093,7 +3381,10 @@
             "میراتی ئەسپانی عەرەبی",
             "شاری پەروەردە، ئەل ڕەیان",
             "سەنتەری بەناوبانگی جیهانی لە بواری بەخێوکردنی ئەسپ و مەشق و خۆڕاگری عەرەبی"
-          ]
+          ],
+          "name_fr": "Al Shaqab (Fondation du Qatar)",
+          "name_tr": "Al Shaqab (Qatar Vakfı)",
+          "name_ckb": "(بەزرگەتی قەتەر)"
         },
         {
           "name_en": "M7 — Design, Fashion & Heritage Hub",
@@ -3123,7 +3414,10 @@
             "داهێنان لە بواری مۆد و دەستکاری",
             "شاری مشیرب ناوەندی دهۆک",
             "ناوەندی داهێنانی مۆزەخانەکانی قەتەر کە پاڵپشتی لە دیزاینەران و پێشانگاکانی قەتەر و ناوچەکانی ناوەڕاستی ڕۆژهەڵاتی ناوەڕاست دەکات"
-          ]
+          ],
+          "name_fr": "M7 - Centre de design, de mode et de patrimoine",
+          "name_tr": "M7 - Tasarım, Moda ve Miras Merkezi",
+          "name_ckb": "M7 - ناوەندی دیزاین، مۆد و میراتی"
         },
         {
           "name_en": "Al Hazm",
@@ -3153,7 +3447,10 @@
             "گالێری بیناسازی و لوکسێکی هێمن",
             "ئەل مارخیا، دهۆک",
             "خانووی باخچەی کلاسیک لە مارماری کارارا بۆن و کاری هونەری و کافه جوان"
-          ]
+          ],
+          "name_fr": "Al Hazm",
+          "name_tr": "Al Hazm",
+          "name_ckb": "ئەلحازم"
         },
         {
           "name_en": "Qatar Racing and Equestrian Club (QREC)",
@@ -3183,7 +3480,10 @@
             "ڕەسەن و ڕەسەنەکانی عەرەبی",
             "ئەل ڕەیان، دهۆک",
             "پێشوازی لە فستیڤاڵی ئەمیر شمشێر، ڕێبوارە سەرەکییەکەی قەتەری ئەسپ"
-          ]
+          ],
+          "name_fr": "Le Qatar Racing and Equestrian Club (QREC)",
+          "name_tr": "Qatar Racing and Equestrian Club (QREC)",
+          "name_ckb": "یانەی ڕکابەری و سوارەکانی قەتەر (QREC)"
         },
         {
           "name_en": "Fire Station — Artist in Residence",
@@ -3213,7 +3513,10 @@
             "هونەر و چاودێریی هاوچەرخ",
             "بازنەی بەرگری شارستانی، دهۆک",
             "گۆڕدراو لە ساڵی ١٩٨٢ وەزارەتی ئاگرکوژێنەوە کە میوانگا و مۆسیۆمانەکانی قەتەر"
-          ]
+          ],
+          "name_fr": "Station de pompiers - Artiste en résidence",
+          "name_tr": "Yangın İstasyonu - Resident Artist",
+          "name_ckb": "وێستگەی ئاگرکوژێنەوە - هونەرمەند لە نیشتەجێبوون"
         },
         {
           "name_en": "Qatar Natural Pearl & Oud Heritage (Souq Waqif)",
@@ -3243,7 +3546,10 @@
             "موڕژە سروشتییەکان و عەمای عەرەبی",
             "ناوەندی دهۆک",
             "میراتی مێژوویی گۆلەی کەنداو و خانوو کۆنەکانی کۆنی oud & bukhoor"
-          ]
+          ],
+          "name_fr": "Patrimoine naturel du Qatar Perle et Oud (Souq Waqif)",
+          "name_tr": "Katar Doğal İnce & Oud Mirası (Souq Waqif)",
+          "name_ckb": "میراتی سروشتی قطر و ئۆد (سوق وەقیف)"
         }
       ],
       "facts_en": [
@@ -3377,6 +3683,21 @@
           "title": "پاڵپشتییە تەلارسازییەکان",
           "text": "قەتەر بینایەكی رۆشنبیرییە دیارەكانی لە شارەزایانی خەڵاتی پریتزکر كە بریتین لە ئی.م.پێی، ژان نوڤڵ، رێم كۆڵخاس و ئاراتا ئیزۆزاكی، دەستبەكار كردووە."
         }
+      ],
+      "intro_fr": [
+        "Au Qatar, le style du patrimoine et le luxe calme sont enracinés dans des traditions du Golfe séculaires plutôt que dans des tropes aristocratiques européennes: bishts cérémoniels brodés à la main sur mesure à Souq Waqif, élevage de chevaux arabes de race pure à Al Shaqab, perles naturelles du Golfe arabe et patronage architectural soutenu par les institutions culturelles qatariennes.",
+        "Doha est également devenu un mécène international discrète de l'artisanat et de la mode du patrimoine. Grâce au centre de conception M7 de Qatar Museums à Msheireb Downtown et aux établissements de luxe mondiaux soutenus par le Qatar tels que Mayhoola for Investments, le pays relie les traditions artisanales régionales à la couture internationale et au design haut de gamme.",
+        "Des destinations comme Al Hazm - construites avec du marbre italien de Carrara et des oliviers centenaires - reflètent la préférence de Doha pour l'hospitalité calme, privée et non précipitée."
+      ],
+      "intro_tr": [
+        "Katar'da, miras tarzı ve sessiz lüks, yüzyıllar süren Körfez geleneklerine değil, Avrupa aristokrat troplarına kökleniyor: Souq Waqif'te özel olarak hazırlanan el örgülü tören bishtleri, Al Shaqab'da saf ırklı Arap at yetiştirme, doğal Arap Körfezi incileri ve Katar kültürel kurumları tarafından desteklenen mimari patronluğu.",
+        "Doha, aynı zamanda miras el sanatı ve moda konusunda da gizli bir uluslararası patron haline geldi. Qatar Müzelerinin Msheireb Downtown'daki M7 tasarım merkezi ve Mayhoola for Investments gibi Katar destekli küresel lüks şirketleri aracılığıyla, ülke bölgesel zanaat geleneklerini uluslararası kuş ve yüksek tasarımla birleştirdi.",
+        "Al Hazm gibi yerler - İtalyan Carrara mermerinden ve yüzyıllar önce yaşamış zeytin ağaçlarından inşa edilmiş - Doha'nın sakin, özel ve aceleci konukseverlik tercihini yansıtır."
+      ],
+      "intro_ckb": [
+        "لە قەتەر، شێوازی شوێنەوار و لوکسێکی هێمن لە سەدە ساڵانی نەریتەکانی کەنداوەوە سەرچاوەی گرتووە نەک لە تەریفە ئەرستۆکراتییەکانی ئەوروپا: بە دەست دەست دەست دەستکاری کراوەکان کە لە سوق وەقیف دروستکراوە، ڕەشەشەشەشێوەی ئەڕاب لە ئەلب شەقاب، مرواری سروشتی کەنداو و پاڵپشتییە تەلارسازییەکان کە لەلایەن دامەزراوە فەرهەنگییەکانی قەتەرەوە پشتیوانی دەکرێت.",
+        "دهۆک بووه به میوانێکی نێونه ته وه یی ناسراو بۆ کاری هونەری و مۆد. له ڕێگه ی ناوەندی دیزاین M7 له شاری مشهیرب و هه ڵمه ته کانی جیهانی گه وره یی وه ک مایهولا بۆ وه به رهێنان که له لایه ن قطر پشتیوانی ده کرێن، وڵاتەکە په رستییه کانى ده ستبه کاری ناوچه یی به شێوه یه کی نێونه ته وه یی و دیزاینى باڵا ده گرێته وه .",
+        "شوێنەکانی وەک ئەلحازم - کە لە مارماری کارارا و زەیتوونە سەد ساڵەیەکانی ئیتاڵی دروستکراوە - دەرخەری حەز و ئارەزووی دۆحە بۆ میوانداری هێمن و تایبەت و بێ پەلە."
       ]
     },
     "luxury-private-services": {
@@ -3435,7 +3756,10 @@
             "فڕۆکەخانەی تایبەت و FBO",
             "فڕۆکەخانەی نێودەوڵەتی دوحە",
             "بەشی چارتر تایبەتی گروپی Qatar Airways؛ کەشتیی G700 و G650ERی Gulfstream"
-          ]
+          ],
+          "name_fr": "Exécutif du Qatar",
+          "name_tr": "Katar İcra Hakkında",
+          "name_ckb": "کارگێڕی قەتەر"
         },
         {
           "name_en": "Al Maha Services (Hamad International Airport)",
@@ -3465,7 +3789,10 @@
             "فڕۆکەخانەی VIP کۆبوونەوە و هاوکاری",
             "فڕۆکەخانەی نێودەوڵەتی حەمەد (DOH)",
             "گواستنەوەی تایبەت بۆ هێڵی ئاسما، کۆچکردن و گەیشتن بە هۆڵی یەکەمی \"ال سافا\""
-          ]
+          ],
+          "name_fr": "Services Al Maha (aéroport international Hamad)",
+          "name_tr": "Al Maha Servisleri (Hamad Uluslararası Havaalanı)",
+          "name_ckb": "خزمەتگوزارییەکانی ئەلمەحا (ئاهەنگی نێودەوڵەتی حەمد)"
         },
         {
           "name_en": "Raffles Doha",
@@ -3495,7 +3822,10 @@
             "هۆتێلێکی زۆر نایاب",
             "کەتارا تاوەرز، لوسایل",
             "شوێنەوارێکی سەر دەریا کە هەمووی بە جێگایەکی تایبەتەوە و خزمەتگوزاری خزمەتگوزاری تایبەت و سویتی تایبەت بۆ سەپا"
-          ]
+          ],
+          "name_fr": "Raffles Doha",
+          "name_tr": "Raffles Doha",
+          "name_ckb": "ڕافڵس دهۆک"
         },
         {
           "name_en": "Mandarin Oriental, Doha",
@@ -3525,7 +3855,10 @@
             "هۆتێلێکی نایاب و شوقە تایبەتەکان",
             "شاری مشیرب ناوەندی دهۆک",
             "خانووێکی فۆربس پێنج ئەستێرەی لە گۆڕەپانی باراهات مەشیریب"
-          ]
+          ],
+          "name_fr": "Mandarin Oriental, Doha",
+          "name_tr": "Mandarin Oriental, Doha",
+          "name_ckb": "ماندارین اورینتال، دهۆک"
         },
         {
           "name_en": "The St. Regis Doha & Marsa Arabia",
@@ -3555,7 +3888,10 @@
             "Luxury Resort & Island Suites",
             "وێست بەی و دوورگەی پرڵ",
             "ئیمزا خزمەتگوزاری ست رێجیس، کەناراوێکی تایبەت و دوورگەیەک کە بە بەلەمەوە دەگەیەنرێت"
-          ]
+          ],
+          "name_fr": "Le St. Regis Doha & Marsa Arabia",
+          "name_tr": "St. Regis Doha & Marsa Arabia",
+          "name_ckb": "سەنت رێجیس دوحە و مارسا عەرەبستان"
         },
         {
           "name_en": "Four Seasons Hotel Doha",
@@ -3585,7 +3921,10 @@
             "هۆتێلێکی لوکس و ئاوەڕۆ و کەناری تایبەت",
             "وێست بەی، دهۆک",
             "دەروازەی تایبەت، نۆبو دهۆک و سویتی نیشتەجێبوون لە پرڵ قەتەر"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Doha",
+          "name_tr": "Four Seasons Hotel Doha",
+          "name_ckb": "هۆتێل فۆر سيزۆنز دهۆك"
         },
         {
           "name_en": "QNB Private",
@@ -3615,7 +3954,10 @@
             "بانکی تایبەت و بەڕێوەبردنی سامانی",
             "دهۆک (سەرکەوتی گروپی QNB)",
             "گەورەترین بانکی MEA؛ ڕاوێژکاریی سەرمایەداریی تایبەت، دارایی خانوو و کۆنسێرجی جیهانی"
-          ]
+          ],
+          "name_fr": "QNB privé",
+          "name_tr": "QNB Özel",
+          "name_ckb": "QNB Private"
         },
         {
           "name_en": "QIB Private Banking",
@@ -3645,7 +3987,10 @@
             "بانکی تایبەت بە یاسا شەرعییەکان",
             "دهۆک",
             "بەڕێوەبردنی سەرمایە بە پابەند بە شەرعیەتی ئیسلامی، سوکوک و ڕاوێژکاری تایبەت"
-          ]
+          ],
+          "name_fr": "QIB Banque privée",
+          "name_tr": "QIB Özel Bankacılık",
+          "name_ckb": "بانکی تایبەت QIB"
         }
       ],
       "facts_en": [
@@ -3779,6 +4124,21 @@
           "title": "سوپر یات بێرتینگ",
           "text": "ڕۆناۆتیکای ڕۆژهەڵاتی ناوەڕاست (پۆرتۆ عەرەبستان، گۆھەر) و لوسایل مارینا بۆ هاتنی بەلەمەکان دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەروازەی دەر"
         }
+      ],
+      "intro_fr": [
+        "L'écosystème des services privés du Qatar combine l'aviation et les institutions bancaires soutenues par le gouvernement avec l'hospitalité ultra-luxueuse à Lusail, West Bay et Msheireb Downtown Doha. Qatar Executive - la division charter de jets privés du Qatar Airways Group - exploite l'une des flottes de jets d'affaires à longue portée les plus modernes au monde, y compris les avions Gulfstream G700, avec des terminaux FBO dédiés à l'aéroport international de Doha.",
+        "La banque privée et la gestion de patrimoine sont regroupées par la Banque nationale du Qatar (QNB Private), la Banque islamique du Qatar (QIB Private Banking) et les banques privées internationales réglementées par le Qatar Financial Centre (QFCRA).",
+        "Du côté de l'hospitalité et du secteur maritime, des propriétés emblématiques telles que Raffles Doha à l'intérieur des tours Katara en forme de croissant, Mandarin Oriental Doha et Mourjan Marinas à Lusail et The Pearl offrent un concierge discret, des suites de spa privées et un berthing de superyacht."
+      ],
+      "intro_tr": [
+        "Katar'ın özel hizmet ekosisteminin, egemenlik desteklenen havacılık ve bankacılık kurumlarını Lusail, West Bay ve Msheireb Downtown Doha'daki aşırı lüks konukseverlikle birleştirdiğini görüyoruz. Qatar Airways Grubu'nun özel jet charter bölümü olan Qatar Executive, Doha Uluslararası Havaalanı'nda özel FBO terminalleri ile Gulfstream G700 uçakları da dahil olmak üzere dünyanın en modern uzun mesafeli iş jet filoslarından birini işletmektedir.",
+        "Özel bankacılık ve varlık yönetimi, Katar Ulusal Bankası (QNB Private), Katar İslam Bankası (QIB Private Banking) ve Katar Finansal Merkezi (QFCRA) içinde düzenlenen uluslararası özel bankalar tarafından bağlanır.",
+        "Konukseverlik ve denizcilik açısından, Raffles Doha gibi tanıtımlı mülkler yarı ay şeklinde Katara Kuleleri, Mandarin Oriental Doha ve Lusail ve The Pearl'deki Mourjan Marinas gibi gizli bir garson, özel spa süitleri ve süper yat yat yatma alanı sunmaktadır."
+      ],
+      "intro_ckb": [
+        "سیستەمی خزمەتگوزارییە تایبەتەکانی قەتەر دامەزراوە ئاسمانی و بانکییەکانی سەربەخۆیی و پشتیوانیی دەوڵەت لەگەڵ میواندارییەکی نایاب لە لوزایل، وێست بەی و شاری مشیرب لە ناوەندی دهۆک کۆدەکاتەوە. Qatar Executive - بەشی چارتی فڕۆکە تایبەتەکانی Qatar Airways Group - یەکێک لە ناوچە نوێیەکانی فڕۆکە بازرگانییە دوورە لە جیهاندا، لەوانە فڕۆکە Gulfstream G700, لەگەڵ مەرکەزی تایبەت FBO لە فڕۆکەخانەی نێودەوڵەتی دوحە.",
+        "بانکی تایبەت و بەڕێوەبردنی سامانی لەلایەن بانکی نیشتمانی قەتەر (QNB Private) ، بانکی ئیسلامی قەتەر (QIB Private Banking) و بانکی تایبەتی نێودەوڵەتی کە لە ناوەندی دارایی قەتەر (QFCRA) دا ڕێكخراون، بەستراون.",
+        "لە لایەنی میوانپەروەری و دەریایی، خانوویە دیارەکانی وەک ڕافڵس دوحە لە ناو تاوەرەکانی کەتارا بە شێوەی مانگ، ماندارین ئۆرینتیال دوحە، و مورجان ماریناس لە لوسایل و دی پرڵ خزمەتگوزاریەکی نهێنی، سویتی سپای تایبەت و جێگەی سپەری یەخت دابین دەکەن."
       ]
     },
     "cities-neighbourhoods": {
@@ -3837,7 +4197,10 @@
             "دهۆک",
             "ناوەندی دارایی و دیپلۆماسی و ئاسمانپەرچەکان",
             "کۆڕنیشی دهۆک، تاوەری دهۆک، سەنتەری شار و باڵیۆزخانەکان"
-          ]
+          ],
+          "name_fr": "West Bay (Al Dafna)",
+          "name_tr": "Batı Körfezi (Al Dafna)",
+          "name_ckb": "خای ڕۆژئاوایی (ال دافنا)"
         },
         {
           "name_en": "Msheireb Downtown Doha",
@@ -3867,7 +4230,10 @@
             "دهۆک",
             "ئاوەدانکردنی میراتە زیرەکەکانی ناوەندی شار",
             "مۆزەخانەکانی مشیرب، باراهات مشیرب، M7 & Msheireb Metro Hub"
-          ]
+          ],
+          "name_fr": "Msheireb dans le centre-ville de Doha",
+          "name_tr": "Msheireb Doha Şehri",
+          "name_ckb": "شاری مشیرب ناوەندی دهۆک"
         },
         {
           "name_en": "The Pearl Island",
@@ -3897,7 +4263,10 @@
             "دهۆک",
             "نیشتەجێبوون لە دەریا، دەریاچەم و دوورگەی خواردنەوە",
             "پۆرتۆ عەرەبستان، مەدینا سەنتڕاڵ، قنات و دوورگەی گێوان"
-          ]
+          ],
+          "name_fr": "L'île des Perles",
+          "name_tr": "İnci Adası",
+          "name_ckb": "دوورگەی مەرگ"
         },
         {
           "name_en": "Lusail City",
@@ -3927,7 +4296,10 @@
             "ئەلبەغە",
             "شارێکی زیرەک لە باکوری دهۆکەی پلان دراوە",
             "یاریگای لوسایل، بولێڤاری لوسایل، تاوەرزەکانی کەتارا و پلەسی ڤەندۆم"
-          ]
+          ],
+          "name_fr": "La ville de Lusail",
+          "name_tr": "Lusail Şehri",
+          "name_ckb": "شاری لوسایل"
         },
         {
           "name_en": "Al Rayyan & Education City",
@@ -3957,7 +4329,10 @@
             "ئەل ڕەیان",
             "ناوەندی نیشتەجێبوونی ئەکادیمی و وەرزشی و خێزانی",
             "دامەزراوەی قەتەر، کتێبخانەی نیشتمانی قەتەر، ئاسپیر پارک و مۆڵی قەتەر"
-          ]
+          ],
+          "name_fr": "Al Rayyan & Education City",
+          "name_tr": "Al Rayyan & Eğitim Şehri",
+          "name_ckb": "ئال رەیان و شاری پەروەردە"
         },
         {
           "name_en": "Al Wakrah",
@@ -3987,7 +4362,10 @@
             "ئەل واكرا",
             "شارێکی مێژووی کەناری باشوری",
             "سوق ئەل واکرا، یاریگای ئەل جانوب و کەناری خێزانی ئەل واکرا"
-          ]
+          ],
+          "name_fr": "Al Wakrah",
+          "name_tr": "Al Wakrah",
+          "name_ckb": "ئەل واكرا"
         },
         {
           "name_en": "Al Khor",
@@ -4017,7 +4395,10 @@
             "ئەلخور",
             "شارۆچکەی ئاسایشی کەناری باکوور و مرواردە",
             "یاریگای ئەل بەیت، ئەل تاكرا مەنگروڤ و دوورگەی پیورپل"
-          ]
+          ],
+          "name_fr": "Al Khor",
+          "name_tr": "Al Khor",
+          "name_ckb": "ئەلخور"
         },
         {
           "name_en": "Al Shahaniya",
@@ -4047,7 +4428,10 @@
             "ئەل شاهینیا",
             "شارەوانیی میراتە بیابانەکانی ناوەڕاستی ڕۆژئاوا",
             "ریزەکانی ڕەسەنی شەمای ئەل شاهینیا، حەوشگەی ئۆریکس و مۆزەخانەی FBQ"
-          ]
+          ],
+          "name_fr": "Al Shahaniya",
+          "name_tr": "Al Shahaniya",
+          "name_ckb": "ئەل شاهینیا"
         },
         {
           "name_en": "Al Shamal (Madinat Al Shamal)",
@@ -4077,7 +4461,10 @@
             "ئەل شەمال",
             "باکووریترین ناوچەی کەناراوێژ و شوێنەواری",
             "شوێنەواری ئەلبوبارا یۆنەسکۆ، ئەلبوڕوائیس پۆرت و زولال Wellness Resort"
-          ]
+          ],
+          "name_fr": "Le groupe Al Shamal (Madinat Al Shamal)",
+          "name_tr": "Al Shamal (Madinat Al Shamal)",
+          "name_ckb": "ئەلمشەمال (مەدینات ئەلمشەمال)"
         }
       ],
       "facts_en": [
@@ -4202,6 +4589,21 @@
           "title": "کۆبوونەوەی دانیشتوان",
           "text": "بەپێی پێشبینییەکانی بانکی جیهانی ٢٠٢٥ (٢،٨٧ ملیۆن کۆی) ، زیاتر لە ٨٠٪ی دانیشتوانی قەتەر لە کۆریدیوری شاری دوحە-ئال ڕەییان-ئال واکرا-لوسایل نیشتەجێ دەبن."
         }
+      ],
+      "intro_fr": [
+        "Administrativement, le Qatar est divisé en huit municipalités supervisées par le ministère de la Municipalité: Ad Dawhah (Doha), Al Rayyan, Al Wakrah, Al Khor, Umm Salal, Al Daayen, Al Shamal et Al Shahaniya. La grande majorité des 2,87 millions d'habitants du pays vivent le long du corridor métropolitain oriental reliant Al Wakrah, Doha et Lusail.",
+        "Dans la grande Doha, les quartiers portent des identités urbaines distinctes: West Bay (Al Dafna) forme le cœur financier et diplomatique de haute construction; Msheireb Downtown Doha mélange l'infrastructure intelligente piétonne-première avec la géométrie urbaine du Qatar historique; et l'île de Perle et Lusail ancre la vie moderne au bord de l'eau.",
+        "Au-delà de la capitale, Al Wakrah préserve les souq côtiers et les traditions de pêche au sud de Doha, Al Khor fonde la côte nord près des mangroves de Ras Laffan et Al Thakira, et Al Rayyan abrite la ville de l'éducation et la zone Aspire."
+      ],
+      "intro_tr": [
+        "İdarel olarak Katar, Belediye Bakanlığı tarafından denetlenen sekiz belediyeyeyeyeye bölünmüştür: Ad Dawhah (Doha), Al Rayyan, Al Wakrah, Al Khor, Umm Salal, Al Daayen, Al Shamal ve Al Shahaniya. Ülkenin yaklaşık 2.87 milyon sakini büyük çoğunluğu Al Wakrah, Doha ve Lusail'i birbirine bağlayan doğu metropoliten koridoru boyunca yaşıyor.",
+        "Büyük Doha'da, mahalleler farklı kent kimliklerine sahiptir: Batı Körfezi (Al Dafna) yüksek mali ve diplomatik çekirdeği oluşturur; Msheireb Downtown Doha, piyadelerin ilk akıllı altyapısını tarihi Katar kent jeometriyle birleştirir; ve Pearl Adası ve Lusail modern deniz kenarında yaşamı bağlar.",
+        "Başkentin ötesinde, Al Wakrah Doha'nın güneyinde kıyı suq ve balıkçılık geleneklerini korur, Al Khor, Ras Laffan ve Al Thakira'nın mangrovları yakınlarında kuzey kıyılarını demirleştiriyor ve Al Rayyan Eğitim Şehri ve Aspire Bölgesi'ni evlendirir."
+      ],
+      "intro_ckb": [
+        "لەڕووی ئیدارییەوە، قەتەر دابەشکراوە بەسەر هەشت شارەوانی کە لەلایەن وەزارەتی شارەوانییەوە چاودێری دەکرێت: ئەد داواه (دوحە) ، ئەل ڕایان، ئەل وەکرا، ئەل خور، ئوم سالال، ئەل دەعەین، ئەل شامال، و ئەل شاهیانیا. زۆرینەی دانیشتوانی وڵاتەکە لە نزیک 2.87 ملیۆن دانیشتوان لە درێژەی کۆریدیۆری ڕۆژهەڵاتی شارەوانی کە ئەل وەکرا، دوحە و لوسەیل دەبەستێتەوە.",
+        "لە ناو شاری دهۆکەی گەورە، گەڕەکەکان ناسنامەی شارۆچکە جیاجیاکان هەڵدەگرن: خاییدی ڕۆژئاوا (ال دافنا) ناوەندی دارایی و دیپلۆماسی باڵا پێکدەهێنێت؛ شاری مشیرب ناوەندی دهۆکەی ژێرخانی زیرەکی پێشمەرگەی یەکەمی بە ئەندازەی شارۆچکەی مێژووی قەتەری تێکەڵ دەکات؛ و دوورگەی مەرگ و لوسایل ژیانی مۆدێرن لە کەناری دەریا بەستەر دەدەن.",
+        "لە دەرەوەی پایتەختی، ئەل واکرا، نەریتەکانی سوق و ڕاوکردنی کەناراوەکان لە باشوری دوحە پاراستووە، ئەل خور کەناراوەکانی باکووری لە نزیک مەنگڕۆفەکانی راس لافان و ئەل تەکارا بەستووە، هەروەها ئەل ڕەیان شاری پەروەردە و ناوچەی ئاسپیرە."
       ]
     },
     "boutiques-shopping": {
@@ -4260,7 +4662,10 @@
             "مۆڵگای باڵاخواز",
             "لوسایل",
             "500+ دوکان؛ گەورەترین کۆبوونەوەی خانووی نایاب (Louis Vuitton، Chanel، Dior، Hermès، Cartier)"
-          ]
+          ],
+          "name_fr": "Place Vendôme Qatar",
+          "name_tr": "Vendôme Qatar",
+          "name_ckb": "پلە Vendôme قەتەر"
         },
         {
           "name_en": "Printemps Doha",
@@ -4290,7 +4695,10 @@
             "دوکانێکی باڵا",
             "ئۆاسی دۆحە، مشیریب",
             "گەورەترین دوکانە گەورەکانی لوکس لە ڕۆژهەڵاتی ناوەڕاست؛ کڕینی تایبەت و خواردنەوەی نایاب"
-          ]
+          ],
+          "name_fr": "Le printemps Doha",
+          "name_tr": "Bahar Doha",
+          "name_ckb": "بەهار دوحە"
         },
         {
           "name_en": "Al Hazm Mall",
@@ -4320,7 +4728,10 @@
             "گالری بوتیک لوکسوری",
             "ئەل مارخیا، دهۆک",
             "یاریگایەکی کراوەی کارارا-مارمۆر لەگەڵ عطرە خۆشەکان، خشتکاری تایبەت و کافه جوانەکان"
-          ]
+          ],
+          "name_fr": "Le centre commercial Al Hazm",
+          "name_tr": "Al Hazm Mall",
+          "name_ckb": "بازاڕی ئەلحازم"
         },
         {
           "name_en": "Galeries Lafayette Doha",
@@ -4350,7 +4761,10 @@
             "دوکانێکی فرەنسی",
             "گوندێکی کولتووری کەتارا",
             "مۆد، جوانی، بارفۆرم و پلەگەى ساردکراوى دەرەوە"
-          ]
+          ],
+          "name_fr": "Galeries Lafayette Doha",
+          "name_tr": "Galeri Lafayette Doha",
+          "name_ckb": "گالری لافایێت دهۆک"
         },
         {
           "name_en": "Villaggio Mall (Via Domo)",
@@ -4380,7 +4794,10 @@
             "مۆڵگای لوکس و خێزان",
             "ناوچەی ئاسپیر، ئەل ڕایان",
             "مۆڵێکی تەوەری ڤەنیسە لەگەڵ وییا دۆمو باڵە فلیگژ هاوسین"
-          ]
+          ],
+          "name_fr": "Le centre commercial de Villaggio (via Domo)",
+          "name_tr": "Villaggio Mall (Via Domo)",
+          "name_ckb": "مۆڵگای ڤیلاجیۆ (ڕێی دۆمو)"
         },
         {
           "name_en": "Doha Festival City",
@@ -4410,7 +4827,10 @@
             "بازاڕی بچوک و شێوازی ژیان",
             "ئوم سالال محەمەد",
             "زیاتر لە 500 دوکانە فرۆشیاری نێودەوڵەتی و مۆد، جوانی و ماڵ"
-          ]
+          ],
+          "name_fr": "La ville de Doha",
+          "name_tr": "Doha Festivali Şehri",
+          "name_ckb": "شاری فێستیڤاڵی دهۆک"
         },
         {
           "name_en": "Lagoona Mall",
@@ -4440,7 +4860,10 @@
             "بوتیک و کاتژمێرە نایابەکان",
             "لاقونەی وێست بەی",
             "٥٥١ کەشتی سەرکردەی ڕۆژهەڵات، کاتژمێرە بەرزەکان و خەو و خەو و خەو"
-          ]
+          ],
+          "name_fr": "Le centre commercial de Lagoona",
+          "name_tr": "Lagoona Mall",
+          "name_ckb": "بازاڕی لاگوۆنا"
         },
         {
           "name_en": "Souq Waqif & Gold Souq",
@@ -4470,7 +4893,10 @@
             "بازاڕی ئەنجوومەنی",
             "ناوەندی دهۆک",
             "21K/22K زیوەری زێڕ، مرواری سروشتی، oud، زەردەخەن، فرۆش و جلوبەرگی نەریت"
-          ]
+          ],
+          "name_fr": "Souq Waqif et Gold Souq",
+          "name_tr": "Souq Waqif & Gold Souq",
+          "name_ckb": "سوق وەقیف و زێڕ سوق"
         }
       ],
       "facts_en": [
@@ -4595,6 +5021,21 @@
           "title": "پاراستنی کڕیار",
           "text": "راستەوخۆیی خرده فروشی، شەفافیی نرخ و گەرەنتییەکان لەلایەن وەزارەتی بازرگانی و پیشەسازی (MOCI) وەزارەتی پاراستنی بەکاربەرانەوە ڕێک دەخرێن (هێڵی گەرم 16001)."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar a construit l'un des paysages de vente au détail de luxe les plus concentrés du Golfe à travers Lusail, West Bay, Doha Oasis et Katara. Ouvert en avril 2022 à Lusail, Place Vendôme Qatar accueille la plus grande concentration de mode de luxe internationale et de maisons de garde du pays le long d'un canal de bord de mer inspiré par la ville de Paris.",
+        "Le luxe des grands magasins est dirigé par Printemps Doha à Doha Oasis - le plus grand grand grand grand magasin de luxe au Moyen-Orient - et Galeries Lafayette Doha au village culturel de Katara.",
+        "Outre les maisons de luxe internationales, Souq Waqif et Gold Souq dans le centre de Doha restent des destinations essentielles pour les bijoux en or traditionnels 21K/22K, les oud vieillissants, les épices, les textiles faits à la main et l'artisanat qatari."
+      ],
+      "intro_tr": [
+        "Katar, Lusail, West Bay, Doha Oasis ve Katara'da Körfez'in en yoğun lüks perakende manzaralarından birini inşa etti. Nisan 2022'de Lusail'de açılan Place Vendôme Qatar, ülkenin en büyük uluslararası lüks moda ve Paris ilhamlı bir deniz kenarındaki izleme evlerine ev sahipliği yapıyor.",
+        "Bölge mağazası lüksleri, Orta Doğu'nun en büyük lüks mağazası olan Printemps Doha Oasis'de ve Katara Kültür Kenti'nde Galeries Lafayette Doha'da liderlik etmektedir.",
+        "Uluslararası lüks evlerin yanı sıra, Doha'nın merkezinde bulunan Souq Waqif ve Gold Souq geleneksel 21K/22K altın mücevherleri, yaşlı oud, baharatlar, el yapımı tekstiller ve Katarlı zanaat için önemli destinasyonlar olarak kalmaktadır."
+      ],
+      "intro_ckb": [
+        "قەتەر یەکێک لە چەمکە خەزێنەکانی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی",
+        "لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا لە قەڵەمدا",
+        "هاوشانی خانوو نایابەکانی نێودەوڵەتی، سوق وەکیف و گۆلد سوق لە ناوەندی دهۆک، جێگەی سەرەکیی زێڕە زێڕەکانی 21K/22K، زێڕە پیرەکان، زەردەخەنەکان، دەزگاکانی دەستکاری و دەستکارییەکانی قەتەرن."
       ]
     },
     "city-guidelines": {
@@ -4653,7 +5094,10 @@
             "جلوبەرگێکی بێبەری کە شان و گوولەکانی دەگرێتەوە لە شوێنە گشتییەکان",
             "جلوبەرگی مەلەوانەوە لە حەوزەکانی هۆتێل و کەنارەکانی تایبەت گونجاوە؛ جلوبەرگی توندتر لە فەرمانگە حکومیەکان و مزگەوتەکان جێبەجێ دەکرێت",
             "سەردانی قەتەر"
-          ]
+          ],
+          "name_fr": "Code de vêtements public",
+          "name_tr": "Halkın Giyim Koodu",
+          "name_ckb": "کۆدی جلوبەرگی گشتی"
         },
         {
           "name_en": "Alcohol & Zero-Tolerance Driving",
@@ -4683,7 +5127,10 @@
             "تەنها لە شوێنی مۆڵەتی هۆتێلەکان خزمەت دەکرێت (لە تەمەنی 21 ساڵ زیاتر) ؛ هاوردەکردنی کەلوپەل بە شێوەیەکی تەواو نایاساییە",
             "سووتانی گشتی تاوانێکە؛ لێبوردنی سفرکردن بە خواردنەوە زۆرە؛ دانیشتوان پێویستیان بە مۆڵەتی QDC هەیە بۆ کڕینی ماڵ",
             "هۆکۆمی / مۆئی"
-          ]
+          ],
+          "name_fr": "Alcool et conduite sans tolérance",
+          "name_tr": "Alkol ve sıfır toleranslı araba kullanmak",
+          "name_ckb": "شۆفێری خواردنەوەی کحول و خۆڕاگریی سڕین"
         },
         {
           "name_en": "Photography & Privacy Laws",
@@ -4713,7 +5160,10 @@
             "هەرگیز بەبێ ڕەزامەندی کەس و کەس و بینای سەربازی/حکومەتی/پارێزگاکان وێنە مەگرن",
             "بڵاوکردنەوەی وێنەکان یان ڤیدیۆکانی تاکەکان بەبێ مۆڵەت سزای یاسایی لەژێر یاسای تایبەتمەندی و تاوانی سایبری قەتەردا بەردەستە",
             "هۆکۆمی / مۆئی"
-          ]
+          ],
+          "name_fr": "Photographie et lois sur la vie privée",
+          "name_tr": "Fotoğrafçılık ve Gizlilik Kanunu",
+          "name_ckb": "وێنەگرتن و یاسای تایبەتمەندی"
         },
         {
           "name_en": "Ramadan Public Etiquette",
@@ -4743,7 +5193,10 @@
             "لە کاتی ڕۆژدا خواردنەوە و خواردنەوە و جگەرە نەنووسین",
             "زۆرێک لە هۆتێلەکان لە ژوورەوە خواردن پێشکەش دەکەن بۆ میوانانی بێ بەڕۆژوو",
             "سەردانی قەتەر"
-          ]
+          ],
+          "name_fr": "Étiquette publique du Ramadan",
+          "name_tr": "Ramazan Halk Etiketi",
+          "name_ckb": "ڕێسا گشتیی مانگی ڕەمەزان"
         },
         {
           "name_en": "Emergency & Essential Numbers",
@@ -4773,7 +5226,10 @@
             "999 بۆ پۆلیس و فریاکەوتن و بەرگری شارستانی؛ 16000 بۆ تەندروستی؛ 16001 بۆ پاراستنی بەکارهێنەران",
             "ناردنی فریاکەوتن پشتگیری عەرەبی و ئینگلیزی دەکات 24/7 لە سەرتاسەری وڵات",
             "MOI / MOPH"
-          ]
+          ],
+          "name_fr": "Numéros d'urgence et numéros essentiels",
+          "name_tr": "Acil Durum ve Gerekli Numaralar",
+          "name_ckb": "ژمارە بەپەلە و گرنگەکان"
         },
         {
           "name_en": "Doha Metro & Public Transport",
@@ -4803,7 +5259,10 @@
             "ئۆتۆمبێلی ستاندەردی جیا، خێزانی (ژن و منداڵ) و یانەی زێڕین",
             "خواردن و خواردنەوە و چومک خواردن لە پەلەبا و پەلەپەگەدا قەدەغەیە؛ تاکسیەکانی کاروا و ئوبەر بە شێوەیەکی بەرفراوان کار دەکەن",
             "ریلەکانی قەتەر"
-          ]
+          ],
+          "name_fr": "Le métro de Doha et les transports publics",
+          "name_tr": "Doha Metro ve Kamu Taşımaları",
+          "name_ckb": "میترۆی دهۆک و گواستنەوەی گشتی"
         },
         {
           "name_en": "Customs & Prohibited Items",
@@ -4833,7 +5292,10 @@
             "خواردنەوە کحولەکان، بەرهەمەکانی گۆشتی خوک، ماددەی هۆشبەرەکان، جگەرە ئەلیکترۆنیەکان/بەف و فڕۆکە بێ فڕۆکەوانییەکانی بێ مۆڵەت قەدەغە دەکرێت/ سنووردار دەکرێت",
             "هەڵگری ڕەچەتەی سەرەكی بۆ دەرمانە کۆنترۆڵکراوەکان؛ پێش گەشتکردن پشکنینی فەرمانگەی گشتی گومرگی بکە",
             "گومرگی قەتەر"
-          ]
+          ],
+          "name_fr": "Douanes et articles interdits",
+          "name_tr": "Gümrükler ve yasak eşyalar",
+          "name_ckb": "گومرگی و ماددە قەدەغەکراوەکان"
         },
         {
           "name_en": "Hospitality & Greeting Customs",
@@ -4863,7 +5325,10 @@
             "دەستە ڕاستەکەت بەکاربهێنە بۆ سڵاوکردن و خواردن و وەرگرتنی قاوە عەرەبی (گاوا)",
             "چاوەڕێی ئەوە بکە کە پێشەنگێکی ڕەگەزەکەی بەرامبەر دەستیان پێ بخاتە پێشەوە، ڕۆژی هەینی ڕۆژی سەرەکیی نوێژە کۆمەڵییەکانە",
             "سەردانی قەتەر"
-          ]
+          ],
+          "name_fr": "L'hospitalité et les coutumes de la salutation",
+          "name_tr": "Konukseverlik ve Selamlama Gelenekleri",
+          "name_ckb": "میوانداری و سڵاو کردن"
         }
       ],
       "facts_en": [
@@ -4988,6 +5453,21 @@
           "title": "کارەبا و پەیوەندی",
           "text": "قەتەر بە پلگەکانی جۆری G (بە شێوازی بەریتانیا سێ پڵگ) لە 240V / 50Hz بەکاردەهێنێت. Ooredoo و Vodafone قەتەر لە ئاستی وڵاتدا پوختەی 5G دابین دەکەن."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar est l'un des pays les plus sûrs au monde pour les résidents et les visiteurs, avec des règles claires d'ordre public enracinées dans la loi qatarienne et les coutumes de l'hospitalité du Golfe.",
+        "Les conseils officiels pour les visiteurs sont publiés par Visit Qatar (Tourisme du Qatar) et le portail national de gouvernement électronique Hukoomi.",
+        "Voici une référence concise et vérifiée couvrant les huit zones que les résidents et les visiteurs doivent vérifier le plus souvent."
+      ],
+      "intro_tr": [
+        "Katar, sakinler ve ziyaretçiler için dünyanın en güvenli ülkelerinden biridir. Katar yasaları ve Körfez'in misafirperverlik geleneklerinden kaynaklanan açık kamu düzenini koruyan ülkeler.",
+        "Resmi ziyaretçi rehberliği, Visit Qatar (Qatar Turizm) ve ulusal e-Hükümet portalı Hukoomi tarafından yayınlanır.",
+        "Aşağıda, sakinlerin ve ziyaretçilerin en sık kontrol etmesi gereken sekiz alanı kapsayan kısa ve doğrulanmış bir referans sunuluyor."
+      ],
+      "intro_ckb": [
+        "قەتەر یەکێکە لە سەلامەتترین وڵاتانی جیهان بۆ دانیشتوان و سەردانیکەران، لەگەڵ یاساکانی ڕەوشتی گشتی کە لە یاسای قەتەر و داب و نەریتەکانی میوانداریەتی کەنداوەوە سەرچاوەی گرتووە. ئەو سەردانیکەرانەی کە لەبەرگیانی گشتیی بێبەری پەیڕەو دەکەن، ڕێز لە تایبەتمەندیی کەسی دەدەن و پابەندی یاساکانی ناوخۆیی لە بارەی خواردنەوەی کحول و وێنەگرتنن، بە ئاسانی گەشت دەکەن بۆ دوحە.",
+        "ڕێنمایی فەرمی بۆ سەردانیکەر لەلایەن بزوێت قەتەر (توریزم قەتەر) و هۆکۆمی پۆرتالی حکومەتی ئەلیکترۆنیی نیشتمانییەوە بڵاو دەکرێتەوە. یاساکان بە بەردەوامی لە شوێنە گشتییەکان، مۆڵەکان، مۆزەخانەکان، بیناکانی حکومەت و لە میترۆی دهۆکادا جێبەجێ دەکرێن.",
+        "لە خوارەوە ئاماژە و زانیارییەکی کورت و پشتڕاستکراو بۆ ئەو هەشت ناوچەیە کە دانیشتوان و سەردانیکەران زۆرترین جار پێویستە بیریان بکەن."
       ]
     },
     "robotics": {
@@ -5046,7 +5526,10 @@
             "توێژینەوەی ئەکادیمی AI & Robotics",
             "شاری پەروەردە، ئەل ڕەیان",
             "تاقیگە ڕۆبۆتیکییەکانی هوشیاری زیرەک کە بریتین لە گرینگە 5.0 ڕۆبۆتیکیی و سیستەمی خۆبەڕێوەبەریی گرینگە"
-          ]
+          ],
+          "name_fr": "Université Carnegie Mellon au Qatar (CMU-Q)",
+          "name_tr": "Katar'daki Carnegie Mellon Üniversitesi (CMU-Q)",
+          "name_ckb": "زانکۆی کارنێگی مێلۆن لە قەتەر (CMU-Q)"
         },
         {
           "name_en": "Qatar Computing Research Institute (QCRI — HBKU)",
@@ -5076,7 +5559,10 @@
             "توێژینەوەی نیشتمانیی کۆمپیوتەر و ئەژمارە زیرەکییەکان",
             "شاری پەروەردە، ئەل ڕەیان",
             "سەنتەری قەتەر بۆ زیرەکی دەستکرد (QCAI) ؛ سیستەمی خۆبەڕێوەبەری، بینینی کۆمپیوتەر و ڕۆبۆتیک AI"
-          ]
+          ],
+          "name_fr": "Institut de recherche en informatique du Qatar (QCRI - HBKU)",
+          "name_tr": "Qatar Bilgisayar Araştırma Enstitüsü (QCRI - HBKU)",
+          "name_ckb": "پەیمانگای توێژینەوەی کۆمپیوتەری قەتەر (QCRI - HBKU)"
         },
         {
           "name_en": "Qatar Science & Technology Park (QSTP)",
@@ -5106,7 +5592,10 @@
             "ناوچەی ئازاد و ئینکیباتۆری تەکنەلۆژی قووڵ",
             "شاری پەروەردە، ئەل ڕەیان",
             "میوانداری سەنتەرەکانی توێژینەوە و گەشەپێدان لە کۆمپانیاکان، دەستپێکردنی ڕۆبۆتیک/ئۆتۆماتیک و گواستنەوەی تەکنەلۆژیای دامەزراوەی قەتەر"
-          ]
+          ],
+          "name_fr": "Le parc scientifique et technologique du Qatar (QSTP)",
+          "name_tr": "Katar Bilim ve Teknoloji Parkı (QSTP)",
+          "name_ckb": "پارکی زانستی و تەکنەلۆژیای قەتەر (QSTP)"
         },
         {
           "name_en": "Qatar University — College of Engineering & KINDI Center",
@@ -5136,7 +5625,10 @@
             "زانکۆ ڕۆبۆتیک و مەکاترانکس",
             "دهۆک (زانکۆی قەتەر)",
             "توێژینەوەی ئۆتۆمبێلی خۆبەڕێوەبەری، فڕۆکە بێ فڕۆکەوانییەکان، ڕۆبۆتیکەی پیشەسازی و سیستەمی جێگیرکراو"
-          ]
+          ],
+          "name_fr": "Université du Qatar - Collège d'ingénierie et Centre KINDI",
+          "name_tr": "Katar Üniversitesi - Mühendislik Koleji & KINDI Merkezi",
+          "name_ckb": "زانکۆی قەتەر - کۆلێژی ئەندازیاری و سەنتەری کیندی"
         },
         {
           "name_en": "Hamad Medical Corporation — Robotic Surgery",
@@ -5166,7 +5658,10 @@
             "ڕۆبۆتیزمی نەشتەرگەری",
             "دهۆک",
             "نەشتەرگەرییە کەمە داگیرکەرەکانی بە هاوکاری ڕۆبۆت لە بواری میزکۆلۆژیا و نەشتەرگەری گشتی"
-          ]
+          ],
+          "name_fr": "Hamad Medical Corporation - chirurgie robotique",
+          "name_tr": "Hamad Tıp Şirketi - Robotik Cerrahi",
+          "name_ckb": "کۆمپانیای پزیشکی \"حەماد\" - نەشتەرگەری ڕۆبۆتی"
         },
         {
           "name_en": "Sidra Medicine — Paediatric Robotic Surgery",
@@ -5196,7 +5691,10 @@
             "ڕۆبۆتیکی پسپۆڕی منداڵان",
             "شاری پەروەردە، ئەل ڕەیان",
             "نەشتەرگەری کەمە داگیرکەر بە یارمەتی ڕۆبۆت بۆ ئافرەتان و نەخۆشانی منداڵان"
-          ]
+          ],
+          "name_fr": "Médecine Sidra - chirurgie robotique pédiatrique",
+          "name_tr": "Sidra Tıp - Çocuk Robotik Cerrahi",
+          "name_ckb": "پزیشکی سدرە - نەشتەرگەری ڕۆبۆتی منداڵان"
         },
         {
           "name_en": "Qatar Scientific Club (QSC)",
@@ -5226,7 +5724,10 @@
             "ڕۆبۆتیکی STEM & لاو",
             "میسایمیر، دهۆک",
             "کارگەکانی ڕۆبۆتیک، تاقیگە ئەندازیارییەکان و بەشداری لە ئۆڵۆمپیادی جیهانی ڕۆبۆتەکان قەتەر"
-          ]
+          ],
+          "name_fr": "Club scientifique du Qatar (CSQ)",
+          "name_tr": "Katar Bilim Kulübü (QSC)",
+          "name_ckb": "یانەی زانستی قەتەر (QSC)"
         }
       ],
       "facts_en": [
@@ -5360,6 +5861,21 @@
           "title": "ڕۆبۆتی یاریی ڕکابەری تۆڕ",
           "text": "قەتەر یەکەمین بەکارهێنەری یاریزانانی ڕۆبۆتی کەم کێش لە کێبڕکێی جامی لە ئەل شاهینیا بوو لە ساڵی ٢٠٠٥ەوە."
         }
+      ],
+      "intro_fr": [
+        "L'activité en robotique au Qatar est concentrée sur la recherche académique à l'intérieur de la ville de l'éducation et de l'université du Qatar, l'incubation en technologie profonde au Qatar Science & Technology Park (QSTP) et les déploiements appliqués dans les soins de santé, l'inspection énergétique et l'agriculture dans le désert.",
+        "L'Université Carnegie Mellon au Qatar (CMU-Q) mène une recherche active sur l'IA-robotique - y compris la surveillance agricole autonome de la serre 5.0 - tandis que l'Institut de recherche en informatique du Qatar (QCRI) de l'Université Hamad Bin Khalifa et le Centre KINDI de recherche en informatique de l'Université du Qatar mènent des systèmes autonomes et des travaux en matière de cybersécurité pour la robotique.",
+        "Dans la pratique clinique, Hamad Medical Corporation (HMC) et Sidra Medicine gèrent des programmes chirurgicaux assistés par des robots, tandis que la robotique STEM des jeunes prospère grâce au Qatar Scientific Club et aux qualifications nationales de la World Robot Olympiad (WRO)."
+      ],
+      "intro_tr": [
+        "Katar'daki robotlar faaliyetleri Eğitim Şehri ve Katar Üniversitesi'nde akademik araştırma, Katar Bilim ve Teknoloji Parkında (QSTP) derin teknoloji inkubasyonu ve sağlık hizmetlerinde, enerji denetlemesinde ve çöl tarımında uygulanan dağıtımlarda yoğunlaşmaktadır.",
+        "Katar'daki Carnegie Mellon Üniversitesi (CMU-Q) aktif AI-robot araştırmaları yürütüyor - Greenhouse-5.0 otonom tarım izleme dahil - Hamad Bin Khalifa Üniversitesi'nin Katar Bilgisayar Araştırma Enstitüsü (QCRI) ve Katar Üniversitesi'nin Bilgisayar Araştırma KINDI Merkezi otonom sistemler ve siber güvenlik-robot çalışmaları liderliği yaparken.",
+        "Klinik uygulamalarda Hamad Medical Corporation (HMC) ve Sidra Medicine, robot yardımlı cerrahi programlar yürütürken, genç STEM robotları Katar Bilimsel Kulübü ve ulusal Dünya Robot Olimpiyatı (WRO) yeterlilikleri yoluyla gelişir."
+      ],
+      "intro_ckb": [
+        "چالاکی ڕۆبۆتیک لە قەتەر لە توێژینەوەی ئەکادیمی لە ناو شاری پەروەردە و زانکۆی قەتەر، ئینکوباسیۆنی تەکنەلۆژی قووڵ لە پارکی زانست و تەکنەلۆژی قەتەر (QSTP) و بڵاوکردنەوەی کاری لە بواری تەندروستی، پشکنینی وزە و کشتوکاڵی بیاباندا چڕکراوە.",
+        "زانکۆی کارنێگی مێلۆن لە قەتەر (CMU-Q) توێژینەوەیەکی ڕۆبۆتیکی کارکردووی ئاید ئەنجام دەدات - لەوانە چاودێریکردنی کشتوکاڵی سەربەخۆی گرینگەش 5.0 - لەکاتێکدا پەیمانگای توێژینەوەی کۆمپیوتەری قەتەر (QCRI) ی زانکۆی حەمەد بن خەلیفە و سەنتەری KINDI بۆ توێژینەوەی کۆمپیوتەری زانکۆی قەتەر سیستەمی سەربەخۆ و کاری سائیبر ئەمنی بۆ ڕۆبۆتیکی بەڕێوە دەبەن.",
+        "لە بواری پزیشکی دا، کۆڕپۆراسیۆنی پزیشکی (HMC) و پزیشکی (Sidra Medicine) پرۆگرامی جراحانەی بە هاوکاری ڕۆبۆت بەڕێوەدەبات، لە کاتێکدا ڕۆبۆتیزمی لاوانی STEM لە ڕێگەی یانەی زانستی قەتەر و پاڵەوانییەکانی مۆندیای جیهانی ڕۆبۆت (WRO) گەشە دەکات."
       ]
     },
     "embodied-ai": {
@@ -5421,7 +5937,10 @@
             "مۆدێلی دامەزراوەیی، زانستی زانستی عەقڵیی عەرەبی و توێژینەوەی تێگەشتن",
             "شاری پەروەردە، ئەل ڕەیان",
             "پەیمانگایەکی نیشتمانیی توێژینەوەی چالاک (HBKU)"
-          ]
+          ],
+          "name_fr": "Centre Qatar pour l'intelligence artificielle (QCAI / QCRI)",
+          "name_tr": "Katar Yapay Zeka Merkezi (QCAI / QCRI)",
+          "name_ckb": "سەنتەری قەتەری بۆ زیرەکی دەستکرد (QCAI / QCRI)"
         },
         {
           "name_en": "CMU-Q AI & Autonomous Robotics Projects",
@@ -5451,7 +5970,10 @@
             "ڕۆبۆتیکی خۆبەڕێوەبەری کاری (بۆ نموونە گرینگە 5.0 ڕۆبۆتیکی کشتوکاڵی)",
             "شاری پەروەردە، ئەل ڕەیان",
             "توێژینەوەی زانکۆ چالاک"
-          ]
+          ],
+          "name_fr": "Projet d'IA et de robotique autonome de l'UIC-Q",
+          "name_tr": "CMU-Q AI ve Otonom Robotik Projeleri",
+          "name_ckb": "CMU-Q AI & پرۆژەکانی ڕۆبۆتیکێکی خۆبەڕێوەبەری"
         },
         {
           "name_en": "Qatar Science & Technology Park (QSTP)",
@@ -5481,7 +6003,10 @@
             "ئینکوباسیۆنی تەکنەلۆژیای قووڵ، هەفتەی AI و ئاهەنگی توێژینەوە و گەشەپێدانی کۆمپانیاکان",
             "شاری پەروەردە، ئەل ڕەیان",
             "ناوچەی ئازاد و ئینکیوبیاتۆری چالاک"
-          ]
+          ],
+          "name_fr": "Le parc scientifique et technologique du Qatar (QSTP)",
+          "name_tr": "Katar Bilim ve Teknoloji Parkı (QSTP)",
+          "name_ckb": "پارکی زانستی و تەکنەلۆژیای قەتەر (QSTP)"
         },
         {
           "name_en": "Ministry of Communications and Information Technology (MCIT)",
@@ -5511,7 +6036,10 @@
             "ستراتیژی نیشتمانیی ئیتلاعاتی چێنفی، ئەجێندای دیجیتاڵی ٢٠٣٠ و سیاسەتی یاسایی",
             "دهۆک",
             "دەسەڵاتی سیاسەتی نیشتمانی"
-          ]
+          ],
+          "name_fr": "Ministère des communications et des technologies de l'information (MCIT)",
+          "name_tr": "İletişim ve Bilgi Teknolojisi Bakanlığı (MCIT)",
+          "name_ckb": "وەزارەتی پەیوەندییەکان و تەکنەلۆژیای زانیاری (MCIT)"
         },
         {
           "name_en": "Web Summit Qatar",
@@ -5541,7 +6069,10 @@
             "کۆڕێکی نێودەوڵەتی ساڵانە بۆ تەکنەلۆژیا کە دەرکێشەی دەستپێکردنی جیهانیی ئای و ڕۆبۆتیک دەکات",
             "DECC، دهۆک",
             "چالاکی ساڵانە (لە ساڵی 2024)"
-          ]
+          ],
+          "name_fr": "Sommet sur le Web Qatar",
+          "name_tr": "Web Zirvesi Katar",
+          "name_ckb": "کۆبوونەوەی لوتکەی ماڵپەڕی قەتەر"
         }
       ],
       "facts_en": [
@@ -5669,6 +6200,21 @@
           "title": "چوارچێوەی هەرێم",
           "text": "لە هەرێمی وڵاتانی گلف، دامەزراندنی هوشیاری ئەژمارکراوی لە ئێستادا لە لایەن بەرنامە پیلۆتەکانی لۆجستیک، ئۆتۆماتیزاسیی بەندەر و میوانپەروەرییەوە بەڕێوەدەبرێت نەک بە وەرگرتنی کۆمەڵێک مرۆڤە."
         }
+      ],
+      "intro_fr": [
+        "L'IA incarnée - qui relie les modèles de fondation et les systèmes de perception aux robots physiques opérant dans des environnements réels - est à un stade précoce, dirigé par la recherche au Qatar. Contrairement aux hubs mondiaux de fabrication de matériel humanoïde aux États-Unis ou en Chine, le Qatar n'a actuellement aucun OEM de robot humanoïde commercial domestique.",
+        "Ce qui existe, c'est un écosystème de recherche et de déploiement axé sur l'éducation. Le Centre Qatar pour l'intelligence artificielle (QCAI) au QCRI/HBKU, l'Université Carnegie Mellon au Qatar (CMU-Q) et l'Université Qatar mènent des recherches en vision informatique, navigation autonome et robotique agricole/industrielle, tandis que le Qatar Science & Technology Park (QSTP) incube des startups d'IA appliquées.",
+        "Au niveau régional, le Qatar accueille chaque année le Web Summit Qatar à Doha, où il organise des démonstrations internationales sur la robotique et l'IA physique, tandis que le ministère des Communications et des Technologies de l'Information (MCIT) supervise la Stratégie nationale d'IA du Qatar et les partenariats informatiques souverains qui pourraient soutenir les charges de travail futures de l'IA physique."
+      ],
+      "intro_tr": [
+        "Görevli AI - temel modelleri ve algılama sistemlerini gerçek ortamlarda çalışan fiziksel robotlarla bağlayan - Katar'da erken, araştırma öncülüğü aşamasında.",
+        "Var olan şey Eğitim Şehri'nde yer alan odaklı bir araştırma ve dağıtım ekosistemidir. QCRI/HBKU'daki Sanal Zekan için Katar Merkezi (QCAI), Katar'daki Carnegie Mellon Üniversitesi (CMU-Q) ve Katar Üniversitesi bilgisayar görme, otonom navigasyon ve tarım/sanayi robotikası alanlarında araştırma yürütürken, Katar Bilim ve Teknoloji Parkı (QSTP) uygulanan AI başlangıçlarını incübe eder.",
+        "Bölgesel düzeyde, Katar her yıl Doha'da Web Zirvesi Katar'ı düzenlerken uluslararası robot ve fiziksel-AI gösterileri yapılırken, İletişim ve Bilgi Teknolojisi Bakanlığı (MCIT) Katar Ulusal AI Stratejisi ve gelecekteki fiziksel-AI iş yüklerini destekleyebilecek egemen bilgisayar ortaklıklarına gözetlemektedir."
+      ],
+      "intro_ckb": [
+        "ئیتلاعاتی ئینجۆدی (AI) - کە مۆدێلەکانی بنەڕەت و سیستەمی تێبینی بە ڕۆبۆتەکانی فیزیکی دەبەستێتەوە کە لە ژینگە ڕاستەقینەکاندا کاردەکەن - لە قۆناغی سەرەتایی توێژینەوە لە قەتەردا هەیە. بە پێچەوانەی ناوەندەکانی جیهانی بەرهەمهێنانی ئامێرە هیومانۆیدەکان لە ئەمریکا و چین، قەتەر لە ئێستادا هیچ OEM-ێکی ڕۆبۆتی بازرگانی هیومانۆیدەکانی ناوخۆیی نییە.",
+        "ئەوەی هەیە، سیستەمێکی توێژینەوە و بڵاوکردنەوەی تایبەتە کە لە شاری پەروەردە دامەزراوە. سەنتەری قەتەر بۆ زیرەکی دەستکرد (QCAI) لە QCRI/HBKU، زانکۆی کارنێگی مێلۆن لە قەتەر (CMU-Q) و زانکۆی قەتەر توێژینەوەیان لە بواری بینینی کۆمپیوتەر، ناوەرگکردنی خۆبەڕێوەبەری و ڕۆبۆتیکەکانی کشتوکاڵ/ پیشەسازی ئەنجام دەدەن، لەکاتێکدا پارکی زانست و تەکنەلۆژیای قەتەر (QSTP) دەستپێکردنی دەستپێکردنی هوشیاری کاری بەکار دەهێنێت.",
+        "لە ئاستی هەرێمدا، قەتەر ساڵانە کۆبوونەوەی تۆڕی ئینتەرنێت لە قەتەر لە دهۆک بەڕێوەدەبات، کە دەرفەتەکانی ڕۆبۆتیک و فیزیکی ئای نێودەوڵەتی ئەنجام دەدات، وەزارەتی پەیوەندیی و تەکنەلۆژیای زانیاری (MCIT) چاودێری ستراتیژی نەتەوەیی ئای قەتەر دەکات و هاوبەشییە کۆمپیوتەرییە سەربەخۆییەکان کە دەتوانن پاڵپشتی بارە کاری ئای ئای فزیکییەکان بکەن."
       ]
     },
     "lab-grown-diamonds": {
@@ -5730,7 +6276,10 @@
             "پێشانگای ساڵانەی جواهر و زیوەری نایاب",
             "DECC، دهۆک",
             "22هەمین چاپ (سپتەمبەری 2026) 500+ مارکی لە 30 وڵات نمایشکرا؛ بەرزیانە ئەڵماسە سروشتییەکان & جوڵەی بەرز"
-          ]
+          ],
+          "name_fr": "Exposition de bijoux et de montres de Doha (DJWE)",
+          "name_tr": "Doha Jewellery & Watches Exhibition (DJWE)",
+          "name_ckb": "پێشانگای جوڵگەری و کاتژمێرەکانی دهۆک (DJWE)"
         },
         {
           "name_en": "Qatar General Organization for Standardization (QS) — Precious Metals Lab",
@@ -5760,7 +6309,10 @@
             "تاقیکردنەوەی فەرمی، نیشانە دانانی هۆڵ و تاقیکردنەوەی بەردە گرانبەهاکان",
             "دهۆک",
             "ڕێكخراوی پێناسەی پێناسەی خاوێنییەكانی مەتالە گرانبەهاكان و پشتڕاستكردنەوەی بەردە گرانبەهاكان لە قەتەر"
-          ]
+          ],
+          "name_fr": "Organisation générale de normalisation du Qatar (QS) - Laboratoire des métaux précieux",
+          "name_tr": "Katar Standartlama Genel Kurumu (QS) - Değerli Metaller Laboratuarı",
+          "name_ckb": "ڕێکخراوی گشتیی ستانداردیکردنی قەتەر (QS) - تاقیگەی فلزیە گرانبەهاکان"
         },
         {
           "name_en": "Ministry of Commerce and Industry (MoCI) — Consumer Protection",
@@ -5790,7 +6342,10 @@
             "ئاشکراکردنی بازرگانی و چاودێریی دژە ساختەکاری",
             "دهۆک (هۆتلێنی 16001)",
             "پێناسەی ورد لە فاکۆرتەکان جێبەجێ دەکات و قەدەغەکردووە دەستەواژەکردن لە بەردە دەستکردەکان وەک سروشتی"
-          ]
+          ],
+          "name_fr": "Ministère du Commerce et de l'Industrie (MIC) - Protection des consommateurs",
+          "name_tr": "Ticaret ve Sanayi Bakanlığı - Tüketicilerin Korunması",
+          "name_ckb": "وەزارەتی بازرگانی و پیشەسازی (MOCI) - پاراستنی بەکاربەران"
         },
         {
           "name_en": "Doha Gold Souq (Al Najada / Souq Waqif)",
@@ -5820,7 +6375,10 @@
             "ناوەندی ئاڵتون و زیوەری سروشتی",
             "ناوەندی دهۆک",
             "ناوەندی کۆنتڕۆڵکراو بۆ زیوەکانی هاوسەرگیری بە زێڕ و ئەڵماسە سروشتییەکان بە مۆری 21K/22K"
-          ]
+          ],
+          "name_fr": "Souq d'or de Doha (Al Najada / Souq Waqif)",
+          "name_tr": "Doha Altın Souq (Al Najada / Souq Waqif)",
+          "name_ckb": "سوق زێڕینی دهۆک (ال نجادا / سوق واقیف)"
         },
         {
           "name_en": "GIA & IGI Certification Standards (International Reference)",
@@ -5850,7 +6408,10 @@
             "پێناسەی سەربەخۆی ئەڵماس و ئاشکراکردنی سەرچاوەکەی",
             "جیهانی / لە قەتەر پەسەندکرا",
             "ڕاپۆرتە سەربەخۆییە ستانداردەکان کە بە ئاشکرا ئەڵماسە سروشتییەکان لە ئەڵماسە تاقیگەییەکان جیا دەکەنەوە"
-          ]
+          ],
+          "name_fr": "Normes de certification GIA et IGI (références internationales)",
+          "name_tr": "GIA ve IGI Sertifika Standartları (Uluslararası Referans)",
+          "name_ckb": "ستانداردی بڕوانامەی GIA و IGI (ڕەوانەکەرێکی نێودەوڵەتی)"
         }
       ],
       "facts_en": [
@@ -5978,6 +6539,21 @@
           "title": "چوارچێوەی بازرگانی هەرێم",
           "text": "دوبەی (DMCC) سەنتەری بازرگانی گەورە لە وڵاتانی کەنداویە بۆ هەریەکە لە ئەڵماسە سروشتییەکان و تاقیگەیەکان، لە کاتێکدا دوحە بە شێوەیەکی سەرەکی وەک بازاڕی خەسڵەت و کۆکەرەوەیەکی نایاب کاردەکات."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar est un marché de luxe de luxe du Golfe - ancré chaque année par l'Exposition de bijoux et montres de Doha (DJWE), dont la 22e édition en septembre-octobre 2026 a accueilli plus de 500 marques de 30 pays.",
+        "Les diamants synthétiques cultivés en laboratoire n'existent qu'en tant que petite niche au Qatar, rencontrés principalement par des détaillants de bijoux de mode internationaux sélectionnés, des commandes en ligne transfrontalières ou des demandes sur mesure plutôt que par des boutiques phares cultivées en laboratoire indépendantes.",
+        "Les acheteurs qui envisagent de fabriquer des pierres naturelles ou cultivées en laboratoire au Qatar devraient insister sur une certification géologique indépendante (comme GIA ou IGI, qui distingue explicitement les diamants naturels des diamants cultivés en laboratoire) et une divulgation écrite claire sur la facture conformément aux normes de protection des consommateurs du ministère du Commerce et de l'Industrie (MoCI)."
+      ],
+      "intro_tr": [
+        "Katar, her yıl Doha Jewellery & Watches Exhibition (DJWE) tarafından düzenlenen en iyi Lüks Mücevher Piyasasıdır. 22'inci baskısı 2026 Eylül-Oktyabr aylarında 30 ülkeden 500'den fazla marka ev sahipliği yaptı. Kültürel ve ticari olarak, Katar ve GCC ince mücevher alıcıları doğal elmasları, yüksek karatlı altın ve doğal Lüks Mücevherleri değerli miras mağazası olarak şiddetle tercih ediyor.",
+        "Laboratuvarda yetiştirilen (sünetik) elmaslar, Qatar'da sadece küçük bir niş olarak var, çoğunlukla seçilmiş uluslararası moda mücevher perakendecileri, çevrimiçi sınır öteki siparişler veya özel talepler aracılığıyla rastlanır.",
+        "Katar'da doğal veya laboratuvarda yetiştirilmiş taşları düşünen alıcılar bağımsız gemolojik sertifikasyon (GIA veya IGI gibi, doğal elmasları laboratuvarda yetiştirilen elmaslardan açıkça ayırt eden) ve Ticaret ve Sanayi Bakanlığı'nın (MoCI) tüketici koruma standartlarına uygun olarak fatura üzerinde açık bir yazılı açıklama yapmaları gerektiğini ısrar etmelidirler."
+      ],
+      "intro_ckb": [
+        "قەتەر بازاڕی یەکەمی جوتیاری خەزێنەیی کەنداویە - کە ساڵانە لە لایەن پێشانگای جوتیاری و کاتژمێرەکانی دهۆکەوە (DJWE) بەستراوە، کە 22هەمین چاپەکەی لە مانگی ئەیلول و ئۆکتۆبەری 2026دا زیاتر لە 500 مارکی لە 30 وڵات پێشوازی کرد. لە ڕووی کولتووری و بازرگانییەوە، کڕیارانی جوتیاری جوان و قاتیری و کۆمەڵەی کەنداو زۆر بە قازانج بە ئەڵماسە سروشتییەکان، زێڕێکی بەرز و مرواری سروشتی کەنداو دەکەن وەک کۆگایەکی بەهای.",
+        "ئەڵماسە دەستکردەکانی تاقیگەی تەنها وەکوو کەمێک لە قەتەر هەن، کە بە شێوەیەکی سەرەکی لە ڕێگەی خەندکەری دیاریکراو و بازرگانی جیهانیی جواهرات، فەرمانڕەوایییە سنوورییەکان یان داواکارییە تایبەتەکان لەبری بوتیکە سەرەکییەکانی تاقیگەی سەربەخۆدا دۆزراونەتەوە.",
+        "ئەو کڕوانانەی کە بیر لە بەردە سروشتییەکان یان بەردە بەرهەمهێنراوەکانی تاقیگەی لە قەتەر دەکەنەوە، پێویستە پێداگری بکەن لەسەر بڕوانامەی سەربەخۆی جەوماژ (وەک GIA یان IGI، کە بە ئاشکرا جیاکردنەوەی بەردی سروشتی لە بەردی بەرهەمهێنراوەکانی تاقیگەی) و ئاشکراکردنی ئاشکرای نووسراو لەسەر فاکتورەکە بە پێی ستانداردی پاراستنی بەکارھێنەرانی وەزارەتی بازرگانی و پیشەسازی (MoCI)."
       ]
     },
     "sovereign-ai": {
@@ -6036,7 +6612,10 @@
             "مۆدێلی دامەزراوەی ئەرەبی سەروەری",
             "QCRI / زانکۆی حەماد بن خەلیفە",
             "بەرنامەی یەکەمی LLM و بەرنامەی عەرەبی فرە مۆدال لە ساڵی 2026 بە پاڵپشتی MCIT بەرەو Fanar 2.0 بەرز دەکرێتەوە"
-          ]
+          ],
+          "name_fr": "Fanar & Fanar 2.0 LLM arabe",
+          "name_tr": "Fanar & Fanar 2.0 Arapça LLM",
+          "name_ckb": "Fanar & Fanar 2.0 LLM عەرەبی"
         },
         {
           "name_en": "Qatar National AI Strategy & Digital Agenda 2030",
@@ -6066,7 +6645,10 @@
             "سیاسەتی نیشتمانی و بەڕێوەبردنی",
             "وەزارەتی پەیوەندییەکان و تەکنەلۆژیای زانیاری (MCIT)",
             "خلاقیەتی نیشتمانیی هوشیاری، بەڕێوەبردنی زانیاری، توانا و ئامانجەکانی پەسەندکردنی کەرتی گشتی دیاری بکە"
-          ]
+          ],
+          "name_fr": "Stratégie nationale de l'IA du Qatar et Agenda numérique 2030",
+          "name_tr": "Katar Ulusal Yapay zeka Stratejisi ve Dijital Gelişme 2030",
+          "name_ckb": "ستراتیژی نیشتمانیی ئای قەتەر و ئەجێندای دیجیتاڵی ٢٠٣٠"
         },
         {
           "name_en": "Ooredoo Qatar Sovereign AI Cloud (NVIDIA Cloud Partner)",
@@ -6096,7 +6678,10 @@
             "کۆمپیوتەری GPU",
             "لە قەتەر",
             "ژێرخانی زلهێزی هوشیاریی خاوەن دەسەڵاتی وڵات بە پاڵپشتی NVIDIA؛ مانگی 12ی 2026 هاوبەشی لەگەڵ بانکی بازرگانی"
-          ]
+          ],
+          "name_fr": "Ooredoo Qatar Souverain AI Cloud (Partner cloud de NVIDIA)",
+          "name_tr": "Ooredoo Qatar Sovereign AI Cloud (NVIDIA Cloud Partner)",
+          "name_ckb": "Ooredoo Qatar Sovereign AI Cloud (نڤیدیا هاوبەشی هەورامان)"
         },
         {
           "name_en": "Google Cloud Doha Region (me-central1)",
@@ -6126,7 +6711,10 @@
             "هەورە فرە بەرزییەکان لە وڵات",
             "کۆمەڵی گوگڵ",
             "ناوچەی سێ ناوچەی هەوری دوحە پشتگیری لە خزمەتگوزارییەکانی نیشتەجێبوونی داتای ناوخۆیی و کاری ئەهلی کارپۆرتی دەکات"
-          ]
+          ],
+          "name_fr": "Google Cloud région de Doha (me-central1)",
+          "name_tr": "Google Cloud Doha Bölgesi (me-central1)",
+          "name_ckb": "Google Cloud ناوچەی دهۆک (من-مرکز1)"
         },
         {
           "name_en": "Microsoft Azure Qatar Central Cloud Region",
@@ -6156,7 +6744,10 @@
             "هەورە فرە بەرزییەکان لە وڵات",
             "مایکرۆسۆفت",
             "ناوچەی هەورە و زانیارییە ئەهلییەکان لە دۆحە کە ڕێگە بە دانانی زانیارییە گشتییەکان و داراییەکان دەدات"
-          ]
+          ],
+          "name_fr": "Microsoft Azure région du cloud central du Qatar",
+          "name_tr": "Microsoft Azure Qatar Merkez Bulut Bölgesi",
+          "name_ckb": "Microsoft Azure قطر ناوەندی هەورەباری هەرێم"
         },
         {
           "name_en": "National Cyber Security Agency (NCSA) — Data Privacy",
@@ -6186,7 +6777,10 @@
             "سەروەریی زانیاری و پابەندبوون",
             "NCSA قەتەر",
             "چاودێری یاسای پاراستنی تایبەتمەندیی زانیارییە کەسییەکانی قەتەر ( یاسای ژمارە 13 ی ساڵی 2016) و پابەندبوون بە هەور"
-          ]
+          ],
+          "name_fr": "L'Agence nationale de cybersécurité (NCSA) - Confidentialité des données",
+          "name_tr": "Ulusal Siber Güvenlik Ajansı (NCSA) - Verilerin Gizliliği",
+          "name_ckb": "ئاژانسی نیشتمانیی پاراستنی سایبری (NCSA) - پاراستنی تایبەتمەندیی زانیاری"
         },
         {
           "name_en": "Qatar Center for Artificial Intelligence (QCAI)",
@@ -6216,7 +6810,10 @@
             "ناوەندی نەتەوەیی توێژینەوەی ئەلیکترۆنیی",
             "QCRI / HBKU",
             "کۆئوردیناسی نیشتیمانى NLP عەرەبی، ڕاوێژکاریی سیاسەتى ئای و توێژینەوەى کەرتى بەکارهێنراو"
-          ]
+          ],
+          "name_fr": "Centre Qatar pour l'intelligence artificielle (QCAI)",
+          "name_tr": "Katar Yapay Zeka Merkezi (QCAI)",
+          "name_ckb": "سەنتەری قەتەری بۆ زیرەکی دەستکرد (QCAI)"
         }
       ],
       "facts_en": [
@@ -6350,6 +6947,21 @@
           "title": "بانکی و ژمێریاری سەروەری",
           "text": "لە مانگی 12ی 2026, بانکی بازرگانی و Ooredoo Qatar هاوبەشییەکی ستراتیژییان بۆ بڵاوکردنەوەی پلاتفۆرمی سەربەخۆی AI کە بەتەواوی لە ناوخۆی قەتەر جێگیر دەکرێت، واژۆ کرد."
         }
+      ],
+      "intro_fr": [
+        "Le Qatar a construit l'une des architectures d'IA souveraines les plus claires du Moyen-Orient, combinant la recherche nationale sur le modèle de base arabe avec des régions de nuage à haute échelle et une infrastructure GPU souveraine.",
+        "Sur la couche modèle, l'Institut de recherche en informatique du Qatar (QCRI) de l'Université Hamad Bin Khalifa a développé Fanar - le modèle phare du Qatar en langue arabe - suivi de Fanar 2.0 en 2026, spécialement conçu pour les dialectes arabes, les connaissances culturelles islamiques et régionales et le déploiement du gouvernement souverain.",
+        "Sur la couche d'infrastructure, Doha accueille à la fois une région Google Cloud (me-central1) et une région Microsoft Azure Qatar Central Cloud, complétée par la plateforme d'IA souveraine NVIDIA Cloud Partner d'Ooredoo Qatar - qui a signé un partenariat stratégique de déploiement d'IA souveraine avec Commercial Bank en décembre 2026."
+      ],
+      "intro_tr": [
+        "Katar, Ortadoğu'nun en net egemen AI mimarlıklarından birini inşa etti. Ülke içi hiper ölçekli bulut bölgeleri ve egemen GPU altyapısı ile yerli Arap temelli model araştırmasını birleştirdi.",
+        "Model katmanında, Hamad Bin Khalifa Üniversitesi'ndeki Katar Bilgisayar Araştırma Enstitüsü (QCRI) Fanar'ı geliştirdi - Katar'ın Arap merkezli büyük dil modeli - ardından 2026'da Fanar 2.0'u geliştirdi. Özellikle Arap dillerinde, İslam ve bölgesel kültürel bilgiye ve egemen hükümet dağıtımına yönelik olarak tasarlandı.",
+        "Altyapı katmanında, Doha hem Google Bulut Bölgesi (me-central1) hem de Microsoft Azure Qatar Central Cloud Bölgesi'ni barındırır. Ooredoo Qatar'ın NVIDIA Cloud Partner egemen AI platformu ile tamamlanır."
+      ],
+      "intro_ckb": [
+        "قەتەر یەکێک لە ڕوونترین تەلارسازییە خاوەن ئیتلاعاتی ئەدنییەی خاوەن دەسەڵاتەکانی ڕۆژهەڵاتی ناوەڕاست دروستکردووە، کە توێژینەوەیەکی بنەمای عەرەبی ناوخۆیی لەگەڵ ناوچەکانی هەورەشیار و ژێرخانی GPU سەربەخۆی وڵاتەکە تێکەڵکردووە. سیاسەتەکە لەلایەن وەزارەتی پەیوەندییەکان و تەکنەلۆژیای زانیاری (MCIT) ەوە بەڕێوەدەچێت لە چوارچێوەی ستراتیژی نەتەوەیی ئیتلاعاتی دەستکرد و ئەجێندای دیجیتاڵی ٢٠٣٠دا.",
+        "لە توێژینەوەی مۆدێلدا، پەیمانگای لێکۆڵینەوەی کۆمپیوتەری قەتەر (QCRI) لە زانکۆی حەمە بن خەلیفە فانار- مۆدێلی گەورەی زمانی عەرەبی لە قاتیری گەشەپێدا - لەدوای فانار ٢.٠ لە ساڵی ٢٠٢٦ دا، کە تایبەت بە شێوەزاری عەرەبی، زانیارییە کلتورییەکانی ئیسلامی و ناوچەیی و بڵاوکردنەوەی حکومەتی سەروەرییە.",
+        "لە بواری ژێرخانی داھادا هەریەک لە ناوچەی گووگڵ کلاود (me-central1) و ناوچەی مایکرۆسۆفت ئازوور قەتەر لە ناوەندی هەوردا هەیە، کە بە پلاتفۆرمی NVIDIA Cloud Partner لە ئۆریدو قەتەر تەواوبووە، کە لە مانگی 12ی ساڵی 2026 هاوبەشیەکی ستراتیژیی بۆ بڵاوکردنەوەی هەورامانی گووگڵ لەگەڵ بانکی بازرگانی ئیمزا کرد."
       ]
     },
     "camel-racing": {
@@ -6408,7 +7020,10 @@
             "پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕکێی پێشبڕک",
             "ئەل شاهینیا (بە ڕۆژئاوای دهۆک)",
             "پێشوازی لە پێشبڕکێی پاڵەوانێتی ناوخۆیی و وڵاتانی وڵاتانی کەنداو دەکات؛ بۆ پێشبڕکێی بەیانی و پێشبڕکێی ڕۆژانی پێشبڕکێی کراوە"
-          ]
+          ],
+          "name_fr": "Al Shahaniya Camel Racetrack",
+          "name_tr": "Al Shahaniya Devel Yarış Yolu",
+          "name_ckb": "ڕەوتی پێشمەرگەی \"ال شاهانیە\""
         },
         {
           "name_en": "Hejen Racing Committee",
@@ -6438,7 +7053,10 @@
             "دەستەی بەرێوەبەریی فەرمی",
             "ئەل شاهینیا، قەتەر",
             "ڕۆژنامەی وەرزی فەرمی، یاسا، ئەنجامی ڕکابەران و تۆمارکردنی خاوەنەکان بڵاودەکاتەوە"
-          ]
+          ],
+          "name_fr": "Comité de course de Hejen",
+          "name_tr": "Hejen Yarış Komitesi",
+          "name_ckb": "لیژنەی پێشبڕکێی هەیجین"
         },
         {
           "name_en": "H.H. the Amir's Sword Camel Festival",
@@ -6468,7 +7086,10 @@
             "پاڵەوانێتی ساڵانەی فڕۆکە",
             "ئەل شاهینیا · بەهار (مارس/ئاپریل)",
             "بەرزترین فێستیڤاڵی ساڵانەی ڕکابەری تۆڕ لە قەتەر بە شمشێرە زێڕین و جامی"
-          ]
+          ],
+          "name_fr": "Le Festival du Chameau de l'Épée de l'Amir",
+          "name_tr": "H.H. Amir'in Kılıç Kamel Festivali",
+          "name_ckb": "ئاهەنگی شەمشینی شمشێرەکانی ئەمیر"
         },
         {
           "name_en": "Founder Sheikh Jassim bin Mohammed bin Thani Camel Festival",
@@ -6498,7 +7119,10 @@
             "فێستیڤاڵی گەورەی میراتی",
             "ئەل شاهینیا · دوازەمبەر",
             "لە چوارچێوەی ڕۆژی نەتەوەیی قەتەر بەڕێوەچوو؛ پێشبڕکێی شێخ و خێڵەکان کراوەتەوە"
-          ]
+          ],
+          "name_fr": "Fondateur du festival du chameau Sheikh Jassim bin Mohammed bin Thani",
+          "name_tr": "Kurucu Şeyh Casim bin Muhammed bin Thani Devel Festivali",
+          "name_ckb": "دامەزرێنەری فێستیڤاڵی شێخ جاسیم بن محەمەد بن تانی"
         },
         {
           "name_en": "Al Shahaniya Camel Veterinary & Breeding Ecosystem",
@@ -6528,7 +7152,10 @@
             "ئیرتیج مێردایەتی و چاودێری ئاژەڵی",
             "ئەل شاهینیا",
             "کۆشکە تایبەتەکانی تۆڕ (ezbas) ، چاودێریی پزیشکییە تایبەتەکان و شوێنی ڕاهێنان"
-          ]
+          ],
+          "name_fr": "Écosystème vétérinaire et d'élevage des chameaux d'Al Shahaniya",
+          "name_tr": "Al Shahaniya Kamel Veteriner & Çiftlik Ekosistemi",
+          "name_ckb": "سیستەمی ژینگەیی ئاژەڵی و بەخێوكردنی جامی ئەل شاهینیا"
         },
         {
           "name_en": "Souq Waqif Camel Pen",
@@ -6558,7 +7185,10 @@
             "شوێنەوارێکی شوێنەواری شار",
             "سوق وەقیف، ناوەندی دهۆک",
             "دیداری نزیک دیوانی ئیمری لە ناوەندی شار لەگەڵ تۆڕەکانی قەتەر"
-          ]
+          ],
+          "name_fr": "Souq Waqif Pen de chameau",
+          "name_tr": "Souq Waqif Devel Pen",
+          "name_ckb": "قەڵەمێکی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی تۆڕی"
         }
       ],
       "facts_en": [
@@ -6683,19 +7313,40 @@
           "title": "پەخش و ئەنجامەکان",
           "text": "پێشبڕکێی فەرمی فیستیڤاڵەکان بە شێوەی ڕاستەوخۆ لە کەناڵی ئەلرییان پەخش دەکرێن و لەلایەن ئاژانسی هەواڵدەریی قەتەر (QNA) و کۆمیتەی پێشبڕکێی هایجین (hejen.qa) بڵاو دەکرێنەوە."
         }
+      ],
+      "intro_fr": [
+        "La course aux chameaux est l'un des sports du patrimoine le plus chers du Qatar, officiellement supervisé par le Comité d'organisation de la course aux chameaux.",
+        "La saison de course principale se déroule d'octobre à avril, lorsque les températures plus fraîches du désert permettent des chaleurs matinales et après-midi dans les catégories d'âge et de distance. Les grands festivals annuels - y compris le festival du chameau arabe pur de la race du fondateur Sheikh Jassim bin Mohammed bin Thani en décembre et le festival du chameau de l'épée de son Altesse l'Amir au printemps - attirent des propriétaires et des spectateurs de partout dans le CCG.",
+        "Depuis 2005, le Qatar utilise des jockeys robotiques légers et télécommandés montés sur les sellettes des chameaux, contrôlés par des entraîneurs qui conduisent le long de la piste dans des véhicules 4x4 - préservant la vitesse et l'excitation du sport du patrimoine tout en garantissant des normes de bien-être des enfants."
+      ],
+      "intro_tr": [
+        "Devasa yarışları, resmi olarak Hejen Racing Komitesi (Devasa Yarıştığı Komitesi) tarafından denetlenen Katar'ın en değerli mirası sporlarından biridir.",
+        "İlk yarış sezonu Ekim'den Nisan'a kadar sürer. Bu sırada, daha serin çöl sıcaklıkları, yaş ve mesafe kategorilerinde sabah ve öğleden sonra sıcaklıklara izin verir. Aralık ayında kurucu Şeyh Casim bin Muhammed bin Thani'nin saf Arap Kamel Festivali ve baharda Yüksek Hükümdarlığı Amir'in Kılıç Kamel Festivali de dahil olmak üzere önemli yıllık festivaller, GCC'nin her yerinden sahipleri ve izleyicileri çeker.",
+        "2005'ten beri, Katar, kamel koltuklarına monte edilmiş hafif uzaktan kontrollü robot jockeys kullanıyor. 4x4 araçlarla pist boyunca giden eğitmenler tarafından kontrol ediliyor. Çocuklar için iyilik standartlarını sağlayarak, miras sporunun hızını ve heyecanını koruyor."
+      ],
+      "intro_ckb": [
+        "ڕەسەنەکانی تۆڕ یەکێکە لە گرنگترین وەرزشییەکانی کەلەپووری قەتەر، بە فەرمی لەلایەن کۆمیتەی هێکێن ڕەسەنەکانەوە چاودێری دەکرێت.",
+        "وەرزی پێشبڕکێی سەرەکی لە مانگی ئۆکتۆبەر تا نیسانی بەردەوامە، کاتێک کە پلەکانی گەرمی بیابان کەڕووترەکان ئەتۆ و نیوەڕۆی گەرمی لە نێوان تەمەن و فەزاەکان ڕێگە دەدەن. فێستیڤاڵە ساڵانەی سەرەکییەکان - لەوانە فێستیڤاڵی شێخ جاسم بن محەمەد بن تانی ڕەگەزی ڕەشەبەستی عەرەبی لە مانگی دوازدە و فێستیڤاڵی شمشێرەکانی ئەمیر لە بەهاردا - خاوەن و بینەرانی لە سەرتاسەری وڵاتانی کۆمەڵەی کەنداوەکان ڕاکێشا.",
+        "لە ساڵی 2005ەوە، قەتەر لە سەر سەدەلی تۆمەتبارانی تۆمەتبارانی دوورەوە بە کار هێناوە، کە لەسەر سەدەلی تۆمەتەکان دانراون، لەلایەن ڕاهێنەرانی ڕاگرییەوە بەڕێوەدەبرێن و لە ڕێگای پراکسیۆنەکان بە ئۆتۆمبێلی چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار چوار"
       ]
     }
   },
   "country_meta_fr": {
     "name": "Qatar",
-    "capital": "Doha"
+    "capital": "Doha",
+    "intro": "Le Qatar est une péninsule du golfe arabe, et sa capitale est Doha.",
+    "photo": "L'horizon de Doha depuis la Corniche"
   },
   "country_meta_tr": {
     "name": "Katar",
-    "capital": "Doha"
+    "capital": "Doha",
+    "intro": "Katar, Arap Körfezi'nde bir yarımada ve başkenti Doha'dır. Şehrin deniz kenarındaki Corniche, Souq Waqif geleneksel pazarının yakınında bulunan İslam Sanatı Müzesi gibi yerler ile Batı Körfezi manzarasını birleştirir.",
+    "photo": "Doha gökyüzü çizgisi Corniche'den"
   },
   "country_meta_ckb": {
     "name": "قەتەر",
-    "capital": "دۆحە"
+    "capital": "دۆحە",
+    "intro": "قەتەر نیمچە دوورگەیەکە لە کەنداوی عەرەبی و پایتەختیشی دوحە. کورنیشەی دەریاکانی شارەکە بینینی کەنداوەی ڕۆژئاوا لەگەڵ شوێنەوارەکانی وەک میوزیمەکەی هونەری ئیسلامی، لە نزیک بازاڕی نەرمەیی سوق وەقیف، پێکەوە دەبەستێت.",
+    "photo": "ئاسۆی دهۆک لە کۆرنشەوە"
   }
 }

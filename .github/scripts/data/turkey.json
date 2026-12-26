@@ -75,7 +75,9 @@
             "میراتی جیهانیی یونیسکۆ (1985)",
             "ئیستەنبوڵ",
             "ئاییا سۆفیا، کۆشکی تۆپکاپی، مزگەوتی سلیمانیە، هیپۆدروم و دیوارەکانی تەئودوسیان"
-          ]
+          ],
+          "name_fr": "Les sites historiques d'Istanbul",
+          "name_ckb": "ناوچەکانی مێژوویی ئیستەنبوڵ"
         },
         {
           "name_en": "Göreme National Park and the Rock Sites of Cappadocia",
@@ -106,7 +108,9 @@
             "میراتی تێکەڵی یونیسکۆ (1985)",
             "نەڤشیر",
             "مۆمنی جێژنی وولکان، کڵێسا کانی بەردی بایزەنتین و شارە ژێرزەمینەکان"
-          ]
+          ],
+          "name_fr": "Le parc national de Göreme et les sites rocheux de la Cappadocie",
+          "name_ckb": "پارکی نەتەوەیی گۆرێم و شوێنەکانی بەردەکانی کەپدۆکیا"
         },
         {
           "name_en": "Ephesus",
@@ -137,7 +141,9 @@
             "میراتی جیهانیی یونیسکۆ (2015)",
             "ئیزمیر",
             "کتێبخانەی سیلۆس، شانۆی گەورە، شوێنەواری پەرستگای ئارتێمیس و ماڵی مەڕیا پەریوان"
-          ]
+          ],
+          "name_fr": "Éphèse",
+          "name_ckb": "ئیفیسۆس"
         },
         {
           "name_en": "Göbekli Tepe",
@@ -168,7 +174,9 @@
             "میراتی جیهانیی یونیسکۆ (2018)",
             "شەنلیورفا",
             "١١٥٠٠ ساڵان کۆنی کۆشکە مێگالیتیکییەکانی سەردەمی نیۆلۆتیک بە شێوەی T"
-          ]
+          ],
+          "name_fr": "Göbekli Tepe",
+          "name_ckb": "گۆبەکلی تیپ"
         },
         {
           "name_en": "Hierapolis–Pamukkale",
@@ -199,7 +207,9 @@
             "میراتی تێکەڵی یونیسکۆ (1988)",
             "دێنیزلی",
             "تێراسە گەرمییە سپیەکانی تەڕڤێتین کە لە شارۆچکەی گەرمی یۆنانی-رۆمانیی ییراپولیسەوە تاجکراون"
-          ]
+          ],
+          "name_fr": "Hierapolis-Pamukkale",
+          "name_ckb": "هێراپۆلیس-پاموکالێ"
         },
         {
           "name_en": "Archaeological Site of Troy",
@@ -230,7 +240,9 @@
             "میراتی جیهانیی یونیسکۆ (1998)",
             "چەناکالێ",
             "نۆ چینەی شوێنەواری کە چوار هەزار ساڵان تێدەپەڕێت و هەروەها میوزیمێکی ترۆی خەڵات بەدەست هێناوە"
-          ]
+          ],
+          "name_fr": "Site archéologique de Troie",
+          "name_ckb": "شوێنەواری تڕۆیا"
         },
         {
           "name_en": "Museum of Anatolian Civilizations",
@@ -261,7 +273,9 @@
             "مۆزەخانەی نیشتمانی",
             "ئەنقەرە",
             "لە سەدەی ١٥ دا لە بازاری عوسمانی داخرابوو، کۆکراوەی سەرەکی هیت، فیریجی و ئوراتی"
-          ]
+          ],
+          "name_fr": "Musée des civilisations anatoliennes",
+          "name_ckb": "مۆزەخانەی شارستانیەتی ئەناتۆلی"
         },
         {
           "name_en": "Istanbul Modern",
@@ -292,7 +306,9 @@
             "مۆزەخانەی هونەری هاوچەرخ",
             "کاراکۆی، ئیستەنبوڵ",
             "مۆسیۆمی مۆدێرن و هاوچەرخانی هونەری تورکی و جیهانی لە بەردەم بۆسفۆر بە دیزاینکردنی رێنزۆ پیانۆ"
-          ]
+          ],
+          "name_fr": "Istanbul moderne",
+          "name_ckb": "ئیستەنبوڵی مۆدێرن"
         }
       ],
       "facts_en": [
@@ -380,6 +396,14 @@
           "title": "پاسی فەرمی موزیۆم",
           "text": "MuseumPass Türkiye وەزارەتی کولتوور و گەشتوگوزار دەستنیشانی یەک بلیتی بۆ 350+ مۆسیۆمی دەوڵەتی و شوێنەوارانی پێ دەدات."
         }
+      ],
+      "intro_fr": [
+        "Türkiye possède 22 propriétés inscrites sur la liste du patrimoine mondial de l'UNESCO - couvrant des sanctuaires néolithiques tels que Göbekli Tepe, Troy et Hattusha de l'âge du bronze, Éphèse et Afrodisias gréco-romains, Istanbul byzantin-otoman et les vallées taillées en roche de la Cappadoce.",
+        "Les sites et les musées nationaux sont gérés par le ministère de la Culture et du Tourisme (muze.gov.tr) et la Direction des Palais nationaux (Topkapı, Dolmabahçe)."
+      ],
+      "intro_ckb": [
+        "تورکیا ٢٢ ماڵ و سامانی هەیە کە لە لیستی میراتی جیهانیی یونسکۆ تۆمارکراوە - کە پەراوێزگایەکی نوێخوارانی وەک گۆبەکلی تیپ، تڕۆیا و هاتوشا سەردەمی کانزێ، ئێفیسۆ و ئەفرۆدیسیای یۆنانی و ڕۆمانی، ئیستەنبوڵی بیزانسی و عوسمانی و دۆڵەکانی بەردەکراوەی کەپدۆکیا گرتووە.",
+        "شوێنەکان و مۆزەخانەکانی نیشتمانی لەلایەن وەزارەتی کولتوور و گەشتوگوزار (muze.gov.tr) و بەڕێوەبەرایەتی کۆشکی نیشتمانی (Topkapı, Dolmabahçe) بەڕێوەدەبرێن."
       ]
     },
     "international-schools": {
@@ -446,7 +470,9 @@
             "درێژەی IB (PYP، MYP، DP)",
             "ئیستەنبول (هیسار و مارمارا)",
             "دامەزراوە ١٩١١؛ قوتابخانەی جیهانیی IB بە پێدانی مۆڵەتی NEASC و CIS"
-          ]
+          ],
+          "name_fr": "École communautaire internationale d'Istanbul (IICS)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتیی کۆمەڵیی ئیستەنبوڵ (IICS)"
         },
         {
           "name_en": "British International School Istanbul (BISI)",
@@ -477,7 +503,9 @@
             "دیپلومەی بەریتانی (IGCSE) و IB",
             "زەکەرییەکۆی و ئیتلیر، ئیستەنبوڵ",
             "قوتابخانەی نێودەوڵەتی مۆڵەتی کۆبیس و CIS بۆ خاوەن پاسپۆرتی بیانی"
-          ]
+          ],
+          "name_fr": "École internationale britannique d'Istanbul (BISI)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی بەریتانی ئیستەنبول (BISI)"
         },
         {
           "name_en": "MEF International School (Istanbul & Izmir)",
@@ -508,7 +536,9 @@
             "بڕوانامەی كامبریج / IB",
             "ئولوس (ئستنبول) و ئیزمیر",
             "کامپۆزە نێودەوڵەتییەکانی CIS و NEASC"
-          ]
+          ],
+          "name_fr": "École internationale MEF (Istanbul et Izmir)",
+          "name_ckb": "قوتابخانەی نێودەوڵەتی MEF (ئیسطنبول و ئیزمیر)"
         },
         {
           "name_en": "Lycée Français Pierre Loti d'Istanbul",
@@ -539,7 +569,9 @@
             "نیشتمانیی فەڕەنسی (باکالۆریات)",
             "بیئۆغڵو و تارابیا، ئیستەنبوڵ",
             "لیكسیۆ فەرەنسییەی بەڕێوەبەری AEFE لە دوو کامپۆزی ئیستەنبوڵدا"
-          ]
+          ],
+          "name_fr": "Lycée français Pierre Loti d'Istanbul",
+          "name_ckb": "لیكسیۆ فەڕەنسی پیئەر لۆتێ لە ئیستەنبوڵ"
         },
         {
           "name_en": "Bilkent Laboratory & International School (BLIS)",
@@ -570,7 +602,9 @@
             "دیبلۆمی IB / IGCSE / Turkish Track",
             "ئەنقەرە",
             "پەیوەست بە زانکۆی بلکێنت؛ بە CIS و NEASC ئەكریدیت"
-          ]
+          ],
+          "name_fr": "Laboratoire et école internationale de Bilkent (BLIS)",
+          "name_ckb": "تاقیگەی بیڵکەنت و قوتابخانەی نێودەوڵەتی (BLIS)"
         },
         {
           "name_en": "Robert College of Istanbul",
@@ -601,7 +635,9 @@
             "خوێندنی باڵای دوو زمانی تورکی-ئەمریکی (AP)",
             "ئارناڤوتکۆی، ئیستەنبوڵ",
             "دامەزراوە لە ساڵی ١٨٦٣، قوتابخانەی دوو زمانی هەڵبژاردنی مێژوویی لە دەریای بۆسفۆر"
-          ]
+          ],
+          "name_fr": "Robert College d'Istanbul",
+          "name_ckb": "کۆلێژی ڕۆبێرت لە ئەستەنبوڵ"
         }
       ],
       "facts_en": [
@@ -669,6 +705,12 @@
           "title": "یاسای مافی پاسپۆرت",
           "text": "بەپێی یاساکانی وەزارەتی پەروەردەی نیشتمانی تورکیا، قوتابخانەکانی بەتەواوی نێودەوڵەتی (وەک IICS و BISI) خوێندکارانی خاوەن پاسپۆرتە بیانییەکان وەردەگرن، لە کاتێکدا قوتابخانەکانی دوو هێڵی (وەک BLIS و کۆلێژی ڕۆبێرت) هاوڵاتیانی تورکی وەردەگرن."
         }
+      ],
+      "intro_fr": [
+        "Istanbul et Ankara accueillent des écoles internationales bien établies offrant le continuum IB complet, les cours britanniques IGCSE/A-Level, les cours américains AP et français Baccalauréat, aux côtés d'institutions bilingues historiques telles que le Robert College (fondé en 1863)."
+      ],
+      "intro_ckb": [
+        "ئیستەنبوڵ و ئەنقەرە میوانداری قوتابخانەکانی نێودەوڵەتی بە باشی دامەزراون کە درێژەی تەواوی IB، IGCSE / A-Levelی بەریتانی، APی ئەمریکی و راهەکانی بەکالۆریەتی فەرەنسی پێشکەش دەکەن، لە پاڵ دامەزراوەکانی دوو زمانە مێژوویی وەک کۆلێژی ڕۆبێرت ( دامەزراو لە ساڵی ١٨٦٣)."
       ]
     },
     "property-communities": {
@@ -738,7 +780,9 @@
             "تۆمارى نیشتیمانی",
             "لە سەرانسەری وڵاتدا",
             "دەسەڵاتی سندوقی فەرمی خاوەندارێتی (تاپوو) و پورتاڵی دیجیتاڵی دڵنیایی (ویب تاپوو)"
-          ]
+          ],
+          "name_fr": "Direction générale du registre foncier et du cadastre (TKGM)",
+          "name_ckb": "بەڕێوەبەرایەتی گشتی تۆمار و کادیستەری زەوی (TKGM)"
         },
         {
           "name_en": "Invest in Türkiye – Real Estate & Citizenship Guidelines",
@@ -769,7 +813,9 @@
             "ئۆفیسی سەرمایەداری سەرۆکایەتی",
             "لە سەرانسەری وڵاتدا",
             "یاساکانی فەرمی بۆ وەبەرهێنانی بیانی، هاوڵاتیبوون بە وەبەرهێنان ڕێژەیەکی 400 هەزار دۆلار لە موڵک و موڵک"
-          ]
+          ],
+          "name_fr": "Investir dans la Turquie - Lignes directrices sur l'immobilier et la citoyenneté",
+          "name_ckb": "وەبەرهێنان لە تورکیا - ڕێڕەوەکانی تایبەت بە خانوو و شارستانییەت"
         },
         {
           "name_en": "Istanbul Bosphorus, Nişantaşı & Levent",
@@ -800,7 +846,9 @@
             "کۆریدۆرە سەرەکییەکانی شار",
             "ئیستەنبوڵ",
             "ماڵە مێژووییەکانی دەریا (بەبەک، یەنکیکی، کاندیلی) ، نیشانتاشی و تاوەرەکانی لیڤێنت/ماسلاک"
-          ]
+          ],
+          "name_fr": "Bosphore d'Istanbul, Nişantaşı et Levent",
+          "name_ckb": "بۆسفۆرای ئیستەنبول، نیسانتاشی و لیڤنت"
         },
         {
           "name_en": "Bodrum Peninsula (Yalıkavak, Türkbükü & Cennet Koyu)",
@@ -831,7 +879,9 @@
             "ئێنکلاڤەی کەناراوەکانی ئێکێیا",
             "موگلا",
             "دەروازەی سوپر یات، نیشتەجێبوونە مارکەییەکان (ماندارین اورینتال، امانرویا، ماکس شاڵ) و ڤیلای بەردین"
-          ]
+          ],
+          "name_fr": "Peninsule de Bodrum (Yalıkavak, Türkbükü et Cennet Koyu)",
+          "name_ckb": "نیمچە دوورگەی بۆدروم (یالیکاوک، تورکبوکو و سینێت کۆیو)"
         },
         {
           "name_en": "İzmir – Urla & Çeşme",
@@ -862,7 +912,9 @@
             "شێوازی ژیان لە دەریای ئیجیا و کەناری تاکستان",
             "ئیزمیر",
             "گستۆنۆمی خێرا، باخچەی مەڕ و کۆریۆری نیشتەجێبوونی کەناراوەی کەم"
-          ]
+          ],
+          "name_fr": "Izmir - Urla et Çeşme",
+          "name_ckb": "ئیزمیر - ئۆرلا و چێشم"
         }
       ],
       "facts_en": [
@@ -950,6 +1002,14 @@
           "title": "سەرپەرشتی ناوچەکە",
           "text": "تاکەکانی بیانی دەتوانن تا 30 هێکتار لە ئاستی وڵاتدا و تا 10% زەوییە تایبەتەکانی لە هەر ناوچەیەکدا بەدەستبهێنن."
         }
+      ],
+      "intro_fr": [
+        "L'immobilier résidentiel de Türkiye s'étend sur les domaines historiques du Bosphore et les districts centraux d'Istanbul (Nişantaşı, Bebek, Etiler, Levent, Beykoz), les enclaves de villas de la mer Égée à travers la péninsule de Bodrum et la côte d'Urla / Çeşme d'Izmir, et les communautés méditerranéennes d'Antalya.",
+        "Les titres de propriété (Tapu) sont enregistrés exclusivement par la Direction générale du registre foncier et du cadastre (TKGM), avec des rapports d'évaluation indépendants obligatoires pour les acheteurs étrangers."
+      ],
+      "intro_ckb": [
+        "خانوو و خانووى نیشتەجێى تورکیە لە ناوچەکانى باسفۆر و ناوەندی ئیستانبۆڵ (نیشانتاشی، بێبێک، ئیتیلر، لیڤانت، بەیکۆز) ، بەشە خانووى ئێکێایی لە دوورگەی بۆدروم و کەنارەکانی ئیرلا/چێشمای ئیزمیر و کۆمەڵگا ناوەندییەکان لە ئانتالیا درێژە دەدات.",
+        "بەڵگەنامەکانی سەرمایەیی (Tapu) بە تایبەت لەلایەن بەڕێوەبەرایەتی گشتیی تۆمارکردن و کادیستەری زەوییەوە تۆمار دەکرێن، لەگەڵ ڕاپۆرتی هەڵسەنگاندنی سەربەخۆیی بۆ کڕیارانی بیانی."
       ]
     },
     "fine-dining": {
@@ -1019,7 +1079,9 @@
             "دوو ئەستێرەی میخیلین + ئەستێرەی سەوز",
             "بۆمونتی، ئیستەنبوڵ",
             "لێکدانەوەی مۆدێرنی فاتیح توتاکی سەروو وەرزی بچووک بۆ بیرەوەری ئاشووری ئەناتۆڵ"
-          ]
+          ],
+          "name_fr": "Le président Turc Fatih Tutak",
+          "name_ckb": "تورک فاتح توتاک"
         },
         {
           "name_en": "Vino Locale",
@@ -1050,7 +1112,9 @@
             "دوو ئەستێرەی میخیلین (پڕمواندەی 2026)",
             "ئۆرلا، ئیزمیر",
             "مێنوی چێژکردنی دەریای ئیجیا لەلایەن شۆفێر ئۆزان کومباسارەوە، یەکەمین دوو ئەستێرە لە ئیزمیر"
-          ]
+          ],
+          "name_fr": "Vin Locale",
+          "name_ckb": "ڤینۆ لۆکال"
         },
         {
           "name_en": "Neolokal",
@@ -1081,7 +1145,9 @@
             "خەڵاتی یەک ئەستێرەی میخیلین + ئەستێرەی سەوز + 2026 Sommelier",
             "سالت گالاتا، ئیستەنبوڵ",
             "ئاوەدانکردنەوەی میراتە خۆراکییەکانی ئەناتۆڵ لەلایەن شفر ماکسوت ئاشکارەوە بە هۆی بەردەوامبوونەوە بەڕێوەدەچێت"
-          ]
+          ],
+          "name_fr": "Neolokal",
+          "name_ckb": "نیۆلۆکاڵ"
         },
         {
           "name_en": "Araf",
@@ -1112,7 +1178,9 @@
             "ئەستێرەیەکی میخیلین (نوو 2026)",
             "ئیستەنبوڵ",
             "چێشتخانەیەكی تایبەت بە ئاگركەوتنەوەیەكی کراوەی لەلایەن شیف كەنان و پینار كۆرگان چەتینكایا"
-          ]
+          ],
+          "name_fr": "Araf",
+          "name_ckb": "عەڕاف"
         },
         {
           "name_en": "Revithia",
@@ -1143,7 +1211,9 @@
             "ئەستێرەیەکی میخیلین (نوو 2026)",
             "کایاکاپی، کەپدۆکیا",
             "یەکەم ڕیستۆرانێکی کەپدۆکیا کە ئەستێرەی میخیلین تێدایە، شاف دوران ئۆزدەمیر ڕێسپەری ناوچەیی کۆن زیندوو دەکاتەوە"
-          ]
+          ],
+          "name_fr": "Révithia",
+          "name_ckb": "رۆڤیسیا"
         },
         {
           "name_en": "Mezra Yalıkavak",
@@ -1174,7 +1244,9 @@
             "ئەستێرەیەکی میخیلین (نوو 2026)",
             "یالیکاوک، موگلا (بودروم)",
             "ئامادەکردنی لە ئوتومبێلێکدا بە بەرهەمە پارێزراوەکانی تورکیا بە سەرۆکایەتی شێف سێرحات دۆغراماکی"
-          ]
+          ],
+          "name_fr": "Mesra Yalıkavak",
+          "name_ckb": "مێزرا یالیکاوک"
         },
         {
           "name_en": "Mikla",
@@ -1205,7 +1277,9 @@
             "ئەستێرەیەکی میخیلین",
             "بیئۆگلو، ئیستەنبوڵ",
             "پێشەنگانی \"پۆشگای نوێی ئانادۆڵ\" لەسەر لوتکەی مارمارای پێرا و سەرووی زێڕین سینگ"
-          ]
+          ],
+          "name_fr": "Mikla",
+          "name_ckb": "میکلا"
         },
         {
           "name_en": "Teruar Urla",
@@ -1236,7 +1310,9 @@
             "خەڵاتی خزمەتگوزاریی ساڵی 2026 یەک ئەستێرەی میخیلین + ئەستێرەی سەوز",
             "ئۆرلا، ئیزمیر",
             "ریستۆرانێکی بوتیک-هوتێلەکانی Vineyard لەلایەن شێف عوسمان سەردارۆگڵۆ بۆ ئاهەنگدان لە تێرۆیرەکانی ئاهەنگەکانی ئاهەنگ"
-          ]
+          ],
+          "name_fr": "Teruar Urla",
+          "name_ckb": "تێروار ئورلا"
         }
       ],
       "facts_en": [
@@ -1295,6 +1371,14 @@
           "title": "MICHELIN 2026 فراوانکردن",
           "text": "کەپدۆکیا یەکەم جار لە گایدی ٢٠٢٦ دا بە ١٨ دامەزراوەی هەڵبژێردراوەوە دەستپێکرد، لەوانە ١ ئەستێرە (Revithia) و ٥ گۆورماندی بیب."
         }
+      ],
+      "intro_fr": [
+        "Le Guide MICHELIN Türkiye 2026 (annoncé en décembre 2025) s'est étendu à quatre régions - Istanbul, Izmir, Muğla (Bodrum) et Cappadoce pour la première fois - totalisant deux restaurants à deux étoiles MICHELIN, 15 restaurants à une étoile MICHELIN et 39 Bib Gourmands.",
+        "Le Vino Locale d'Izmir est passé à deux étoiles Michelin aux côtés du TURK Fatih Tutak d'Istanbul, tandis que Revithia a remporté la toute première étoile Michelin de Cappadoce."
+      ],
+      "intro_ckb": [
+        "ڕێبەری میخیلین تورکیا ٢٠٢٦ (ڕەسپاردرا لە کانوونی یەکەمی ٢٠٢٥) بۆ چوار ناوچەی فراوان بوو - ئیستەنبوڵ، ئیزمیر، موگلا (بۆدروم) و کەپدۆکیا بۆ یەکەمجار - بە کۆی دوو رستۆرانی دوو ئەستێرەی میخیلین، ١٥ رستۆرانی یەک ئەستێرەی میخیلین و ٣٩ گۆورماندی بیب.",
+        "ڤینۆ لۆکالەی ئیزمیر لە پاڵ فاتیح توتاکی تورکیای ئیستانبوڵەوە بۆ دوو ئەستێرەی میخیلین بەرزبووەوە، لە کاتێکدا ڕیڤیتیا یەکەم ئەستێرەی میخیلینی کەپدۆکیا بەدەست هێنا."
       ]
     },
     "free-zones": {
@@ -1361,7 +1445,9 @@
             "ئاژانسی نیشتمانیی وەبەرهێنان",
             "ئەنقەرە / ئەستەنبوڵ",
             "ڕێبەری فەرمی بۆ 19 ناوچەی ئازاد و ناوچەی پیشەسازی ڕێکخراو و پەنابەرانی تورکیا"
-          ]
+          ],
+          "name_fr": "Investir dans la Turquie (portal des zones d'investissement)",
+          "name_ckb": "وەبەرهێنان لە تورکیا (پۆرتاڵی ناوچەکانی وەبەرهێنان)"
         },
         {
           "name_en": "Aegean Free Zone (ESBAŞ)",
@@ -1392,7 +1478,9 @@
             "ناوچەی ئازاد لە بواری پیشەسازی",
             "ئیزمیر",
             "ناوچەی ئازادی پیشەسازیی زۆرترین قەبارەی تورکیا؛ بەرهەمهێنانی ئاسمانی و ئۆتۆمبیل و ئەلیکترۆنی"
-          ]
+          ],
+          "name_fr": "Zone libre de la mer Égée (ESBAŞ)",
+          "name_ckb": "ناوچەی ئازاد لە دەریای ئیجیا (ESBAŞ)"
         },
         {
           "name_en": "Mersin Free Zone (MESBAŞ)",
@@ -1423,7 +1511,9 @@
             "ناوچەی ئازاد لە بەندەر",
             "مێرسین (مەدەریای)",
             "یەکەم ناوچەی ئازاد لە تورکیا (1987)؛ گەیشتنە دەروازەی دەریای ناوەڕاست بە دەروازەی دەریایی دەریایی"
-          ]
+          ],
+          "name_fr": "Zone libre de Mersin (MESBAŞ)",
+          "name_ckb": "ناوچەی ئازاد مێرسین (MESBAŞ)"
         },
         {
           "name_en": "Istanbul Industry & Trade Free Zone (DESBAŞ)",
@@ -1454,7 +1544,9 @@
             "ناوچەی ئازاد لە بواری پیشەسازی و لۆجستی",
             "توزلا، ئیستەنبوڵ",
             "بەرهەمهێنانی تەکنەلۆژیای باڵا، دابەشکردنی دەریایی و ناوچەیی لە نزیک فڕۆکەخانەی سابیا گۆکێن"
-          ]
+          ],
+          "name_fr": "Zone libre de l'industrie et du commerce d'Istanbul (DESBAŞ)",
+          "name_ckb": "ناوچەی ئازاد لە بواری پیشەسازی و بازرگانیی ئیستەنبوڵ (DESBAŞ)"
         },
         {
           "name_en": "Teknopark İstanbul",
@@ -1485,7 +1577,9 @@
             "ناوچەی گەشەپێدانی تەکنەلۆژیا",
             "پێندیک، ئیستەنبوڵ",
             "توێژینەوە و گەشەپێدان و تەکنەلۆژیای بەرگری و ئاسمانی و ڕۆبۆتیک و تەکنۆپارکی بەرنامە"
-          ]
+          ],
+          "name_fr": "Parcs technologiques à Istanbul",
+          "name_ckb": "تەکنۆپارکی ئیستانبوڵ"
         },
         {
           "name_en": "İTÜ ARI Teknokent",
@@ -1516,7 +1610,9 @@
             "تەکنۆپارکی زانکۆ",
             "ماسلاک، ئیستەنبوڵ",
             "پارکی توێژینەوە و گەشەپێدان و داهێنانی دەستپێکردن لە زانکۆی تەکنیکی ئیستانبول"
-          ]
+          ],
+          "name_fr": "Il est également possible de faire appel à la Commission.",
+          "name_ckb": "ئیتو ئاری تەکنۆکێنت"
         }
       ],
       "facts_en": [
@@ -1584,6 +1680,12 @@
           "title": "یەکێتی گومرگی یەکێتی",
           "text": "تورکیا لە ساڵی ١٩٩٥وە بەشێکە لە یەکێتی گومرکیی یەکێتی ئەوروپا، کە ڕێگە بە هەناردەکردنی بێ گومرگی پیشەسازی لە ناوچەکانی ئازاد و OIZی تورکیا بۆ یەکێتی ئەوروپا دەدات."
         }
+      ],
+      "intro_fr": [
+        "La Turquie exploite 19 zones libres légales réglementées par le ministère du Commerce - offrant une exemption de 100% de l'impôt sur le revenu des sociétés sur les bénéfices de fabrication à l'exportation, des exemptions douanières/TVA et l'accès à l'Union douanière de l'UE - ainsi que plus de 100 zones de développement technologique (Technoparks) offrant des exemptions d'impôt sur la R&D et le logiciel."
+      ],
+      "intro_ckb": [
+        "تورکیا 19 ناوچەی ئازادەی یاسایی هەیە کە لەلایەن وەزارەتی بازرگانییەوە ڕێكخراوە - کە لە 100% لە باج لەسەر داهات لە کۆمپانیاکان دەردەخات لە داهاتی بەرهەمهێنانی هەناردەکردن، لە باج و باج لە باج لە باج لە باج لە باج لە باج لە باج و باج لە باج لە باج لە باج لە یەکێتی گومرکی یەکێتی ئەوروپا - لەگەڵ زیاتر لە 100 ناوچەی گەشەپێدانی تەکنەلۆژیا (تێکنۆپارک) کە لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە باج لە یەکێتی ئەوروپا دا."
       ]
     },
     "aesthetics-anti-aging": {
@@ -1650,7 +1752,9 @@
             "تۆمارى فەرمى بۆ پشتڕاستکردنەوە",
             "لە سەرانسەری وڵاتدا",
             "پێش ئەوەی کڵینیک بکڕیت، بڕوانامەی مۆڵەتی گەشتوگوزاری تەندروستی نێودەوڵەتی بکەرەوە"
-          ]
+          ],
+          "name_fr": "SantéTürkiye (ministère officiel de la santé / portail USHAŞ)",
+          "name_ckb": "تەندروستی تورکیای (وەزارەتی فەرمی تەندروستی / پورتاڵی USHAŞ)"
         },
         {
           "name_en": "American Hospital Istanbul (Vehbi Koç Foundation)",
@@ -1681,7 +1785,9 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
             "نیسانتاشی، ئیستەنبوڵ",
             "نەخۆشخانەی دامەزراوەی قازانجی نادیار کە لەلایەن JCI akredita کراوە لە ساڵی ١٩٢٠ دامەزراوە"
-          ]
+          ],
+          "name_fr": "Hôpital américain d'Istanbul (fondation Vehbi Koç)",
+          "name_ckb": "نەخۆشخانەی ئەمریکی ئیستانبوڵ (زانستی ڤه بی کۆچ)"
         },
         {
           "name_en": "Koç University Hospital – Dermatology & Plastic Surgery",
@@ -1712,7 +1818,9 @@
             "پزیشکی دەرمی و نەشتەرگەری ئاوەدانکردنەوە",
             "تۆپکاپی، ئیستەنبوڵ",
             "نەخۆشخانەی توێژینەوەی زانکۆی باڵای کۆچی زانکۆی پزیشکی"
-          ]
+          ],
+          "name_fr": "Hôpital universitaire de Koç - Dermatologie et chirurgie plastique",
+          "name_ckb": "نەخۆشخانەی زانکۆی کۆچ - دەرماتۆلۆژی و نەشتەرگەری پلاستیکی"
         },
         {
           "name_en": "Acıbadem Healthcare Group – Aesthetic & Dermatology",
@@ -1743,7 +1851,9 @@
             "دەرماتۆلۆژی و نەشتەرگەری پلاستیکی نەخۆشخانە",
             "ئیستەنبوڵ و لە ئاستی وڵاتدا",
             "گروپی نەخۆشخانەی تایبەت (IHH Healthcare) کە لەلایەن JCIەوە akreditated کراوە"
-          ]
+          ],
+          "name_fr": "Groupe de soins de santé Acıbadem - Esthétique et dermatologie",
+          "name_ckb": "گروپی چاودێری تەندروستی Acıbadem - ئه ستێتیا و پێستۆلۆژیا"
         },
         {
           "name_en": "Memorial Health Group – Dermatology & Aesthetics",
@@ -1774,7 +1884,9 @@
             "نەخۆشخانە دەرماتۆلۆژی و نەشتەرگەری پلاستیکی",
             "ششیلی، بەحچیلیڤلەر و ئاتاشهیر، ئیستەنبوڵ",
             "یەکەمین گروپی نەخۆشخانەی تورک کە بڕوانامەی JCI وەرگرتووە"
-          ]
+          ],
+          "name_fr": "Groupe de santé commémorative - Dermatologie et esthétique",
+          "name_ckb": "گروپی تەندروستیی یادگار - دەرما و جوانکاری"
         }
       ],
       "facts_en": [
@@ -1833,6 +1945,12 @@
           "title": "بڕوانامەی گەشتیاری تەندروستیی ناچاری",
           "text": "بەپێی یاسای تورکی، هەر کلینیک یان ناوەندێک کە نەخۆشانی نێودەوڵەتی چارەسەر دەکات دەبێت بڕوانامەیەکی کارپێکراوی وەزارەتی تەندروستیی گەشتوگوزاری نێودەوڵەتی تەندروستی نیشان بدات."
         }
+      ],
+      "intro_fr": [
+        "Türkiye est l'une des plus grandes destinations au monde pour la dermatologie, la restauration des cheveux et la chirurgie reconstructive/esthétique. Parce que le volume attire des courtiers non réglementés, les patients doivent toujours vérifier qu'une installation détient un certificat officiel d'autorisation internationale de tourisme de santé du ministère turc de la santé (HealthTürkiye / USHAŞ) et donner la priorité aux services hospitaliers accrédités par la JCI."
+      ],
+      "intro_ckb": [
+        "تورکیا یەکێکە لە گەورەترین شوێنی جیهانی بۆ پزیشکی پێست، چاککردنەوەی قژ و نەشتەرگەری ئاوەدانکردنەوە/ جوانکاری. لەبەرئەوەی قەبارەی بازرگانی هاودەمانی راکێشی ناوەندانی ناڤەرێگولکراو دەکات، پێویستە نەخۆشەکان هەمیشە دڵنیابنەوە کە دامەزراوەیەک خاوەنی بڕوانامەی فەرمی گەشتیاری تەندروستی نێودەوڵەتییە لە وەزارەتی تەندروستی تورکیا (HealthTürkiye / USHAŞ) و ئەولەویەتی بخەنە سەر بەشەکانی نەخۆشخانە مۆڵەتی JCI."
       ]
     },
     "surgeons-hospitals": {
@@ -1899,7 +2017,9 @@
             "جەی سی ئای + ئۆئی سی ئای + جۆن هاپکینز پزیشکی",
             "گێبزێ / ئیستەنبوڵ",
             "نەخۆشخانەی دامەزراوەی قازانج نەکراو ناسراو بە ئۆنکۆلۆژی، گواستنەوەی مێشکی ئێسکە و نەشتەرگەری ڕۆبۆتی"
-          ]
+          ],
+          "name_fr": "Centre médical d'Anadolu",
+          "name_ckb": "سەنتەری پزیشکی ئانادۆڵ"
         },
         {
           "name_en": "Koç University Hospital",
@@ -1930,7 +2050,9 @@
             "نەخۆشخانەی توێژینەوەی ئەکادیمی (زانستی ڤه بی کۆچ)",
             "تۆپکاپی، ئیستەنبوڵ",
             "سەنتەری جراحاتی و ئۆنکۆلۆژی و گواستنەوەی و گاما-نیز"
-          ]
+          ],
+          "name_fr": "Hôpital universitaire de Koç",
+          "name_ckb": "نەخۆشخانەی زانکۆی کۆچ"
         },
         {
           "name_en": "American Hospital Istanbul",
@@ -1961,7 +2083,9 @@
             "پێدانی مۆڵەتی (بە دامەزراوەی (ڤه بی کۆچ)",
             "نیسانتاشی، ئیستەنبوڵ",
             "دامەزراوە ١٩٢٠؛ نەخۆشخانەی ترییە تایبەتمەندییەکان لەگەڵ خزمەتگوزارییەکانی نەخۆشانی نێودەوڵەتی"
-          ]
+          ],
+          "name_fr": "Hôpital américain à Istanbul",
+          "name_ckb": "نەخۆشخانەی ئەمریکی ئیستەنبوڵ"
         },
         {
           "name_en": "Acıbadem Healthcare Group",
@@ -1992,7 +2116,9 @@
             "تۆڕی ڕەسەندراوی JCI",
             "ئیستەنبوڵ، ئەنقەرە، بۆدروم و لە سەرانسەری وڵات",
             "سەنتەرە باڵاکانی زانکۆی ئۆنکۆلۆژی، نەشتەرگەری دەمار و مێشک و پزیشکی وەرزش (سینتەری فیفا)"
-          ]
+          ],
+          "name_fr": "Groupe de santé Acıbadem",
+          "name_ckb": "گروپی چاودێری تەندروستی Acıbadem"
         },
         {
           "name_en": "Memorial Health Group",
@@ -2023,7 +2149,9 @@
             "تۆڕی ڕەسەندراوی JCI",
             "ئیستەنبول، ئەنقەرە، ئانتالیا",
             "ناسراوە بۆ گواستنەوەی جگەر/ گورچیلە، ئێن ڤی ئێچ، کاردیۆلۆژی و ئۆنکۆلۆژی"
-          ]
+          ],
+          "name_fr": "Groupe de santé commémorative",
+          "name_ckb": "گروپی تەندروستی یادگار"
         },
         {
           "name_en": "Group Florence Nightingale Hospitals",
@@ -2054,7 +2182,9 @@
             "تۆڕی ڕەسەندراوی JCI",
             "Şişli, Gayrettepe & Kadıköy, ئیستانبوڵ",
             "پێشمەرگەی نەشتەرگەری دڵ، بڕبڕ و گواستنەوەی ئەندام لە تورکیا"
-          ]
+          ],
+          "name_fr": "Groupe Hôpitaux de Florence Nightingale",
+          "name_ckb": "گروپ نەخۆشخانەکانی فلۆرانس نائیتنگال"
         }
       ],
       "facts_en": [
@@ -2122,6 +2252,12 @@
           "title": "ژمارەی فریاکەوتن",
           "text": "ژمارەی یەکگرتووی فریاکەوتنی تورکیا بۆ فریاکەوتنی، پۆلیس و ئاگرکوژێنەوە ١١٢ە."
         }
+      ],
+      "intro_fr": [
+        "Türkiye possède l'un des plus grands hôpitaux accrédités par la Commission mixte internationale (JCI) en EMEA, ancré à Istanbul par des fondations académiques à but non lucratif (Vehbi Koç Foundation, Anadolu Foundation) et de grands groupes privés tertiaires."
+      ],
+      "intro_ckb": [
+        "تورکیا یەکێکە لە بەرزترین ژمارە نەخۆشخانەکانی ناوەندی ئیمێیا کە لەلایەن کۆمسیۆنی نێودەوڵەتی (JCI) بڕوانامەی پێدراوە، کە لە ئیستەنبوڵ لەلایەن دامەزراوە ئەکادیمییە قازانج نەناوەندییەکان ( دامەزراوەی ڤه بی کۆچ، دامەزراوەی ئانادۆلو) و گرووپە گەورەکانی خوێندنی باڵا تایبەتەوە دامەزراوە."
       ]
     },
     "old-money-heritage": {
@@ -2188,7 +2324,9 @@
             "1871 کۆشکی ئیمپراتۆری عوسمانی",
             "بێشکتاش، ئیستەنبوڵ",
             "تەنها کۆشکی ئیمپراتۆری عوسمانی و هۆتێل ڕاستەوخۆ لە کەناری ئەوروپی بۆسفۆر"
-          ]
+          ],
+          "name_fr": "Palais Çırağan Kempinski",
+          "name_ckb": "کۆشکی چیرگان کامپینسکی"
         },
         {
           "name_en": "Pera Palace Hotel",
@@ -2219,7 +2357,9 @@
             "1892",
             "بیئۆگلو، ئیستەنبوڵ",
             "هۆتێلێکی گەورەی مێژوویی Orient Express کە مۆسیۆمی ژوورەکەی ١٠١ی ئاتاتورک پارێزراوە"
-          ]
+          ],
+          "name_fr": "Hôtel Pera Palace",
+          "name_ckb": "هۆتێل پیرە پەڵاس"
         },
         {
           "name_en": "Sakıp Sabancı Museum (Atlı Köşk)",
@@ -2250,7 +2390,9 @@
             "1925 ڤیلا / 2002 مۆزەخانە",
             "ئیمیرگان، ئیستەنبوڵ",
             "کۆشکێکی بۆسفۆرس کە یەکێک لە باشترین کۆیلێکسیۆنەکانی خەتەنووس و تابلۆی عوسمانی تێدا هەڵگرتووە"
-          ]
+          ],
+          "name_fr": "Musée Sakıp Sabancı (Atlı Köşk)",
+          "name_ckb": "مۆزەخانەی ساکیپ سابانچی (اتلی کۆشک)"
         },
         {
           "name_en": "Pera Museum (Suna and İnan Kıraç Foundation)",
@@ -2281,7 +2423,9 @@
             "1893 هۆتێل بریستۆڵ / 2005 مۆزەخانە",
             "تیپه باشی، ئیستەنبوڵ",
             "خانووەکان \"ڕەوانەکەرى کەرەستەکان\" و تابلۆى ڕۆژهەڵاتگێڕی عوسمان حەمدی بێ"
-          ]
+          ],
+          "name_fr": "Musée de Pera (fondation Suna et İnan Kıraç)",
+          "name_ckb": "مۆزەخانەی پێرا (زانای سونە و İnan Kıraç)"
         },
         {
           "name_en": "İKSV (Istanbul Foundation for Culture and Arts)",
@@ -2312,7 +2456,9 @@
             "1973",
             "شاشان، ئیستەنبوڵ",
             "رێکخەری باینالی ئیستەنبول، فێستیڤاڵی مۆسیقای ئیستەنبول و فێستیڤاڵی فیلمی ئیستەنبول"
-          ]
+          ],
+          "name_fr": "İKSV (Fondation d'Istanbul pour la culture et les arts)",
+          "name_ckb": "ئیKSV (زاندەخانەی ئیستانبوڵی کولتوور و هونەر)"
         }
       ],
       "facts_en": [
@@ -2380,6 +2526,12 @@
           "title": "میراتی بۆسفۆر یالی",
           "text": "زیاتر لە 600 خانووی مێژوویی لە دارەوە لە کەناری دەریا (yalıs) کەناری ئەوروپی و ئاسیایی بۆسفۆرس لەژێر باری پارێزگاریی بەماوەڕەوایەتیی تونددا."
         }
+      ],
+      "intro_fr": [
+        "La culture patronale du patrimoine d'Istanbul relie les palais du Bosphore ottoman du 19ème siècle et les grands hôtels Orient Express aux principales fondations culturelles privées de la famille - telles que les fondations Sabancı, Koç et Eczacıbaşı - soutenant les musées, les biennaux et la musique classique."
+      ],
+      "intro_ckb": [
+        "کەلتووری میراتداریی ئیستەنبوڵ کۆشکییەکانی بۆسفۆروس و هۆتێلەکانی گەورەی ئۆرینت ئێکسپریس لە سەدەی ١٩ی زایینی عوسمانی لەگەڵ بنەمای سەرەکی فەرهەنگی خێزانی تایبەتدا بەستووە - وەک بنەمای سەبانچی، کۆچ و ئیچاکیباشی - کە پشتگیری لە مۆزەخانەکان، دوو ساڵانە و مۆسیقای کلاسیک دەکەن."
       ]
     },
     "luxury-private-services": {
@@ -2446,7 +2598,9 @@
             "هۆتێلی \"بۆسفۆرۆس\"",
             "کاراکۆی، ئیستەنبوڵ",
             "چوار بینای مێژوویی لە کەنار دەریا کە بە دەروازەی دەریایی بۆسفۆر و رستۆرانی گالادا چاککراوەتەوە"
-          ]
+          ],
+          "name_fr": "La péninsule d'Istanbul",
+          "name_ckb": "نیمچە دوورگەی ئیستەنبوڵ"
         },
         {
           "name_en": "Four Seasons Hotel Istanbul at the Bosphorus",
@@ -2477,7 +2631,9 @@
             "هۆتێل \"پالیس \"ی \"ئولترا لوکسوری\"",
             "بێشکتاش، ئیستەنبوڵ",
             "کۆشکی عوسمانی سەدەی نۆزدەهەم راستەوخۆ لە کەناری دەریای بۆسفۆر لە ئەوروپا"
-          ]
+          ],
+          "name_fr": "Four Seasons Hotel Istanbul au Bosphore",
+          "name_ckb": "هۆتێلی چوار وەرز ئیستەنبول لە بۆسفۆر"
         },
         {
           "name_en": "Mandarin Oriental, Bodrum",
@@ -2508,7 +2664,9 @@
             "کۆڕۆرتێکی زۆر نایاب لە دەریای ئیجیا",
             "دەریای بەهەشت (سینێت کۆیو) ، بۆدروم",
             "دوو کەناراو و ڤیلەی سەر تەڕ و نیشتەجێبوونە ناوبانگییەکان لە باکووری نیمچە دوورگەی بۆدروم"
-          ]
+          ],
+          "name_fr": "Mandarin Oriental, à Bodrum",
+          "name_ckb": "ماندارین اورینتال، بۆدروم"
         },
         {
           "name_en": "Amanruya",
@@ -2539,7 +2697,9 @@
             "حەوشەی نایاب",
             "نیمچە دوورگەی بۆدروم",
             "٣٦ ڤیلەی بەردین و مەلەوانگە تایبەتەکان لە گردەکانی کێو و زەیتوونەوە کە سەرووی دەریای ئیجیا دەڕوانن"
-          ]
+          ],
+          "name_fr": "Le village de Amanruya",
+          "name_ckb": "ئامانرویا"
         },
         {
           "name_en": "Yalıkavak Marina",
@@ -2570,7 +2730,9 @@
             "ماریناى سوپەریاختى پێنج زێڕین",
             "یالیکاوک، بۆدروم",
             "دەروازەی سوپەر یەختی نێودەوڵەتی 620 جێگەیان کە کەشتییە تا 140 مەترەکان دەگرێت"
-          ]
+          ],
+          "name_fr": "Marina de la ville de Yalıkavak",
+          "name_ckb": "مارینا یالیکاوک"
         }
       ],
       "facts_en": [
@@ -2629,6 +2791,12 @@
           "title": "فڕۆکەخانەی جێبەجێکاری",
           "text": "فڕۆکەخانەی ئیستەنبوڵ (IST) و فڕۆکەخانەی ئەتاتورک (ISL) لە هاویندا مۆڵەتی فڕۆکەخانەی تایبەتەکانی FBO لەگەڵ میلاس بۆدروم (BJV) و دالمان (DLM) بەڕێوەدەبات."
         }
+      ],
+      "intro_fr": [
+        "Türkiye est l'une des principales destinations hôtelières de luxe et de superyachts de la Méditerranée, reliant les palais du Bosphore à Istanbul aux stations balnéaires de la baie de la mer Égée et aux marinas de superyachts à 5 Ancres d'or sur la péninsule de Bodrum et Göcek."
+      ],
+      "intro_ckb": [
+        "تورکیا یەکێکە لە مەرکەزییەکانی میوانپەرستی و سوپەریاختە نایابەکانی دەریای ناوەڕاست، کە کۆشکییە بەناوبانگەکانی بۆسفۆر لە ئەستەنبوڵ لەگەڵ شوێنی ئارامگەی کەفەی ئێکیا و دەروازەی سوپەریاختە ٥ زێڕین لە نیمچە دوورگەی بۆدروم و گۆچک یەکدەخات."
       ]
     },
     "cities-neighbourhoods": {
@@ -2695,7 +2863,9 @@
             "مارمارا (ئورووپا و ئاسیا)",
             "شارۆچکەی ئابووری و کولتووری و فڕۆکەخانە",
             "نیمچە دوورگەی مێژوویی، بیئۆگلو، نیسانتاشی، بیبێک، کادیکۆ و فڕۆکەخانەی ئیستانبوڵ (IST)"
-          ]
+          ],
+          "name_fr": "Istanbul",
+          "name_ckb": "ئیستەنبوڵ"
         },
         {
           "name_en": "Ankara",
@@ -2726,7 +2896,9 @@
             "ئەناتۆلیای ناوەندی",
             "سەرمایەی نیشتمانی و بەرگری/ ناوەندی تەکنەلۆژی",
             "ئەنیتکابیر، مۆزەخانەی شارستانیەتی ئەناتۆڵ، میتۆ، بیلکنت و چانکایا"
-          ]
+          ],
+          "name_fr": "La ville d'Ankara",
+          "name_ckb": "ئەنقەرە"
         },
         {
           "name_en": "İzmir",
@@ -2757,7 +2929,9 @@
             "کەناری ئێکێ",
             "سێیەم گەورەترین شار و ناوەندی بازرگانی و گەسترونۆمی",
             "دەروازەی ئیفیسۆس، شارەکانی ئۆرلا و کۆریسیۆنی میخلین، ناوچەی ئازاد ESBAŞ، ئەلسانچاک"
-          ]
+          ],
+          "name_fr": "Le secteur de l'industrie",
+          "name_ckb": "ئیزمیر"
         },
         {
           "name_en": "Bodrum (Muğla)",
@@ -2788,7 +2962,9 @@
             "باشووری ئێکێیا",
             "یاری و یاری و دوورگەی وەرزشی",
             "قەڵای بۆدروم، مارینی یالیکاوک، کەنداوەکانی نایاب و مەیشڵین"
-          ]
+          ],
+          "name_fr": "Bodrum (Muğla)",
+          "name_ckb": "بۆدروم (مۆگلا)"
         },
         {
           "name_en": "Antalya",
@@ -2819,7 +2995,9 @@
             "کەناری دەریای ناوەڕاست",
             "گەشتوگوزاری کەناراوەکان و سەرمایەی گۆڵف لە ماوەی ساڵدا",
             "شارۆچکەی کۆنی کالێچی، کۆڕەکانی گۆڵفی بلیک، پرج و ئەسپەندۆس"
-          ]
+          ],
+          "name_fr": "La région de l'Antalya",
+          "name_ckb": "ئانتالیا"
         },
         {
           "name_en": "Cappadocia (Nevşehir)",
@@ -2850,7 +3028,9 @@
             "ئەناتۆلیای ناوەندی",
             "ناوچەی چۆل و هۆتێلەکانی یۆنەسکۆ",
             "گورێمە، ئووچیسار، ئورگوب، باڵۆنەکانی گەرمی و ڕێڤیتیا (MICHELIN Star 2026)"
-          ]
+          ],
+          "name_fr": "La Cappadocie (Nevşehir)",
+          "name_ckb": "کەپدۆکیا (نێڤشێهر)"
         }
       ],
       "facts_en": [
@@ -2909,6 +3089,12 @@
           "title": "هێڵی خێرای بەرز (YHT)",
           "text": "شەمەندەفەرە خێرایەکانی TCDD لە ئیستەنبول، ئەنقەرە، ئێسکشێر، کۆنیا و سیڤاس بە ئاسوودەیی دەبەستێنن."
         }
+      ],
+      "intro_fr": [
+        "Türkiye couvre 81 provinces reliant l'Europe et l'Asie - de la métropole transcontinentale d'Istanbul et de la capitale administrative Ankara aux centres de la mer Égée d'Izmir et de Bodrum, de l'Antalya méditerranéenne, de la Cappadocie centrale de l'Anatolie et de la Cité créative de la gastronomie de l'UNESCO Gaziantep."
+      ],
+      "intro_ckb": [
+        "تورکیا لە 81 پارێزگا تێدایه کە پردێک لە نێوان ئەوروپا و ئاسیا دەبەستێت - لە شاری ئەستەنبوڵی سەراوەری و پایتەختی ئیداری ئەنقەرە بۆ ناوەندەکانی ئیزمیر و بۆدروم لە دەریای ئێکیا، ئانتالیا ناوەندی، کاپادۆکیا ناوەندی ئاناتۆلی و شاری داهێنەری گسترانۆمی یۆنەسکۆ گازیانتێپ."
       ]
     },
     "boutiques-shopping": {
@@ -2975,7 +3161,9 @@
             "مۆڵ و پارکێکی کراوەیی",
             "سارایەر، ئیستەنبوڵ",
             "خانوو باڵانچییەکانی لوتکە نێودەوڵەتییەکان (Hermès، Chanel، Louis Vuitton، Dior) و بازاڕی گوورمەت"
-          ]
+          ],
+          "name_fr": "IstinyePark",
+          "name_ckb": "پارکی ئیستنی"
         },
         {
           "name_en": "Zorlu Center",
@@ -3006,7 +3194,9 @@
             "خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێنەی خەزێن",
             "بێشکتاش، ئیستەنبوڵ",
             "بوتیکەکانی لوکس، دوکانە سەرەکییەکانی ئەپڵ، رافڵس ئیستانبۆڵ و هۆڵی کۆنسێرتەکانی زۆرلو PSM"
-          ]
+          ],
+          "name_fr": "Centre Zorlu",
+          "name_ckb": "سەنتەری زۆرلو"
         },
         {
           "name_en": "Galataport Istanbul",
@@ -3037,7 +3227,9 @@
             "گەشت و گەشت و گەشت و گەشت و گەشت و گەشت و گەشت",
             "کاراکۆی، ئیستەنبوڵ",
             "دەروازەی بۆسفۆرە 1.2 کیلۆمەتری کە شوێنی دانیشتنە لە ئەستەنبوڵ مۆدێرن، دیزاینەرانی تورک و خواردنەوە"
-          ]
+          ],
+          "name_fr": "Galataport à Istanbul",
+          "name_ckb": "گەڵاتاپۆرتی ئیستانبوڵ"
         },
         {
           "name_en": "Grand Bazaar (Kapalıçarşı)",
@@ -3068,7 +3260,9 @@
             "بازاڕی مێژوویی (١٤٦١)",
             "فاتیح، ئیستەنبوڵ",
             "زیاتر لە ٦٠ شەقامی پوخت و ٣٠٠٠ دوکان بۆ زێڕ، بەرگ و کەرەستەی کاری دەستی و کەرەستەی تەبایی"
-          ]
+          ],
+          "name_fr": "Le Grand Bazaar (Kapalıçarşı)",
+          "name_ckb": "بازاڕی گەورە (Kapalıçarşı)"
         }
       ],
       "facts_en": [
@@ -3136,6 +3330,12 @@
           "title": "گەڕاندنەوەی پارەی لە بارەی کرێی زیادکراو (بەدەر لە باج)",
           "text": "سەردانیکەرانی نیشتەجێ نەبن دەتوانن داوای گەڕاندنەوەی باج لە بارەی کڕینی بێ باج لە فڕۆکەخانەی ئیستەنبوڵ و مەرکەزی دەروازەی نێودەوڵەتیی دیکە بکەن."
         }
+      ],
+      "intro_fr": [
+        "Istanbul associe les places de luxe en plein air européennes (İstinyePark, Zorlu Center et la rue Abdi İpekçi de Nişantaşı) au Grand Bazaar et au Bazaar des épices du 15e siècle, ainsi qu'à la promenade de croisière du Bosphore contemporain de Galataport."
+      ],
+      "intro_ckb": [
+        "ئیستەنبوڵ لە ئاسماندا پلەی بازرگانیی ئەروپا (İstinyePark، Zorlu Center، و Abdi İpekçi Street لە Nişantaşı) لەگەڵ Grand Bazaar و Spice Bazaar لە سەدەی ١٥ دا، لەگەڵ دەروازەی گەشتیاری هاوچەرخی بۆسفۆر لە گەڵاتاپۆرت."
       ]
     },
     "city-guidelines": {
@@ -3203,7 +3403,9 @@
             "ڤیزا و هاتن",
             "لە سەرانسەری وڵاتدا",
             "پۆرتالی فەرمی وەزارەتی دەرەوە بۆ ڤیزای گەشتوگوزاری و بازرگانیی ئەلیکترۆنی"
-          ]
+          ],
+          "name_fr": "Portal officiel du visa électronique de la République de Turquie",
+          "name_ckb": "کۆماری تورکیا پۆرتالی فەرمی ڤیزای ئەلیکترۆنی"
         },
         {
           "name_en": "Turkish Airlines",
@@ -3234,7 +3436,9 @@
             "هەڵگری ئاڵای نیشتمانی",
             "وێبگەی جیهانیی ئیستانبوڵ (IST)",
             "فڕۆکەخانەی هاوپەیمانی ستار کە لە هەموو وڵاتانی جیهاندا زیاتر گەشت دەکات"
-          ]
+          ],
+          "name_fr": "Turkish Airlines",
+          "name_ckb": "فڕۆکە ئاسمانییەکانی تورکیا"
         },
         {
           "name_en": "İGA Istanbul Airport (IST)",
@@ -3265,7 +3469,9 @@
             "ناوەندی فڕۆکەوانی جیهانی",
             "ئیستەنبوڵ",
             "پەیوەندی بە ناوەندی ئیستانبوڵەوە بە ڕێگای هێڵی میترۆی خێرای فڕۆکەخانەی M11ەوە"
-          ]
+          ],
+          "name_fr": "Aéroport de İGA Istanbul (IST)",
+          "name_ckb": "فڕۆکەخانەی ئیگا ئیستانبوڵ (IST)"
         },
         {
           "name_en": "Central Bank of the Republic of Türkiye (CBRT / TCMB)",
@@ -3296,7 +3502,9 @@
             "دراو و سیاسەتی دراو",
             "لە سەرانسەری وڵاتدا",
             "ئاماری گشتی و ئاماری ئاڵوگۆڕی لیرا تورکی (TRY)"
-          ]
+          ],
+          "name_fr": "Banque centrale de la République de Turquie (CBRT / TCMB)",
+          "name_ckb": "بانکی ناوەندی کۆماری تورکیا (CBRT / TCMB)"
         },
         {
           "name_en": "Metro İstanbul & Istanbulkart",
@@ -3327,7 +3535,9 @@
             "هاتوچۆی شار",
             "ئیستەنبوڵ",
             "تۆڕی میترۆ و ترامای فراوان، هێڵی ئاسن و ئاسن و هێڵی فەریمی مارماری"
-          ]
+          ],
+          "name_fr": "Metro Istanbul et Istanbulkart",
+          "name_ckb": "میترۆ ئیستانبول و ئیستانبولکارتی"
         }
       ],
       "facts_en": [
@@ -3395,6 +3605,14 @@
           "title": "هەفتەی کار و زمان",
           "text": "تورکیا هەفتەی کار لە دووشەممە تا هەینی بەڕێوەدەبات. زمانی تورکی زمانی فەرمییە؛ زمانی ئینگلیزی بە شێوەیەکی بەرفراوان لە بازرگانی و زانکۆکان و میواندارییەکاندا قسە دەکرێت."
         }
+      ],
+      "intro_fr": [
+        "De nombreuses nationalités entrent en Turquie sans visa pour le tourisme, tandis que les nationalités admissibles requises pour un visa s'appliquent directement via le portail officiel du ministère des Affaires étrangères (evisa.gov.tr). La monnaie est la Lira turque (TRY), et les cartes sans contact sont acceptées presque universellement.",
+        "Les visiteurs de longue durée utilisant un téléphone mobile acheté à l'étranger avec une carte SIM turque doivent noter la règle d'enregistrement BTK IMEI de Türkiye après 120 jours."
+      ],
+      "intro_ckb": [
+        "زۆرێک لە نەتەوەکان بەبێ ڤیزای گەشتوگوزار دەچنە تورکیا، هاوکات ئەو نەتەوەکانەی واجب بوون بۆ ڤیزای پێویست ڕاستەوخۆ لە ڕێگەی دەروازەی فەرمی وەزارەتی دەرەوەی ویزای ئەلیکترۆنیەوە داوا دەکەن. دراوەکە لیرا تورکییە (TRY) و کارتی بێ پەیوەندی بە گشتی قبوڵ دەکرێت.",
+        "سەردانیکەرانی ماوەیەکی درێژ کە مۆبایلێکی بیانی بە کارتی سیمێکی تورکی بەکاردەهێنن، پێویستە دوای 120 ڕۆژ ئاگاداری یاسای تۆمارکردنی BTK IMEI لە تورکیا بن."
       ]
     },
     "robotics": {
@@ -3461,7 +3679,9 @@
             "سەنتەری نەتەوەیی بۆ توێژینەوە",
             "ئەنقەرە",
             "سەنتەری نێوەدادی بۆ ڕۆبۆتیکی بواری خۆبەڕێوەبەری، هەماهەنگی مرۆڤ و ڕۆبۆت و زیرەکی بەرجەستە"
-          ]
+          ],
+          "name_fr": "METU - Centre de robotique et d'intelligence artificielle (ROMER)",
+          "name_ckb": "METU - سەنتەری ڕۆبۆتیک و زیرەکی دەستکرد (ROMER)"
         },
         {
           "name_en": "Istanbul Technical University (ITU) – Control & Automation",
@@ -3492,7 +3712,9 @@
             "زانکۆی گشتی ئەندازیاری",
             "ئیستەنبوڵ",
             "دامەزراوە لە ساڵی ١٧٧٣، ئۆتۆمبێلی خۆبەڕێوەبەری، ڕۆبۆتیکی کۆمەڵ و ئەندازیاری کۆنترۆڵکردنی پیشەسازی"
-          ]
+          ],
+          "name_fr": "Université technique d'Istanbul (UIT) - Contrôle et automatisation",
+          "name_ckb": "زانکۆی تەکنیکی ئیستانبول (ITU) - کۆنترۆڵ و ئۆتۆماتیز"
         },
         {
           "name_en": "Koç University – Robotics & Mechatronics Lab (RML)",
@@ -3523,7 +3745,9 @@
             "زانکۆی تایبەت بۆ توێژینەوە",
             "ئیستەنبوڵ",
             "ھاپتیک، ڕۆبۆتیکەی نەشتەرگەری/دوا و توێژینەوەی ڕۆبۆتیکەی نەرم"
-          ]
+          ],
+          "name_fr": "Université de Koç - Laboratoire de robotique et de méchatronie (RML)",
+          "name_ckb": "زانکۆی کۆچ - تاقیگەی ڕۆبۆتیک و مەکاترۆنیک (RML)"
         },
         {
           "name_en": "Sabancı University – Integrated Manufacturing (SU IMC)",
@@ -3554,7 +3778,9 @@
             "زانکۆی تایبەت بۆ توێژینەوە",
             "توزلا، ئیستەنبوڵ",
             "ڕۆبۆتیکی پیشەسازی، ئۆتۆماتیزاسی بەرهەمهێنانی پێکهاتەکان و پیشەسازی 4.0"
-          ]
+          ],
+          "name_fr": "Université Sabancı - Manufacture intégrée (SU IMC)",
+          "name_ckb": "زانکۆی سابانچی - بەرهەمهێنانی تێکەڵکراو (SU IMC)"
         },
         {
           "name_en": "Baykar (Autonomous Aerial Systems)",
@@ -3585,7 +3811,9 @@
             "سیستەمی ئاسمانی و خۆبەڕێوەبەری",
             "ئیستەنبوڵ",
             "بەرهەمهێنەری جیهانی فڕۆکە بێ فڕۆکەوانییە خۆبەڕێوەبەرییەکان (TB2، Akıncı، Kızılelma)"
-          ]
+          ],
+          "name_fr": "Baykar (systèmes aériens autonomes)",
+          "name_ckb": "بایکار (سیسته می ئاسمانیی خۆبه ده ست)"
         }
       ],
       "facts_en": [
@@ -3653,6 +3881,12 @@
           "title": "تەکنۆفێست ڕۆبۆتیک",
           "text": "تورکیا میوانداری TEKNOFEST دەکات، یەکێک لە گەورەترین فێستیڤاڵەکانی فڕۆکەوانی و گەردوون و ڕۆبۆتیک لە جیهاندا کە ساڵانە سەدان هەزار خوێندکار لە کێبڕکێی ڕۆبۆتیکدا بەشدارن."
         }
+      ],
+      "intro_fr": [
+        "La Turquie possède l'un des plus forts écosystèmes de robotique, d'automatisation industrielle et de systèmes aériens autonomes au Moyen-Orient et en Europe, soutenu par des universités d'ingénierie de classe mondiale (METU ROMER, ITU, Koç, Sabancı), l'automatisation d'usines automobiles à Bursa et Kocaeli, et un leadership mondial dans les véhicules aériens sans pilote (UAV)."
+      ],
+      "intro_ckb": [
+        "تورکیا یەکێکە لە بەهێزترین ڕۆبۆتەکان، ئۆتۆماتیزمی پیشەسازی و سیستەمەکانی ئاسمانی خۆبەڕێوەبەری لە ڕۆژهەڵاتی ناوەڕاست و ئەوروپا، کە لەلایەن زانکۆیە ئەندازیارییەکانی ئاستی جیهانەوە (METU ROMER، ITU، Koç، Sabancı) ، ئۆتۆماتیزمی کارگەی ئۆتۆمۆبیل لە بورسا و کۆکالی و سەرکردایەتیی جیهانی لە ئۆتۆمبێلی ئاسمانی بێ پیاوی (UAV) پاڵپشتی دەکرێت."
       ]
     },
     "embodied-ai": {
@@ -3719,7 +3953,9 @@
             "سەنتەری توێژینەوەی ئای ئای",
             "ئیستەنبوڵ",
             "بینینی کۆمپیوتەر، فێربوونی ڕۆبۆت، مۆدێلەکانی بنەمای فرە مۆدێل و تێبینی فیزیکی"
-          ]
+          ],
+          "name_fr": "Centre d'intelligence artificielle de l'Université de Koç et de l'Ish Bank (KUIS AI)",
+          "name_ckb": "زانکۆی کۆچ و بنکی ئیش سەنتەری زیرەکی دەستکرد (KUIS AI)"
         },
         {
           "name_en": "METU ROMER (Robotics & AI)",
@@ -3750,7 +3986,9 @@
             "سەنتەری توێژینەوەی ئەکادیمی",
             "ئەنقەرە",
             "خۆسەربوونی مەیدانی بە پێی و چرایەکان، ناوبژیوانی بینایی و بێ هێوربوون و دەستکاریی لێهاتوو"
-          ]
+          ],
+          "name_fr": "METU ROMER (Robotics et IA)",
+          "name_ckb": "METU ROMER (رۆبۆتیک و ئاید)"
         },
         {
           "name_en": "AkınRobotics",
@@ -3781,7 +4019,9 @@
             "بەرهەمهێنەری ڕۆبۆتی ناوخۆیی",
             "کۆنیا",
             "دروستکەری ڕۆبۆتیک تورکی بەرهەمهێنانی ڕۆبۆتی مرۆڤایەنە و میوانپەروەر/ خزمەتگوزاری (Mini Ada، Arat)"
-          ]
+          ],
+          "name_fr": "AkınRobotics",
+          "name_ckb": "AkınRobotics"
         },
         {
           "name_en": "Togg (Türkiye's Automobile Joint Venture Group)",
@@ -3812,7 +4052,9 @@
             "هاتوچۆی EV و ADAS بەستراو",
             "جێملیک، بورسا",
             "بەرهەمهێنەری ئۆتۆمبێلی کارەبایی ناوخۆیی کە بەرنامەی تایبەت بە هاتوچۆی بەستراو و هاوکاری شۆفێر بەرهەم دەهێنێت"
-          ]
+          ],
+          "name_fr": "Togg (Groupe de joint-venture automobile de Turkiye)",
+          "name_ckb": "تۆگ (گروپی هاوبەشی ئوتومبێلی تورکیە)"
         }
       ],
       "facts_en": [
@@ -3880,6 +4122,12 @@
           "title": "بنکەی پیشەسازی",
           "text": "پێگەی تورکیا وەک چوارەم گەورەترین بەرهەمهێنەری ئۆتۆمبێلی ئۆتۆپاتی لە ئەوروپا زنجیرەیەکی کاراکاوی دابینکردنی بۆ کارەبا، هەستەوەری و کۆمپیوتەری جێگیر دەکات."
         }
+      ],
+      "intro_fr": [
+        "Contrairement à la plupart des marchés du Moyen-Orient où l'IA incarnée reste purement théorique, Türkiye combine des recherches académiques approfondies au METU ROMER et au KUIS AI Center de l'Université Koç avec des efforts matériels physiques nationaux d'IA couvrant des véhicules aériens autonomes, la mobilité électrique connectée (Togg) et AkınRobotics, fabricant de robots humanoïdes / services basé à Konya."
+      ],
+      "intro_ckb": [
+        "جیاواز لە زۆربەی بازاڕەکانی ڕۆژهەڵاتی ناوەڕاست کە هوشیاری ئەهلی بە کار هێنراو تەنیا تیۆرییە، تورکیا توێژینەوەیەکی زانستیی قووڵ لە METU ROMER و KUIS AI Center لە زانکۆی کۆچ لەگەڵ هەوڵەکانی ناوخۆی فزیکی-AI کە لە ناو ئۆتۆمبێلی ئاسمانی خۆبەڕێوەبەری، هاتوچۆی کارەبایی بەستراو (Togg) و کۆمپانیای \"AkinRobotics\" کە لە کۆنیا دامەزراوە، بەرهەمهێنەری ڕۆبۆتی مرۆڤایانە/ خزمەتگوزارییەکانە."
       ]
     },
     "lab-grown-diamonds": {
@@ -3950,7 +4198,9 @@
             "تاقیگەی پێناسەی ئەڵماس",
             "ئیستەنبوڵ",
             "دەسەڵاتی جیماوەری ئەوروپی کە تاقیگەیەکی پۆلێنکردن و پشکنینی لە ئەستەنبوڵ بۆ ئەڵماسە سروشتییەکان و ئەو ئەڵماسانەی لە تاقیگەکاندا بەرهەم دەهێنرێن"
-          ]
+          ],
+          "name_fr": "DRC Anvers (laboratorium d'Istanbul)",
+          "name_ckb": "ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی ئیتلاعاتی"
         },
         {
           "name_en": "Gemological Institute of America (GIA)",
@@ -3981,7 +4231,9 @@
             "ستانداردی نێودەوڵەتی پێناسە",
             "جیهانی",
             "بڕوانامەی زۆر داواکراوە لە نێو فرۆشیارانی پارچە زیورەکانی ئەستەنبوڵ"
-          ]
+          ],
+          "name_fr": "Institut géologique américain (GIA)",
+          "name_ckb": "پەیمانگای جیمۆلۆژی ئەمریکا (GIA)"
         },
         {
           "name_en": "Borsa İstanbul – Precious Metals and Diamond Market",
@@ -4012,7 +4264,9 @@
             "ئاڵوگۆڕی رێکخراو",
             "ئیستەنبوڵ",
             "ئاڵوگۆڕی فەرمی چاودێریکردنی بازرگانیکردن بە فلزیە گرانبەها و ئەڵماسە خامەکان/شۆستەکان لە تورکیا"
-          ]
+          ],
+          "name_fr": "Borsa Istanbul - Marché des métaux précieux et des diamants",
+          "name_ckb": "بورسا ئیستانبۆڵ - بازاڕی مەتالە گرانبەهاکان و ئەڵماس"
         }
       ],
       "facts_en": [
@@ -4082,6 +4336,12 @@
           "title": "تاقیکردنەوەى ناوخۆیى",
           "text": "بوونی تاقیگەی رەسمی HRD Antwerp ڕاستەوخۆ لە ئەستەنبوڵ، چۆڵکردنەوەی سەربەخۆی سروشتی بەرامبەر تاقیگەی ئاسان دەکات."
         }
+      ],
+      "intro_fr": [
+        "L'industrie de la bijouterie de Türkiye est organisée par l'intermédiaire de l'Association des exportateurs de bijoux (JTR) et du marché des métaux précieux de Borsa Istanbul."
+      ],
+      "intro_ckb": [
+        "پیشەسازی جواهرەکانی تورکیا لە رێگەی کۆمەڵەی هەناردەکەرانی جواهرەکان (JTR) و بازاڕی فلزە گرانبەهایەکانی بورسا ئیستانبۆڵ ڕێکخراوە. کڕوان کە ئەڵماسە سروشتییەکان یان بەرهەمهێنراوەکانی تاقیگەی هەڵسەنگێنن پشت دەبەستنەوە بە بڕوانامەی نێودەوڵەتی GIA یان HRD Antwerp (کە تاقیگەیەکی ئیستانبۆڵ کاردەکات)."
       ]
     },
     "sovereign-ai": {
@@ -4148,7 +4408,9 @@
             "پەیمانگای نیشتمانی بۆ توێژینەوەی ئیتلاعاتی چێن",
             "گێبزێ / ئەنقەرە",
             "پێشەنگ لە مۆدێلی نەتەوەیی بە زمانی تورکی، توێژینەوە و گەشەپێدانی بواری بواری بواری زانستی و ژینگەیی."
-          ]
+          ],
+          "name_fr": "TÜBİTAK BİLGEM - Institut de l'intelligence artificielle (YZE)",
+          "name_ckb": "TÜBİTAK BİLGEM - پەیمانگای زیرەکی دەستکرد (YZE)"
         },
         {
           "name_en": "TÜBİTAK ULAKBİM – TRUBA (National HPC Centre)",
@@ -4179,7 +4441,9 @@
             "هاوبەشی سووراینی HPC و EuroHPC",
             "ئەنقەرە",
             "کاردەکات بە سوپەر کۆمپیوتەری ARF و ژێرخانی توێژینەوەی GPU / HPC ی نیشتمانی"
-          ]
+          ],
+          "name_fr": "TÜBİTAK ULAKBİM - TRUBA (Centre national de la haute technologie)",
+          "name_ckb": "TÜBİTAK ULAKBİM - TRUBA (سەنتەری نیشتمانیی HPC)"
         },
         {
           "name_en": "Personal Data Protection Authority (KVKK)",
@@ -4210,7 +4474,9 @@
             "ڕێكخەری پاراستنی زانیاری",
             "ئەنقەرە",
             "جێبەجێکردنی یاسای ژمارە 6698 (گۆڕانکاری 2024) و بڵاوکردنەوەی ڕێنماییەکانی پاراستنی زانیاریی دەستکردی بەرهەمهێنەر"
-          ]
+          ],
+          "name_fr": "Autorités de protection des données à caractère personnel (KVKK)",
+          "name_ckb": "دەستەی پاراستنی زانیارییە کەسییەکان (KVKK)"
         },
         {
           "name_en": "Turkcell Data Centers",
@@ -4241,7 +4507,9 @@
             "هەورە باڵادەستەکانی قۆناغی سێیەم و شوێنی دانانی",
             "گێبزێ، ئەنقەرە، ئیزمیر و چۆرلو",
             "گەورەترین ناوخۆی تورکیای ناوەندی داتای جۆری هەڵگر و ئۆپەراتۆری هەوری سەربەخۆی"
-          ]
+          ],
+          "name_fr": "Les centres de données Turkcell",
+          "name_ckb": "ناوەندەکانی داتای تورکسل"
         }
       ],
       "facts_en": [
@@ -4309,6 +4577,12 @@
           "title": "2024 چاکسازی سنووری KVKK",
           "text": "تورکیا لە ساڵی 2024 یاسای ژمارە 6698 هەموارکرد بۆ هاوئاهەنگیکردنی گواستنەوەی زانیاری لە سنورەکان لەگەڵ بڕگەکانی گرێبەستەی ستاندارد لە شێوازی GDPR لە یەکێتی ئەوروپا."
         }
+      ],
+      "intro_fr": [
+        "La stratégie souveraine de l'IA de Turquie est ancrée par la Stratégie nationale d'intelligence artificielle (plan d'action mis à jour 2024-2025), l'Institut d'intelligence artificielle de TÜBİTAK BİLGEM, l'infrastructure nationale de calcul haute performance (HPC) TRUBA (qui fait partie de l'EuroHPC) et la gouvernance des données légales au titre de l'Autorité de protection des données personnelles (KVKK, loi no 6698)."
+      ],
+      "intro_ckb": [
+        "ستراتیژی سەربەخۆیی ئیتلاعاتی چێنەیی تورکیە لە ستراتیژی نیشتمانیی ئیتلاعاتی چێنەیی (پلانی کارکردنی نوێ کراو بۆ ساڵانی 2024-2025) ، پەیمانگای ئیتلاعاتی چێنەیی TÜBİTAK BİLGEM، ژێرخانی کۆمپیوتەری کارامەیی بەرز (HPC) ی TRUBA (بەشی لە EuroHPC) ، و بەڕێوەبردنی داتای یاسایی لەژێر دەسەڵاتی پاراستنی زانیارییە کەسییەکان (KVKK، یاسای ژمارە 6698)."
       ]
     },
     "camel-racing": {
@@ -4379,7 +4653,9 @@
             "فێستیڤاڵی زستانەی ساڵانە (یانوەری)",
             "سێڵچوک، ئیزمیر",
             "گەورەترین فێستیڤاڵی تركیای ترەمیدیی یۆروک لە نزیك ئەفیسۆی باكوور بەڕێوەچوو"
-          ]
+          ],
+          "name_fr": "Festival de Selçuk Ephèse de lutte des chameaux",
+          "name_ckb": "فێستیڤاڵی Selçuk Ephesus Camel Wrestling"
         }
       ],
       "facts_en": [
@@ -4440,15 +4716,25 @@
           "title": "جیاواز لە یارییەکانی گلف",
           "text": "لە تورکیادا، ڕکابەری ئەسپ لەلایەن یانەی جوکی تورکیا (TJK، دامەزراوە لە ساڵی ١٩٥٠) لە پراکتی سەرەکی وەک ڤیلیفێندی لە ئەستەنبوڵ بەڕێوەدەچێت، لە کاتێکدا ڕکابەری جامیش فێستیڤاڵە کولتوورییەکانی ناوچەی یۆروکن."
         }
+      ],
+      "intro_fr": [
+        "La lutte des chameaux de la mer Égée utilise des chameaux Tülü spécialement élevés (hybrides de chameaux bactriens et dromédariens) ornés de tapis et de cloches tissés, supervisés par la Fédération de la culture des chameaux et de la lutte des chameaux (DEGÜF) pendant la saison des festivals d'hiver de novembre à mars."
+      ],
+      "intro_ckb": [
+        "ڕوبه ڕوبردنی گه ڵای ئیهیایی له گه ڵ گه ڵای تیلی (هایبریدی گه ڵای باکتری و درۆماداری) به تایبه ت به رهه مهێنراوه و له به ر پارچه و ده زگاکانی دروستکراوه ، له لایه ن فیدراسیۆنی کولتووری گه ڵ و ڕوبه ڕوبردنی گه ڵای (DEGÜF) له ماره ی مانگی 11 تا مانگی 3 له میانه ی فێستیڤاڵی زستاندا چاودێری ده کرێت."
       ]
     }
   },
   "country_meta_fr": {
     "name": "Turquie",
-    "capital": "Ankara"
+    "capital": "Ankara",
+    "intro": "Türkiye couvre l'Anatolie et une partie plus petite de l'Europe du Sud-Est, et sa capitale est Ankara.",
+    "photo": "Hagia Sophia, à Istanbul"
   },
   "country_meta_ckb": {
     "name": "تورکیا",
-    "capital": "ئەنقەرە"
+    "capital": "ئەنقەرە",
+    "intro": "تورکیا لە ئانادۆڵ و بەشێکی بچووکی باشووری رۆژهەڵاتی ئەوروپا دەگرێتەوە و پایتەختی ئەنقەرە. ئیستەنبوڵ، لە بۆسفۆرس، لایەنی ئەوروپی و ئاسیایی وڵاتەکە دەبەستێتەوە.",
+    "photo": "ئایاجیا سۆفیا، ئیستەنبوڵ"
   }
 }
