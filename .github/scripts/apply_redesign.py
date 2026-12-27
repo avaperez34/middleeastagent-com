@@ -2255,3 +2255,10 @@ if __name__ == "__main__":
     apply_dataset_proof(ROOT)
     from mobile_nav import apply_mobile_nav
     apply_mobile_nav(ROOT, "middleeastagent.com")
+    import sys as _seo_sys
+    _seo_dir = os.path.join(str(ROOT), ".github", "scripts")
+    if _seo_dir not in _seo_sys.path:
+        _seo_sys.path.insert(0, _seo_dir)
+    from seo_indexing import apply_seo_indexing
+    apply_seo_indexing(ROOT, "middleeastagent.com")
+
