@@ -323,7 +323,7 @@ def build_footer_newsletter(domain, lang):
         )
     ar = (lang == "ar")
     t1 = "النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
-    t2 = "بيانات وأدلة جديدة من 18 موقعاً في شبكة Infinitle في رسالة واحدة." if ar else "New datasets and verified guides from 18 Infinitle network sites in one briefing."
+    t2 = "نشرة موحّدة عبر جميع مواقع شبكة Infinitle الـ 18 (17 دليلاً متخصصاً + middleeastagent.com): بيانات جديدة وأدلة محدثة وأبرز التحولات — بلا رسائل مزعجة." if ar else "One shared briefing across all 18 Infinitle network publications (17 specialist guides + middleeastagent.com): new datasets, updated guides, and key shifts — zero spam."
     ph = "بريدك الإلكتروني" if ar else "Email address"
     btn = "اشترك" if ar else "Subscribe"
     consent = "أوافق على استلام النشرة ويمكنني إلغاء الاشتراك دائماً." if ar else "I consent to receive the newsletter and can unsubscribe anytime."
@@ -1359,8 +1359,8 @@ MEA_CFG = dict(
     id="middleeastagent",
     brand='middleeastagent<span>.com</span>',
     accent="#1F4E8C", ink="#163A6B", soft="#E8EFF8",
-    en="The Middle East expansion of the independent Infinitle network, starting with the Gulf. The UAE guides are live; country-by-country guides are coming soon.",
-    ar="امتداد شبكة Infinitle المستقلة إلى الشرق الأوسط، بدءاً بدول الخليج. أدلة الإمارات متاحة الآن، وستتوفر أدلة بقية الدول تباعاً.",
+    en="The Middle East expansion of the independent Infinitle network: 12 live country guides across 17 specialist topics each, in 5 languages.",
+    ar="امتداد شبكة Infinitle المستقلة في الشرق الأوسط: 12 دليلاً حيّاً للدول عبر 17 موضوعاً متخصصاً لكل دولة، بخمس لغات.",
 )
 
 # slug, English, Arabic, capital EN, capital AR, intro EN, intro AR, photo EN, photo AR
@@ -1642,6 +1642,8 @@ def mea_main():
             if c[0] in country_data:
                 n_topics=len(country_data[c[0]].get("topics",{}))
                 sub=f"{cap} · {n_topics} دليل متاح" if ar else f"{cap} · {n_topics} live guides"
+            elif c[0] == "uae":
+                sub=f"{cap} · 17 دليل متاح" if ar else f"{cap} · 17 live guides"
             else:
                 sub=cap
             out.append(tile(i,c[0]+".html",f"{r}assets/countries/{c[0]}.webp",c[8] if ar else c[7],
