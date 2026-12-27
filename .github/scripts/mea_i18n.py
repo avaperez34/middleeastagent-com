@@ -302,3 +302,22 @@ HUB_COPY = {
         uae_btn="ڕێنماییەکانی ئیمارات ببینە",
     ),
 }
+
+
+DATA_LICENSE_I18N = {
+    "fr": {
+        "6ec11e00ebee": "Compilation de données sous licence {license} : réutilisation libre à des fins non commerciales, avec mention de la source et un lien ; tout usage commercial nécessite une autorisation. Les sources tierces citées restent soumises à leurs propres conditions.",
+        "063823bc9cc2": "Pour un usage commercial, contactez-nous via notre {partners}.",
+        "102353d13348": "page Partenaires"
+    },
+    "tr": {
+        "6ec11e00ebee": "Veri derlemesi {license} ile lisanslanmıştır: kaynak göstererek ve bağlantı vererek ticari olmayan amaçlarla ücretsiz olarak yeniden kullanılabilir; ticari kullanım için izin gerekir. Atıfta bulunulan üçüncü taraf kaynaklar kendi koşullarına tabi olmaya devam eder.",
+        "063823bc9cc2": "Ticari kullanım için {partners} üzerinden bizimle iletişime geçin.",
+        "102353d13348": "ortaklar sayfamız"
+    },
+    "ckb": {
+        "6ec11e00ebee": "کۆکراوەی داتاکان بە مۆڵەتی {license} بڵاوکراوەتەوە: دەتوانرێت بە ئازادی بۆ مەبەستی نابازرگانی دووبارە بەکاربهێنرێت، بە ئاماژەدان بە سەرچاوە و دانانی بەستەر؛ بەکارهێنانی بازرگانی پێویستی بە ڕەزامەندی هەیە. سەرچاوەکانی لایەنی سێیەم کە ئاماژەیان پێکراوە لەژێر مەرجەکانی خۆیان دەمێننەوە.",
+        "063823bc9cc2": "بۆ بەکارهێنانی بازرگانی، لە ڕێگەی {partners} پەیوەندیمان پێوە بکەن.",
+        "102353d13348": "پەڕەی هاوبەشەکانمان"
+    }
+}
