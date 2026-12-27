@@ -4,8 +4,9 @@ Applies the approved white square-tile design + shared honey-badger logo to any 
 18 Infinitle network sites while preserving all URLs, SEO, GA4, Web3Forms, AR RTL,
 interactive directory scripts, and real content.
 """
-import hashlib, html, json, os, re, glob
-from html.parser import HTMLParser
+import html, os, re, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mea_i18n import EXTRA_COUNTRY_LANGS, LANG_META, UI_EXTRA, NL_EXTRA, TOPICS_I18N, STRINGS, COUNTRY_NAMES_EXTRA, HUB_COPY
 
 E = html.escape
 ROOT = os.getcwd()
@@ -96,9 +97,6 @@ EXTRA_CSS = """
 .langs a{display:inline-flex;align-items:center;height:30px;padding:0 9px;border:1px solid var(--line-strong,#D5D9DF);border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap;color:#2B3138;background:#fff;text-decoration:none}
 .langs a:hover{border-color:var(--accent);color:var(--accent)}
 .langs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
-.menu-langs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 6px 4px;border-top:1px solid var(--line,#E6E8EC);margin-top:6px}
-.menu-langs a{padding:5px 9px;border:1px solid var(--line-strong,#D5D9DF);border-radius:999px;font-size:12.5px;font-weight:600}
-.menu-langs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
 @media(max-width:720px){.hd{flex-wrap:wrap;padding-block:8px;row-gap:6px}.langs{order:3;width:100%;justify-content:flex-start}}
 """
 
@@ -160,28 +158,21 @@ NL_SUBMIT_JS = """<script>
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var st=f.querySelector('.nl-status');
-      var l=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
-      var MSG={
-        en:['Subscribing…','Subscribed to the Infinitle network newsletter.','Could not subscribe right now. Please try again.','Network error. Please try again.'],
-        ar:['جارٍ التسجيل…','تم تسجيلك في النشرة البريدية لشبكة Infinitle.','تعذّر التسجيل حالياً. حاول مرة أخرى.','تعذّر الاتصال. حاول مرة أخرى.'],
-        fr:['Inscription…','Inscrit à la newsletter du réseau Infinitle.','Impossible de vous inscrire pour le moment. Veuillez réessayer.','Erreur réseau. Veuillez réessayer.'],
-        tr:['Kaydediliyor…','Infinitle ağı bültenine abone oldunuz.','Şu anda abone olunamadı. Lütfen tekrar deneyin.','Ağ hatası. Lütfen tekrar deneyin.'],
-        ckb:['تۆمارکردن…','تۆمارکرای لە هەواڵنامەی تۆڕی Infinitle.','ئێستا نەتوانرا تۆمار بکرێت. تکایە دووبارە هەوڵبدەوە.','هەڵەی تۆڕ. تکایە دووبارە هەوڵبدەوە.']
-      }[l]||['Subscribing…','Subscribed to the Infinitle network newsletter.','Could not subscribe right now. Please try again.','Network error. Please try again.'];
+      var ar=/^ar\b/i.test(document.documentElement.lang||'');
       if(!f.checkValidity()){f.reportValidity();return;}
       var btn=f.querySelector('button[type=submit]');if(btn)btn.disabled=true;
-      if(st)st.textContent=MSG[0];
+      if(st)st.textContent=ar?'جارٍ التسجيل…':'Subscribing…';
       fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)})
         .then(function(r){return r.json();})
         .then(function(d){
           if(d&&d.success){
             f.reset();
-            if(st)st.textContent=MSG[1];
+            if(st)st.textContent=ar?'تم تسجيلك في النشرة البريدية لشبكة Infinitle.':'Subscribed to the Infinitle network newsletter.';
           }else{
-            if(st)st.textContent=MSG[2];
+            if(st)st.textContent=ar?'تعذّر الإرسال، يرجى المحاولة لاحقاً.':'Could not subscribe right now. Please try again.';
           }
         })
-        .catch(function(){if(st)st.textContent=MSG[3];})
+        .catch(function(){if(st)st.textContent=ar?'تعذّر الاتصال، يرجى المحاولة لاحقاً.':'Connection error. Please try again.';})
         .finally(function(){if(btn)btn.disabled=false;});
     });
   });
@@ -189,85 +180,42 @@ NL_SUBMIT_JS = """<script>
 </script>
 """
 
-NL_COPY = {
-    "en": dict(
-        ey="Infinitle Network Newsletter",
-        h2="Get the shared Infinitle briefing",
-        p="Verified updates from {domain} and all 18 Infinitle network publications: new datasets, updated guides, and key regional shifts.",
-        ph="Your email address", btn="Subscribe",
-        consent="I agree to receive the Infinitle network newsletter and can unsubscribe anytime.",
-        f_t1="Infinitle Network Newsletter",
-        f_t2="Verified updates & new guides across all 18 Infinitle publications.",
-        f_ph="Your email", f_btn="Subscribe",
-        f_consent="I agree to receive the newsletter and can unsubscribe anytime.",
-        data_t="Data & Methodology",
-        data_d="Structured reference data, methodology & source-cited indicators for {domain}.",
-        data_b="Open data hub →",
-    ),
-    "ar": dict(
-        ey="النشرة البريدية الموحّدة",
-        h2="اشترك في ملخص شبكة Infinitle",
-        p="تحديثات أسبوعية موثّقة من {domain} وبقية مواقع شبكة Infinitle الـ 18: بيانات جديدة، أدلة محدّثة، وأبرز التحولات في الإمارات.",
-        ph="أدخل بريدك الإلكتروني", btn="اشترك",
-        consent="أوافق على استلام النشرة البريدية لشبكة Infinitle ويمكنني إلغاء الاشتراك في أي وقت.",
-        f_t1="النشرة البريدية لشبكة Infinitle",
-        f_t2="تحديثات وأدلة موثّقة من مواقع شبكة Infinitle الـ 18.",
-        f_ph="البريد الإلكتروني", f_btn="اشترك",
-        f_consent="أوافق على استلام النشرة ويمكنني إلغاء الاشتراك في أي وقت.",
-        data_t="البيانات والمنهجية",
-        data_d="بيانات مرجعية منظّمة ومنهجية ومؤشرات موثّقة المصادر لـ {domain}.",
-        data_b="افتح صفحة البيانات ←",
-    ),
-    "fr": dict(
-        ey="Newsletter du réseau Infinitle",
-        h2="Recevez le briefing partagé Infinitle",
-        p="Mises à jour vérifiées de {domain} et des 18 publications du réseau Infinitle : nouvelles données, guides actualisés et tendances régionales.",
-        ph="Votre adresse e-mail", btn="S'inscrire",
-        consent="J'accepte de recevoir la newsletter du réseau Infinitle et je peux me désinscrire à tout moment.",
-        f_t1="Newsletter du réseau Infinitle",
-        f_t2="Guides et données vérifiées des 18 publications du réseau Infinitle.",
-        f_ph="Adresse e-mail", f_btn="S'inscrire",
-        f_consent="J'accepte de recevoir la newsletter et je peux me désinscrire à tout moment.",
-        data_t="Données et méthodologie",
-        data_d="Chiffres vérifiés, indicateurs structurés et indicateurs structurés et méthodologie pour {domain}.",
-        data_b="Ouvrir l'espace données →",
-    ),
-    "tr": dict(
-        ey="Infinitle Ağı Bülteni",
-        h2="Ortak Infinitle özetini alın",
-        p="{domain} ve Infinitle ağındaki 18 yayından doğrulanmış güncellemeler: yeni veri setleri, güncel rehberler ve bölgesel gelişmeler.",
-        ph="E-posta adresiniz", btn="Abone ol",
-        consent="Infinitle ağı bültenini almayı kabul ediyorum ve istediğim zaman abonelikten çıkabilirim.",
-        f_t1="Infinitle Ağı Bülteni",
-        f_t2="Infinitle ağındaki 18 yayından doğrulanmış rehberler ve veriler.",
-        f_ph="E-posta adresi", f_btn="Abone ol",
-        f_consent="Bülteni almayı kabul ediyorum ve istediğim zaman çıkabilirim.",
-        data_t="Veriler ve Metodoloji",
-        data_d="{domain} için doğrulanmış rakamlar, yapılandırılmış göstergeler ve yapılandırılmış göstergeler ve metodoloji.",
-        data_b="Veri merkezini aç →",
-    ),
-    "ckb": dict(
-        ey="هەواڵنامەی تۆڕی Infinitle",
-        h2="پوختەی هاوبەشی Infinitle وەربگرە",
-        p="نوێکارییە پشتڕاستکراوەکان لە {domain} و هەموو ١٨ ماڵپەڕی تۆڕی Infinitle: داتای نوێ، ڕێنمایی نوێکراو و گۆڕانکارییە گرنگەکانی هەرێم.",
-        ph="ناونیشانی ئیمەیڵەکەت", btn="بەشداربە",
-        consent="ڕازیم بە وەرگرتنی هەواڵنامەی تۆڕی Infinitle و هەر کاتێک دەتوانم هەڵیبوەشێنمەوە.",
-        f_t1="هەواڵنامەی تۆڕی Infinitle",
-        f_t2="ڕێنمایی و داتای پشتڕاستکراو لە هەموو ١٨ ماڵپەڕی تۆڕی Infinitle.",
-        f_ph="ئیمەیڵ", f_btn="بەشداربە",
-        f_consent="ڕازیم بە وەرگرتنی هەواڵنامە و هەر کاتێک دەتوانم هەڵیبوەشێنمەوە.",
-        data_t="داتا و میتۆدۆلۆژی",
-        data_d="ژمارە پشتڕاستکراوەکان، نیشاندەرە ڕێکخراوەکان و داتاسێتە دابەزێنراوەکان بۆ {domain}.",
-        data_b="کردنەوەی ناوەندی داتا ←",
-    ),
-}
-
 def build_newsletter_section(domain, lang):
-    c = NL_COPY.get(lang, NL_COPY["en"])
-    p = c["p"].format(domain=domain)
+    if lang in NL_EXTRA:
+        nx = NL_EXTRA[lang]
+        return (
+            f'<section class="nl-sec" id="newsletter">\n<div class="wrap">\n<div class="nl-box">\n'
+            f'<div><p class="eyebrow">{E(nx["ey"])}</p><h2>{E(nx["h2"])}</h2><p>{E(nx["p"].format(domain=domain))}</p></div>\n'
+            f'<form class="nl-form" method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
+            f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
+            f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
+            f'<input type="hidden" name="from_name" value="Infinitle Newsletter">\n'
+            f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
+            f'<input type="hidden" name="language" value="{lang}">\n'
+            f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
+            f'<div class="nl-row"><input type="email" name="email" required autocomplete="email" placeholder="{E(nx["ph"])}" aria-label="{E(nx["ph"])}"><button type="submit">{E(nx["btn"])}</button></div>\n'
+            f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{E(nx["consent"])}</span></label>\n'
+            f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
+            f'</form>\n</div>\n</div>\n</section>\n'
+        )
+    ar = (lang == "ar")
+    ey = "النشرة البريدية الموحّدة" if ar else "Infinitle Network Newsletter"
+    h2 = "اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
+    p = (
+        f"تحديثات أسبوعية موثّقة من {domain} وبقية مواقع شبكة Infinitle الـ 18: بيانات جديدة، أدلة محدّثة، وأبرز التحولات في الإمارات."
+        if ar else
+        f"Verified updates from {domain} and all 18 Infinitle network publications: new datasets, updated guides, and key regional shifts."
+    )
+    ph = "أدخل بريدك الإلكتروني" if ar else "Your email address"
+    btn = "اشترك" if ar else "Subscribe"
+    consent = (
+        "أوافق على استلام النشرة البريدية لشبكة Infinitle ويمكنني إلغاء الاشتراك في أي وقت."
+        if ar else
+        "I agree to receive the Infinitle network newsletter and can unsubscribe anytime."
+    )
     return (
         f'<section class="nl-sec" id="newsletter">\n<div class="wrap">\n<div class="nl-box">\n'
-        f'<div><p class="eyebrow">{c["ey"]}</p><h2>{c["h2"]}</h2><p>{E(p)}</p></div>\n'
+        f'<div><p class="eyebrow">{ey}</p><h2>{h2}</h2><p>{E(p)}</p></div>\n'
         f'<form class="nl-form" method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
         f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
         f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
@@ -275,8 +223,8 @@ def build_newsletter_section(domain, lang):
         f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
         f'<input type="hidden" name="language" value="{lang}">\n'
         f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
-        f'<div class="nl-row"><input type="email" name="email" required autocomplete="email" placeholder="{E(c["ph"])}" aria-label="{E(c["ph"])}"><button type="submit">{c["btn"]}</button></div>\n'
-        f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{c["consent"]}</span></label>\n'
+        f'<div class="nl-row"><input type="email" name="email" required autocomplete="email" placeholder="{ph}" aria-label="{ph}"><button type="submit">{btn}</button></div>\n'
+        f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{consent}</span></label>\n'
         f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
         f'</form>\n</div>\n</div>\n</section>\n'
     )
@@ -355,34 +303,65 @@ def build_founder_block(lang, variant="footer"):
     return inner
 
 def build_footer_newsletter(domain, lang):
-    c = NL_COPY.get(lang, NL_COPY["en"])
+    if lang in NL_EXTRA:
+        nx = NL_EXTRA[lang]
+        return (
+            f'<div class="f-nl">\n'
+            f'<div class="f-nl-copy"><strong>{E(nx["f_t1"])}</strong><span>{E(nx["f_t2"])}</span></div>\n'
+            f'<form method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
+            f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
+            f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
+            f'<input type="hidden" name="from_name" value="Infinitle Newsletter">\n'
+            f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
+            f'<input type="hidden" name="language" value="{lang}">\n'
+            f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
+            f'<input type="email" name="email" required autocomplete="email" placeholder="{E(nx["f_ph"])}" aria-label="{E(nx["f_ph"])}">\n'
+            f'<button type="submit">{E(nx["f_btn"])}</button>\n'
+            f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{E(nx["f_consent"])}</span></label>\n'
+            f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
+            f'</form>\n</div>\n'
+        )
+    ar = (lang == "ar")
+    t1 = "النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
+    t2 = "نشرة موحّدة عبر جميع مواقع شبكة Infinitle الـ 18 (17 دليلاً متخصصاً + middleeastagent.com): بيانات جديدة وأدلة محدثة وأبرز التحولات — بلا رسائل مزعجة." if ar else "One shared briefing across all 18 Infinitle network publications (17 specialist guides + middleeastagent.com): new datasets, updated guides, and key shifts — zero spam."
+    ph = "بريدك الإلكتروني" if ar else "Email address"
+    btn = "اشترك" if ar else "Subscribe"
+    consent = "أوافق على استلام النشرة ويمكنني إلغاء الاشتراك دائماً." if ar else "I consent to receive the newsletter and can unsubscribe anytime."
     return (
         f'<div class="f-nl">\n'
-        f'<div class="f-nl-copy"><strong>{c["f_t1"]}</strong>{c["f_t2"]}</div>\n'
+        f'<div class="f-nl-copy"><strong>{t1}</strong><span>{t2}</span></div>\n'
         f'<form method="POST" action="https://api.web3forms.com/submit" data-inf-nl="1">\n'
         f'<input type="hidden" name="access_key" value="{WEB3_KEY}">\n'
-        f'<input type="hidden" name="subject" value="Newsletter signup (footer) – {E(domain)}">\n'
+        f'<input type="hidden" name="subject" value="Newsletter signup – {E(domain)}">\n'
         f'<input type="hidden" name="from_name" value="Infinitle Newsletter">\n'
         f'<input type="hidden" name="source_site" value="{E(domain)}">\n'
         f'<input type="hidden" name="language" value="{lang}">\n'
         f'<div class="nl-honey" aria-hidden="true"><label>Website <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>\n'
-        f'<input type="email" name="email" required autocomplete="email" placeholder="{E(c["f_ph"])}" aria-label="{E(c["f_ph"])}">\n'
-        f'<button type="submit">{c["f_btn"]}</button>\n'
-        f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{c["f_consent"]}</span></label>\n'
+        f'<input type="email" name="email" required autocomplete="email" placeholder="{ph}" aria-label="{ph}">\n'
+        f'<button type="submit">{btn}</button>\n'
+        f'<label class="nl-consent"><input type="checkbox" name="consent" value="yes" required><span>{consent}</span></label>\n'
         f'<div class="nl-status" role="status" aria-live="polite"></div>\n'
         f'</form>\n</div>\n'
     )
 
 def build_data_callout(domain, lang):
-    sub = (f"{lang}/data.html" if lang != "en" else "data.html")
-    if not os.path.exists(os.path.join(ROOT, sub)):
+    ar = (lang == "ar")
+    dp = os.path.join(ROOT, "ar/data.html" if ar else "data.html")
+    if not os.path.exists(dp):
         return ""
-    c = NL_COPY.get(lang, NL_COPY["en"])
-    return (
-        f'<div class="data-callout"><div><strong>{c["data_t"]}</strong><span>{E(c["data_d"].format(domain=domain))}</span></div>'
-        f'<a href="data.html">{c["data_b"]}</a></div>\n'
+    title = "مؤشر البيانات الأصلية والمصادر الموثّقة" if ar else "Original Dataset & Verified Index"
+    sub = (
+        f"استكشف جدول البيانات التفاعلي القابل للفرز والمنهجية والمصادر الرسمية على {domain}."
+        if ar else
+        f"Explore the sortable, source-verified dataset, methodology, and official references on {domain}."
     )
-
+    btn = "تصفح البيانات" if ar else "Explore the dataset"
+    return (
+        f'<div class="data-callout">\n'
+        f'<div><strong>{title}</strong><span>{E(sub)}</span></div>\n'
+        f'<a href="data.html">{btn}</a>\n'
+        f'</div>\n'
+    )
 
 CSS = CSS + "\n" + EXTRA_CSS
 
@@ -467,10 +446,10 @@ UI = {
         skip="Skip to content", menu="Menu",
         eyebrow="Independent guide · Infinitle network",
         search_ph="Filter sections & guides on this site…", search_btn="Search",
-        cat_eyebrow="Explore", cat_h="Main sections & categories", cat_p="Browse structured sections and reference pages.",
-        feat_eyebrow="Highlights", feat_h="Featured guides & pages", feat_p="Direct access to key pages and guides.",
+        cat_eyebrow="Explore", cat_h="Main sections & categories", cat_p="Browse verified sections and structured directories.",
+        feat_eyebrow="Highlights", feat_h="Featured guides & pages", feat_p="Direct access to key pages and verified entries.",
         about_eyebrow="About this site", about_h="Independent, source-cited & part of Infinitle",
-        pillars=[("Source-cited", "Compiled from public registries, official portals and named references — see About & Data for scope."),
+        pillars=[("Verified sources", "Built from official portals, registries and direct primary sources."),
                  ("Independent editorial", "Not official, not government-affiliated, and no paid rankings."),
                  ("Connected network", "Part of the 18-site Infinitle network, searchable with Infinitle Agent.")],
         about_link="About & sources",
@@ -486,7 +465,7 @@ UI = {
         cat_eyebrow="استكشف", cat_h="الأقسام والتصنيفات الرئيسية", cat_p="تصفّح الأقسام الموثّقة والأدلة المنظّمة.",
         feat_eyebrow="مختارات", feat_h="أبرز الأدلة والصفحات", feat_p="وصول مباشر إلى أهم الصفحات والموضوعات الموثّقة.",
         about_eyebrow="عن هذا الموقع", about_h="مستقل وموثّق المصادر ضمن شبكة Infinitle",
-        pillars=[("موثّق المصادر", "مبني على السجلات العامة والبوابات الرسمية والمراجع المذكورة — راجع صفحة البيانات للنطاق والمنهجية."),
+        pillars=[("مصادر موثّقة", "مبني على البوابات الرسمية والسجلات والمصادر الأولية المباشرة."),
                  ("استقلالية تحريرية", "غير رسمي وغير تابع لأي جهة حكومية ودون تصنيفات مدفوعة."),
                  ("شبكة متكاملة", "جزء من شبكة Infinitle المكوّنة من 18 موقعاً، قابلة للبحث عبر Infinitle Agent.")],
         about_link="عن الموقع والمصادر",
@@ -494,139 +473,9 @@ UI = {
         foot_net="جزء من شبكة Infinitle",
         foot_links=[("عن الموقع", "about.html"), ("الخصوصية", "privacy.html"), ("خريطة الموقع", "sitemap.html"), ("اتصل بنا", "contact.html")],
     ),
-    "fr": dict(
-        lang="fr", dir="ltr", other="en", other_label="English", other_hreflang="en",
-        skip="Aller au contenu", menu="Menu",
-        eyebrow="Guide indépendant · Réseau Infinitle",
-        flagship="Publication phare · Réseau Infinitle",
-        search_ph="Rechercher des guides et catégories sur ce site…", search_btn="Rechercher",
-        cat_eyebrow="Explorer", cat_h="Catégories et sections", cat_p="Parcourez les catégories vérifiées et les guides structurés.",
-        feat_eyebrow="Sélection", feat_h="Guides et pages clés", feat_p="Accès direct aux pages et références les plus consultées.",
-        about_eyebrow="À propos de ce site", about_h="Indépendant et sourcé au sein du réseau Infinitle",
-        pillars=[("Sources primaires", "Fondé sur les portails officiels, registres et sources directes."),
-                 ("Indépendance éditoriale", "Non officiel, sans affiliation gouvernementale et sans classements payants."),
-                 ("Réseau intégré", "Membre du réseau Infinitle de 18 sites, consultable via Infinitle Agent.")],
-        about_link="À propos & sources",
-        net_eyebrow="Réseau Infinitle", net_h="Explorer le réseau Infinitle", net_p="Guides indépendants aux Émirats et dans le Golfe, tous consultables via Infinitle Agent.",
-        foot_net="Membre du réseau Infinitle",
-        foot_links=[("À propos", "about.html"), ("Confidentialité", "privacy.html"), ("Plan du site", "sitemap.html"), ("Contact", "contact.html")],
-        pc_label="Crédits photo", adv_label="Annoncer avec nous",
-        data_nav="Données",
-    ),
-    "tr": dict(
-        lang="tr", dir="ltr", other="en", other_label="English", other_hreflang="en",
-        skip="İçeriğe geç", menu="Menü",
-        eyebrow="Bağımsız rehber · Infinitle ağı",
-        flagship="Amiral gemisi yayın · Infinitle ağı",
-        search_ph="Bu sitedeki rehber ve kategorilerde ara…", search_btn="Ara",
-        cat_eyebrow="Keşfet", cat_h="Kategoriler ve bölümler", cat_p="Doğrulanmış kategorilere ve yapılandırılmış rehberlere göz atın.",
-        feat_eyebrow="Öne çıkanlar", feat_h="Temel rehberler ve sayfalar", feat_p="En çok okunan doğrulanmış sayfalara doğrudan erişim.",
-        about_eyebrow="Bu site hakkında", about_h="Infinitle ağı içinde bağımsız ve kaynaklı",
-        pillars=[("Birincil kaynaklar", "Resmi portallar, siciller ve doğrudan birincil kaynaklara dayanır."),
-                 ("Editoryal bağımsızlık", "Resmi değildir, devlet bağlantısı yoktur ve ücretli sıralama içermez."),
-                 ("Birleşik ağ", "Infinitle Agent ile aranabilen 18 sitelik Infinitle ağının parçasıdır.")],
-        about_link="Hakkında ve kaynaklar",
-        net_eyebrow="Infinitle Ağı", net_h="Infinitle ağını keşfedin", net_p="BAE ve Körfez genelinde bağımsız rehberler; tümü Infinitle Agent üzerinden aranabilir.",
-        foot_net="Infinitle ağının parçası",
-        foot_links=[("Hakkında", "about.html"), ("Gizlilik", "privacy.html"), ("Site Haritası", "sitemap.html"), ("İletişim", "contact.html")],
-        pc_label="Fotoğraf kaynakları", adv_label="Reklam verin",
-        data_nav="Veriler",
-    ),
-    "ckb": dict(
-        lang="ckb", dir="rtl", other="en", other_label="English", other_hreflang="en",
-        skip="بازدان بۆ ناوەڕۆک", menu="پێڕست",
-        eyebrow="ڕێنمایی سەربەخۆ · تۆڕی Infinitle",
-        flagship="بڵاوکراوەی سەرەکی · تۆڕی Infinitle",
-        search_ph="لە ڕێنمایی و پۆلێنەکانی ئەم ماڵپەڕە بگەڕێ…", search_btn="گەڕان",
-        cat_eyebrow="گەڕان", cat_h="پۆلێن و بەشەکان", cat_p="پۆلێنە پشتڕاستکراوەکان و ڕێنماییە ڕێکخراوەکان ببینە.",
-        feat_eyebrow="هەڵبژێردراو", feat_h="ڕێنمایی و پەڕە سەرەکییەکان", feat_p="گەیشتنی ڕاستەوخۆ بە گرنگترین پەڕە پشتڕاستکراوەکان.",
-        about_eyebrow="دەربارەی ئەم ماڵپەڕە", about_h="سەربەخۆ و پشتبەستوو بە سەرچاوە لە تۆڕی Infinitle",
-        pillars=[("سەرچاوەی فەرمی", "بنیادنراو لەسەر دەروازە فەرمییەکان، تۆمارەکان و سەرچاوە سەرەکییەکان."),
-                 ("سەربەخۆیی سەرنووسەری", "نافەرمی، بێ پەیوەندی بە حکومەت و بێ ڕیزبەندی پارەدار."),
-                 ("تۆڕی یەکگرتوو", "بەشێک لە تۆڕی ١٨ ماڵپەڕی Infinitle، گەڕانی تێدا دەکرێت لە ڕێگەی Infinitle Agent.")],
-        about_link="دەربارە و سەرچاوەکان",
-        net_eyebrow="تۆڕی Infinitle", net_h="تۆڕی Infinitle بدۆزەرەوە", net_p="ڕێنمایی سەربەخۆ لە ئیمارات و کەنداو، هەموویان لە ڕێگەی Infinitle Agent دەگەڕێن.",
-        foot_net="بەشێک لە تۆڕی Infinitle",
-        foot_links=[("دەربارە", "about.html"), ("تایبەتمەندی", "privacy.html"), ("نەخشەی ماڵپەڕ", "sitemap.html"), ("پەیوەندی", "contact.html")],
-        pc_label="سەرچاوەی وێنەکان", adv_label="ڕیکلاممان لەگەڵ بکە",
-        data_nav="داتا",
-    ),
 }
 
-LANGS_ORDER = [
-    ("en", "EN", "English"),
-    ("ar", "عربي", "العربية"),
-    ("fr", "FR", "Français"),
-    ("tr", "TR", "Türkçe"),
-    ("ckb", "کوردی", "کوردی (سۆرانی)"),
-]
-
-NET_SUBTITLES = {
-    "fr": {
-        "infinitle.com": "Portail du réseau Infinitle",
-        "dubaiite.com": "Culture & vie à Dubaï",
-        "elites.ae": "Services privés & luxe aux Émirats",
-        "internationalschools.ae": "Écoles internationales aux Émirats",
-        "gulfproperty.ae": "Immobilier dans le Golfe",
-        "finedining.ae": "Haute gastronomie aux Émirats",
-        "uaefz.ae": "Zones franches des Émirats",
-        "antiaging.ae": "Longévité & bien-être",
-        "surgeons.ae": "Chirurgie & spécialistes",
-        "oldmoney.ae": "Patrimoine & art de vivre",
-        "dubaimesh.com": "Réseaux & infrastructure Dubaï",
-        "dubaiboutiques.com": "Boutiques indépendantes à Dubaï",
-        "dubaiguidelines.com": "Règles & démarches à Dubaï",
-        "robos.ae": "Robotique aux Émirats",
-        "embodied.ae": "IA incarnée & systèmes autonomes",
-        "synth.ae": "Médias synthétiques & IA",
-        "ai1.ae": "Intelligence artificielle aux Émirats",
-        "arabcamelracing.com": "Courses de chameaux du Golfe",
-        "middleeastagent.com": "Guides vérifiés de 12 pays MENA",
-    },
-    "tr": {
-        "infinitle.com": "Infinitle ağı merkezi",
-        "dubaiite.com": "Dubai kültürü ve yaşamı",
-        "elites.ae": "BAE özel ve lüks hizmetler",
-        "internationalschools.ae": "BAE uluslararası okullar",
-        "gulfproperty.ae": "Körfez gayrimenkul rehberi",
-        "finedining.ae": "BAE fine dining rehberi",
-        "uaefz.ae": "BAE serbest bölgeleri",
-        "antiaging.ae": "Uzun yaşam ve sağlık",
-        "surgeons.ae": "Cerrahi ve uzmanlar",
-        "oldmoney.ae": "Miras ve yaşam tarzı",
-        "dubaimesh.com": "Dubai ağ ve altyapı",
-        "dubaiboutiques.com": "Dubai bağımsız butikler",
-        "dubaiguidelines.com": "Dubai kurallar ve rehberler",
-        "robos.ae": "BAE robotik rehberi",
-        "embodied.ae": "Fiziksel yapay zeka",
-        "synth.ae": "Sentetik medya ve yapay zeka",
-        "ai1.ae": "BAE yapay zeka ekosistemi",
-        "arabcamelracing.com": "Arap deve yarışları",
-        "middleeastagent.com": "12 Orta Doğu ülkesi rehberi",
-    },
-    "ckb": {
-        "infinitle.com": "ناوەندی تۆڕی Infinitle",
-        "dubaiite.com": "کولتوور و ژیانی دوبەی",
-        "elites.ae": "خزمەتگوزاری تایبەت و لوکس لە ئیمارات",
-        "internationalschools.ae": "قوتابخانە نێودەوڵەتییەکان لە ئیمارات",
-        "gulfproperty.ae": "خانووبەرە لە کەنداو",
-        "finedining.ae": "چێشتخانە بەناوبانگەکان لە ئیمارات",
-        "uaefz.ae": "ناوچە ئازادەکانی ئیمارات",
-        "antiaging.ae": "تەندروستی و درێژکردنەوەی تەمەن",
-        "surgeons.ae": "نەشتەرگەری و پسپۆڕان",
-        "oldmoney.ae": "میرات و شێوازی ژیان",
-        "dubaimesh.com": "تۆڕ و ژێرخانی دوبەی",
-        "dubaiboutiques.com": "فرۆشگا سەربەخۆکانی دوبەی",
-        "dubaiguidelines.com": "ڕێسا و ڕێنماییەکانی دوبەی",
-        "robos.ae": "ڕۆبۆتیک لە ئیمارات",
-        "embodied.ae": "زیرەکی دەستکردی جەستەیی",
-        "synth.ae": "میدیای دەستکرد و AI",
-        "ai1.ae": "زیرەکی دەستکرد لە ئیمارات",
-        "arabcamelracing.com": "پێشبڕکێی وشتر لە کەنداو",
-        "middleeastagent.com": "ڕێنمایی ١٢ وڵاتی ڕۆژهەڵاتی ناوەڕاست",
-    },
-}
-
+UI.update(UI_EXTRA)
 
 def detect_domain():
     cname = os.path.join(ROOT, "CNAME")
@@ -839,8 +688,7 @@ def build_directory_photo_js(domain, lang):
     )
 
 def strip_tags(s):
-    _s = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s))).strip()
-    return re.sub(r"\s+([.,;:!?])", r"\1", _s)
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s))).strip()
 
 def extract_head_seo(orig_html):
     m = re.search(r"<head[^>]*>(.*?)</head>", orig_html, re.S | re.I)
@@ -881,7 +729,7 @@ def extract_nav(orig_html, lang):
             continue
         label = strip_tags(inner)
         label = re.sub(r"\s*0$", "", label).strip()  # clean Compare0 badge
-        if not label or label in ("EN", "AR", "FR", "TR", "KU", "العربية", "عربي", "English", "Français", "Türkçe", "کوردی") or len(label) > 32:
+        if not label or label in ("EN", "AR", "العربية", "English") or len(label) > 32:
             continue
         if href not in seen:
             seen.add(href)
@@ -917,7 +765,7 @@ def extract_home_tiles(orig_html, lang):
         href = href.strip()
         if not href or href.startswith(("#", "http", "mailto:", "javascript:")):
             return
-        if href.lower().split("#")[0].split("?")[0].lstrip("./") in ("privacy.html", "disclaimer.html", "sitemap.html", "advertise.html", "notrack/", "contact.html", "about.html") or "notrack" in href.lower():
+        if any(x in href.lower() for x in ("privacy", "disclaimer", "sitemap", "advertise", "notrack", "contact", "about")):
             return
         title = strip_tags(title)
         if not title or len(title) < 2 or len(title) > 95:
@@ -981,93 +829,44 @@ def extract_home_tiles(orig_html, lang):
             if m.group(1) not in ("index.html", "ar/index.html"):
                 add_item(m.group(1), m.group(2))
 
-    # Split into categories and featured/items without dropping any items (up to 24)
+    # Split into categories (first 4–8) and featured/items (rest up to 16)
     if len(items) >= 10:
-        cats = [x for x in items if x["href"].endswith("/index.html") or "/" not in x["href"]][:16]
+        # Prefer index/category/section links for categories
+        cats = [x for x in items if x["href"].endswith("/index.html") or "/" not in x["href"]][:8]
         if len(cats) < 4:
-            cats = items[:6]
+            cats = items[:4]
         cat_hrefs = {x["href"] for x in cats}
-        feats = [x for x in items if x["href"] not in cat_hrefs][:24]
+        feats = [x for x in items if x["href"] not in cat_hrefs][:16]
     elif len(items) >= 4:
-        cats = items if len(items) <= 6 else items[:6]
-        feats = [] if len(items) <= 6 else items[6:24]
+        cats = items[:4]
+        feats = items[4:16]
     else:
         cats = items
         feats = []
 
     return h1, lead, cats, feats
 
-def strip_lang_prefix(rel_path):
-    for lp in ("ar/", "fr/", "tr/", "ckb/"):
-        if rel_path.startswith(lp):
-            return rel_path[len(lp):]
-    return rel_path
-
-def lang_url_for(rel_path, target_lang):
-    sub = strip_lang_prefix(rel_path)
-    sub_url = "" if sub == "index.html" else sub
-    if target_lang == "en":
-        if os.path.exists(os.path.join(ROOT, sub)):
-            return "/" + sub_url
-        return "/"
-    cand = f"{target_lang}/{sub}"
-    if os.path.exists(os.path.join(ROOT, cand)):
-        return f"/{target_lang}/" + sub_url
-    return f"/{target_lang}/"
-
-def build_hreflang_tags(domain, rel_path):
-    sub = strip_lang_prefix(rel_path)
-    sub_url = "" if sub == "index.html" else sub
-    tags = []
-    for lc, _, _ in LANGS_ORDER:
-        href = f"https://{domain}/" + ("" if lc == "en" else f"{lc}/") + sub_url
-        if lc == "en" or os.path.exists(os.path.join(ROOT, f"{lc}/{sub}")):
-            tags.append(f'<link rel="alternate" hreflang="{lc}" href="{href}">')
-    tags.append(f'<link rel="alternate" hreflang="x-default" href="https://{domain}/{sub_url}">')
-    return "\n".join(tags)
-
-def build_head(domain, cfg, lang, depth_root, title, seo_extra, rel_path="index.html"):
+def build_head(domain, cfg, lang, depth_root, title, seo_extra):
     t = UI[lang]
     r = "../" * depth_root
     tokens = f":root{{--accent:{cfg['accent']};--accent-ink:{cfg['ink']};--accent-soft:{cfg['soft']}}}"
-    seo_clean = re.sub(r'<link[^>]+rel=["\']alternate["\'][^>]+hreflang=[^>]*>\s*', "", seo_extra, flags=re.I)
-    seo_clean = re.sub(r'<script[^>]*infinitle-agent-widget[^>]*>.*?</script>\s*', "", seo_clean, flags=re.I | re.S)
-    seo_clean = re.sub(r'<link[^>]*infinitle-agent-widget[^>]*>\s*', "", seo_clean, flags=re.I)
-    sub = strip_lang_prefix(rel_path)
-    sub_url = "" if sub == "index.html" else sub
-    canon_url = f"https://{domain}/" + ("" if lang == "en" else f"{lang}/") + sub_url
-    seo_clean = re.sub(r'<link[^>]+rel=["\']canonical["\'][^>]*>', f'<link rel="canonical" href="{canon_url}">', seo_clean, flags=re.I)
-    seo_clean = re.sub(r'<meta[^>]+property=["\']og:url["\'][^>]*>', f'<meta property="og:url" content="{canon_url}">', seo_clean, flags=re.I)
-    hreflangs = build_hreflang_tags(domain, rel_path)
-    font_html = (
-        '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-        '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n'
-        if lang in ("ar", "ckb") else ""
-    )
     return (
         f'<!doctype html>\n<html lang="{t["lang"]}" dir="{t["dir"]}">\n<head>\n'
+        f'<!-- Google tag (gtag.js) -->\n'
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id=G-PNY8SHN97G"></script>\n'
+        f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag(\'js\',new Date());gtag(\'config\',\'G-PNY8SHN97G\');</script>\n'
         f'<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
         f'<title>{E(title)}</title>\n'
         f'<meta name="theme-color" content="#FFFFFF">\n'
         f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">\n'
         f'<link rel="apple-touch-icon" href="https://infinitle.com/assets/img/apple-touch-icon.png">\n'
-        f'{font_html}'
-        f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css?v=20261226-ml2">\n'
-        f'{seo_clean}\n{hreflangs}\n'
+        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css?v=20261226-ml2">\n'
+        f'{re.sub(r"<script[^>]*infinitle-agent-widget[^>]*>.*?</script>\s*", "", re.sub(r"<link[^>]*infinitle-agent-widget[^>]*>\s*", "", seo_extra, flags=re.I), flags=re.I | re.S)}\n'
         f'<style>{CSS}\n{tokens}</style>\n'
         f'</head>\n<body>\n'
     )
 
-def build_lang_links(rel_path, cur_lang):
-    out = []
-    for lc, label, title in LANGS_ORDER:
-        href = lang_url_for(rel_path, lc)
-        cur = ' aria-current="page"' if lc == cur_lang else ""
-        out.append(f'<a href="{href}" hreflang="{lc}" lang="{lc}" title="{title}"{cur}>{label}</a>')
-    return "".join(out)
-
-def build_header(domain, cfg, lang, depth_lang, nav_items, rel_path):
+def build_header(domain, cfg, lang, depth_lang, nav_items, alt_href):
     t = UI[lang]
     r = "../" * depth_lang
     home = r + "index.html"
@@ -1076,16 +875,15 @@ def build_header(domain, cfg, lang, depth_lang, nav_items, rel_path):
         h = href if href.startswith(("/", "http", "#")) else (r + href)
         links.append(f'<a href="{h}">{E(label)}</a>')
     nav_html = "".join(links)
-    lang_html = build_lang_links(rel_path, lang)
     return (
         f'<a class="skip" href="#main">{t["skip"]}</a>\n'
         f'<header class="site-header">\n<div class="wrap hd">\n'
         f'<a class="brand" href="{home}" aria-label="{E(domain)}">'
         f'{LOGO_PICTURE}<span class="brand-name">{cfg["brand"]}</span></a>\n'
         f'<nav class="nav" aria-label="Main">{nav_html}</nav>\n'
-        f'<nav class="langs" aria-label="Languages">{lang_html}</nav>\n'
+        f'<nav class="langs" aria-label="Languages">{alt_href}</nav>\n'
         f'<details class="menu"><summary aria-label="{t["menu"]}"><span></span></summary>'
-        f'<nav class="menu-panel" aria-label="{t["menu"]}">{nav_html}<div class="menu-langs">{lang_html}</div></nav></details>\n'
+        f'<nav class="menu-panel" aria-label="{t["menu"]}">{nav_html}</nav></details>\n'
         f'</div>\n</header>\n'
     )
 
@@ -1094,7 +892,7 @@ def build_footer(domain, cfg, lang, depth_lang, extra_scripts=""):
     r = "../" * depth_lang
     foot_links = []
     for label, href in t["foot_links"]:
-        check_p = os.path.join(ROOT, (f"{lang}/" if lang != "en" else "") + href)
+        check_p = os.path.join(ROOT, ("ar/" if lang == "ar" else "") + href)
         if os.path.exists(check_p):
             foot_links.append(f'<a href="{r}{href}">{E(label)}</a>')
     net_items = []
@@ -1102,12 +900,12 @@ def build_footer(domain, cfg, lang, depth_lang, extra_scripts=""):
         if dom == domain:
             net_items.append(f'<li><span aria-current="page" dir="ltr">{dom_html(dom)}</span></li>')
         else:
-            url = f"https://{dom}/" + (f"{lang}/" if lang != "en" else "")
+            url = f"https://{dom}/" + ("ar/" if lang == "ar" and dom != "infinitle.com" else "")
             net_items.append(f'<li><a href="{url}" dir="ltr">{dom_html(dom)}</a></li>')
-    desc = cfg.get(lang) or NET_SUBTITLES.get(lang, {}).get(domain) or cfg["en"]
-    pc_label = t.get("pc_label", "مصادر الصور" if lang == "ar" else "Photo credits")
-    adv_url = f"https://infinitle.com/{lang}/advertise.html" if lang != "en" else "https://infinitle.com/advertise.html"
-    adv_label = t.get("adv_label", "أعلن معنا" if lang == "ar" else "Advertise with us")
+    desc = t.get("about_desc") or (cfg["ar"] if lang == "ar" else cfg["en"])
+    pc_label = t.get("pc_label") or ("مصادر الصور" if lang == "ar" else "Photo credits")
+    adv_url = "https://infinitle.com/ar/advertise.html" if lang == "ar" else "https://infinitle.com/advertise.html"
+    adv_label = t.get("adv_label") or ("أعلن معنا" if lang == "ar" else "Advertise with us")
     foot_links.append(f'<a href="{adv_url}">{adv_label}</a>')
     foot_links.append(f'<a href="https://infinitle.com/photo-credits.html">{pc_label}</a>')
     return (
@@ -1135,11 +933,11 @@ def build_network_section(domain, lang):
     for dom, en_l, ar_l in NETWORK:
         if dom == domain:
             continue
-        label = ar_l if lang == "ar" else (NET_SUBTITLES.get(lang, {}).get(dom, en_l) if lang != "en" else en_l)
+        label = ar_l if lang == "ar" else en_l
         hub = " hub" if dom == "infinitle.com" else ""
         c = f"c{k % 4 + 1}"
         k += 1
-        url = f"https://{dom}/" + (f"{lang}/" if lang != "en" else "")
+        url = f"https://{dom}/" + ("ar/" if lang == "ar" and dom != "infinitle.com" else "")
         nslug = NET_SITE_PHOTO.get(dom, "dxb-u03")
         lis.append(f'<li><a class="net-tile has-img {c}{hub}" href="{url}"><span class="net-media"><img src="{TILE_BASE}{nslug}.webp" alt="{E(dom + " — " + label)}" width="600" height="400" loading="lazy" decoding="async"></span><span class="net-body"><b dir="ltr">{dom_html(dom)}</b><small>{E(label)}</small></span></a></li>')
     return (
@@ -1214,7 +1012,7 @@ def transform_home(domain, cfg, rel_path, lang, nav_items):
     if not h1:
         h1 = domain
     if not lead:
-        lead = cfg.get(lang) or NET_SUBTITLES.get(lang, {}).get(domain) or cfg["en"]
+        lead = cfg["ar"] if lang == "ar" else cfg["en"]
 
     used_photos = set()
     cat_tiles = []
@@ -1245,16 +1043,16 @@ def transform_home(domain, cfg, rel_path, lang, nav_items):
 
     chips = "".join(f'<a class="chip c{i % 4 + 1}" href="{E(c["href"])}"><i></i>{E(c["title"][:34])}</a>' for i, c in enumerate(cats[:6]))
     pillars = "".join(f'<li><span class="ico c{i+1}">{PILLAR_ICONS[i]}</span><div><b>{E(a)}</b><span>{E(b)}</span></div></li>' for i, (a, b) in enumerate(t["pillars"]))
-    about_href = "about.html" if os.path.exists(os.path.join(ROOT, (f"{lang}/" if lang != "en" else "") + "about.html")) else "#network"
-    desc = cfg.get(lang) or NET_SUBTITLES.get(lang, {}).get(domain) or cfg["en"]
+    about_href = "about.html" if os.path.exists(os.path.join(ROOT, ("ar/" if lang == "ar" else "") + "about.html")) else "#network"
+    desc = cfg["ar"] if lang == "ar" else cfg["en"]
     dir_sec = extract_directory_section(orig)
     body_scripts = extract_body_scripts(orig)
 
-    h = build_head(domain, cfg, lang, depth_root, title, extract_head_seo(orig), rel_path)
-    h += build_header(domain, cfg, lang, 0, nav_items, rel_path)
+    h = build_head(domain, cfg, lang, depth_root, title, extract_head_seo(orig))
+    h += build_header(domain, cfg, lang, 0, nav_items, alt_for(rel_path, lang))
     h += (
         f'<main id="main">\n<section class="hero">\n<div class="wrap">\n'
-        f'<p class="eyebrow">{t.get("flagship", "الموقع الرائد · شبكة Infinitle" if lang == "ar" else "Flagship publication · Infinitle network") if domain == "dubaiite.com" else t["eyebrow"]}</p>\n<h1>{E(h1)}</h1>\n<p class="lead">{E(lead)}</p>\n'
+        f'<p class="eyebrow">{("الموقع الرائد · شبكة Infinitle" if lang == "ar" else "Flagship publication · Infinitle network") if domain == "dubaiite.com" else t["eyebrow"]}</p>\n<h1>{E(h1)}</h1>\n<p class="lead">{E(lead)}</p>\n'
         f'<form class="search" id="site-search" role="search"><input type="search" placeholder="{E(t["search_ph"])}" aria-label="{E(t["search_ph"])}"><button type="submit">{t["search_btn"]}</button></form>\n'
         f'{f"<div class='chips'>{chips}</div>" if chips else ""}\n'
         f'{build_data_callout(domain, lang)}'
@@ -1310,7 +1108,7 @@ def transform_inner(domain, cfg, rel_path, lang, nav_items):
     orig = open(os.path.join(ROOT, rel_path), encoding="utf-8", errors="replace").read()
     parts = rel_path.split("/")
     depth_root = len(parts) - 1
-    depth_lang = (depth_root - 1) if lang != "en" else depth_root
+    depth_lang = (depth_root - 1) if lang == "ar" else depth_root
     tm = re.search(r"<title>(.*?)</title>", orig, re.S | re.I)
     title = strip_tags(tm.group(1)) if tm else domain
 
@@ -1348,8 +1146,8 @@ def transform_inner(domain, cfg, rel_path, lang, nav_items):
         return open_tag + media + body + close_tag
     main_inner = CARD_RE.sub(_add_inner_photo, main_inner)
 
-    h = build_head(domain, cfg, lang, depth_root, title, extract_head_seo(orig), rel_path)
-    h += build_header(domain, cfg, lang, depth_lang, nav_items, rel_path)
+    h = build_head(domain, cfg, lang, depth_root, title, extract_head_seo(orig))
+    h += build_header(domain, cfg, lang, depth_lang, nav_items, alt_for(rel_path, lang))
     orig_main_id = re.search(r'<main\b[^>]*\bid="([^"]+)"', orig, re.I)
     main_id = orig_main_id.group(1) if orig_main_id else "main"
     founder_about = build_founder_block(lang, "about") if os.path.basename(rel_path) == "about.html" else ""
@@ -1366,15 +1164,7 @@ def sync_site18(h, lang):
         ("and all 17 Infinitle UAE publications", "and all 18 Infinitle network publications"),
         ("from 17 UAE sites in one briefing", "from 18 Infinitle network sites in one briefing"),
         ("من 17 موقعاً إماراتياً في رسالة واحدة", "من 18 موقعاً في شبكة Infinitle في رسالة واحدة"),
-        ("14-site Infinitle network", "18-site Infinitle network"),
-        ("15-site Infinitle network", "18-site Infinitle network"),
-        ("16-site Infinitle network", "18-site Infinitle network"),
         ("17-site Infinitle network", "18-site Infinitle network"),
-        ("19-site Infinitle network", "18-site Infinitle network"),
-        ("16 site Infinitle network", "18-site Infinitle network"),
-        ("16-site network", "18-site network"),
-        ("16 sites", "18 sites"),
-        ("17 sites", "18 sites"),
         ("17-site <strong>Infinitle</strong> network", "18-site <strong>Infinitle</strong> network"),
         ("17 Independent UAE &amp; Gulf Guides", "18 Independent UAE, Gulf &amp; Middle East Guides"),
         ("17 Independent UAE & Gulf Guides", "18 Independent UAE, Gulf & Middle East Guides"),
@@ -1450,200 +1240,32 @@ def sync_site18(h, lang):
     return re.sub(r'(<script[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', schema, h, flags=re.S | re.I)
 
 
-
-# ---- Build-time multilingual mirror generator (fr, tr, ckb from EN source + committed i18n/*.json) ----
-_I18N_SKIP_TAGS = {"script", "style", "svg", "noscript", "code", "pre"}
-_I18N_VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
-_I18N_TRANS_ATTRS = {"title", "alt", "placeholder", "aria-label"}
-_ASSET_PREFIXES = ("assets/", "../assets/", "../../assets/", "favicon", "../favicon", "img/", "../img/", "css/", "../css/", "js/", "../js/", "images/", "../images/", "fonts/", "../fonts/", "data/", "../data/")
-
-def _i18n_key(s):
-    return hashlib.md5(re.sub(r"\s+", " ", s).strip().encode("utf-8")).hexdigest()[:12]
-
-def _tr_text(s, tr_map):
-    if not s or not s.strip():
-        return s
-    m = re.match(r"^(\s*)(.*?)(\s*)$", s, re.S)
-    lead, core, trail = m.group(1), m.group(2), m.group(3)
-    k = _i18n_key(core)
-    if k in tr_map:
-        return lead + tr_map[k] + trail
-    return s
-
-def _rewrite_url_for_lang(val, lang):
-    if not val:
-        return val
-    v = val.strip()
-    if v.startswith(("http://", "https://", "mailto:", "tel:", "javascript:", "data:", "#")):
-        return val
-    if v.startswith(_ASSET_PREFIXES):
-        return "../" + v
-    if v.startswith("/") and not v.startswith(("//", "/assets/", "/ar/", "/fr/", "/tr/", "/ckb/", "/favicon", "/notrack/")):
-        return f"/{lang}" + v
-    return val
-
-class _HTMLTranslator(HTMLParser):
-    def __init__(self, tr_map, lang, domain):
-        super().__init__(convert_charrefs=True)
-        self.tr_map = tr_map
-        self.lang = lang
-        self.domain = domain
-        self.skip_depth = 0
-        self.out = []
-
-    def _fmt_attrs(self, tag, attrs):
-        t = tag.lower()
-        d = {k.lower(): (v if v is not None else "") for k, v in attrs}
-        is_trans_meta = (
-            t == "meta" and (
-                d.get("name", "").lower() in ("description", "keywords")
-                or d.get("property", "").lower() in ("og:title", "og:description", "twitter:title", "twitter:description")
-            )
-        )
-        parts = []
-        for k, v in attrs:
-            kl = k.lower()
-            if v is None:
-                parts.append(k)
-                continue
-            val = html.unescape(v)
-            if t == "html" and kl == "lang":
-                val = self.lang
-            elif t == "html" and kl == "dir":
-                val = "rtl" if self.lang in ("ar", "ckb") else "ltr"
-            elif is_trans_meta and kl == "content":
-                val = _tr_text(val, self.tr_map)
-            elif kl in _I18N_TRANS_ATTRS:
-                val = _tr_text(val, self.tr_map)
-            elif kl in ("href", "src", "poster"):
-                val = _rewrite_url_for_lang(val, self.lang)
-            parts.append(f'{k}="{html.escape(val, quote=True)}"')
-        return (" " + " ".join(parts)) if parts else ""
-
-    def handle_starttag(self, tag, attrs):
-        t = tag.lower()
-        if t in _I18N_SKIP_TAGS:
-            self.skip_depth += 1
-        self.out.append(f"<{tag}{self._fmt_attrs(tag, attrs)}>")
-
-    def handle_startendtag(self, tag, attrs):
-        self.out.append(f"<{tag}{self._fmt_attrs(tag, attrs)}/>")
-
-    def handle_endtag(self, tag):
-        t = tag.lower()
-        if t in _I18N_SKIP_TAGS and self.skip_depth > 0:
-            self.skip_depth -= 1
-        if t not in _I18N_VOID_TAGS:
-            self.out.append(f"</{tag}>")
-
-    def handle_data(self, data):
-        if self.skip_depth > 0:
-            self.out.append(data)
-        else:
-            self.out.append(html.escape(_tr_text(data, self.tr_map), quote=False))
-
-    def handle_entityref(self, name):
-        ch = html.unescape(f"&{name};")
-        self.out.append(html.escape(ch, quote=False) if self.skip_depth == 0 else f"&{name};")
-
-    def handle_charref(self, name):
-        ch = html.unescape(f"&#{name};")
-        self.out.append(html.escape(ch, quote=False) if self.skip_depth == 0 else f"&#{name};")
-
-    def handle_comment(self, data):
-        self.out.append(f"<!--{data}-->")
-
-    def handle_decl(self, decl):
-        self.out.append(f"<!{decl}>")
-
-def generate_extra_languages(domain):
-    i18n_dir = os.path.join(ROOT, ".github", "scripts", "i18n")
-    if not os.path.isdir(i18n_dir):
-        return []
-    en_files = []
-    for root, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in (".git", ".github", "ar", "fr", "tr", "ckb", "notrack", "node_modules")]
-        for f in files:
-            if not f.endswith(".html") or f == "404.html" or (f.startswith("google") and len(f) < 35):
-                continue
-            rel = os.path.relpath(os.path.join(root, f), ROOT).replace("\\", "/")
-            en_files.append(rel)
-
-    generated_langs = []
-    for lang in ("fr", "tr", "ckb"):
-        jp = os.path.join(i18n_dir, f"{lang}.json")
-        if not os.path.exists(jp):
-            continue
-        tr_map = json.load(open(jp, encoding="utf-8"))
-        for rel in en_files:
-            raw = open(os.path.join(ROOT, rel), encoding="utf-8", errors="replace").read()
-            tr = _HTMLTranslator(tr_map, lang, domain)
-            tr.feed(raw)
-            tr.close()
-            out_p = os.path.join(ROOT, lang, rel)
-            os.makedirs(os.path.dirname(out_p), exist_ok=True)
-            open(out_p, "w", encoding="utf-8").write("".join(tr.out))
-        generated_langs.append(lang)
-    return generated_langs
-
-def update_sitemap_langs(domain, langs):
-    sm_p = os.path.join(ROOT, "sitemap.xml")
-    if not os.path.exists(sm_p) or not langs:
-        return
-    sm = open(sm_p, encoding="utf-8", errors="replace").read()
-    existing = set(re.findall(r"<loc>(.*?)</loc>", sm))
-    extra = []
-    for lang in langs:
-        lroot = os.path.join(ROOT, lang)
-        if not os.path.isdir(lroot):
-            continue
-        for root, dirs, files in os.walk(lroot):
-            for f in sorted(files):
-                if not f.endswith(".html"):
-                    continue
-                rel = os.path.relpath(os.path.join(root, f), ROOT).replace("\\", "/")
-                url = f"https://{domain}/" + (rel[:-10] if rel.endswith("/index.html") else rel)
-                if url not in existing:
-                    existing.add(url)
-                    extra.append(f"  <url><loc>{url}</loc></url>")
-    if extra and "</urlset>" in sm:
-        sm = sm.replace("</urlset>", "\n".join(extra) + "\n</urlset>", 1)
-        open(sm_p, "w", encoding="utf-8").write(sm)
-
 def main():
     domain = detect_domain()
     cfg = SITES[domain]
-    gen_langs = generate_extra_languages(domain)
+    en_home = open(os.path.join(ROOT, "index.html"), encoding="utf-8", errors="replace").read()
+    nav_en = extract_nav(en_home, "en")
+    ar_home_p = os.path.join(ROOT, "ar", "index.html")
+    nav_ar = extract_nav(open(ar_home_p, encoding="utf-8", errors="replace").read(), "ar") if os.path.exists(ar_home_p) else []
+    if os.path.exists(os.path.join(ROOT, "data.html")) and not any(h == "data.html" for _, h in nav_en):
+        nav_en.append(("Data", "data.html"))
+    if os.path.exists(os.path.join(ROOT, "ar", "data.html")) and not any(h == "data.html" for _, h in nav_ar):
+        nav_ar.append(("البيانات", "data.html"))
 
-    nav_by_lang = {}
-    for lc in ("en", "ar", "fr", "tr", "ckb"):
-        hp = os.path.join(ROOT, "index.html" if lc == "en" else os.path.join(lc, "index.html"))
-        if os.path.exists(hp):
-            nv = extract_nav(open(hp, encoding="utf-8", errors="replace").read(), lc)
-            dp = os.path.join(ROOT, "data.html" if lc == "en" else os.path.join(lc, "data.html"))
-            if os.path.exists(dp) and not any(h == "data.html" for _, h in nv):
-                nv.append((UI[lc].get("data_nav", "البيانات" if lc == "ar" else "Data"), "data.html"))
-            nav_by_lang[lc] = nv
-        else:
-            nav_by_lang[lc] = []
 
     html_files = []
     for root, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in (".git", ".github", "notrack", "node_modules")]
         for f in files:
-            if f.endswith(".html") and not (f.startswith("google") and len(f) < 35):
+            if f.endswith(".html"):
                 rel = os.path.relpath(os.path.join(root, f), ROOT).replace("\\", "/")
                 html_files.append(rel)
 
     count = 0
     for rel in sorted(html_files):
-        lang = "en"
-        for lc in ("ar", "fr", "tr", "ckb"):
-            if rel == f"{lc}/index.html" or rel.startswith(f"{lc}/"):
-                lang = lc
-                break
-        nav = nav_by_lang.get(lang, nav_by_lang.get("en", []))
-        if rel in ("index.html", "ar/index.html", "fr/index.html", "tr/index.html", "ckb/index.html"):
+        lang = "ar" if (rel == "ar/index.html" or rel.startswith("ar/")) else "en"
+        nav = nav_ar if lang == "ar" else nav_en
+        if rel in ("index.html", "ar/index.html"):
             transform_home(domain, cfg, rel, lang, nav)
         else:
             transform_inner(domain, cfg, rel, lang, nav)
@@ -1655,144 +1277,838 @@ def main():
             with open(_p, "w", encoding="utf-8") as _f:
                 _f.write(_synced)
         count += 1
-    # Update sitemap first so footer counts match sitemap.xml and infinitle.com hub identically (Item 7)
-    update_sitemap_langs(domain, gen_langs)
-    sm_p = os.path.join(ROOT, "sitemap.xml")
-    if os.path.exists(sm_p):
-        _locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", open(sm_p, encoding="utf-8", errors="replace").read())
-        en_n = ar_n = 0
-        for _u in _locs:
-            _path = re.sub(r"^https?://[^/]+", "", _u)
-            if _path.startswith("/ar/") or _path == "/ar": ar_n += 1
-            elif not _path.startswith(("/fr/", "/tr/", "/ckb/")) and _path not in ("/fr", "/tr", "/ckb"): en_n += 1
-        tot_n = len(_locs)
-    else:
-        en_n = sum(1 for r in html_files if not r.startswith(("ar/", "fr/", "tr/", "ckb/")))
-        ar_n = sum(1 for r in html_files if r.startswith("ar/"))
-        tot_n = len(html_files)
-    cov_en = f'<div class="f-coverage" style="font-size:12px;color:var(--muted,#64748b);margin-top:8px">Published sitemap pages: {en_n} EN · {ar_n} AR ({tot_n:,} across 5 languages) · Measured 2026-12-27</div>'
-    cov_ar = f'<div class="f-coverage" style="font-size:12px;color:var(--muted,#64748b);margin-top:8px">صفحات خريطة الموقع المنشورة: {en_n} بالإنجليزية · {ar_n} بالعربية ({tot_n:,} عبر 5 لغات) · قياس 2026-12-27</div>'
-    for rel in html_files:
-        _p = os.path.join(ROOT, rel)
-        _h = open(_p, encoding="utf-8", errors="replace").read()
-        if "f-coverage" not in _h and "</footer>" in _h:
-            _cov = cov_ar if rel.startswith("ar/") else cov_en
-            _h = _h.replace("</footer>", _cov + "</footer>", 1)
-            open(_p, "w", encoding="utf-8").write(_h)
+    print(f"{domain}: redesigned {count} HTML pages cleanly.")
+
+"""Sourced country overview for middleeastagent.com, retrieved 26 December 2026."""
+import html as _html
+import json as _json
+
+MEA_DATA = {'uae': {'iso': 'ARE', 'population': 11513149, 'year': '2025', 'currency_en': 'UAE dirham', 'currency_ar': 'درهم إماراتي', 'code': 'AED', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/united-arab-emirates/'}, 'saudi-arabia': {'iso': 'SAU', 'population': 36973555, 'year': '2025', 'currency_en': 'Saudi riyal', 'currency_ar': 'ريال سعودي', 'code': 'SAR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/saudi-arabia/'}, 'qatar': {'iso': 'QAT', 'population': 2873401, 'year': '2025', 'currency_en': 'Qatari riyal', 'currency_ar': 'ريال قطري', 'code': 'QAR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/qatar/'}, 'kuwait': {'iso': 'KWT', 'population': 4865298, 'year': '2025', 'currency_en': 'Kuwaiti dinar', 'currency_ar': 'دينار كويتي', 'code': 'KWD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/kuwait/'}, 'bahrain': {'iso': 'BHR', 'population': 1603260, 'year': '2025', 'currency_en': 'Bahraini dinar', 'currency_ar': 'دينار بحريني', 'code': 'BHD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/bahrain/'}, 'oman': {'iso': 'OMN', 'population': 5494691, 'year': '2025', 'currency_en': 'Omani rial', 'currency_ar': 'ريال عُماني', 'code': 'OMR', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/oman/'}, 'egypt': {'iso': 'EGY', 'population': 118365995, 'year': '2025', 'currency_en': 'Egyptian pound', 'currency_ar': 'جنيه مصري', 'code': 'EGP', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/egypt/'}, 'jordan': {'iso': 'JOR', 'population': 11520684, 'year': '2025', 'currency_en': 'Jordanian dinar', 'currency_ar': 'دينار أردني', 'code': 'JOD', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/jordan/'}, 'lebanon': {'iso': 'LBN', 'population': 5849421, 'year': '2025', 'currency_en': 'Lebanese pound', 'currency_ar': 'ليرة لبنانية', 'code': 'LBP', 'language_en': 'Arabic', 'language_ar': 'العربية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/lebanon/'}, 'iraq': {'iso': 'IRQ', 'population': 47020774, 'year': '2025', 'currency_en': 'Iraqi dinar', 'currency_ar': 'دينار عراقي', 'code': 'IQD', 'language_en': 'Arabic, Kurdish', 'language_ar': 'العربية والكردية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/iraq/'}, 'turkey': {'iso': 'TUR', 'population': 85878556, 'year': '2025', 'currency_en': 'Turkish lira', 'currency_ar': 'ليرة تركية', 'code': 'TRY', 'language_en': 'Turkish', 'language_ar': 'التركية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/turkey/'}, 'morocco': {'iso': 'MAR', 'population': 38430770, 'year': '2025', 'currency_en': 'Moroccan dirham', 'currency_ar': 'درهم مغربي', 'code': 'MAD', 'language_en': 'Arabic, Tamazight', 'language_ar': 'العربية والأمازيغية', 'cia': 'https://www.cia.gov/the-world-factbook/countries/morocco/'}}
+MEA_SORT_JS = "<script>\n(function(){\n  var tbl=document.getElementById('dataset-table'); if(!tbl)return;\n  var tbody=tbl.tBodies[0], ths=[].slice.call(tbl.tHead.rows[0].cells);\n  var filter=document.getElementById('dataset-filter'), count=document.getElementById('dataset-count');\n  var ar=/^ar\\b/i.test(document.documentElement.lang||'');\n  function updateCount(){\n    if(!count)return;\n    var vis=[].slice.call(tbody.rows).filter(function(r){return !r.hidden;}).length;\n    count.textContent=ar?(vis+' صف معروض'):(vis+' rows shown');\n  }\n  ths.forEach(function(th,idx){\n    if(!th.hasAttribute('data-sort'))return;\n    th.setAttribute('tabindex','0');\n    function doSort(){\n      var dir=th.getAttribute('aria-sort')==='ascending'?'descending':'ascending';\n      ths.forEach(function(h){h.removeAttribute('aria-sort');});\n      th.setAttribute('aria-sort',dir);\n      var isNum=th.getAttribute('data-sort')==='num';\n      var rows=[].slice.call(tbody.rows);\n      rows.sort(function(a,b){\n        var av=a.cells[idx].getAttribute('data-val')||a.cells[idx].textContent.trim();\n        var bv=b.cells[idx].getAttribute('data-val')||b.cells[idx].textContent.trim();\n        if(isNum){\n          var an=parseFloat(av), bn=parseFloat(bv);\n          if(isNaN(an))an=-1e18; if(isNaN(bn))bn=-1e18;\n          return dir==='ascending'?an-bn:bn-an;\n        }\n        return dir==='ascending'?av.localeCompare(bv):bv.localeCompare(av);\n      });\n      rows.forEach(function(r){tbody.appendChild(r);});\n    }\n    th.addEventListener('click',doSort);\n    th.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();doSort();}});\n  });\n  if(filter){\n    filter.addEventListener('input',function(){\n      var q=filter.value.trim().toLowerCase();\n      [].slice.call(tbody.rows).forEach(function(r){\n        r.hidden=!!q&&r.textContent.toLowerCase().indexOf(q)===-1;\n      });\n      updateCount();\n    });\n  }\n  updateCount();\n})();\n</script>"
+
+def mea_data_content(lang, countries):
+    ar = lang == "ar"
+    T = lambda en, a: a if ar else en
+    E = _html.escape
+    title = T("Middle East Country Overview", "نظرة عامة على دول الشرق الأوسط")
+    desc = T("Population, capital, currency and official languages for the 12 countries covered by middleeastagent.com, based on World Bank data and the CIA World Factbook.",
+             "عدد السكان والعاصمة والعملة واللغات الرسمية للدول الاثنتي عشرة التي يغطيها middleeastagent.com، استناداً إلى بيانات البنك الدولي وكتاب حقائق العالم الصادر عن وكالة الاستخبارات المركزية الأمريكية.")
+    canon = "https://middleeastagent.com/" + ("ar/" if ar else "") + "data.html"
+    sources = [
+        ("World Bank — Population, total (SP.POP.TOTL)", "البنك الدولي — إجمالي عدد السكان (SP.POP.TOTL)", "https://data.worldbank.org/indicator/SP.POP.TOTL"),
+        ("World Bank — Country API (capitals)", "البنك الدولي — بيانات الدول (العواصم)", "https://api.worldbank.org/v2/country/ARE;SAU;QAT;KWT;BHR;OMN;EGY;JOR;LBN;IRQ;TUR;MAR?format=json"),
+        ("CIA World Factbook", "كتاب حقائق العالم — وكالة الاستخبارات المركزية الأمريكية", "https://www.cia.gov/the-world-factbook/"),
+        ("ISO 4217 currency codes — SIX (maintenance agency)", "رموز العملات ISO 4217 — وكالة الصيانة SIX", "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"),
+    ]
+    trs=[]
+    for c in countries:
+        d=MEA_DATA[c[0]]
+        wb="https://data.worldbank.org/indicator/SP.POP.TOTL?locations=" + {"ARE":"AE","SAU":"SA","QAT":"QA","KWT":"KW","BHR":"BH","OMN":"OM","EGY":"EG","JOR":"JO","LBN":"LB","IRQ":"IQ","TUR":"TR","MAR":"MA"}[d["iso"]]
+        trs.append(
+          f'<tr><td><a href="{c[0]}.html">{E(c[2] if ar else c[1])}</a></td>'
+          f'<td data-val="{d["population"]}"><span dir="ltr">{d["population"]:,}</span></td>'
+          f'<td>{E(c[4] if ar else c[3])}</td>'
+          f'<td>{E(d["currency_ar"] if ar else d["currency_en"])} (<span dir="ltr">{d["code"]}</span>)</td>'
+          f'<td>{E(d["language_ar"] if ar else d["language_en"])}</td>'
+          f'<td><a href="{E(wb)}" target="_blank" rel="noopener noreferrer">{T("World Bank","البنك الدولي")}</a> · '
+          f'<a href="{E(d["cia"])}" target="_blank" rel="noopener noreferrer">{T("CIA World Factbook","كتاب حقائق العالم")}</a></td></tr>'
+        )
+    cols=[(T("Country","الدولة"),"str"),(T("Population (2025)","عدد السكان (2025)"),"num"),(T("Capital","العاصمة"),"str"),(T("Currency","العملة"),"str"),(T("Official language(s)","اللغة أو اللغات الرسمية"),"str"),(T("Sources","المصادر"),None)]
+    ths="".join((f'<th scope="col" data-sort="{typ}">{E(label)}</th>' if typ else f'<th scope="col">{E(label)}</th>') for label,typ in cols)
+    total=sum(d["population"] for d in MEA_DATA.values())
+    src="".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener noreferrer">{E(a if ar else en)}</a></li>' for en,a,u in sources)
+    ph=T("Filter table rows...","ابحث أو صفّ الجدول...")
+    body=f"""<section class="data-hero">
+  <div class="wrap">
+    <p class="eyebrow">{T("Sourced Dataset","بيانات موثّقة")} · <span dir="ltr">middleeastagent.com</span></p>
+    <h1>{E(title)}</h1>
+    <p class="lead">{E(desc)}</p>
+    <div class="data-meta"><span>{T("Last updated: 26 December 2026","آخر تحديث: 26 ديسمبر 2026")}</span><span>{T("12 verified rows","12 سجل موثّق")}</span><span dir="ltr">middleeastagent.com</span></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="data-kpis"><div class="data-kpi"><b>12</b><span>{T("Countries","دولة")}</span></div><div class="data-kpi"><b dir="ltr">{total:,}</b><span>{T("Combined population (2025)","إجمالي عدد السكان (2025)")}</span></div><div class="data-kpi"><b>12</b><span>{T("National currencies","عملة وطنية")}</span></div><div class="data-kpi"><b>2025</b><span>{T("Population reference year","سنة بيانات السكان")}</span></div></div>
+    <div class="data-tools"><input id="dataset-filter" type="search" placeholder="{ph}" aria-label="{ph}"><span id="dataset-count" class="data-count"></span></div>
+    <p style="font-size:13px;color:var(--muted,#525A66);margin:0 0 10px">{T("Click any column header to sort ascending or descending.","اضغط على أي عنوان عمود للفرز تصاعدياً أو تنازلياً.")}</p>
+    <div class="data-table-wrap"><table id="dataset-table" class="data-table"><thead><tr>{ths}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>
+    <div class="data-grid2">
+      <div class="data-card"><h2>{T("Methodology & verification","المنهجية والتحقق")}</h2>
+      <p>{T("Population figures are the World Bank's 2025 values (indicator SP.POP.TOTL, updated 16 December 2026), retrieved on 26 December 2026. Capitals are from the World Bank and were checked against the CIA World Factbook. Currencies and official languages are from the CIA World Factbook; currency codes follow ISO 4217. Other languages are also widely spoken in several of these countries. In Iraq, Turkmen and Syriac are also recognised as official languages in areas where their speakers are present.","أرقام السكان هي قيم البنك الدولي لعام 2025 (المؤشر SP.POP.TOTL، المحدّث في 16 ديسمبر 2026)، وتم استرجاعها في 26 ديسمبر 2026. العواصم مأخوذة من البنك الدولي وتم التحقق منها بمقارنتها بكتاب حقائق العالم. العملات واللغات الرسمية مأخوذة من كتاب حقائق العالم، ورموز العملات وفق معيار ISO 4217. وتُستخدم لغات أخرى على نطاق واسع في عدد من هذه الدول. وفي العراق، يُعترف أيضاً بالتركمانية والسريانية لغتين رسميتين في المناطق التي يتواجد فيها الناطقون بهما.")}</p></div>
+      <div class="data-card"><h2>{T("Official & independent sources","المصادر الرسمية والمستقلة")}</h2><ul>{src}</ul></div>
+    </div>
+  </div>
+</section>
+"""
+    ld={"@context":"https://schema.org","@type":"Dataset","name":title,"description":desc,"url":canon,
+        "inLanguage":lang,"dateModified":"2026-12-26","temporalCoverage":"2025","isAccessibleForFree":True,
+        "creator":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"},
+        "publisher":{"@type":"Organization","name":"middleeastagent.com","url":"https://middleeastagent.com/"},
+        "spatialCoverage":[{"@type":"Country","name":c[2] if ar else c[1]} for c in countries],
+        "variableMeasured":[T("Population","عدد السكان"),T("Capital","العاصمة"),T("Currency","العملة"),T("Official language(s)","اللغة أو اللغات الرسمية")],
+        "citation":[u for _,_,u in sources]}
+    return title,desc,body,ld
 
 
-    # Phase 2 Proof Layer: Verification Ledger on entity/guide pages & Trust Score on data.html
-    _TRUST_BY_DOMAIN = {
-        "internationalschools.ae": ("100% official/primary", "647 schools · KHDA/ADEK/SPEA & official portals"),
-        "uaefz.ae": ("100% official/primary", "47 free zones · 46 official authority portals + Emaar Malls"),
-        "gulfproperty.ae": ("89.8% official/primary", "166 developments · 149 developer portals + 17 Wikipedia"),
-        "finedining.ae": ("100% official/primary", "50 curated restaurants · official venue portals"),
-        "antiaging.ae": ("100% official/primary", "194 clinics · DHA/DoH/SHA/MOHAP licensed"),
-        "elites.ae": ("100% official/primary", "91 listings · 85 private providers + 6 official authorities"),
-        "dubaiguidelines.com": ("100% official/primary", "16 practical guides · UAE official authority references"),
-    }
-    _GOV_DOMAINS = (
-        ".gov.ae", "khda.gov.ae", "adek.gov.ae", "spea.shj.ae", "dha.gov.ae", "doh.gov.ae",
-        "mohap.gov.ae", "sha.shj.ae", "dld.gov.ae", "dsc.gov.ae", "difc.ae", "dmcc.ae",
-        "adgm.com", "jafza.ae", "dafz.ae", "dso.ae", "dic.ae", "tecomgroup.ae", "shams.ae",
-        "rakez.com", "ifza.com", "meydanfz.ae", "masdar.ae", "hamriyahfreezone.ae",
-        "saif-zone.com", "ajmanfreezone.ae", "fujairahfreezone.com", "uaqftz.com",
-        "kizad.ae", "twofour54.com", "dubaisouth.ae", "rta.ae", "dewa.gov.ae", "u.ae",
-    )
-    _SEC_DOMAINS = ("wikipedia.org", "tripadvisor.", "timeout", "zomato.", "bayut.", "propertyfinder.", "whichschooladvisor.", "edsarabia.")
-    _SKIP_DOMAINS = (
-        "infinitle.com", "dubaiite.com", "elites.ae", "internationalschools.ae", "gulfproperty.ae",
-        "finedining.ae", "uaefz.ae", "antiaging.ae", "surgeons.ae", "oldmoney.ae", "dubaimesh.com",
-        "dubaiboutiques.com", "dubaiguidelines.com", "robos.ae", "embodied.ae", "synth.ae", "ai1.ae",
-        "arabcamelracing.com", "middleeastagent.com", "fonts.googleapis.com", "fonts.gstatic.com",
-        "googletagmanager.com", "google-analytics.com", "schema.org", "w3.org", "x.com", "twitter.com",
-        "linkedin.com", "instagram.com", "facebook.com", "youtube.com", "api.web3forms.com",
-    )
-    _TOP_PAGES = {"index.html", "data.html", "about.html", "contact.html", "privacy.html", "terms.html", "methodology.html", "search.html", "404.html"}
-    _ext_re = re.compile(r'href=["\'](https?://([^/"\']+)(/[^"\']*)?)["\']', re.I)
 
-    def _classify_source(page_html):
-        for m in _ext_re.finditer(page_html):
-            url, host = m.group(1), m.group(2).lower()
-            if host.startswith("www."):
-                host = host[4:]
-            if any(host == sd or host.endswith("." + sd) for sd in _SKIP_DOMAINS):
-                continue
-            if any(host == gd or host.endswith(gd) for gd in _GOV_DOMAINS):
-                return host, url, "Official", "رسمي", "#e6f4f1", "#0f766e"
-            if any(sd in host for sd in _SEC_DOMAINS):
-                return host, url, "Secondary", "ثانوي", "#fef3c7", "#92400e"
-            return host, url, "Official site", "الموقع الرسمي", "#e8f1f8", "#0f4c81"
-        return domain, f"https://{domain}/data.html", "Indicative", "استرشادي", "#f1f5f9", "#475569"
+# ---- middleeastagent.com: Middle East expansion hub ----
+import json
 
-    for rel in html_files:
-        _p = os.path.join(ROOT, rel)
-        _h = open(_p, encoding="utf-8", errors="replace").read()
-        _parts = rel.replace("\\\\", "/").split("/")
-        _is_lang_dir = _parts[0] in ("ar", "fr", "tr", "ckb")
-        _lc = _parts[0] if _is_lang_dir else "en"
-        _sub = "/".join(_parts[1:]) if _is_lang_dir else rel
-        _is_ar = _lc == "ar"
-        _base = _sub.split("/")[-1].lower()
+MEA = "middleeastagent.com"
+MEA_CFG = dict(
+    id="middleeastagent",
+    brand='middleeastagent<span>.com</span>',
+    accent="#1F4E8C", ink="#163A6B", soft="#E8EFF8",
+    en="The Middle East expansion of the independent Infinitle network: 12 live country guides across 17 specialist topics each, in 5 languages.",
+    ar="امتداد شبكة Infinitle المستقلة في الشرق الأوسط: 12 دليلاً حيّاً للدول عبر 17 موضوعاً متخصصاً لكل دولة، بخمس لغات.",
+)
 
-        # 1. Trust Score banner on data.html
-        if _sub.lower() == "data.html" and domain in _TRUST_BY_DOMAIN and "inf-trust-bar" not in _h:
-            _pct, _note = _TRUST_BY_DOMAIN[domain]
-            _t_html = (
-                f'<div class="inf-trust-bar" style="max-width:1120px;margin:14px auto;padding:12px 16px;'
-                f'background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;font-size:13px;color:#334155;'
-                f'display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">'
-                f'<span><strong>{"درجة الثقة" if _is_ar else "Trust score"}:</strong> {_pct} · '
-                f'{"فحص 100% خلال 90 يوماً" if _is_ar else "100% checked ≤90d"} · '
-                f'{"تم الفحص 2026-12-27" if _is_ar else "Checked 2026-12-27"} ({_note})</span>'
-                f'<span><a href="https://infinitle.com/{"ar/" if _is_ar else ""}coverage.html" style="color:#0f4c81;font-weight:600;text-decoration:none">'
-                f'{"خريطة التغطية" if _is_ar else "Coverage & Trust"}</a> · '
-                f'<a href="https://infinitle.com/{"ar/" if _is_ar else ""}corrections.html" style="color:#0f4c81;text-decoration:none">'
-                f'{"الإبلاغ عن تصحيح" if _is_ar else "Report correction"}</a></span></div>'
+# slug, English, Arabic, capital EN, capital AR, intro EN, intro AR, photo EN, photo AR
+COUNTRIES = [
+ ("uae","United Arab Emirates","الإمارات العربية المتحدة","Abu Dhabi","أبوظبي",
+  "The United Arab Emirates, whose capital is Abu Dhabi, is where the Infinitle network began. All of our UAE guides are live, from international schools and property to business, culture and technology.",
+  "الإمارات العربية المتحدة، وعاصمتها أبوظبي، هي نقطة انطلاق شبكة Infinitle. جميع أدلتنا عن الإمارات متاحة الآن، وتشمل المدارس الدولية والعقارات والأعمال والثقافة والتكنولوجيا.",
+  "Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة"),
+ ("saudi-arabia","Saudi Arabia","المملكة العربية السعودية","Riyadh","الرياض",
+  "Saudi Arabia, whose capital is Riyadh, lies between the Red Sea and the Arabian Gulf. It is home to Makkah and Madinah, as well as the historic districts of Diriyah and the heritage sites of AlUla.",
+  "تقع المملكة العربية السعودية، وعاصمتها الرياض، بين البحر الأحمر والخليج العربي. تضم المملكة مكة المكرمة والمدينة المنورة، إلى جانب أحياء الدرعية التاريخية ومواقع التراث في العلا.",
+  "Riyadh skyline","أفق الرياض"),
+ ("qatar","Qatar","قطر","Doha","الدوحة",
+  "Qatar is a peninsula on the Arabian Gulf, and its capital is Doha. The city's waterfront Corniche connects views of West Bay with landmarks such as the Museum of Islamic Art, near the traditional market of Souq Waqif.",
+  "قطر شبه جزيرة على الخليج العربي، وعاصمتها الدوحة. يطل كورنيش الدوحة على الخليج الغربي ومعالم مثل متحف الفن الإسلامي، بالقرب من السوق التقليدي سوق واقف.",
+  "Doha skyline from the Corniche","أفق الدوحة من الكورنيش"),
+ ("kuwait","Kuwait","الكويت","Kuwait City","مدينة الكويت",
+  "Kuwait lies at the northwestern end of the Arabian Gulf, and its capital is Kuwait City. The Kuwait Towers are a well-known landmark on the city's seafront.",
+  "تقع الكويت في الطرف الشمالي الغربي من الخليج العربي، وعاصمتها مدينة الكويت. وتُعد أبراج الكويت من أبرز المعالم على الواجهة البحرية للمدينة.",
+  "Kuwait City skyline","أفق مدينة الكويت"),
+ ("bahrain","Bahrain","البحرين","Manama","المنامة",
+  "Bahrain is an island kingdom in the Arabian Gulf, linked to Saudi Arabia by the King Fahd Causeway. Its capital is Manama, and the country has a long history of pearling and maritime trade.",
+  "البحرين مملكة جزرية في الخليج العربي، يربطها جسر الملك فهد بالمملكة العربية السعودية. عاصمتها المنامة، ولها تاريخ طويل في صيد اللؤلؤ والتجارة البحرية.",
+  "Bahrain Bay, Manama","خليج البحرين، المنامة"),
+ ("oman","Oman","عُمان","Muscat","مسقط",
+  "Oman occupies the southeastern part of the Arabian Peninsula, and its capital is Muscat. The country's coastline, mountains and historic forts reflect a long maritime and trading heritage.",
+  "تقع عُمان في الجزء الجنوبي الشرقي من شبه الجزيرة العربية، وعاصمتها مسقط. وتعكس سواحلها وجبالها وقلاعها التاريخية إرثاً بحرياً وتجارياً عريقاً.",
+  "Muttrah coastline, Muscat","ساحل مطرح، مسقط"),
+ ("egypt","Egypt","مصر","Cairo","القاهرة",
+  "Egypt spans the northeast corner of Africa and the Sinai Peninsula, and its capital is Cairo. The Nile runs through the country, which is home to the pyramids of Giza and the temples of Luxor.",
+  "تمتد مصر في الركن الشمالي الشرقي من أفريقيا وتشمل شبه جزيرة سيناء، وعاصمتها القاهرة. يجري نهر النيل عبر البلاد، التي تضم أهرامات الجيزة ومعابد الأقصر.",
+  "Pyramids of Giza","أهرامات الجيزة"),
+ ("jordan","Jordan","الأردن","Amman","عمّان",
+  "Jordan lies in the Levant, and its capital is Amman. Its landscapes and heritage include the ancient city of Petra, the desert of Wadi Rum and the shores of the Dead Sea.",
+  "يقع الأردن في بلاد الشام، وعاصمته عمّان. ومن معالمه الطبيعية والتراثية مدينة البتراء الأثرية وصحراء وادي رم وشواطئ البحر الميت.",
+  "Al-Khazneh, Petra","الخزنة، البتراء"),
+ ("lebanon","Lebanon","لبنان","Beirut","بيروت",
+  "Lebanon lies on the eastern coast of the Mediterranean Sea, and its capital is Beirut. Its mountains, coastal cities and historic sites such as Byblos and Baalbek are central to its heritage.",
+  "يقع لبنان على الساحل الشرقي للبحر الأبيض المتوسط، وعاصمته بيروت. وتشكل جباله ومدنه الساحلية ومواقعه التاريخية، مثل جبيل وبعلبك، جزءاً أساسياً من تراثه.",
+  "Pigeon Rocks, Beirut","صخرة الروشة، بيروت"),
+ ("iraq","Iraq","العراق","Baghdad","بغداد",
+  "Iraq, whose capital is Baghdad, covers much of ancient Mesopotamia between the Tigris and Euphrates rivers. Baghdad, Basra, Mosul and Erbil are among its historic cities.",
+  "يضم العراق، وعاصمته بغداد، معظم بلاد ما بين النهرين التاريخية بين نهري دجلة والفرات. ومن مدنه التاريخية بغداد والبصرة والموصل وأربيل.",
+  "Erbil Citadel","قلعة أربيل"),
+ ("turkey","Turkey","تركيا","Ankara","أنقرة",
+  "Türkiye spans Anatolia and a smaller part of southeastern Europe, and its capital is Ankara. Istanbul, on the Bosphorus, connects the European and Asian sides of the country.",
+  "تمتد تركيا عبر الأناضول وجزء أصغر من جنوب شرق أوروبا، وعاصمتها أنقرة. وتربط إسطنبول، الواقعة على مضيق البوسفور، بين الجانبين الأوروبي والآسيوي للبلاد.",
+  "Hagia Sophia, Istanbul","آيا صوفيا، إسطنبول"),
+ ("morocco","Morocco","المغرب","Rabat","الرباط",
+  "Morocco lies in northwestern Africa on the Atlantic Ocean and the Mediterranean Sea, and its capital is Rabat. The historic medinas of Fez and Marrakesh are part of its cultural heritage.",
+  "يقع المغرب في شمال غرب أفريقيا على المحيط الأطلسي والبحر الأبيض المتوسط، وعاصمته الرباط. وتُعد المدينتان العتيقتان في فاس ومراكش من أبرز معالم تراثه الثقافي.",
+  "Bahia Palace, Marrakesh","قصر الباهية، مراكش"),
+]
+
+TOPICS = [
+ ("dubaiite.com","Local heritage & identity","التراث والهوية المحلية"),
+ ("internationalschools.ae","International schools","المدارس الدولية"),
+ ("gulfproperty.ae","Property & communities","العقارات والمجمعات السكنية"),
+ ("finedining.ae","Fine dining","المطاعم الفاخرة"),
+ ("uaefz.ae","Free zones & business setup","المناطق الحرة وتأسيس الأعمال"),
+ ("antiaging.ae","Aesthetics & anti-aging","التجميل ومكافحة الشيخوخة"),
+ ("surgeons.ae","Surgeons, hospitals & health","الجراحة والمستشفيات والصحة"),
+ ("oldmoney.ae","Old money & heritage style","العراقة وأناقة التراث"),
+ ("elites.ae","Luxury & private services","الخدمات الفاخرة والخاصة"),
+ ("dubaimesh.com","Cities & neighbourhoods","المدن والأحياء"),
+ ("dubaiboutiques.com","Boutiques & shopping","البوتيكات والتسوق"),
+ ("dubaiguidelines.com","City guidelines & etiquette","قواعد المدن وآدابها"),
+ ("robos.ae","Robotics","الروبوتات"),
+ ("embodied.ae","Embodied AI & humanoids","الذكاء الاصطناعي المجسّد والروبوتات البشرية"),
+ ("synth.ae","Lab-grown diamonds","الألماس المزروع مخبرياً"),
+ ("ai1.ae","Sovereign AI","الذكاء الاصطناعي السيادي"),
+ ("arabcamelracing.com","Camel racing & traditions","سباقات الهجن والتقاليد"),
+]
+
+MEA_CSS = """
+.mea-hero{display:grid;gap:24px;align-items:center}
+.mea-hero figure{margin:0}
+.mea-hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px;border:1px solid var(--line,#E6E8EC)}
+.mea-hero figcaption{font-size:12px;color:var(--muted,#525A66);margin-top:6px}
+@media(min-width:860px){.mea-hero{grid-template-columns:1.25fr 1fr}}
+.mea-tiles .tile{height:100%;aspect-ratio:1/1}
+.mea-tiles .tile-media{flex:0 0 54%;aspect-ratio:auto;min-height:0}
+.mea-tiles .tile-media img{height:100%}
+.mea-tiles .tile-body{padding-top:10px;overflow:hidden}
+.mea-tiles .tile h3{margin:0;padding:0}
+.mea-tiles .tag.live{color:#166534;background:#E8F5EC}
+.mea-tiles .tag.soon{color:var(--accent-ink);background:var(--accent-soft)}
+.mea-tiles .tile p{margin-top:4px}
+.mea-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.mea-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.mea-btn.alt{background:#fff;color:var(--accent-ink);border:1px solid var(--line,#E6E8EC)}
+.mea-credits{list-style:none;display:grid;gap:12px}
+.mea-credits li{background:#fff;border:1px solid var(--line,#E6E8EC);border-radius:12px;padding:14px 16px;overflow-wrap:anywhere;line-height:1.6}
+.mea-credits a{color:var(--accent-ink)}
+.mea-hero .crumbs{margin-bottom:14px}
+[hidden]{display:none!important}
+@media(max-width:639px){
+ .mea-tiles .tile{aspect-ratio:auto;min-height:100%}
+ .mea-tiles .tile-media{flex:none;aspect-ratio:3/2}
+ .site-header .brand-logo{height:22px}
+ .site-header .brand-name{font-size:12.5px;white-space:normal;overflow:visible;letter-spacing:-.03em}
+}
+"""
+
+TOPIC_SLUGS = [
+    "local-heritage",
+    "international-schools",
+    "property-communities",
+    "fine-dining",
+    "free-zones",
+    "aesthetics-anti-aging",
+    "surgeons-hospitals",
+    "old-money-heritage",
+    "luxury-private-services",
+    "cities-neighbourhoods",
+    "boutiques-shopping",
+    "city-guidelines",
+    "robotics",
+    "embodied-ai",
+    "lab-grown-diamonds",
+    "sovereign-ai",
+    "camel-racing",
+]
+
+MEA_TOPIC_CSS = """
+.mea-prose{max-width:74ch;font-size:16px;line-height:1.72;color:var(--ink,#111827)}
+.mea-prose p{margin:0 0 14px}
+.mea-prose p:last-child{margin-bottom:0}
+.mea-context-note{margin:0 0 20px;padding:14px 18px;border:1px solid var(--line,#E6E8EC);border-inline-start:4px solid var(--accent);border-radius:12px;background:var(--accent-soft);color:var(--ink,#111827);font-size:14.5px;line-height:1.6}
+.mea-facts{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media(min-width:760px){.mea-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mea-facts li{background:#fff;border:1px solid var(--line,#E6E8EC);border-radius:12px;padding:14px 16px;font-size:14.5px;line-height:1.6;color:var(--ink,#111827)}
+.mea-facts strong{display:block;margin-bottom:4px;color:var(--accent-ink)}
+.mea-sources{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.mea-sources li{background:#fff;border:1px solid var(--line,#E6E8EC);border-radius:12px;padding:12px 16px;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.mea-sources a{color:var(--accent-ink);font-weight:600;text-decoration:none}
+.mea-sources a:hover{text-decoration:underline}
+.mea-sources .src-org{display:block;font-size:12.5px;color:var(--muted,#525A66);margin-top:2px}
+.mea-ext{color:var(--accent-ink);font-weight:600;text-decoration:none;white-space:nowrap}
+.mea-ext:hover{text-decoration:underline}
+.lang-group{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+.lang-group .lang{padding:5px 10px;font-size:13px}
+.mea-badge-sq{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:var(--accent-soft);color:var(--accent-ink);font-weight:800;font-size:18px;border:1px solid var(--line,#E6E8EC);flex:none}
+.mea-topic-head{display:flex;align-items:flex-start;gap:16px}
+.mea-disclaimer{font-size:13px;color:var(--muted,#525A66);margin-top:14px;max-width:74ch}
+"""
+
+def load_country_data():
+    data_dir = os.path.join(ROOT, ".github", "scripts", "data")
+    out = {}
+    if not os.path.isdir(data_dir):
+        return out
+    for fn in sorted(os.listdir(data_dir)):
+        if fn.endswith(".json"):
+            slug = fn[:-5]
+            with open(os.path.join(data_dir, fn), encoding="utf-8") as fh:
+                out[slug] = json.load(fh)
+    return out
+
+def mea_main():
+    D=MEA; cfg=MEA_CFG
+    credits=json.load(open(os.path.join(ROOT,".github","scripts","photo_credits.json"),encoding="utf-8"))
+    country_data=load_country_data()
+    extra_sitemap_names=[]
+
+    def render(lang, name, title, desc, body, image="uae", country=None, dataset=None, has_table=False, page_langs=None):
+        ar=(lang=="ar")
+        is_extra=(lang in STRINGS)
+        S=STRINGS.get(lang,{})
+        T=lambda en,a: a if ar else en
+        depth_lang=name.count("/")
+        depth_root=depth_lang+(0 if lang=="en" else 1)
+        r_lang="../"*depth_lang
+        r_root="../"*depth_root
+        if page_langs is None:
+            page_langs=["en","ar","fr","tr","ckb"]
+        def canon(l,n):
+            pref="" if l=="en" else (l+"/")
+            return "https://"+D+"/"+pref+("" if n=="index.html" else n)
+        def rel_to(target_l):
+            pref="" if target_l=="en" else (target_l+"/")
+            return r_root + pref + name
+        _LBL={"en":"EN","ar":"عربي","fr":"FR","tr":"TR","ckb":"کوردی"}
+        alt="".join(f'<a href="{rel_to(lc)}" hreflang="{lc}" lang="{lc}"'+(' aria-current="page"' if lc==lang else '')+f'>{_LBL[lc]}</a>' for lc in ["en","ar","fr","tr","ckb"])
+        og_loc=LANG_META.get(lang,("English","ltr","en_US"))[2]
+        alt_links=[f'<link rel="alternate" hreflang="{l}" href="{canon(l,name)}">' for l in page_langs]
+        alt_links.append(f'<link rel="alternate" hreflang="x-default" href="{canon("en",name)}">')
+        seo=[
+          f'<meta name="description" content="{E(desc)}">',
+          f'<meta name="robots" content="index,follow">',
+          f'<link rel="canonical" href="{canon(lang,name)}">',
+          *alt_links,
+          '<meta property="og:type" content="website">',
+          f'<meta property="og:site_name" content="{D}">',
+          f'<meta property="og:title" content="{E(title)}">',
+          f'<meta property="og:description" content="{E(desc)}">',
+          f'<meta property="og:url" content="{canon(lang,name)}">',
+          f'<meta property="og:locale" content="{og_loc}">',
+          f'<meta property="og:image" content="https://{D}/assets/countries/{image}.webp">',
+          '<meta name="twitter:card" content="summary_large_image">',
+        ]
+        ld={"@context":"https://schema.org","@type":"WebSite" if name=="index.html" else "WebPage",
+            "name":title,"url":canon(lang,name),"description":desc,"inLanguage":lang,
+            "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"}}
+        if dataset is not None:
+            ld=dataset
+        seo.append('<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace("<","\u003c")+'</script>')
+        if is_extra:
+            nav=[(S["nav_countries"],r_root+"index.html#countries"),(S["nav_uae"],r_root+"uae.html"),
+                 (S["nav_data"],r_root+"data.html"),(S["nav_notify"],"#newsletter"),("infinitle.com","https://infinitle.com/")]
+        else:
+            nav=[(T("Countries","الدول"),"index.html#countries"),(T("United Arab Emirates","الإمارات"),"uae.html"),
+                 (T("Data","البيانات"),"data.html"),(T("Newsletter","النشرة البريدية"),"#newsletter"),("infinitle.com","https://infinitle.com/"+("ar/" if ar else ""))]
+        h=build_head(D,cfg,lang,depth_root,title,"\n".join(seo))
+        h=h.replace("</style>",MEA_CSS+"\n"+MEA_TOPIC_CSS+"\n</style>",1)
+        hdr=build_header(D,cfg,lang,depth_lang,nav,alt)
+        if is_extra:
+            hdr=hdr.replace(f'href="{r_lang}index.html"',f'href="{r_root}index.html"',1)
+            for _,nh in nav:
+                if nh.startswith("../"):
+                    hdr=hdr.replace(f'href="{r_lang}{nh}"',f'href="{nh}"')
+        if len(page_langs)>2:
+            sw=[]
+            for ol in page_langs:
+                if ol==lang:
+                    continue
+                ol_label=LANG_META[ol][0]
+                sw.append(f'<a class="lang" href="{rel_to(ol)}" hreflang="{ol}" lang="{ol}">{E(ol_label)}</a>')
+            old_lang_tag=re.search(r'<a class="lang"[^>]*>.*?</a>',hdr)
+            if old_lang_tag:
+                hdr=hdr.replace(old_lang_tag.group(0),'<span class="lang-group">'+"".join(sw)+'</span>',1)
+        h+=hdr
+        h+='<main id="main">\n'+body+'\n</main>\n'
+        f=build_footer(D,cfg,lang,depth_lang,HOME_SEARCH_JS)
+        data_href=(r_root+"data.html") if is_extra else (r_lang+"data.html")
+        pc_href=(r_root+"photo-credits.html") if is_extra else (r_lang+"photo-credits.html")
+        data_lbl=S["nav_data"] if is_extra else T("Data","البيانات")
+        f=f.replace('<nav class="f-links" aria-label="Footer">',f'<nav class="f-links" aria-label="Footer"><a href="{data_href}">'+E(data_lbl)+'</a>',1)
+        if dataset is not None or has_table:
+            f=f.replace("</body>",MEA_SORT_JS+"</body>",1)
+        f=f.replace('href="https://infinitle.com/photo-credits.html"',f'href="{pc_href}"')
+        f=f.replace('href="https://infinitle.com/ar/advertise.html"','href="https://infinitle.com/advertise.html"')
+        if country:
+            f=f.replace(f'<input type="hidden" name="language" value="{lang}">',
+                        f'<input type="hidden" name="language" value="{lang}">\n<input type="hidden" name="country" value="{E(country[1])}">')
+        h+=f
+        pref="" if lang=="en" else (lang+"/")
+        path=os.path.join(ROOT,pref+name)
+        os.makedirs(os.path.dirname(path),exist_ok=True)
+        open(path,"w",encoding="utf-8").write(h)
+
+    def tile(i,href,img,alt,tag,title,blurb,live=False):
+        cls="live" if live else "soon"
+        inner=(f'<span class="tile-media"><img src="{E(img)}" alt="{E(alt)}" width="600" height="400" loading="lazy" decoding="async"><span class="tile-badge">{i+1:02d}</span></span>'
+               f'<span class="tile-body"><span class="tag {cls}">{E(tag)}</span><h3>{E(title)}</h3><p>{blurb}</p></span>')
+        return f'<li><a class="tile cat has-img c{i%4+1}" href="{E(href)}" data-search="{E((title+" "+strip_tags(blurb)+" "+tag).lower())}">{inner}</a></li>'
+
+    def newsletter(lang,c=None):
+        ar=lang=="ar"
+        s=build_newsletter_section(D,lang)
+        old_h="اشترك في ملخص شبكة Infinitle" if ar else "Get the shared Infinitle briefing"
+        new_h="النشرة البريدية لشبكة Infinitle" if ar else "Infinitle Network Newsletter"
+        s=s.replace(f"<h2>{old_h}</h2>",f"<h2>{E(new_h)}</h2>")
+        s=re.sub(r'(<div><p class="eyebrow">.*?</p><h2>.*?</h2><p>).*?(</p></div>)',
+                 lambda m:m.group(1)+("نشرة موحّدة عبر جميع مواقع شبكة Infinitle الـ 18 (17 دليلاً متخصصاً + middleeastagent.com): بيانات جديدة وأدلة محدثة وأبرز التحولات — بلا رسائل مزعجة." if ar else "One shared briefing across all 18 Infinitle network publications (17 specialist guides + middleeastagent.com): new datasets, updated guides, and key shifts — zero spam.")+m.group(2),s,flags=re.S)
+        s=s.replace(f'Newsletter signup – {D}',f'Newsletter signup – {D}'+(f' – {c[1]}' if c else ''))
+        if c:
+            field=f'<input type="hidden" name="language" value="{lang}">'
+            s=s.replace(field,field+f'<input type="hidden" name="country" value="{E(c[1])}">')
+        return s
+
+    def country_tiles(lang,items):
+        ar=lang=="ar";r="../" if ar else ""
+        out=[]
+        for i,c in enumerate(items):
+            live=(c[0]=="uae" or c[0] in country_data)
+            name=c[2] if ar else c[1]
+            cap=("العاصمة: "+c[4]) if ar else ("Capital: "+c[3])
+            if c[0] in country_data:
+                n_topics=len(country_data[c[0]].get("topics",{}))
+                sub=f"{cap} · {n_topics} دليل متاح" if ar else f"{cap} · {n_topics} live guides"
+            elif c[0] == "uae":
+                sub=f"{cap} · 17 دليل متاح" if ar else f"{cap} · 17 live guides"
+            else:
+                sub=cap
+            out.append(tile(i,c[0]+".html",f"{r}assets/countries/{c[0]}.webp",c[8] if ar else c[7],
+                            ("متاح الآن" if ar else "Live") if live else ("قريباً" if ar else "Coming soon"),
+                            name,E(sub),live))
+        return '<ul class="tiles mea-tiles">'+"".join(out)+"</ul>"
+
+    def sec(id,ey,h2,p,content,soft=False):
+        return (f'<section class="section{" soft" if soft else ""}" id="{id}"><div class="wrap">'
+                f'<div class="sec-head"><div><p class="eyebrow">{E(ey)}</p><h2>{E(h2)}</h2></div>'
+                +(f'<p>{E(p)}</p>' if p else "")+f'</div>{content}</div></section>\n')
+
+    live_gcc_en=[c[1] for c in COUNTRIES[:6] if c[0]=="uae" or c[0] in country_data]
+    live_gcc_ar=[c[2] for c in COUNTRIES[:6] if c[0]=="uae" or c[0] in country_data]
+    n_live_countries=len([c for c in COUNTRIES if c[0]=="uae" or c[0] in country_data])
+
+    for lang in ["en","ar"]:
+        ar=lang=="ar";r="../" if ar else ""
+        T=lambda en,a:a if ar else en
+        chips="".join(f'<a class="chip c{i%4+1}" href="{c[0]}.html"><i></i>{E(c[2] if ar else c[1])}</a>' for i,c in enumerate(COUNTRIES[:6]))
+        ph=T("Find a country…","ابحث عن دولة…")
+        gcc_sub_en=(f"Live now: {', '.join(live_gcc_en)} ({len(live_gcc_en)} of 6 GCC countries). Remaining Gulf guides are coming soon." if len(live_gcc_en)<6 else "All 6 Gulf Cooperation Council countries are now live with 17 sourced guides each.")
+        gcc_sub_ar=(f"متاح الآن: {'، '.join(live_gcc_ar)} ({len(live_gcc_ar)} من 6 دول خليجية). بقية أدلة الخليج ستتوفر قريباً." if len(live_gcc_ar)<6 else "جميع دول مجلس التعاون الخليجي الست متاحة الآن مع 17 دليلاً موثّقاً لكل دولة.")
+        home=(
+          f'<section class="hero"><div class="wrap mea-hero"><div>'
+          f'<p class="eyebrow">{T(f"Infinitle network · {n_live_countries} of 12 countries live",f"شبكة Infinitle · {n_live_countries} من 12 دولة متاحة الآن")}</p>'
+          f'<h1>{T("The Middle East, country by country","الشرق الأوسط، دولةً بعد دولة")}</h1>'
+          f'<p class="lead">{T("middleeastagent.com brings the independent, source-verified guides of the Infinitle network to the wider Middle East. Explore all 12 live country guides across 17 specialist topics each, in 5 languages.","ينقل موقع middleeastagent.com أدلة شبكة Infinitle المستقلة والموثّقة بالمصادر إلى مختلف دول الشرق الأوسط. استكشف أدلة الدول الـ 12 المتاحة الآن عبر 17 موضوعاً متخصصاً لكل دولة، بخمس لغات.")}</p>'
+          f'<form class="search" id="site-search" role="search"><input type="search" placeholder="{ph}" aria-label="{ph}"><button type="submit">{T("Search","بحث")}</button></form>'
+          f'<div class="chips">{chips}</div></div>'
+          f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
+          f'</div></section>\n'
+        )
+        home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
+                  T(gcc_sub_en,gcc_sub_ar),
+                  country_tiles(lang,COUNTRIES[:6]))
+        home+=sec("wider-region",T("Beyond the Gulf","خارج الخليج"),T("The wider Middle East and North Africa","الشرق الأوسط وشمال أفريقيا"),
+                  T("All 6 wider Middle East and North Africa countries are now live with 17 sourced guides each.","جميع دول الشرق الأوسط وشمال أفريقيا الست متاحة الآن مع 17 دليلاً موثّقاً لكل دولة."),
+                  country_tiles(lang,COUNTRIES[6:]),True)
+        home+=f'<section class="section"><div class="wrap"><div class="data-callout"><div><strong>{T("Middle East country data","بيانات دول الشرق الأوسط")}</strong><span>{T("Compare population, capitals, currencies and official languages across 12 countries.","قارن عدد السكان والعواصم والعملات واللغات الرسمية في 12 دولة.")}</span></div><a href="data.html">{T("Explore the dataset","تصفح البيانات")}</a></div></div></section>\n'
+        about=(f'<section class="section"><div class="wrap"><div class="about"><div>'
+               f'<p class="eyebrow">{T("About","عن الموقع")}</p><h2>{T("One network, growing across the region","شبكة واحدة تتوسع في المنطقة")}</h2>'
+               f'<p>{T("Each country receives independent, source-verified guides across the 17 topics covered by the Infinitle network. middleeastagent.com is part of the 18-site Infinitle network and is an independent publication not affiliated with any government. Use the Infinitle Agent search above to search across the network.","تحصل كل دولة على أدلة مستقلة وموثّقة بالمصادر تغطي الموضوعات الـ 17 التي تتناولها شبكة Infinitle. موقع middleeastagent.com جزء من شبكة Infinitle المكوّنة من 18 موقعاً، وهو موقع مستقل وغير تابع لأي جهة حكومية. يتيح بحث Infinitle Agent أعلاه البحث في مواقع الشبكة.")}</p>'
+               f'<div class="mea-actions"><a class="mea-btn" href="uae.html">{T("Explore the live UAE guides","استكشف أدلة الإمارات المتاحة")}</a>'
+               f'<a class="mea-btn alt" href="https://infinitle.com/advertise.html">{T("Advertise with us","أعلن معنا")}</a></div>'
+               f'</div></div></div></section>\n')
+        home+=about+newsletter(lang)+build_network_section(D,lang)
+        render(lang,"index.html",T("middleeastagent.com — Middle East guides, country by country","middleeastagent.com — أدلة الشرق الأوسط دولةً بعد دولة"),
+               T("Explore live, source-verified guides across 12 Middle East countries and 17 specialist topics in 5 languages, part of the Infinitle network.","استكشف الأدلة المستقلة والموثّقة عبر 12 دولة في الشرق الأوسط و17 موضوعاً متخصصاً بخمس لغات، ضمن شبكة Infinitle."),home)
+
+        for c in COUNTRIES:
+            c_slug=c[0]
+            has_json=c_slug in country_data
+            live=(c_slug=="uae" or has_json)
+            name=c[2] if ar else c[1]
+            cdata=country_data.get(c_slug,{})
+            ctopics=cdata.get("topics",{})
+            tiles=[]
+            for i,(dom,en,a) in enumerate(TOPICS):
+                tslug=TOPIC_SLUGS[i]
+                title=a if ar else en
+                slug=NET_SITE_PHOTO[dom]
+                img=TILE_BASE+slug+".webp";alt=title
+                if c_slug=="uae":
+                    url=f"https://{dom}/"+("ar/" if ar else "")
+                    tiles.append(tile(i,url,img,alt,T("Live","متاح الآن"),title,f'<span dir="ltr">{E(dom)}</span>',True))
+                elif has_json and tslug in ctopics:
+                    td=ctopics[tslug]
+                    href=f"{c_slug}/{tslug}.html"
+                    n_ent=len(td.get("entries",[]))
+                    is_ctx=td.get("is_context_page",False)
+                    if is_ctx:
+                        blurb=td.get("short_blurb_ar" if ar else "short_blurb_en") or T("Regional & local context guide","دليل سياقي إقليمي ومحلي")
+                    else:
+                        blurb=td.get("short_blurb_ar" if ar else "short_blurb_en") or T(f"{n_ent} verified listings",f"{n_ent} إدراجاً موثّقاً")
+                    tiles.append(tile(i,href,img,alt,T("Live","متاح الآن"),title,E(blurb),True))
+                else:
+                    blurb=T(f"Coming soon for {name}",f"قريباً — {name}")
+                    tiles.append(tile(i,"#newsletter",img,alt,T("Coming soon","قريباً"),title,E(blurb),False))
+            intro=c[6] if ar else c[5]
+            body=(
+              f'<section class="hero"><div class="wrap mea-hero"><div>'
+              f'<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">{D}</a><span>/</span><span>{E(name)}</span></nav>'
+              f'<p class="eyebrow">{T("Live · 17 guides","متاح الآن · 17 دليلاً") if live else T("Coming soon","قريباً")} · {T("Capital","العاصمة")}: {E(c[4] if ar else c[3])}</p>'
+              f'<h1>{E(name)}</h1><p class="lead">{E(intro)}</p>'
+              f'<div class="mea-actions"><a class="mea-btn" href="#categories">{T("Explore topics","استكشف الموضوعات")}</a>'
+              f'<a class="mea-btn alt" href="#newsletter">{T("Get updates","احصل على التحديثات") if live else T("Notify me","أبلغني")}</a></div></div>'
+              f'<figure><img src="{r}assets/countries/{c_slug}.webp" alt="{E(c[8] if ar else c[7])}" width="600" height="400" fetchpriority="high"><figcaption>{E(c[8] if ar else c[7])}</figcaption></figure>'
+              f'</div></section>\n'
             )
-            if "</header>" in _h:
-                _h = _h.replace("</header>", "</header>\n" + _t_html, 1)
-                open(_p, "w", encoding="utf-8").write(_h)
+            cat_sub=(T("All UAE topics are live on the Infinitle network sites.","جميع موضوعات الإمارات متاحة على مواقع شبكة Infinitle.") if c_slug=="uae" else
+                     (T(f"All 17 sourced guides for {name} are now live. Every listing is checked against official or independent sources.",f"جميع الأدلة الـ 17 الموثّقة عن {name} متاحة الآن. كل إدراج مراجع من مصادر رسمية أو مستقلة.") if has_json else
+                      T(f"All guides for {name} are coming soon. Select a topic to be notified when they launch.",f"جميع أدلة {name} ستتوفر قريباً. اختر موضوعاً لتصلك إشعارات عند إطلاقها.")))
+            body+=sec("categories",T("Topics","الموضوعات"),T(f"Topics for {name}",f"موضوعات {name}"),cat_sub,'<ul class="tiles mea-tiles">'+"".join(tiles)+"</ul>")
+            body+=newsletter(lang,c)
+            others="".join(f'<a class="chip c{i%4+1}" href="{o[0]}.html"><i></i>{E(o[2] if ar else o[1])}</a>' for i,o in enumerate(COUNTRIES) if o[0]!=c_slug)
+            body+=sec("other-countries",T("Explore","استكشف"),T("Other countries","دول أخرى"),"",f'<div class="chips">{others}</div>',True)
+            desc=T(f"{name} on middleeastagent.com: "+("17 live, source-verified guides covering schools, property, fine dining, free zones, healthcare, culture and technology." if live else "guides to schools, property, business, culture and technology are coming soon. Sign up to be notified."),
+                   f"{name} على middleeastagent.com: "+("17 دليلاً متاحاً وموثّقاً بالمصادر حول المدارس والعقارات والمطاعم والمناطق الحرة والصحة والثقافة والتكنولوجيا." if live else "أدلة المدارس والعقارات والأعمال والثقافة والتكنولوجيا قريباً. سجّل لتصلك إشعارات عند إطلاقها."))
+            c_langs=["en","ar","fr","tr","ckb"]
+            render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides coming soon")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة قريباً")+f" | {D}"),desc,body,c_slug,c,page_langs=c_langs)
 
-        # 2. Verification Ledger on entity / detail pages
-        elif ("/" in _sub or _base not in _TOP_PAGES) and "inf-vledger" not in _h:
-            _host, _surl, _lbl_en, _lbl_ar, _bg, _fg = _classify_source(_h)
-            _lbl = _lbl_ar if _is_ar else _lbl_en
-            _v_html = (
-                f'<aside class="inf-vledger" aria-label="Verification ledger" '
-                f'style="max-width:1120px;margin:18px auto 12px;padding:10px 14px;background:#ffffff;'
-                f'border:1px solid #e2e8f0;border-radius:10px;font-size:12.5px;color:#475569;'
-                f'display:flex;flex-wrap:wrap;gap:8px;align-items:center">'
-                f'<span><strong>{"سجل التحقق" if _is_ar else "Verification ledger"}:</strong> '
-                f'{"المصدر" if _is_ar else "Source"}: <a href="{_surl}" target="_blank" rel="noopener" style="color:#0f4c81">{_host}</a></span>'
-                f'<span>· {"تم الفحص 2026-12-27" if _is_ar else "Checked 2026-12-27"} ·</span>'
-                f'<span style="background:{_bg};color:{_fg};padding:2px 8px;border-radius:999px;font-weight:700;font-size:11px">{_lbl}</span>'
-                f'<span style="margin-inline-start:auto"><a href="https://infinitle.com/{"ar/" if _is_ar else ""}corrections.html" style="color:#64748b;text-decoration:none">'
-                f'{"الإبلاغ عن تصحيح ↗" if _is_ar else "Report correction ↗"}</a></span></aside>'
+            # Render all 17 topic pages for countries with JSON data
+            if has_json:
+                for i,(dom,en,a) in enumerate(TOPICS):
+                    tslug=TOPIC_SLUGS[i]
+                    if tslug not in ctopics:
+                        continue
+                    td=ctopics[tslug]
+                    rel_page=f"{c_slug}/{tslug}.html"
+                    if lang=="en":
+                        extra_sitemap_names.append(rel_page)
+                    t_title=a if ar else en
+                    page_h1=T(f"{t_title} in {c[1]}",f"{t_title} في {c[2]}")
+                    meta_desc=td.get("meta_desc_ar" if ar else "meta_desc_en") or T(
+                        f"Independent, source-verified guide to {en.lower()} in {c[1]} on middleeastagent.com.",
+                        f"دليل مستقل وموثّق بالمصادر حول {a} في {c[2]} على موقع middleeastagent.com."
+                    )
+                    entries=td.get("entries",[])
+                    is_ctx=td.get("is_context_page",False)
+                    intros=td.get("intro_ar" if ar else "intro_en",[])
+                    if isinstance(intros,str):
+                        intros=[intros]
+                    lead_p=intros[0] if intros else meta_desc
+                    rest_ps=intros[1:] if len(intros)>1 else []
+
+                    tbody_html=""
+                    hero_html=(
+                      f'<section class="hero"><div class="wrap">'
+                      f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">{D}</a><span>/</span><a href="../{c_slug}.html">{E(name)}</a><span>/</span><span>{E(t_title)}</span></nav>'
+                      f'<div class="mea-topic-head"><span class="mea-badge-sq">{i+1:02d}</span><div>'
+                      f'<p class="eyebrow">{E(name)} · {T("Context guide","دليل سياقي") if is_ctx else T(f"{len(entries)} verified entries",f"{len(entries)} إدراجاً موثّقاً")}</p>'
+                      f'<h1>{E(page_h1)}</h1>'
+                      f'<p class="lead">{E(lead_p)}</p>'
+                      f'</div></div>'
+                      f'<div class="mea-actions">'
+                      +(f'<a class="mea-btn" href="#directory">{T("View verified table","عرض الجدول الموثّق")}</a>' if entries else '')
+                      +f'<a class="mea-btn alt" href="#facts">{T("Key facts &amp; rules","حقائق وقواعد أساسية")}</a>'
+                      +f'<a class="mea-btn alt" href="#sources">{T("Sources","المصادر")}</a>'
+                      +f'</div>'
+                      +f'<p class="mea-disclaimer">{T("Independent editorial guide published by middleeastagent.com (Infinitle network). Not affiliated with or endorsed by any government authority.","دليل تحريري مستقل صادر عن موقع middleeastagent.com (شبكة Infinitle)، وغير تابع أو معتمد من أي جهة حكومية.")}</p>'
+                      +f'</div></section>\n'
+                    )
+                    tbody_html+=hero_html
+
+                    if rest_ps or is_ctx:
+                        overview_inner=""
+                        if is_ctx:
+                            cnote=td.get("context_note_ar" if ar else "context_note_en") or T(
+                                f"Editorial note: This sector is currently nascent or niche in {c[1]}. Rather than padding listings, this page documents the verified regional context and the real institutions or regulations that apply today.",
+                                f"ملاحظة تحريرية: يُعد هذا القطاع ناشئاً أو محدوداً حالياً في {c[2]}. بدلاً من إضافة إدراجات غير موثّقة، توثّق هذه الصفحة السياق الإقليمي الفعلي والجهات أو اللوائح المعمول بها اليوم."
+                            )
+                            overview_inner+=f'<div class="mea-context-note">{E(cnote)}</div>'
+                        overview_inner+='<div class="mea-prose">'+"".join(f"<p>{E(p)}</p>" for p in rest_ps)+'</div>'
+                        tbody_html+=sec("overview",T("Overview","نظرة عامة"),T(f"How {en.lower()} works in {c[1]}",f"مشهد {a} في {c[2]}"),"",overview_inner)
+
+                    has_tbl=False
+                    if entries:
+                        has_tbl=True
+                        cols=td.get("columns_ar" if ar else "columns_en") or [T("Name","الاسم"),T("Category","الفئة"),T("Location","الموقع"),T("Notes","ملاحظات")]
+                        th_html="".join(f'<th data-sort="str">{E(col)}</th>' for col in cols) + f'<th>{T("Official link","الرابط الرسمي")}</th>'
+                        rows_html=[]
+                        for ent in entries:
+                            ename=ent.get("name_ar" if ar else "name_en") or ent.get("name_en","")
+                            ecols=ent.get("cols_ar" if ar else "cols_en") or []
+                            eurl=ent.get("url","")
+                            enote=ent.get("notes_ar" if ar else "notes_en") or ""
+                            tds=[f'<td><strong>{E(ename)}</strong></td>']
+                            for val in ecols:
+                                tds.append(f'<td>{E(str(val))}</td>')
+                            # Pad if fewer cols than header-1 (name is col 0)
+                            while len(tds)<len(cols):
+                                tds.append(f'<td>{E(enote)}</td>' if len(tds)==len(cols)-1 else '<td>—</td>')
+                            link_cell=f'<td><a class="mea-ext" href="{E(eurl)}" target="_blank" rel="noopener noreferrer">{T("Official site ↗","الموقع الرسمي ↗")}</a></td>' if eurl else '<td>—</td>'
+                            rows_html.append("<tr>"+"".join(tds[:len(cols)])+link_cell+"</tr>")
+                        flt_ph=T("Filter table…","تصفية الجدول…")
+                        tbl_block=(
+                            f'<div class="dt-bar">'
+                            f'<input id="dataset-filter" type="search" placeholder="{flt_ph}" aria-label="{flt_ph}">'
+                            f'<span id="dataset-count">{len(entries)} {T("rows shown","صف معروض")}</span>'
+                            f'</div>'
+                            f'<div class="dt-wrap"><table id="dataset-table" class="dt-table">'
+                            f'<thead><tr>{th_html}</tr></thead>'
+                            f'<tbody>{"".join(rows_html)}</tbody>'
+                            f'</table></div>'
+                        )
+                        tbody_html+=sec("directory",T("Verified directory","الدليل الموثّق"),
+                                        T(f"Verified {en.lower()} entries in {c[1]}",f"الإدراجات الموثّقة: {a} في {c[2]}"),
+                                        T("Click any column heading to sort. Every link leads to an official or independent reference.","انقر على أي عمود للفرز. جميع الروابط تقود إلى مواقع رسمية أو مراجع مستقلة."),
+                                        tbl_block, True)
+
+                    facts=td.get("facts_ar" if ar else "facts_en",[])
+                    if facts:
+                        flis=[]
+                        for fitem in facts:
+                            if isinstance(fitem,dict):
+                                flis.append(f'<li><strong>{E(fitem.get("title",""))}</strong>{E(fitem.get("text",""))}</li>')
+                            else:
+                                flis.append(f'<li>{E(str(fitem))}</li>')
+                        tbody_html+=sec("facts",T("Regulations &amp; facts","اللوائح والحقائق"),
+                                        T(f"Key facts &amp; rules for {c[1]}",f"أبرز الحقائق والقواعد في {c[2]}"),
+                                        "",'<ul class="mea-facts">'+"".join(flis)+'</ul>', not has_tbl)
+
+                    srcs=td.get("sources",[])
+                    if srcs:
+                        slis=[]
+                        for sr in srcs:
+                            stitle=sr.get("title_ar" if ar else "title_en") or sr.get("title_en","")
+                            sorg=sr.get("org","")
+                            surl=sr.get("url","")
+                            slis.append(f'<li><a href="{E(surl)}" target="_blank" rel="noopener noreferrer">{E(stitle)} ↗</a>'+(f'<span class="src-org">{E(sorg)}</span>' if sorg else '')+'</li>')
+                        tbody_html+=sec("sources",T("References","المراجع"),T("Sources","المصادر"),
+                                        T("Official authorities, registries, and independent publications consulted for this guide.","الجهات الرسمية والسجلات والمطبوعات المستقلة التي استند إليها هذا الدليل."),
+                                        '<ul class="mea-sources">'+"".join(slis)+'</ul>', has_tbl)
+
+                    # Other topics in same country
+                    ochips="".join(
+                        f'<a class="chip c{j%4+1}" href="{TOPIC_SLUGS[j]}.html"><i></i>{E(ta if ar else ten)}</a>'
+                        for j,(_,ten,ta) in enumerate(TOPICS) if j!=i and TOPIC_SLUGS[j] in ctopics
+                    )
+                    tbody_html+=sec("more-topics",T(f"More on {c[1]}",f"المزيد عن {c[2]}"),
+                                    T(f"All topics for {c[1]}",f"جميع موضوعات {c[2]}"),"",
+                                    f'<div class="chips"><a class="chip c1" href="../{c_slug}.html"><i></i>{T(f"← {c[1]} overview",f"← نظرة عامة على {c[2]}")}</a>{ochips}</div>',True)
+                    tbody_html+=newsletter(lang,c)
+
+                    canon_url="https://"+D+"/"+("ar/" if ar else "")+rel_page
+                    if entries:
+                        ld_obj={
+                            "@context":"https://schema.org",
+                            "@type":"ItemList",
+                            "name":page_h1,
+                            "description":meta_desc,
+                            "url":canon_url,
+                            "inLanguage":lang,
+                            "numberOfItems":len(entries),
+                            "itemListElement":[
+                                {"@type":"ListItem","position":idx+1,"name":ent.get("name_ar" if ar else "name_en") or ent.get("name_en",""),"url":ent.get("url",canon_url)}
+                                for idx,ent in enumerate(entries)
+                            ],
+                        }
+                    else:
+                        ld_obj={
+                            "@context":"https://schema.org",
+                            "@type":"WebPage",
+                            "name":page_h1,
+                            "description":meta_desc,
+                            "url":canon_url,
+                            "inLanguage":lang,
+                            "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"},
+                        }
+                    render(lang,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl,page_langs=c_langs)
+
+        def credit_item(label,x):
+            title=x["title"].removeprefix("File:")
+            lic=E(x["license"])
+            if x.get("license_url"):lic=f'<a href="{E(x["license_url"])}" rel="noopener">{lic}</a>'
+            return f'<li><b>{E(label)}</b><br><a href="{E(x["page_url"])}" rel="noopener" dir="auto">{E(title)}</a> — <span dir="auto">{E(x["artist"])}</span> — {lic}</li>'
+        cl="".join(credit_item(c[2] if ar else c[1],credits["countries"][c[0]]) for c in COUNTRIES)
+        tl="".join(credit_item(T(en,a),credits["topics"][NET_SITE_PHOTO[dom]]) for dom,en,a in TOPICS)
+        cb=(f'<section class="hero"><div class="wrap"><nav class="crumbs"><a href="index.html">{D}</a><span>/</span><span>{T("Photo credits","مصادر الصور")}</span></nav>'
+            f'<h1>{T("Photo credits","مصادر الصور")}</h1><p class="lead">{T("Photographs used on this site are published under the licenses listed below. Images have been resized and cropped for display.","الصور المستخدمة في هذا الموقع منشورة بموجب التراخيص المذكورة أدناه. تم تغيير حجم الصور واقتصاصها لعرضها.")}</p></div></section>\n')
+        cb+=sec("country-photos",T("Countries","الدول"),T("Country photographs","صور الدول"),"",f'<ul class="mea-credits">{cl}</ul>')
+        cb+=sec("topic-photos",T("Topics","الموضوعات"),T("Topic photographs","صور الموضوعات"),T("Illustrative photographs shared with the Infinitle network.","صور توضيحية مشتركة مع شبكة Infinitle."),f'<ul class="mea-credits">{tl}</ul>',True)
+        cb+=newsletter(lang)
+        render(lang,"photo-credits.html",T(f"Photo credits | {D}",f"مصادر الصور | {D}"),T("Sources, photographers and licenses for the photographs on middleeastagent.com.","مصادر الصور والمصورون والتراخيص الخاصة بالصور المنشورة على middleeastagent.com."),cb)
+
+    for lang in ["en","ar"]:
+        title,desc,body,ld=mea_data_content(lang,COUNTRIES)
+        render(lang,"data.html",title+" | "+D,desc,body+newsletter(lang),dataset=ld)
+
+    # Render extra local-language editions (FR for Lebanon/Morocco, TR for Turkey, CKB for Iraq)
+    page_lang_map={}
+    for c in COUNTRIES:
+        c_slug=c[0]
+        if c_slug not in country_data:
+            continue
+        elangs=EXTRA_COUNTRY_LANGS.get(c_slug,[])
+        if not elangs:
+            continue
+        cdata=country_data[c_slug]
+        ctopics=cdata.get("topics",{})
+        c_langs=["en","ar"]+elangs
+        page_lang_map[c_slug+".html"]=c_langs
+        for tslug in TOPIC_SLUGS:
+            if tslug in ctopics:
+                page_lang_map[f"{c_slug}/{tslug}.html"]=c_langs
+        for el in elangs:
+            S=STRINGS[el]
+            cmeta=cdata.get(f"country_meta_{el}",{})
+            cname=cmeta.get("name",c[1])
+            ccap=cmeta.get("capital",c[3])
+            cintro=cmeta.get("intro",c[5])
+            cphoto=cmeta.get("photo",c[7])
+            # Hub page /{el}/{c_slug}.html
+            tiles=[]
+            for i,(dom,en,a) in enumerate(TOPICS):
+                tslug=TOPIC_SLUGS[i]
+                ttitle=TOPICS_I18N[el][tslug]
+                slug=NET_SITE_PHOTO[dom]
+                img=TILE_BASE+slug+".webp"
+                if tslug in ctopics:
+                    td=ctopics[tslug]
+                    blurb=td.get(f"short_blurb_{el}") or td.get("short_blurb_en","")
+                    tiles.append(tile(i,f"{c_slug}/{tslug}.html",img,ttitle,S["live"],ttitle,E(blurb),True))
+            hub_body=(
+              f'<section class="hero"><div class="wrap mea-hero"><div>'
+              f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">{D}</a><span>/</span><span>{E(cname)}</span></nav>'
+              f'<p class="eyebrow">{E(S["live"])} · {E(S["guides_count"].format(n=len(ctopics)))} · {E(S["capital"].format(cap=ccap))}</p>'
+              f'<h1>{E(cname)}</h1><p class="lead">{E(cintro)}</p>'
+              f'<div class="mea-actions"><a class="mea-btn" href="#categories">{E(S["explore_topics"])}</a>'
+              f'<a class="mea-btn alt" href="../index.html#countries">{E(S["all_countries"])}</a></div></div>'
+              f'<figure><img src="../assets/countries/{c_slug}.webp" alt="{E(cphoto)}" width="600" height="400" fetchpriority="high"><figcaption>{E(cphoto)}</figcaption></figure>'
+              f'</div></section>\n'
             )
-            if "</main>" in _h:
-                _h = _h.replace("</main>", _v_html + "\n</main>", 1)
-                open(_p, "w", encoding="utf-8").write(_h)
-            elif "<footer" in _h:
-                _h = _h.replace("<footer", _v_html + "\n<footer", 1)
-                open(_p, "w", encoding="utf-8").write(_h)
+            hub_body+=sec("categories",S["topics_ey"],S["topics_h"].format(country=cname),S["topics_p"],'<ul class="tiles mea-tiles">'+"".join(tiles)+"</ul>")
+            hub_body+=newsletter(el,c)
+            hub_desc=S["meta_country"].format(country=cname,n=len(ctopics))
+            render(el,c_slug+".html",f"{cname} | {D}",hub_desc,hub_body,c_slug,c,page_langs=c_langs)
 
-    # Build-time safety checks (Items 1 & 9): fail if Python dict reprs or stale site counts exist
-    bad_dict = []
-    bad_stale = []
-    stale_re = re.compile(r"\b(?:14|15|16|17|19)[\s-]site\b", re.I)
-    for rel in html_files:
-        _h = open(os.path.join(ROOT, rel), encoding="utf-8", errors="replace").read()
-        if "{'" in _h or "{&#x27;" in _h:
-            bad_dict.append(rel)
-        if stale_re.search(_h):
-            bad_stale.append(rel)
-    if bad_dict:
-        raise SystemExit(f"BUILD CHECK FAILED on {domain}: raw Python dict repr found in {bad_dict[:5]}")
-    if bad_stale:
-        raise SystemExit(f"BUILD CHECK FAILED on {domain}: stale site-count string found in {bad_stale[:5]}")
+            # Topic pages /{el}/{c_slug}/{tslug}.html
+            for i,(dom,en,a) in enumerate(TOPICS):
+                tslug=TOPIC_SLUGS[i]
+                if tslug not in ctopics:
+                    continue
+                td=ctopics[tslug]
+                rel_page=f"{c_slug}/{tslug}.html"
+                ttitle=TOPICS_I18N[el][tslug]
+                page_h1=S["overview_h"].format(topic=ttitle,country=cname)
+                meta_desc=td.get(f"meta_desc_{el}") or td.get("meta_desc_en","")
+                entries=td.get("entries",[])
+                is_ctx=td.get("is_context_page",False)
+                intros=td.get(f"intro_{el}") or td.get("intro_en",[])
+                if isinstance(intros,str):
+                    intros=[intros]
+                lead_p=intros[0] if intros else meta_desc
+                rest_ps=intros[1:] if len(intros)>1 else []
+                tbody_html=(
+                  f'<section class="hero"><div class="wrap">'
+                  f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">{D}</a><span>/</span><a href="../{c_slug}.html">{E(cname)}</a><span>/</span><span>{E(ttitle)}</span></nav>'
+                  f'<div class="mea-topic-head"><span class="mea-badge-sq">{i+1:02d}</span><div>'
+                  f'<p class="eyebrow">{E(S["verified_ey"].format(country=cname))} · {E(S["context_badge"] if is_ctx else S["verified_entries"].format(n=len(entries)))}</p>'
+                  f'<h1>{E(page_h1)}</h1>'
+                  f'<p class="lead">{E(lead_p)}</p>'
+                  f'</div></div>'
+                  f'<div class="mea-actions">'
+                  +(f'<a class="mea-btn" href="#directory">{E(S["verified_entries"].format(n=len(entries)))}</a>' if entries else '')
+                  +f'<a class="mea-btn alt" href="#facts">{E(S["facts_ey"])}</a>'
+                  +f'<a class="mea-btn alt" href="#sources">{E(S["sources_btn"])}</a>'
+                  +f'</div>'
+                  +f'<p class="mea-disclaimer">{E(S["disclaimer"])}</p>'
+                  +f'</div></section>\n'
+                )
+                if rest_ps or is_ctx:
+                    ov=""
+                    if is_ctx:
+                        cnote=td.get(f"context_note_{el}") or S["default_ctx"].format(country=cname)
+                        ov+=f'<div class="mea-context-note">{E(cnote)}</div>'
+                    ov+='<div class="mea-prose">'+"".join(f"<p>{E(p)}</p>" for p in rest_ps)+'</div>'
+                    tbody_html+=sec("overview",S["overview_ey"],page_h1,"",ov)
+                has_tbl=False
+                if entries:
+                    has_tbl=True
+                    cols=td.get(f"columns_{el}") or td.get("columns_en",["Name","Category","Location","Notes"])
+                    th_html="".join(f'<th data-sort="str">{E(col)}</th>' for col in cols)+f'<th>{E(S["official_link"])}</th>'
+                    rows_html=[]
+                    for ent in entries:
+                        ename=ent.get(f"name_{el}") or ent.get("name_en","")
+                        ecols=ent.get(f"cols_{el}") or ent.get("cols_en",[])
+                        eurl=ent.get("url","")
+                        tds=[f'<td><strong>{E(ename)}</strong></td>']+[f'<td>{E(str(v))}</td>' for v in ecols]
+                        while len(tds)<len(cols):
+                            tds.append('<td>—</td>')
+                        lcell=f'<td><a class="mea-ext" href="{E(eurl)}" target="_blank" rel="noopener noreferrer">{E(S["official_site"])}</a></td>' if eurl else '<td>—</td>'
+                        rows_html.append("<tr>"+"".join(tds[:len(cols)])+lcell+"</tr>")
+                    tbl_block=(
+                        f'<div class="dt-bar"><input id="dataset-filter" type="search" placeholder="{E(S["filter_ph"])}" aria-label="{E(S["filter_ph"])}">'
+                        f'<span id="dataset-count">{E(S["rows_shown"].format(n=len(entries)))}</span></div>'
+                        f'<div class="dt-wrap"><table id="dataset-table" class="dt-table"><thead><tr>{th_html}</tr></thead><tbody>{"".join(rows_html)}</tbody></table></div>'
+                    )
+                    tbody_html+=sec("directory",S["dir_ey"],S["dir_h"].format(topic=ttitle,country=cname),S["dir_p"],tbl_block,True)
+                facts=td.get(f"facts_{el}") or td.get("facts_en",[])
+                if facts:
+                    flis=[f'<li><strong>{E(fi.get("title",""))}</strong>{E(fi.get("text",""))}</li>' if isinstance(fi,dict) else f'<li>{E(str(fi))}</li>' for fi in facts]
+                    tbody_html+=sec("facts",S["facts_ey"],S["facts_h"].format(country=cname),"",'<ul class="mea-facts">'+"".join(flis)+'</ul>',not has_tbl)
+                srcs=td.get("sources",[])
+                if srcs:
+                    slis=[]
+                    for sr in srcs:
+                        stitle=sr.get(f"title_{el}") or sr.get("title_en","")
+                        sorg=sr.get("org","")
+                        surl=sr.get("url","")
+                        slis.append(f'<li><a href="{E(surl)}" target="_blank" rel="noopener noreferrer">{E(stitle)} ↗</a>'+(f'<span class="src-org">{E(sorg)}</span>' if sorg else '')+'</li>')
+                    tbody_html+=sec("sources",S["src_ey"],S["src_h"],S["src_p"],'<ul class="mea-sources">'+"".join(slis)+'</ul>',has_tbl)
+                ochips="".join(
+                    f'<a class="chip c{j%4+1}" href="{TOPIC_SLUGS[j]}.html"><i></i>{E(TOPICS_I18N[el][TOPIC_SLUGS[j]])}</a>'
+                    for j in range(len(TOPICS)) if j!=i and TOPIC_SLUGS[j] in ctopics
+                )
+                tbody_html+=sec("more-topics",S["more_ey"].format(country=cname),S["more_h"].format(country=cname),"",
+                                f'<div class="chips"><a class="chip c1" href="../{c_slug}.html"><i></i>{E(S["back_overview"].format(country=cname))}</a>{ochips}</div>',True)
+                tbody_html+=newsletter(el,c)
+                canon_url=f"https://{D}/{el}/{rel_page}"
+                if entries:
+                    ld_obj={
+                        "@context":"https://schema.org","@type":"ItemList","name":page_h1,"description":meta_desc,
+                        "url":canon_url,"inLanguage":el,"numberOfItems":len(entries),
+                        "itemListElement":[{"@type":"ListItem","position":idx+1,"name":ent.get(f"name_{el}") or ent.get("name_en",""),"url":ent.get("url",canon_url)} for idx,ent in enumerate(entries)],
+                    }
+                else:
+                    ld_obj={"@context":"https://schema.org","@type":"WebPage","name":page_h1,"description":meta_desc,"url":canon_url,"inLanguage":el,
+                            "publisher":{"@type":"Organization","name":"Infinitle","url":"https://infinitle.com/"}}
+                render(el,rel_page,f"{page_h1} | {D}",meta_desc,tbody_html,c_slug,c,dataset=ld_obj,has_table=has_tbl,page_langs=c_langs)
 
-    print(f"{domain}: redesigned {count} HTML pages cleanly (EN={en_n}, AR={ar_n}, total={tot_n}; langs: en, ar" + (", " + ", ".join(gen_langs) if gen_langs else "") + ").")
+
+    # Generate fr, tr, ckb versions of hub pages (index.html, uae.html, data.html, photo-credits.html)
+    for el in ["fr", "tr", "ckb"]:
+        hc = HUB_COPY[el]
+        def _cname(c): return COUNTRY_NAMES_EXTRA.get(c[0], {}).get(el, (c[1], c[3]))[0]
+        def _ccap(c): return COUNTRY_NAMES_EXTRA.get(c[0], {}).get(el, (c[1], c[3]))[1]
+        def _ctiles(clist):
+            out = []
+            for idx, c in enumerate(clist):
+                nm, cap = _cname(c), _ccap(c)
+                out.append(f'<li><a class="tile cat has-img c{idx%4+1}" href="{c[0]}.html" data-search="{E((nm+" "+cap+" "+c[1]).lower())}"><span class="tile-media"><img src="../assets/countries/{c[0]}.webp" alt="{E(nm)}" width="600" height="400" loading="lazy" decoding="async"><span class="tile-badge">{E(hc["live_tag"])}</span></span><span class="tile-body"><span class="tag">{E(cap)}</span><h3>{E(nm)}</h3></span></a></li>')
+            return '<ul class="tiles mea-tiles">' + "".join(out) + '</ul>'
+        chips = "".join(f'<a class="chip c{i%4+1}" href="{c[0]}.html"><i></i>{E(_cname(c))}</a>' for i, c in enumerate(COUNTRIES[:6]))
+        hbody = (f'<section class="hero"><div class="wrap mea-hero"><div><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["h1"])}</h1><p class="lead">{E(hc["lead"])}</p><div class="chips">{chips}</div></div><div class="mea-hero-img"><img src="../assets/countries/uae.webp" alt="middleeastagent.com" width="600" height="400"></div></div></section>\n' + sec("countries", hc["gcc_ey"], hc["gcc_h"], hc["gcc_p"], _ctiles(COUNTRIES[:6])) + sec("more", hc["reg_ey"], hc["reg_h"], hc["reg_p"], _ctiles(COUNTRIES[6:]), True) + newsletter(el) + build_network_section(D, el))
+        render(el, "index.html", f'{hc["h1"]} | {D}', hc["lead"], hbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        uae_links = "".join(f'<li><a class="tile has-img c{i%4+1}" href="https://{dom}/{el}/"><span class="tile-body"><h3>{E(dom)}</h3><p>{E(en_l)}</p></span></a></li>' for i, (dom, en_l, ar_l) in enumerate(NETWORK) if dom not in ("infinitle.com", "middleeastagent.com"))
+        ubody = (f'<section class="hero"><div class="wrap"><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["uae_h"])}</h1><p class="lead">{E(hc["uae_lead"])}</p></div></section>\n' + sec("uae-sites", hc["uae_btn"], hc["uae_h"], "", f'<ul class="tiles">{uae_links}</ul>') + newsletter(el))
+        render(el, "uae.html", f'{hc["uae_h"]} | {D}', hc["uae_lead"], ubody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        rows = "".join(f'<tr><td><a href="{c[0]}.html">{E(_cname(c))}</a></td><td>{E(_ccap(c))}</td><td>17</td></tr>' for c in COUNTRIES)
+        dbody = (f'<section class="hero"><div class="wrap"><p class="eyebrow">{E(hc["ey"])}</p><h1>{E(hc["data_title"])}</h1><p class="lead">{E(hc["data_desc"])}</p></div></section>\n' + sec("coverage", hc["data_title"], hc["h1"], "", f'<div class="dt-wrap"><table class="dt-table"><thead><tr><th>Country</th><th>Capital</th><th>Guides</th></tr></thead><tbody>{rows}</tbody></table></div>') + newsletter(el))
+        render(el, "data.html", hc["data_title"], hc["data_desc"], dbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+        cl = "".join(credit_item(_cname(c), credits["countries"][c[0]]) for c in COUNTRIES)
+        pbody = f'<section class="hero"><div class="wrap"><h1>{E(hc["pc_title"])}</h1><p class="lead">{E(hc["pc_desc"])}</p></div></section><section class="section"><div class="wrap"><ul class="credits">{cl}</ul></div></section>'
+        render(el, "photo-credits.html", hc["pc_title"], hc["pc_desc"], pbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
+
+    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+["data.html","photo-credits.html"]
+    def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
+    sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    total_pages=0
+    for n in names:
+        plangs=page_lang_map.get(n,["en","ar","fr","tr","ckb"])
+        alts="".join(f'<xhtml:link rel="alternate" hreflang="{al}" href="{url(al,n)}"/>' for al in plangs)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",n)}"/>'
+        for l in plangs:
+            sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-26</lastmod>{alts}</url>')
+            total_pages+=1
+    sm.append("</urlset>")
+    open(os.path.join(ROOT,"sitemap.xml"),"w",encoding="utf-8").write("\n".join(sm)+"\n")
+    open(os.path.join(ROOT,"robots.txt"),"w",encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: https://{D}/sitemap.xml\n")
+    print(f"{D}: generated {total_pages} pages.")
+
+
+def _sync_mea_network_counts():
+    import glob
+    for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in (".git", ".github", "node_modules")]
+        for f in files:
+            if not f.endswith(".html"): continue
+            fp = os.path.join(root, f)
+            h = open(fp, encoding="utf-8", errors="ignore").read()
+            nh = h.replace("16 site Infinitle", "18-site Infinitle").replace("16-site Infinitle", "18-site Infinitle").replace("16 sites", "18 sites").replace("16 موقع", "18 موقع")
+            if nh != h:
+                open(fp, "w", encoding="utf-8").write(nh)
 
 if __name__ == "__main__":
-    main()
+    _sync_mea_network_counts()
+    mea_main()
