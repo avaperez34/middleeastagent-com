@@ -2247,3 +2247,9 @@ if __name__ == "__main__":
     _sync_mea_network_counts()
     mea_main()
     apply_dataset_licenses(ROOT)
+    import sys as _proof_sys
+    _proof_dir = os.path.join(str(ROOT), ".github", "scripts")
+    if _proof_dir not in _proof_sys.path:
+        _proof_sys.path.insert(0, _proof_dir)
+    from dataset_proof import apply_dataset_proof
+    apply_dataset_proof(ROOT)
