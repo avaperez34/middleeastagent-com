@@ -860,7 +860,7 @@ def build_head(domain, cfg, lang, depth_root, title, seo_extra):
         f'<meta name="theme-color" content="#FFFFFF">\n'
         f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">\n'
         f'<link rel="apple-touch-icon" href="https://infinitle.com/assets/img/apple-touch-icon.png">\n'
-        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css?v=20261226-ml2">\n'
+        + ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">\n' if lang in ("ar", "ckb") else "") + f'<link rel="stylesheet" href="https://infinitle.com/assets/css/infinitle-agent-widget.css?v=20261227-mobile1">\n'
         f'{re.sub(r"<script[^>]*infinitle-agent-widget[^>]*>.*?</script>\s*", "", re.sub(r"<link[^>]*infinitle-agent-widget[^>]*>\s*", "", seo_extra, flags=re.I), flags=re.I | re.S)}\n'
         f'<style>{CSS}\n{tokens}</style>\n'
         f'</head>\n<body>\n'
@@ -2253,3 +2253,5 @@ if __name__ == "__main__":
         _proof_sys.path.insert(0, _proof_dir)
     from dataset_proof import apply_dataset_proof
     apply_dataset_proof(ROOT)
+    from mobile_nav import apply_mobile_nav
+    apply_mobile_nav(ROOT, "middleeastagent.com")
