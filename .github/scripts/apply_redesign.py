@@ -1648,7 +1648,7 @@ def mea_main():
             else:
                 sub=cap
             out.append(tile(i,c[0]+".html",f"{r}assets/countries/{c[0]}.webp",c[8] if ar else c[7],
-                            ("متاح الآن" if ar else "Live") if live else ("قريباً" if ar else "Coming soon"),
+                            ("متاح الآن" if ar else "Live") if live else ("غير متاح" if ar else "Not available"),
                             name,E(sub),live))
         return '<ul class="tiles mea-tiles">'+"".join(out)+"</ul>"
 
@@ -1666,8 +1666,8 @@ def mea_main():
         T=lambda en,a:a if ar else en
         chips="".join(f'<a class="chip c{i%4+1}" href="{c[0]}.html"><i></i>{E(c[2] if ar else c[1])}</a>' for i,c in enumerate(COUNTRIES[:6]))
         ph=T("Find a country…","ابحث عن دولة…")
-        gcc_sub_en=(f"Live now: {', '.join(live_gcc_en)} ({len(live_gcc_en)} of 6 GCC countries). Remaining Gulf guides are coming soon." if len(live_gcc_en)<6 else "All 6 Gulf Cooperation Council countries are now live with 17 sourced guides each.")
-        gcc_sub_ar=(f"متاح الآن: {'، '.join(live_gcc_ar)} ({len(live_gcc_ar)} من 6 دول خليجية). بقية أدلة الخليج ستتوفر قريباً." if len(live_gcc_ar)<6 else "جميع دول مجلس التعاون الخليجي الست متاحة الآن مع 17 دليلاً موثّقاً لكل دولة.")
+        gcc_sub_en=(f"Live now: {', '.join(live_gcc_en)} ({len(live_gcc_en)} of 6 GCC countries). Remaining Gulf guides are not yet published." if len(live_gcc_en)<6 else "All 6 Gulf Cooperation Council countries are now live with 17 sourced guides each.")
+        gcc_sub_ar=(f"متاح الآن: {'، '.join(live_gcc_ar)} ({len(live_gcc_ar)} من 6 دول خليجية). بقية أدلة الخليج غير متاحة بعد." if len(live_gcc_ar)<6 else "جميع دول مجلس التعاون الخليجي الست متاحة الآن مع 17 دليلاً موثّقاً لكل دولة.")
         home=(
           f'<section class="hero"><div class="wrap mea-hero"><div>'
           f'<p class="eyebrow">{T(f"Infinitle network · {n_live_countries} of 12 countries live",f"شبكة Infinitle · {n_live_countries} من 12 دولة متاحة الآن")}</p>'
@@ -1722,13 +1722,13 @@ def mea_main():
                         blurb=td.get("short_blurb_ar" if ar else "short_blurb_en") or T(f"{n_ent} verified listings",f"{n_ent} إدراجاً موثّقاً")
                     tiles.append(tile(i,href,img,alt,T("Live","متاح الآن"),title,E(blurb),True))
                 else:
-                    blurb=T(f"Coming soon for {name}",f"قريباً — {name}")
-                    tiles.append(tile(i,"#newsletter",img,alt,T("Coming soon","قريباً"),title,E(blurb),False))
+                    blurb=T(f"Not yet published for {name}",f"غير متاح بعد — {name}")
+                    tiles.append(tile(i,"#newsletter",img,alt,T("Not available","غير متاح"),title,E(blurb),False))
             intro=c[6] if ar else c[5]
             body=(
               f'<section class="hero"><div class="wrap mea-hero"><div>'
               f'<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">{D}</a><span>/</span><span>{E(name)}</span></nav>'
-              f'<p class="eyebrow">{T("Live · 17 guides","متاح الآن · 17 دليلاً") if live else T("Coming soon","قريباً")} · {T("Capital","العاصمة")}: {E(c[4] if ar else c[3])}</p>'
+              f'<p class="eyebrow">{T("Live · 17 guides","متاح الآن · 17 دليلاً") if live else T("Not yet published","غير متاح بعد")} · {T("Capital","العاصمة")}: {E(c[4] if ar else c[3])}</p>'
               f'<h1>{E(name)}</h1><p class="lead">{E(intro)}</p>'
               f'<div class="mea-actions"><a class="mea-btn" href="#categories">{T("Explore topics","استكشف الموضوعات")}</a>'
               f'<a class="mea-btn alt" href="#newsletter">{T("Get updates","احصل على التحديثات") if live else T("Notify me","أبلغني")}</a></div></div>'
@@ -1737,15 +1737,15 @@ def mea_main():
             )
             cat_sub=(T("All UAE topics are live on the Infinitle network sites.","جميع موضوعات الإمارات متاحة على مواقع شبكة Infinitle.") if c_slug=="uae" else
                      (T(f"All 17 sourced guides for {name} are now live. Every listing is checked against official or independent sources.",f"جميع الأدلة الـ 17 الموثّقة عن {name} متاحة الآن. كل إدراج مراجع من مصادر رسمية أو مستقلة.") if has_json else
-                      T(f"All guides for {name} are coming soon. Select a topic to be notified when they launch.",f"جميع أدلة {name} ستتوفر قريباً. اختر موضوعاً لتصلك إشعارات عند إطلاقها.")))
+                      T(f"Guides for {name} are not yet published. Select a topic to be notified when they launch.",f"أدلة {name} غير متاحة بعد. اختر موضوعاً لتصلك إشعارات عند إطلاقها.")))
             body+=sec("categories",T("Topics","الموضوعات"),T(f"Topics for {name}",f"موضوعات {name}"),cat_sub,'<ul class="tiles mea-tiles">'+"".join(tiles)+"</ul>")
             body+=newsletter(lang,c)
             others="".join(f'<a class="chip c{i%4+1}" href="{o[0]}.html"><i></i>{E(o[2] if ar else o[1])}</a>' for i,o in enumerate(COUNTRIES) if o[0]!=c_slug)
             body+=sec("other-countries",T("Explore","استكشف"),T("Other countries","دول أخرى"),"",f'<div class="chips">{others}</div>',True)
-            desc=T(f"{name} on middleeastagent.com: "+("17 live, source-verified guides covering schools, property, fine dining, free zones, healthcare, culture and technology." if live else "guides to schools, property, business, culture and technology are coming soon. Sign up to be notified."),
-                   f"{name} على middleeastagent.com: "+("17 دليلاً متاحاً وموثّقاً بالمصادر حول المدارس والعقارات والمطاعم والمناطق الحرة والصحة والثقافة والتكنولوجيا." if live else "أدلة المدارس والعقارات والأعمال والثقافة والتكنولوجيا قريباً. سجّل لتصلك إشعارات عند إطلاقها."))
+            desc=T(f"{name} on middleeastagent.com: "+("17 live, source-verified guides covering schools, property, fine dining, free zones, healthcare, culture and technology." if live else "guides to schools, property, business, culture and technology are not yet published. Sign up to be notified."),
+                   f"{name} على middleeastagent.com: "+("17 دليلاً متاحاً وموثّقاً بالمصادر حول المدارس والعقارات والمطاعم والمناطق الحرة والصحة والثقافة والتكنولوجيا." if live else "أدلة المدارس والعقارات والأعمال والثقافة والتكنولوجيا غير متاحة بعد. سجّل لتصلك إشعارات عند إطلاقها."))
             c_langs=["en","ar","fr","tr","ckb"]
-            render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides coming soon")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة قريباً")+f" | {D}"),desc,body,c_slug,c,page_langs=c_langs)
+            render(lang,c_slug+".html",T(f"{name} — "+("live guides" if live else "guides not yet published")+f" | {D}",f"{name} — "+("أدلة متاحة" if live else "أدلة غير متاحة بعد")+f" | {D}"),desc,body,c_slug,c,page_langs=c_langs)
 
             # Render all 17 topic pages for countries with JSON data
             if has_json:
