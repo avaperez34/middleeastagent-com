@@ -2400,6 +2400,19 @@ def finalize_dataset_metadata(root):
                     f.write(updated)
 
 
+def apply_finedining_expand(root):
+    import json as _j
+    p=os.path.join(root,'assets','finedining-expand.json')
+    if not os.path.exists(p): return
+    rows=_j.load(open(p,encoding='utf-8'))
+    for c,rs in rows.items():
+        fp=os.path.join(root,c,'fine-dining.html')
+        if not os.path.exists(fp): continue
+        h=open(fp,encoding='utf-8').read()
+        if '2026-12-29' in h: continue
+        h=h.replace('</tbody>','\n'.join(rs)+'\n</tbody>',1)
+        open(fp,'w',encoding='utf-8').write(h)
+
 if __name__ == "__main__":
     _sync_mea_network_counts()
     mea_main()
@@ -2419,3 +2432,4 @@ if __name__ == "__main__":
     from seo_indexing import apply_seo_indexing
     apply_seo_indexing(ROOT, "middleeastagent.com")
     finalize_dataset_metadata(ROOT)
+    apply_finedining_expand(ROOT)
