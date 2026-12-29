@@ -1691,7 +1691,7 @@ def mea_main():
                f'<div class="mea-actions"><a class="mea-btn" href="uae.html">{T("Explore the live UAE guides","استكشف أدلة الإمارات المتاحة")}</a>'
                f'<a class="mea-btn alt" href="https://infinitle.com/advertise.html">{T("Advertise with us","أعلن معنا")}</a></div>'
                f'</div></div></div></section>\n')
-        home+=about+newsletter(lang)+build_network_section(D,lang)
+        home+=about+'<div id="wa-neighbourhood-map"></div><script src="https://infinitle.com/assets/js/wa-map-widget.js" defer></script>'+newsletter(lang)+build_network_section(D,lang)
         render(lang,"index.html",T("middleeastagent.com — Middle East guides, country by country","middleeastagent.com — أدلة الشرق الأوسط دولةً بعد دولة"),
                T("Explore live, source-verified guides across 12 Middle East countries and 17 specialist topics in 5 languages, part of the Infinitle network.","استكشف الأدلة المستقلة والموثّقة عبر 12 دولة في الشرق الأوسط و17 موضوعاً متخصصاً بخمس لغات، ضمن شبكة Infinitle."),home)
 
