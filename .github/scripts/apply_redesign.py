@@ -1674,10 +1674,12 @@ def mea_main():
           f'<h1>{T("The Middle East, country by country","الشرق الأوسط، دولةً بعد دولة")}</h1>'
           f'<p class="lead">{T("middleeastagent.com brings the independent, source-verified guides of the Infinitle network to the wider Middle East. Explore all 12 live country guides across 17 specialist topics each, in 5 languages.","ينقل موقع middleeastagent.com أدلة شبكة Infinitle المستقلة والموثّقة بالمصادر إلى مختلف دول الشرق الأوسط. استكشف أدلة الدول الـ 12 المتاحة الآن عبر 17 موضوعاً متخصصاً لكل دولة، بخمس لغات.")}</p>'
           f'<form class="search" id="site-search" role="search"><input type="search" placeholder="{ph}" aria-label="{ph}"><button type="submit">{T("Search","بحث")}</button></form>'
+          f'<p style="margin:14px 0 4px"><a href="#reviews-board" style="display:inline-block;background:#1F4E8C;color:#fff;font-weight:700;padding:12px 20px;border-radius:999px;text-decoration:none;font-size:16px">{T("⭐ Verified reviews board","⭐ لوحة التقييمات الموثّقة")}</a></p>'
           f'<div class="chips">{chips}</div></div>'
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
           f'</div></section>\n'
         )
+        home+=open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read().replace('src="assets/reviews-board.js"',f'src="{r}assets/reviews-board.js"')
         home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
                   T(gcc_sub_en,gcc_sub_ar),
                   country_tiles(lang,COUNTRIES[:6]))
@@ -1691,7 +1693,7 @@ def mea_main():
                f'<div class="mea-actions"><a class="mea-btn" href="uae.html">{T("Explore the live UAE guides","استكشف أدلة الإمارات المتاحة")}</a>'
                f'<a class="mea-btn alt" href="https://infinitle.com/advertise.html">{T("Advertise with us","أعلن معنا")}</a></div>'
                f'</div></div></div></section>\n')
-        home+=about+open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read()+'<div id="wa-neighbourhood-map"></div><script src="https://infinitle.com/assets/js/wa-map-widget.js" defer></script>'+newsletter(lang)+build_network_section(D,lang)
+        home+=about+'<div id="wa-neighbourhood-map"></div><script src="https://infinitle.com/assets/js/wa-map-widget.js" defer></script>'+newsletter(lang)+build_network_section(D,lang)
         render(lang,"index.html",T("middleeastagent.com — Middle East guides, country by country","middleeastagent.com — أدلة الشرق الأوسط دولةً بعد دولة"),
                T("Explore live, source-verified guides across 12 Middle East countries and 17 specialist topics in 5 languages, part of the Infinitle network.","استكشف الأدلة المستقلة والموثّقة عبر 12 دولة في الشرق الأوسط و17 موضوعاً متخصصاً بخمس لغات، ضمن شبكة Infinitle."),home)
 
