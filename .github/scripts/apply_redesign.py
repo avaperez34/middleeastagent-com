@@ -1724,6 +1724,7 @@ def mea_main():
                 else:
                     blurb=T(f"Not yet published for {name}",f"غير متاح بعد — {name}")
                     tiles.append(tile(i,"#newsletter",img,alt,T("Not available","غير متاح"),title,E(blurb),False))
+            tiles.append(tile(17,f"{r}{c_slug}-touristic-places.html",f"{r}assets/countries/{c_slug}.webp",T(f"Touristic places in {name}",f"الأماكن السياحية في {name}"),T("Live","متاح الآن"),T("🏛 Touristic places","🏛 الأماكن السياحية"),E(T(f"Verified places to visit in {name}",f"أماكن موثّقة للزيارة في {name}")),True))
             intro=c[6] if ar else c[5]
             body=(
               f'<section class="hero"><div class="wrap mea-hero"><div>'
@@ -1731,6 +1732,7 @@ def mea_main():
               f'<p class="eyebrow">{T("Live · 17 guides","متاح الآن · 17 دليلاً") if live else T("Not yet published","غير متاح بعد")} · {T("Capital","العاصمة")}: {E(c[4] if ar else c[3])}</p>'
               f'<h1>{E(name)}</h1><p class="lead">{E(intro)}</p>'
               f'<div class="mea-actions"><a class="mea-btn" href="#categories">{T("Explore topics","استكشف الموضوعات")}</a>'
+              f'<a class="mea-btn" href="{r}{c_slug}-touristic-places.html">🏛 {T("Touristic places","الأماكن السياحية")}</a>'
               f'<a class="mea-btn alt" href="#newsletter">{T("Get updates","احصل على التحديثات") if live else T("Notify me","أبلغني")}</a></div></div>'
               f'<figure><img src="{r}assets/countries/{c_slug}.webp" alt="{E(c[8] if ar else c[7])}" width="600" height="400" fetchpriority="high"><figcaption>{E(c[8] if ar else c[7])}</figcaption></figure>'
               f'</div></section>\n'
@@ -1949,12 +1951,14 @@ def mea_main():
                     td=ctopics[tslug]
                     blurb=td.get(f"short_blurb_{el}") or td.get("short_blurb_en","")
                     tiles.append(tile(i,f"{c_slug}/{tslug}.html",img,ttitle,S["live"],ttitle,E(blurb),True))
+            tiles.append(tile(17,f"../{c_slug}-touristic-places.html",f"../assets/countries/{c_slug}.webp",cname,S["live"],"🏛 "+{"fr":"Lieux touristiques","tr":"Turistik yerler","ckb":"شوێنە گەشتیارییەکان"}.get(el,"Touristic places"),E(cname),True))
             hub_body=(
               f'<section class="hero"><div class="wrap mea-hero"><div>'
               f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">{D}</a><span>/</span><span>{E(cname)}</span></nav>'
               f'<p class="eyebrow">{E(S["live"])} · {E(S["guides_count"].format(n=len(ctopics)))} · {E(S["capital"].format(cap=ccap))}</p>'
               f'<h1>{E(cname)}</h1><p class="lead">{E(cintro)}</p>'
               f'<div class="mea-actions"><a class="mea-btn" href="#categories">{E(S["explore_topics"])}</a>'
+              f'<a class="mea-btn" href="../{c_slug}-touristic-places.html">🏛 {E({"fr":"Lieux touristiques","tr":"Turistik yerler","ckb":"شوێنە گەشتیارییەکان"}.get(el,"Touristic places"))}</a>'
               f'<a class="mea-btn alt" href="../index.html#countries">{E(S["all_countries"])}</a></div></div>'
               f'<figure><img src="../assets/countries/{c_slug}.webp" alt="{E(cphoto)}" width="600" height="400" fetchpriority="high"><figcaption>{E(cphoto)}</figcaption></figure>'
               f'</div></section>\n'
