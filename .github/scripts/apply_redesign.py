@@ -2088,7 +2088,10 @@ def mea_main():
         pbody = f'<section class="hero"><div class="wrap"><h1>{E(hc["pc_title"])}</h1><p class="lead">{E(hc["pc_desc"])}</p></div></section><section class="section"><div class="wrap"><ul class="credits">{cl}</ul></div></section>'
         render(el, "photo-credits.html", hc["pc_title"], hc["pc_desc"], pbody, "uae", page_langs=["en","ar","fr","tr","ckb"])
 
-    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+["data.html","photo-credits.html"]
+    touristic_sitemap_names=[c[0]+"-touristic-places.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-touristic-places.html"))]
+    for _tp in touristic_sitemap_names:
+        page_lang_map[_tp]=["en"]
+    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+touristic_sitemap_names+["data.html","photo-credits.html"]
     def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     total_pages=0
@@ -2413,6 +2416,57 @@ def apply_finedining_expand(root):
         h=h.replace('</tbody>','\n'.join(rs)+'\n</tbody>',1)
         open(fp,'w',encoding='utf-8').write(h)
 
+AR_CITY = {
+ "Kuwait City":"مدينة الكويت","Muscat":"مسقط","Doha":"الدوحة","Manama":"المنامة","Amman":"عمّان","Baghdad":"بغداد","Erbil":"أربيل","Istanbul":"إسطنبول","Riyadh":"الرياض","Beirut":"بيروت","Cairo":"القاهرة","Marrakech":"مراكش","Al Khobar":"الخبر","Jeddah":"جدة","El Gouna":"الجونة","Broumana":"برمانا","Essaouira":"الصويرة","AlUla":"العلا","Sohar":"صحار","Adliya":"العدلية","Juffair":"الجفير","Riffa":"الرفاع","Giza":"الجيزة","Sheikh Zayed City":"مدينة الشيخ زايد","Hurghada":"الغردقة","Alexandria":"الإسكندرية","Madaba":"مادبا","Dead Sea":"البحر الميت","Jerash":"جرش","Tripoli":"طرابلس","Antelias":"أنطلياس","Batroun":"البترون","Sulaymaniyah":"السليمانية","Duhok":"دهوك","Bodrum":"بودروم","Urla":"أورلا","Casablanca":"الدار البيضاء","Fes":"فاس",
+}
+AR_CUISINE = {
+ "Italian":"إيطالي","Lebanese":"لبناني","Japanese":"ياباني","International":"عالمي","Indian":"هندي","Contemporary":"معاصر","Seafood":"مأكولات بحرية","Chinese":"صيني","Moroccan":"مغربي","Mediterranean":"متوسطي","Regional":"إقليمي","Latin American":"أمريكي لاتيني","Peruvian":"بيروفي","Steakhouse":"ستيك هاوس","Greek":"يوناني","Italian fine dining":"إيطالي راقٍ","Modern Turkish":"تركي حديث","Greek-Mediterranean":"يوناني متوسطي","French-Mediterranean":"فرنسي متوسطي","Persian":"فارسي","Japanese fusion":"ياباني مدمج","Fine dining":"مطعم راقٍ","Mexican":"مكسيكي","Middle Eastern":"شرق أوسطي","Restaurant":"مطعم","Iraqi":"عراقي","Turkish":"تركي","Japanese; Peruvian":"ياباني؛ بيروفي","Grill":"مشويات","Modern Cantonese":"كانتوني حديث","French brasserie":"براسيري فرنسي","International steakhouse":"ستيك هاوس عالمي","Mediterranean fusion":"متوسطي مدمج","Japanese izakaya":"إيزاكايا ياباني","Contemporary grill":"مشويات معاصرة","French steakhouse":"ستيك هاوس فرنسي","Turkish; Steak House":"تركي؛ ستيك هاوس","Kuwaiti contemporary":"كويتي معاصر","Indian; Thai; Seafood":"هندي؛ تايلاندي؛ مأكولات بحرية","Mediterranean; Lebanese":"متوسطي؛ لبناني","Barbecue steakhouse":"ستيك هاوس ومشاوي","Omani":"عُماني","Thai":"تايلاندي","Polynesian":"بولينيزي","Japanese-Peruvian":"ياباني-بيروفي","Japanese; Korean":"ياباني؛ كوري","Japanese; Sushi; Teppanyaki":"ياباني؛ سوشي؛ تيبانياكي","Modern Indian":"هندي حديث","American; French; Italian":"أمريكي؛ فرنسي؛ إيطالي","Japanese robatayaki":"ياباني روباتاياكي","Mediterranean, seafood":"متوسطي، مأكولات بحرية","Steak house":"ستيك هاوس","Japanese-Peruvian Nikkei":"نيكاي (ياباني-بيروفي)","Seafood, mediterranean":"مأكولات بحرية، متوسطي","Lebanese, bar and grill":"لبناني، بار ومشاوي","Cocktail bar / dining":"بار كوكتيل ومطعم","Levantine rooftop dining":"مطعم شامي على السطح","French":"فرنسي","Modern Lebanese":"لبناني حديث","Lebanese / Levantine":"لبناني / شامي","European brasserie / steakhouse":"براسيري أوروبي / ستيك هاوس","French-Italian-Californian brasserie":"براسيري فرنسي-إيطالي-كاليفورني","Levantine / Middle Eastern":"شامي / شرق أوسطي","Asian / Japanese":"آسيوي / ياباني","International, regional":"عالمي، إقليمي","Rooftop grill":"مشويات على السطح","Modern Levantine":"شامي حديث","Armenian-Lebanese":"أرمني-لبناني","French fine dining":"فرنسي راقٍ","German":"ألماني","Lebanese, seafood":"لبناني، مأكولات بحرية","Lebanese / Armenian":"لبناني / أرمني","Armenian-Lebanese fine dining":"أرمني-لبناني راقٍ","Italian, american":"إيطالي، أمريكي","Lebanese, arab":"لبناني، عربي","Elegant dining":"مطعم أنيق","Steakhouse; Middle Eastern":"ستيك هاوس؛ شرق أوسطي","Premium dining":"مطعم فاخر","Lebanese; Arab":"لبناني؛ عربي","Yemeni mandi":"مندي يمني","Syrian":"سوري","Italian-Japanese":"إيطالي-ياباني","International fine dining":"عالمي راقٍ","International and regional":"عالمي وإقليمي","Eastern; Syrian; Kurdish":"شرقي؛ سوري؛ كردي","International and seafood":"عالمي ومأكولات بحرية","Fusion fine dining":"مطعم راقٍ مدمج","Fusion rooftop":"مطعم مدمج على السطح","Mediterranean and Asian":"متوسطي وآسيوي","Modern European / Turkish":"أوروبي حديث / تركي","Turkish, italian, french":"تركي، إيطالي، فرنسي","Modern Turkish / Mediterranean":"تركي حديث / متوسطي","Greek, turkish":"يوناني، تركي","Mediterranean fine dining":"متوسطي راقٍ","Modern Turkish fine dining":"تركي حديث راقٍ","French, local, moroccan":"فرنسي، محلي، مغربي","Regional, fish":"إقليمي، أسماك","Moroccan, regional":"مغربي، إقليمي",
+}
+
+def ar_expand_row(row):
+    import re as _re
+    def cell(m):
+        return m.group(0)
+    row = row.replace("Verified listing · checked ", "إدراج موثّق · تم التحقق في ")
+    row = row.replace(">Official site ↗<", ">الموقع الرسمي ↗<")
+    row = row.replace(">Source<", ">المصدر<")
+    row = row.replace("No verified website", "لا يوجد موقع موثّق")
+    tds = list(_re.finditer(r"<td>(.*?)</td>", row, _re.S))
+    if len(tds) == 5:
+        cui = tds[2].group(1)
+        city = tds[3].group(1)
+        new_cui = AR_CUISINE.get(cui, cui)
+        new_city = AR_CITY.get(city, city)
+        # replace from the right so offsets stay valid
+        row = row[:tds[3].start(1)] + new_city + row[tds[3].end(1):]
+        row = row[:tds[2].start(1)] + new_cui + row[tds[2].end(1):]
+    return row
+
+def apply_finedining_expand_ar(root):
+    import json as _j
+    p=os.path.join(root,'assets','finedining-expand.json')
+    if not os.path.exists(p): return
+    rows=_j.load(open(p,encoding='utf-8'))
+    for c,rs in rows.items():
+        fp=os.path.join(root,'ar',c,'fine-dining.html')
+        if not os.path.exists(fp): continue
+        h=open(fp,encoding='utf-8').read()
+        if '2026-12-29' in h: continue
+        h=h.replace('</tbody>','\n'.join(ar_expand_row(r) for r in rs)+'\n</tbody>',1)
+        open(fp,'w',encoding='utf-8').write(h)
+
+def apply_touristic_analytics(root):
+    import glob as _g
+    gid='G-PNY8SHN97G'
+    snip=('<head>\n<!-- Google tag (gtag.js) -->\n'
+          '<script async src="https://www.googletagmanager.com/gtag/js?id='+gid+'"></script>\n'
+          '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\''+gid+'\');</script>')
+    for fp in sorted(_g.glob(os.path.join(root,'*-touristic-places.html'))+ _g.glob(os.path.join(root,'*','*-touristic-places.html'))):
+        h=open(fp,encoding='utf-8').read()
+        if gid in h or '<head>' not in h: continue
+        h=h.replace('<head>',snip,1)
+        open(fp,'w',encoding='utf-8').write(h)
+
 if __name__ == "__main__":
     _sync_mea_network_counts()
     mea_main()
@@ -2433,3 +2487,5 @@ if __name__ == "__main__":
     apply_seo_indexing(ROOT, "middleeastagent.com")
     finalize_dataset_metadata(ROOT)
     apply_finedining_expand(ROOT)
+    apply_finedining_expand_ar(ROOT)
+    apply_touristic_analytics(ROOT)
