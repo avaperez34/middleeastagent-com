@@ -9,8 +9,8 @@
   },
   "topics": {
     "local-heritage": {
-      "short_blurb_en": "10 flagship heritage sites & museums · 22 UNESCO World Heritage Sites including Istanbul, Cappadocia, Ephesus & Göbekli Tepe",
-      "short_blurb_ar": "10 مواقع تراثية ومتاحف بارزة · 22 موقعاً لليونسكو منها إسطنبول وكبادوكيا وأفسس وغوبيكلي تيبي",
+      "short_blurb_en": "8 flagship heritage sites & museums · 22 UNESCO World Heritage Sites including Istanbul, Cappadocia, Ephesus & Göbekli Tepe",
+      "short_blurb_ar": "8 مواقع تراثية ومتاحف بارزة · 22 موقعاً لليونسكو منها إسطنبول وكبادوكيا وأفسس وغوبيكلي تيبي",
       "short_blurb_tr": "10 öne çıkan miras alanı ve müze · İstanbul, Kapadokya, Efes ve Göbekli Tepe dâhil 22 UNESCO alanı",
       "meta_desc_en": "Verified guide to Türkiye's heritage and museums: highlights from its 22 UNESCO World Heritage Sites (Historic Areas of Istanbul, Cappadocia, Ephesus, Göbekli Tepe, Pamukkale, Troy, Sardis) plus Topkapı Palace and Istanbul Modern.",
       "meta_desc_ar": "دليل موثّق لتراث تركيا ومتاحفها: أبرز مواقع التراث العالمي الـ 22 لليونسكو (إسطنبول التاريخية، كبادوكيا، أفسس، غوبيكلي تيبي، باموق قلعة وطروادة) وقصر طوب قابي.",
@@ -1013,8 +1013,8 @@
       ]
     },
     "fine-dining": {
-      "short_blurb_en": "8 MICHELIN-starred restaurants (2026 Guide) · Two 2-Star (TURK Fatih Tutak & Vino Locale) + Cappadocia's first Star",
-      "short_blurb_ar": "8 مطاعم حاصلة على نجوم ميشلان 2026 · مطعمان بنجمتين (تورك فاتح توتاك وفينو لوكالي) وأول نجمة في كبادوكيا",
+      "short_blurb_en": "22 restaurants · 8 MICHELIN-starred (2026 Guide): Two 2-Star (TURK Fatih Tutak & Vino Locale) + Cappadocia's first Star",
+      "short_blurb_ar": "22 مطعماً · 8 مطاعم حاصلة على نجوم ميشلان 2026: مطعمان بنجمتين (تورك فاتح توتاك وفينو لوكالي) وأول نجمة في كبادوكيا",
       "short_blurb_tr": "8 MICHELIN yıldızlı restoran (2026 Rehberi) · İki 2 Yıldızlı (TURK Fatih Tutak & Vino Locale) + Kapadokya'nın ilk yıldızı",
       "meta_desc_en": "Verified guide to fine dining in Türkiye from the MICHELIN Guide Türkiye 2026: Two-Star TURK Fatih Tutak (Istanbul) and Vino Locale (Izmir), plus One-Star Neolokal, Araf, Revithia (Cappadocia), Mezra Yalıkavak, Mikla, and Teruar Urla.",
       "meta_desc_ar": "دليل موثّق للمطاعم الراقية في تركيا وفق دليل ميشلان تركيا 2026: تورك فاتح توتاك وفينو لوكالي (نجمتان)، نيولوكال، أراف، ريفيثيا (كبادوكيا)، ميزرا ياليكافاك وميكلا.",
@@ -2261,8 +2261,8 @@
       ]
     },
     "old-money-heritage": {
-      "short_blurb_en": "6 historic palaces, museums & grand hotels · Çırağan Palace, Pera Palace (1892), Sakıp Sabancı Museum & Pera Museum",
-      "short_blurb_ar": "6 قصور ومتاحف وفنادق تاريخية · قصر تشيراغان، بيرا بالاس (1892)، متحف صاقب صابانجي ومتحف بيرا",
+      "short_blurb_en": "5 historic palaces, museums & grand hotels · Çırağan Palace, Pera Palace (1892), Sakıp Sabancı Museum & Pera Museum",
+      "short_blurb_ar": "5 قصور ومتاحف وفنادق تاريخية · قصر تشيراغان، بيرا بالاس (1892)، متحف صاقب صابانجي ومتحف بيرا",
       "short_blurb_tr": "6 tarihi saray, müze ve grand otel · Çırağan Sarayı, Pera Palace (1892), Sakıp Sabancı Müzesi ve Pera Müzesi",
       "meta_desc_en": "Verified guide to Türkiye's historic institutions, Bosphorus palaces, and cultural foundations: Çırağan Palace Kempinski, Pera Palace Hotel (1892), Sakıp Sabancı Museum, Pera Museum, and İKSV.",
       "meta_desc_ar": "دليل موثّق للقصور والمؤسسات الثقافية العريقة في تركيا: قصر تشيراغان، فندق بيرا بالاس (1892)، متحف صاقب صابانجي، متحف بيرا ومؤسسة إسطنبول للثقافة والفنون.",
@@ -2535,8 +2535,8 @@
       ]
     },
     "luxury-private-services": {
-      "short_blurb_en": "6 ultra-luxury hotels & superyacht hubs · Four Seasons Bosphorus, Peninsula Istanbul, Mandarin Oriental Bodrum, Amanruya & Yalıkavak Marina",
-      "short_blurb_ar": "6 فنادق فائقة الفخامة ومراسٍ · فورسيزونز البوسفور، بينينسولا إسطنبول، ماندارين أورينتال بودروم ومارينا ياليكافاك",
+      "short_blurb_en": "5 ultra-luxury hotels & superyacht hubs · Four Seasons Bosphorus, Peninsula Istanbul, Mandarin Oriental Bodrum, Amanruya & Yalıkavak Marina",
+      "short_blurb_ar": "5 فنادق فائقة الفخامة ومراسٍ · فورسيزونز البوسفور، بينينسولا إسطنبول، ماندارين أورينتال بودروم ومارينا ياليكافاك",
       "short_blurb_tr": "6 ultra lüks otel ve süperyat marinası · Four Seasons Bosphorus, The Peninsula, Mandarin Oriental Bodrum ve Yalıkavak Marina",
       "meta_desc_en": "Verified guide to luxury hospitality and yachting in Türkiye: The Peninsula Istanbul, Four Seasons Hotel Istanbul at the Bosphorus, Mandarin Oriental Bodrum, Amanruya, and Yalıkavak Marina.",
       "meta_desc_ar": "دليل موثّق للضيافة الفاخرة ومراسي اليخوت في تركيا: بينينسولا إسطنبول، فورسيزونز البوسفور، ماندارين أورينتال بودروم، أمانرويا ومارينا ياليكافاك.",
@@ -2800,8 +2800,8 @@
       ]
     },
     "cities-neighbourhoods": {
-      "short_blurb_en": "7 major cities & regions · Istanbul, Ankara, İzmir, Bodrum, Antalya, Cappadocia & Gaziantep",
-      "short_blurb_ar": "7 مدن ومناطق رئيسية · إسطنبول، أنقرة، إزمير، بودروم، أنطاليا، كبادوكيا وغازي عنتاب",
+      "short_blurb_en": "6 major cities & regions · Istanbul, Ankara, İzmir, Bodrum, Antalya, Cappadocia & Gaziantep",
+      "short_blurb_ar": "6 مدن ومناطق رئيسية · إسطنبول، أنقرة، إزمير، بودروم، أنطاليا، كبادوكيا وغازي عنتاب",
       "short_blurb_tr": "7 büyük şehir ve bölge · İstanbul, Ankara, İzmir, Bodrum, Antalya, Kapadokya ve Gaziantep",
       "meta_desc_en": "Verified guide to Türkiye's key cities and regions: Istanbul (Nişantaşı, Bebek, Kadıköy, Beyoğlu), Ankara, İzmir, Bodrum, Antalya, Cappadocia, and Gaziantep.",
       "meta_desc_ar": "دليل موثّق لأبرز المدن والمناطق التركية: إسطنبول، أنقرة، إزمير، بودروم، أنطاليا، كبادوكيا وغازي عنتاب.",
@@ -3098,8 +3098,8 @@
       ]
     },
     "boutiques-shopping": {
-      "short_blurb_en": "6 iconic retail destinations · İstinyePark, Zorlu Center, Abdi İpekçi (Nişantaşı), Grand Bazaar (1461) & Galataport",
-      "short_blurb_ar": "6 وجهات تسوق بارزة · إستينيا بارك، زورلو سنتر، نيشانتاشي، البازار الكبير (1461) وغلاطة بورت",
+      "short_blurb_en": "4 iconic retail destinations · İstinyePark, Zorlu Center, Abdi İpekçi (Nişantaşı), Grand Bazaar (1461) & Galataport",
+      "short_blurb_ar": "4 وجهات تسوق بارزة · إستينيا بارك، زورلو سنتر، نيشانتاشي، البازار الكبير (1461) وغلاطة بورت",
       "short_blurb_tr": "6 simge alışveriş noktası · İstinyePark, Zorlu Center, Nişantaşı, Kapalıçarşı (1461) ve Galataport",
       "meta_desc_en": "Verified guide to luxury shopping and historic bazaars in Türkiye: İstinyePark, Zorlu Center, Nişantaşı (Abdi İpekçi Street), Galataport Istanbul, and the Grand Bazaar (1461).",
       "meta_desc_ar": "دليل موثّق للتسوق الفاخر والأسواق التاريخية في تركيا: إستينيا بارك، زورلو سنتر، نيشانتاشي، غلاطة بورت والبازار الكبير (1461).",
@@ -3339,8 +3339,8 @@
       ]
     },
     "city-guidelines": {
-      "short_blurb_en": "6 official visitor & transport portals · Türkiye e-Visa, Turkish Airlines, Istanbul Airport, CBRT & TCDD Rail",
-      "short_blurb_ar": "6 بوابات رسمية للزوار والنقل · التأشيرة الإلكترونية، الخطوط التركية، مطار إسطنبول والبنك المركزي",
+      "short_blurb_en": "5 official visitor & transport portals · Türkiye e-Visa, Turkish Airlines, Istanbul Airport, CBRT & TCDD Rail",
+      "short_blurb_ar": "5 بوابات رسمية للزوار والنقل · التأشيرة الإلكترونية، الخطوط التركية، مطار إسطنبول والبنك المركزي",
       "short_blurb_tr": "6 resmi ziyaretçi ve ulaşım portalı · e-Vize, Türk Hava Yolları, İGA İstanbul Havalimanı, TCMB ve TCDD",
       "meta_desc_en": "Verified practical guide to visiting Türkiye: official e-Visa portal (evisa.gov.tr), Turkish Airlines, Istanbul Airport (IST), Central Bank (TRY), Istanbulkart transit, and IMEI phone registration rules.",
       "meta_desc_ar": "دليل عملي موثّق لزيارة تركيا: بوابة التأشيرة الإلكترونية الرسمية، الخطوط الجوية التركية، مطار إسطنبول، البنك المركزي التركي وقواعد تسجيل الهواتف.",
@@ -3616,8 +3616,8 @@
       ]
     },
     "robotics": {
-      "short_blurb_en": "6 leading robotics universities & autonomous-systems leaders · METU, ITU, Koç, Sabancı, Baykar & TÜBİTAK",
-      "short_blurb_ar": "6 جامعات ومراكز رائدة للروبوتات والأنظمة الذاتية · ODTÜ، İTÜ، جامعة كوتش، سابانجي وتوبيتاك",
+      "short_blurb_en": "5 leading robotics universities & autonomous-systems leaders · METU, ITU, Koç, Sabancı, Baykar & TÜBİTAK",
+      "short_blurb_ar": "5 جامعات ومراكز رائدة للروبوتات والأنظمة الذاتية · ODTÜ، İTÜ، جامعة كوتش، سابانجي وتوبيتاك",
       "short_blurb_tr": "6 öncü robotik üniversitesi ve teknoloji kurumu · ODTÜ, İTÜ, Koç, Sabancı, Baykar ve TÜBİTAK",
       "meta_desc_en": "Verified guide to robotics in Türkiye: METU Center for Robotics and AI (ROMER), Istanbul Technical University (ITU), Koç University, Sabancı University, Baykar autonomous systems, and TÜBİTAK.",
       "meta_desc_ar": "دليل موثّق للروبوتات في تركيا: مركز الروبوتات والذكاء الاصطناعي في ODTÜ، جامعة إسطنبول التقنية، جامعة كوتش، سابانجي، بايكار وتوبيتاك.",
@@ -3890,8 +3890,8 @@
       ]
     },
     "embodied-ai": {
-      "short_blurb_en": "Active emerging sector · METU ROMER, Koç KUIS AI Center, Togg mobility & AkınRobotics service/humanoid prototypes",
-      "short_blurb_ar": "قطاع ناشئ نشط · مركز ROMER ومركز KUIS للذكاء الاصطناعي وأبحاث الروبوتات الخدمية والمركبات الذكية",
+      "short_blurb_en": "4 verified hubs · Active emerging sector · METU ROMER, Koç KUIS AI Center, Togg mobility & AkınRobotics service/humanoid prototypes",
+      "short_blurb_ar": "4 مراكز موثّقة · قطاع ناشئ نشط · مركز ROMER ومركز KUIS للذكاء الاصطناعي وأبحاث الروبوتات الخدمية والمركبات الذكية",
       "short_blurb_tr": "Gelişen aktif sektör · ODTÜ ROMER, Koç KUIS AI, Togg mobilite ve AkınRobotics insansı/servis robotları",
       "meta_desc_en": "Verified guide to embodied AI in Türkiye: METU ROMER, Koç University İş Bank AI Center (KUIS AI), Togg connected mobility, and domestic humanoid/service robot builder AkınRobotics.",
       "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي المجسّد في تركيا: مركز ROMER في ODTÜ، مركز KUIS للذكاء الاصطناعي، توغ للتنقل الذكي وشركة أكين روبوتيكس.",
@@ -4345,8 +4345,8 @@
       ]
     },
     "sovereign-ai": {
-      "short_blurb_en": "5 national AI & data pillars · TÜBİTAK BİLGEM & AI Institute, TRUBA Supercomputer, KVKK & Turkcell Data Centers",
-      "short_blurb_ar": "5 ركائز وطنية للذكاء الاصطناعي · معهد الذكاء الاصطناعي في توبيتاك، حاسوب TRUBA الفائق وهيئة حماية البيانات KVKK",
+      "short_blurb_en": "4 national AI & data pillars · TÜBİTAK BİLGEM & AI Institute, TRUBA Supercomputer, KVKK & Turkcell Data Centers",
+      "short_blurb_ar": "4 ركائز وطنية للذكاء الاصطناعي · معهد الذكاء الاصطناعي في توبيتاك، حاسوب TRUBA الفائق وهيئة حماية البيانات KVKK",
       "short_blurb_tr": "5 ulusal YZ ve veri sütunu · TÜBİTAK BİLGEM ve YZ Enstitüsü, TRUBA Süper Bilgisayar, KVKK ve Turkcell Veri Merkezleri",
       "meta_desc_en": "Verified guide to sovereign AI and digital infrastructure in Türkiye: TÜBİTAK Artificial Intelligence Institute, TRUBA National HPC, Personal Data Protection Authority (KVKK), and Turkcell Tier III data centres.",
       "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي والبنية الرقمية في تركيا: معهد توبيتاك للذكاء الاصطناعي، مركز الحوسبة الفائقة TRUBA، هيئة حماية البيانات KVKK ومراكز بيانات توركسيل.",
