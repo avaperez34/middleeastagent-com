@@ -83,6 +83,48 @@ CSS="""
 }
 /* Ghost black */header,.site-header,.inf-mobile-header,.inf-mobile-bar{background:#000!important;color:#fff!important;border-color:#2e2e2e!important}.inf-mobile-panel,.menu-panel{background:#0d0d0d!important;color:#f5f5f5!important;border-color:#3a3a3a!important}.inf-mobile-panel a,.inf-mobile-langs a{color:#f0f0f0!important;border-color:#2e2e2e!important}.inf-mobile-map,.inf-mobile-cta{background:#f5f5f5!important;color:#000!important}
 
+
+/* MEA header overflow fix 2026-12-31 (Perez screenshot): header children
+   (desktop nav + langs row + details.menu + mobile toggle/panel + visible
+   bar) must never render together/run together on phones. Final block in
+   every generator source (design CSS, mobile_nav CSS, VB_CSS and the
+   ghost-black style injected last at deploy) so it wins regardless of
+   which earlier header layer a page carries. Design-only: no href,
+   content, SEO, Analytics or form changes. */
+html,body{overflow-x:clip!important;max-width:100%!important}
+header.site-header,header.inf-mobile-header{background:#000!important;color:#f5f5f5!important;border-bottom:1px solid #2e2e2e!important;max-width:100%!important;box-sizing:border-box!important}
+header.site-header .brand,header.inf-mobile-header .brand{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;color:#fff!important;text-decoration:none!important}
+header.site-header .brand img.ghost-logo,header.inf-mobile-header .brand img.ghost-logo,header.site-header .brand img.brand-logo.ghost-logo{display:block!important;width:40px!important;height:33px!important;flex:0 0 40px!important;object-fit:cover!important;border-radius:9px!important;background:#000!important}
+header.site-header .brand-name,header.inf-mobile-header .brand-name{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;min-width:0!important;color:#fff!important}
+@media(max-width:899.98px){
+ header.site-header>.hd,header.inf-mobile-header>.inf-mobile-bar{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:space-between!important;gap:0!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;margin:0!important;padding:8px 12px!important;overflow:visible!important}
+ /* Desktop duplicates: destinations stay reachable once, via the visible
+    bar (language / For Business / menu) and the hamburger panel. */
+ header.site-header>.hd>nav.nav,header.site-header>.hd>nav.langs,header.site-header>.hd>details.menu,header.inf-mobile-header>.inf-mobile-bar>nav.nav,header.inf-mobile-header>.inf-mobile-bar>nav.langs,header.inf-mobile-header>.inf-mobile-bar>details.menu{display:none!important}
+ header.site-header .brand,header.inf-mobile-header .brand{flex:1 1 auto!important;max-width:calc(100% - 54px)!important;margin:0!important;order:0!important}
+ header.site-header .brand-name,header.inf-mobile-header .brand-name{font-size:clamp(13px,4vw,17px)!important}
+ header.site-header .inf-mobile-toggle,header.inf-mobile-header .inf-mobile-toggle{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 44px!important;width:44px!important;height:44px!important;min-width:44px!important;margin:0 0 0 auto!important;padding:0!important;border:1px solid #454545!important;border-radius:11px!important;background:#111!important;color:#fff!important;cursor:pointer!important;order:1!important;box-sizing:border-box!important}
+ html[dir=rtl] header.site-header .inf-mobile-toggle,html[dir=rtl] header.inf-mobile-header .inf-mobile-toggle{margin:0 auto 0 0!important}
+ header.site-header .inf-mobile-panel,header.inf-mobile-header .inf-mobile-panel{display:none!important;flex:0 0 100%!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;order:3!important;margin:8px 0 0!important;padding:10px 12px 14px!important;background:#0d0d0d!important;color:#f5f5f5!important;border:1px solid #3a3a3a!important;border-radius:12px!important;max-height:calc(100dvh - 150px)!important;overflow-x:hidden!important;overflow-y:auto!important;text-align:start!important}
+ header.site-header.inf-menu-open .inf-mobile-panel,header.inf-mobile-header.inf-menu-open .inf-mobile-panel{display:block!important}
+ header.site-header .inf-mobile-links,header.inf-mobile-header .inf-mobile-links{display:flex!important;flex-direction:column!important;width:100%!important;max-width:100%!important}
+ header.site-header .inf-mobile-links a,header.inf-mobile-header .inf-mobile-links a{display:block!important;padding:9px 4px!important;color:#f0f0f0!important;text-decoration:none!important;font-size:16px!important;line-height:1.4!important;white-space:normal!important;overflow-wrap:anywhere!important;border-bottom:1px solid #2e2e2e!important;background:transparent!important;box-sizing:border-box!important}
+ header.site-header .inf-mobile-links a.inf-mobile-map,header.inf-mobile-header .inf-mobile-links a.inf-mobile-map{display:flex!important;align-items:center!important;gap:9px!important;color:#fff!important;background:#1a1a1a!important;border:1px solid #454545!important;border-radius:8px!important;padding:9px 10px!important;margin:4px 0!important;font-weight:700!important}
+ header.site-header .inf-mobile-lang-label,header.inf-mobile-header .inf-mobile-lang-label{display:block!important;margin:14px 0 8px!important;color:#c9ced6!important;font-size:13px!important;font-weight:600!important}
+ header.site-header .inf-mobile-langs,header.inf-mobile-header .inf-mobile-langs{display:flex!important;flex-wrap:wrap!important;gap:8px!important;width:100%!important;max-width:100%!important}
+ header.site-header .inf-mobile-langs a,header.site-header .inf-mobile-langs span,header.inf-mobile-header .inf-mobile-langs a,header.inf-mobile-header .inf-mobile-langs span{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:40px!important;padding:6px 10px!important;border:1px solid #454545!important;border-radius:8px!important;font-size:14px!important;color:#f5f5f5!important;background:#111!important;text-decoration:none!important;box-sizing:border-box!important}
+ header.site-header .inf-mobile-panel a.inf-mobile-cta,header.inf-mobile-header .inf-mobile-panel a.inf-mobile-cta{display:block!important;margin-top:14px!important;padding:12px 14px!important;text-align:center!important;background:#161a1f!important;color:#e8edf2!important;border:1px solid #3a4249!important;border-radius:10px!important;font-weight:700!important;text-decoration:none!important;box-sizing:border-box!important}
+ header.site-header .inf-visible-bar,header.inf-mobile-header .inf-visible-bar{display:flex!important;order:2!important;flex:0 0 100%!important;width:100%!important;max-width:100%!important;min-width:0!important;gap:6px!important;align-items:center!important;padding:8px 0 2px!important;box-sizing:border-box!important}
+ header.site-header .inf-visible-bar details,header.inf-mobile-header .inf-visible-bar details{position:relative!important;flex:1 1 0!important;min-width:0!important}
+ header.site-header .inf-visible-bar summary,header.inf-mobile-header .inf-visible-bar summary{list-style:none!important;cursor:pointer!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;text-align:center!important;font-weight:700!important;font-size:12.5px!important;line-height:1.25!important;padding:10px 4px!important;border-radius:999px!important;background:#111!important;border:1px solid #454545!important;color:#fff!important;box-sizing:border-box!important}
+ header.site-header .inf-visible-bar summary::-webkit-details-marker,header.inf-mobile-header .inf-visible-bar summary::-webkit-details-marker{display:none!important}
+ header.site-header .inf-visible-bar .vb-panel,header.inf-mobile-header .inf-visible-bar .vb-panel{display:none!important}
+ header.site-header .inf-visible-bar details[open] .vb-panel,header.inf-mobile-header .inf-visible-bar details[open] .vb-panel{display:block!important;position:fixed!important;inset-inline:12px!important;top:128px!important;z-index:1001!important;max-height:calc(100dvh - 150px)!important;overflow-y:auto!important;overflow-x:hidden!important;border-radius:16px!important;padding:10px!important;background:#0d0d0d!important;border:1px solid #3a3a3a!important;box-shadow:0 24px 60px rgba(0,0,0,.5)!important;box-sizing:border-box!important}
+ header.site-header .inf-visible-bar .vb-panel a,header.inf-mobile-header .inf-visible-bar .vb-panel a{display:block!important;text-decoration:none!important;padding:11px 12px!important;border-radius:12px!important;font-size:15px!important;color:#e8edf2!important;background:transparent!important;white-space:normal!important;overflow-wrap:anywhere!important;box-sizing:border-box!important}
+}
+@media(min-width:900px){
+ header.site-header .inf-mobile-toggle,header.site-header .inf-mobile-panel,header.site-header .inf-visible-bar,header.inf-mobile-header .inf-mobile-toggle,header.inf-mobile-header .inf-mobile-panel,header.inf-mobile-header .inf-visible-bar{display:none!important}
+}
 """
 
 JS="""
