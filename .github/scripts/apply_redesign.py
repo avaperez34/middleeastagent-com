@@ -3164,6 +3164,102 @@ def apply_touristic_analytics(root):
         h=h.replace('<head>',snip,1)
         open(fp,'w',encoding='utf-8').write(h)
 
+# --- Visible menu/language bar (Perez 2026-12-31) ---
+# On phones the shared mobile-nav CSS hides nav+langs and leaves only the
+# hamburger, so the language and menu bars were invisible on first screen.
+# Inject a visible bar (language dropdown / For Business / menu) into every
+# header; idempotent, design-only, existing hrefs reused.
+VB_LABELS = {
+ "en": ("Language", "For Business", "Menu"),
+ "ar": ("اللغة", "للأعمال", "القائمة"),
+ "fr": ("Langue", "Entreprises", "Menu"),
+ "tr": ("Dil", "İşletmeler için", "Menü"),
+ "ckb": ("زمان", "بۆ کار", "لیست"),
+}
+VB_CSS = """
+.inf-visible-bar{display:none}
+@media(max-width:899.98px){
+ header.inf-mobile-header>.inf-mobile-bar>.inf-visible-bar{display:flex!important;order:2!important;flex:0 0 100%!important;gap:6px!important;align-items:center!important;padding:8px 0 2px!important;box-sizing:border-box!important}
+ .inf-visible-bar details{position:relative;flex:1 1 auto}
+ .inf-visible-bar summary{list-style:none;cursor:pointer;white-space:nowrap;text-align:center;font-weight:700;font-size:13px;padding:10px 8px;border-radius:999px;background:#111;border:1px solid #444;color:#fff}
+ .inf-visible-bar summary::-webkit-details-marker{display:none}
+ .inf-visible-bar .vb-panel{position:fixed;inset-inline:14px;top:132px;z-index:1001;max-height:66vh;overflow-y:auto;border-radius:18px;padding:10px;background:#101214;border:1px solid #333;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+ .inf-visible-bar .vb-panel a{display:block;text-decoration:none;padding:11px 12px;border-radius:12px;font-size:15px;color:#dfe5ea}
+ .inf-visible-bar .vb-panel a:hover{background:#1b1f23;color:#fff}
+}
+"""
+VB_JS = """<script id="inf-visible-bar-js">(function(){var d=document.querySelectorAll('.inf-visible-bar details');d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false;});});});document.addEventListener('click',function(e){d.forEach(function(x){if(x.open&&!x.contains(e.target))x.open=false;});});})();</script>"""
+
+def apply_visible_header_bar(root):
+    names = {"en": "English", "ar": "العربية", "fr": "Français",
+             "tr": "Türkçe", "ckb": "کوردی"}
+    codes = {"en": "EN", "ar": "عربي", "fr": "FR", "tr": "TR", "ckb": "کوردی"}
+    biz = [("https://infinitle.com/agents.html#vault", "Data Vault"),
+           ("https://infinitle.com/api-demo.html", "Vault API demo"),
+           ("https://infinitle.com/agents.html", "Agent Network"),
+           ("https://infinitle.com/partners.html", "Partners"),
+           ("https://infinitle.com/advertise.html", "Media kit"),
+           ("https://infinitle.com/briefing.html", "Briefing request"),
+           ("https://ghost.infinitle.com/preview.html", "Ghost — coming soon")]
+    for base, dirs, files in os.walk(root):
+        dirs[:] = [d for d in dirs if d not in (".git", ".github", "notrack", "node_modules", "assets")]
+        for name in files:
+            if not name.endswith(".html") or name.startswith("google"):
+                continue
+            fp = os.path.join(base, name)
+            h = open(fp, encoding="utf-8", errors="replace").read()
+            if "<header" not in h or "</header>" not in h:
+                continue
+            h = re.sub(r"<!--inf-visible-bar:start-->.*?<!--inf-visible-bar:end-->",
+                       "", h, flags=re.S)
+            h = re.sub(r'<style id="inf-visible-bar-css">.*?</style>', "", h, flags=re.S)
+            h = re.sub(r'<script id="inf-visible-bar-js">.*?</script>', "", h, flags=re.S)
+            lm = re.search(r'<html[^>]*lang="([a-z]+)"', h)
+            lang = lm.group(1) if lm and lm.group(1) in VB_LABELS else "en"
+            lang_label, biz_label, menu_label = VB_LABELS[lang]
+            header = h[h.find("<header"):h.find("</header>")]
+            lang_items = ""
+            navm = re.search(r'<nav\b[^>]*class="langs"[^>]*>(.*?)</nav>', header, re.S | re.I)
+            if navm:
+                for m in re.finditer(r'<a\b([^>]*)>(.*?)</a>', navm.group(1), re.S | re.I):
+                    href = re.search(r'href="([^"]*)"', m.group(1))
+                    code = re.search(r'hreflang="([^"]*)"', m.group(1))
+                    if href:
+                        c = code.group(1) if code else ""
+                        lang_items += '<a href="%s"%s>%s</a>' % (
+                            E(href.group(1), quote=True),
+                            (' hreflang="%s" lang="%s"' % (c, c)) if c else "",
+                            E(names.get(c, re.sub("<[^>]+>", "", m.group(2)).strip())))
+            if not lang_items:
+                continue
+            menu_items = ""
+            navm = re.search(r'<nav\b[^>]*class="nav"[^>]*>(.*?)</nav>', header, re.S | re.I)
+            if navm:
+                menu_items = navm.group(1)
+            biz_items = "".join('<a href="%s">%s</a>' % (u, E(t)) for u, t in biz)
+            bar = ("<!--inf-visible-bar:start-->"
+                   '<nav class="inf-visible-bar" aria-label="Infinitle">'
+                   '<details><summary aria-label="%s">🌐 %s ▾</summary>'
+                   '<div class="vb-panel">%s</div></details>'
+                   '<details><summary>%s ▾</summary>'
+                   '<div class="vb-panel">%s</div></details>'
+                   '<details><summary aria-label="%s">☰ %s</summary>'
+                   '<div class="vb-panel">%s</div></details></nav>'
+                   "<!--inf-visible-bar:end-->") % (
+                       E(lang_label), codes[lang], lang_items,
+                       E(biz_label), biz_items,
+                       E(menu_label), E(menu_label), menu_items)
+            idx = h.rfind("</div>", 0, h.find("</header>"))
+            if idx < 0:
+                continue
+            h = h[:idx] + bar + h[idx:]
+            h = h.replace("</head>",
+                          '<style id="inf-visible-bar-css">' + VB_CSS + "</style></head>", 1)
+            if "</body>" in h:
+                h = h.replace("</body>", VB_JS + "</body>", 1)
+            open(fp, "w", encoding="utf-8").write(h)
+
+
 if __name__ == "__main__":
     _sync_mea_network_counts()
     mea_main()
@@ -3189,3 +3285,4 @@ if __name__ == "__main__":
     apply_touristic_analytics(ROOT)
     apply_footer_coverage(ROOT)
     apply_ghost_icons_sweep(ROOT)
+    apply_visible_header_bar(ROOT)
