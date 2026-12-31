@@ -1679,6 +1679,7 @@ def mea_main():
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
           f'</div></section>\n'
         )
+        home+=open(os.path.join(ROOT,'assets','news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else ''
         home+=open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read().replace('src="assets/reviews-board.js"',f'src="{r}assets/reviews-board.js"')
         home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
                   T(gcc_sub_en,gcc_sub_ar),
@@ -1727,6 +1728,7 @@ def mea_main():
                     blurb=T(f"Not yet published for {name}",f"غير متاح بعد — {name}")
                     tiles.append(tile(i,"#newsletter",img,alt,T("Not available","غير متاح"),title,E(blurb),False))
             tiles.append(tile(17,f"{r}{c_slug}-touristic-places.html",f"{r}assets/countries/{c_slug}.webp",T(f"Touristic places in {name}",f"الأماكن السياحية في {name}"),T("Live","متاح الآن"),T("🏛 Touristic places","🏛 الأماكن السياحية"),E(T(f"Verified places to visit in {name}",f"أماكن موثّقة للزيارة في {name}")),True))
+            tiles.append(tile(18,f"{r}{c_slug}-places-of-worship.html",f"{r}assets/countries/{c_slug}.webp",T(f"Places of worship in {name}",f"أماكن العبادة في {name}"),T("Live","متاح الآن"),T("🕌⛪🕍 Places of worship","🕌⛪🕍 أماكن العبادة"),E(T("Mosques, churches, synagogues, prayer times and events","مساجد وكنائس ومعابد وأوقات الصلاة والمناسبات")),True))
             intro=c[6] if ar else c[5]
             body=(
               f'<section class="hero"><div class="wrap mea-hero"><div>'
@@ -1735,6 +1737,7 @@ def mea_main():
               f'<h1>{E(name)}</h1><p class="lead">{E(intro)}</p>'
               f'<div class="mea-actions"><a class="mea-btn" href="#categories">{T("Explore topics","استكشف الموضوعات")}</a>'
               f'<a class="mea-btn" href="{r}{c_slug}-touristic-places.html">🏛 {T("Touristic places","الأماكن السياحية")}</a>'
+              f'<a class="mea-btn" href="{r}{c_slug}-places-of-worship.html">🕌⛪🕍 {T("Places of worship","أماكن العبادة")}</a>'
               f'<a class="mea-btn alt" href="#newsletter">{T("Get updates","احصل على التحديثات") if live else T("Notify me","أبلغني")}</a></div></div>'
               f'<figure><img src="{r}assets/countries/{c_slug}.webp" alt="{E(c[8] if ar else c[7])}" width="600" height="400" fetchpriority="high"><figcaption>{E(c[8] if ar else c[7])}</figcaption></figure>'
               f'</div></section>\n'
@@ -2091,7 +2094,7 @@ def mea_main():
     touristic_sitemap_names=[c[0]+"-touristic-places.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-touristic-places.html"))]
     for _tp in touristic_sitemap_names:
         page_lang_map[_tp]=["en"]
-    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+touristic_sitemap_names+["data.html","photo-credits.html"]
+    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+touristic_sitemap_names+[c[0]+"-places-of-worship.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-places-of-worship.html"))]+["news/"+os.path.basename(x) for x in sorted(__import__("glob").glob(os.path.join(ROOT,"news","*.html")))]+["data.html","photo-credits.html"]
     def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     total_pages=0
