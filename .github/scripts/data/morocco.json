@@ -9,8 +9,8 @@
   },
   "topics": {
     "local-heritage": {
-      "short_blurb_en": "10 heritage sites & museums · All 9 UNESCO World Heritage Sites (Fez, Marrakech, Rabat, Volubilis, Essaouira) & Musée Yves Saint Laurent",
-      "short_blurb_ar": "10 مواقع تراثية ومتاحف · مواقع اليونسكو التسعة في المغرب (فاس، مراكش، الرباط، وليلي، الصويرة) ومتحف إيف سان لوران",
+      "short_blurb_en": "8 heritage sites & museums · All 9 UNESCO World Heritage Sites (Fez, Marrakech, Rabat, Volubilis, Essaouira) & Musée Yves Saint Laurent",
+      "short_blurb_ar": "8 مواقع تراثية ومتاحف · مواقع اليونسكو التسعة في المغرب (فاس، مراكش، الرباط، وليلي، الصويرة) ومتحف إيف سان لوران",
       "short_blurb_fr": "10 sites & musées · Les 9 sites UNESCO du Maroc (Fès, Marrakech, Rabat, Volubilis, Essaouira) & Musée YSL",
       "meta_desc_en": "Verified guide to Morocco's heritage and museums: all 9 UNESCO World Heritage Sites (Fez, Marrakech, Rabat, Meknes, Volubilis, Aït-Ben-Haddou, Essaouira, Tetouan, El Jadida) plus Musée Yves Saint Laurent and Hassan II Mosque.",
       "meta_desc_ar": "دليل موثّق لتراث المغرب ومتاحفه: مواقع التراث العالمي التسعة لليونسكو (فاس، مراكش، الرباط، مكناس، وليلي، آيت بن حدو، الصويرة، تطوان، الجديدة) ومسجد الحسن الثاني.",
@@ -973,8 +973,8 @@
       ]
     },
     "fine-dining": {
-      "short_blurb_en": "6 MENA's 50 Best 2026 restaurants · Table 3 Casablanca (#11), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 & Farmers",
-      "short_blurb_ar": "6 مطاعم في قائمة 50 أفضل مطعم 2026 · Table 3 الدار البيضاء (#11) وLa Grande Table Marocaine (#19) وأربعة مطاعم بمراكش",
+      "short_blurb_en": "18 restaurants · 6 on MENA's 50 Best 2026: Table 3 Casablanca (#11), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 & Farmers",
+      "short_blurb_ar": "18 مطعماً · 6 مطاعم في قائمة 50 أفضل مطعم 2026: Table 3 الدار البيضاء (#11) وLa Grande Table Marocaine (#19) وأربعة مطاعم بمراكش",
       "short_blurb_fr": "6 tables au MENA's 50 Best 2026 · Table 3 Casablanca (#11), La Grande Table Marocaine (#19), Le Petit Cornichon, Sesamo, +61 & Farmers",
       "meta_desc_en": "Verified guide to fine dining in Morocco from MENA's 50 Best Restaurants 2026: Table 3 Casablanca (#11, Best in Morocco), La Grande Table Marocaine (#19, Art of Hospitality), Le Petit Cornichon (#21), Sesamo (#24), +61 (#31), and Farmers (#49).",
       "meta_desc_ar": "دليل موثّق للمطاعم الراقية في المغرب وفق قائمة أفضل 50 مطعماً 2026: Table 3 بالدار البيضاء (#11، أفضل مطعم في المغرب) وخمسة مطاعم في مراكش.",
@@ -1795,8 +1795,8 @@
       ]
     },
     "surgeons-hospitals": {
-      "short_blurb_en": "5 flagship hospitals · HCK Casablanca, Cheikh Zaid Rabat, Mohammed VI University Hospital (UM6SS), Akdital & Oncorad",
-      "short_blurb_ar": "5 مستشفيات رائدة · الشيخ خليفة بالدار البيضاء، الشيخ زايد بالرباط، مستشفى محمد السادس الجامعي وأكديطال",
+      "short_blurb_en": "4 flagship hospitals · HCK Casablanca, Cheikh Zaid Rabat, Mohammed VI University Hospital (UM6SS), Akdital & Oncorad",
+      "short_blurb_ar": "4 مستشفيات رائدة · الشيخ خليفة بالدار البيضاء، الشيخ زايد بالرباط، مستشفى محمد السادس الجامعي وأكديطال",
       "short_blurb_fr": "5 hôpitaux de référence · HCK Casablanca, Cheikh Zaid Rabat, HUIM6, Groupe Akdital & CHU Ibn Sina",
       "meta_desc_en": "Verified guide to Morocco's top hospitals: Hôpital Universitaire International Cheikh Khalifa, Hôpital Universitaire International Cheikh Zaid, HUIM6 Bouskoura, Akdital Group, and CHU Ibn Sina Rabat.",
       "meta_desc_ar": "دليل موثّق لأبرز المستشفيات في المغرب: مستشفى الشيخ خليفة بالدار البيضاء، مستشفى الشيخ زايد بالرباط، المستشفى الجامعي الدولي محمد السادس ومجموعة أكديطال.",
@@ -2882,8 +2882,8 @@
       ]
     },
     "boutiques-shopping": {
-      "short_blurb_en": "5 retail & artisan destinations · Morocco Mall, AnfaPlace, M Avenue Marrakech, Guéliz boutiques & Medina souks",
-      "short_blurb_ar": "5 وجهات تسوق وحرف · موروكو مول، أنفا بليس، إم أفنيو مراكش وأسواق الصناعة التقليدية",
+      "short_blurb_en": "4 retail & artisan destinations · Morocco Mall, AnfaPlace, M Avenue Marrakech, Guéliz boutiques & Medina souks",
+      "short_blurb_ar": "4 وجهات تسوق وحرف · موروكو مول، أنفا بليس، إم أفنيو مراكش وأسواق الصناعة التقليدية",
       "short_blurb_fr": "5 destinations shopping & artisanat · Morocco Mall, AnfaPlace, M Avenue Marrakech, Guéliz & souks",
       "meta_desc_en": "Verified guide to shopping and artisan markets in Morocco: Morocco Mall Casablanca, AnfaPlace Mall, M Avenue Marrakech, Arribat Center Rabat, and historic medina souks.",
       "meta_desc_ar": "دليل موثّق للتسوق وأسواق الصناعة التقليدية في المغرب: موروكو مول، أنفا بليس، إم أفنيو مراكش، الرباط سنتر وأسواق فاس ومراكش.",
@@ -3963,8 +3963,8 @@
       ]
     },
     "sovereign-ai": {
-      "short_blurb_en": "5 national AI & HPC pillars · Toubkal Supercomputer (UM6P, Africa's fastest), Digital Morocco 2030 & CNDP",
-      "short_blurb_ar": "5 ركائز وطنية للذكاء الاصطناعي · الحاسوب الفائق توبقال (الأقوى في أفريقيا)، المغرب الرقمي 2030 واللجنة الوطنية لحماية المعطيات",
+      "short_blurb_en": "4 national AI & HPC pillars · Toubkal Supercomputer (UM6P, Africa's fastest), Digital Morocco 2030 & CNDP",
+      "short_blurb_ar": "4 ركائز وطنية للذكاء الاصطناعي · الحاسوب الفائق توبقال (الأقوى في أفريقيا)، المغرب الرقمي 2030 واللجنة الوطنية لحماية المعطيات",
       "short_blurb_fr": "5 piliers IA & HPC · Supercalculateur Toubkal (UM6P, n° 1 en Afrique), Maroc Digital 2030 & CNDP",
       "meta_desc_en": "Verified guide to sovereign AI and digital infrastructure in Morocco: UM6P Toubkal Supercomputer (African Supercomputing Center), Digital Morocco 2030, CNDP (Law 09-08), and renewable-powered data centres.",
       "meta_desc_ar": "دليل موثّق للذكاء الاصطناعي السيادي في المغرب: الحاسوب الفائق توبقال (UM6P)، استراتيجية المغرب الرقمي 2030، اللجنة الوطنية لمراقبة حماية المعطيات الشخصية (CNDP).",

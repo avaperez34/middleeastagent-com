@@ -1521,6 +1521,56 @@ def load_country_data():
                 out[slug] = json.load(fh)
     return out
 
+
+_FD_EXPAND_COUNTS = None
+
+def finedining_expand_counts():
+    """Rows apply_finedining_expand*() appends to each fine-dining table at deploy."""
+    global _FD_EXPAND_COUNTS
+    if _FD_EXPAND_COUNTS is None:
+        _FD_EXPAND_COUNTS = {}
+        p = os.path.join(ROOT, "assets", "finedining-expand.json")
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as fh:
+                _FD_EXPAND_COUNTS = {c: len(rs) for c, rs in json.load(fh).items()}
+    return _FD_EXPAND_COUNTS
+
+def actual_topic_count(country, slug, td):
+    """Entity rows the topic page table actually shows (entries + fine-dining expansion)."""
+    n = len(td.get("entries", []))
+    if slug == "fine-dining":
+        n += finedining_expand_counts().get(country, 0)
+    return n
+
+def fix_leading_count(blurb, actual):
+    """Tile blurbs must lead with the actual row count, never a stale subset count."""
+    if not blurb or not actual:
+        return blurb
+    return re.sub(r"^\s*[\d\u0660-\u0669\u06f0-\u06f9]+", str(actual), blurb, count=1)
+
+def sync_finedining_counts(h, lang="en"):
+    """After expansion rows are appended, make eyebrow + row counter match the table."""
+    m = re.search(r"<tbody>(.*?)</tbody>", h, re.S)
+    if not m:
+        return h
+    total = m.group(1).count("<tr")
+    if not total:
+        return h
+    h = re.sub(r'(<span id="dataset-count">)[^<]*?(</span>)',
+               lambda mm: mm.group(1) + re.sub(r"^[\d\u0660-\u0669\u06f0-\u06f9]+", str(total), mm.group(0)[len(mm.group(1)):-len(mm.group(2))]) + mm.group(2), h, count=1)
+    h = re.sub(r"\d+( verified entries)", str(total) + r"\1", h, count=1)
+    h = re.sub(r"\d+( إدراجاً موثّقاً)", str(total) + r"\1", h, count=1)
+    h = re.sub(r"(Entrées vérifiées|Doğrulanmış kayıtlar|تۆمارە پشتڕاستکراوەکان) \(\d+\)",
+               r"\1 (" + str(total) + ")", h, count=1)
+    ctx = {"en": ("Context guide", f"{total} verified entries"),
+           "ar": ("دليل سياقي", f"{total} إدراجاً موثّقاً"),
+           "fr": ("Note de contexte", f"Entrées vérifiées ({total})"),
+           "tr": ("Bağlam notu", f"Doğrulanmış kayıtlar ({total})"),
+           "ckb": ("تێبینی دۆخی ناوخۆیی", f"تۆمارە پشتڕاستکراوەکان ({total})")}.get(lang)
+    if ctx and ctx[0] in h:
+        h = h.replace(ctx[0], ctx[1], 1)
+    return h
+
 def mea_main():
     D=MEA; cfg=MEA_CFG
     credits=json.load(open(os.path.join(ROOT,".github","scripts","photo_credits.json"),encoding="utf-8"))
@@ -1717,12 +1767,12 @@ def mea_main():
                 elif has_json and tslug in ctopics:
                     td=ctopics[tslug]
                     href=f"{c_slug}/{tslug}.html"
-                    n_ent=len(td.get("entries",[]))
+                    n_ent=actual_topic_count(c_slug,tslug,td)
                     is_ctx=td.get("is_context_page",False)
-                    if is_ctx:
+                    if is_ctx and tslug!="fine-dining":
                         blurb=td.get("short_blurb_ar" if ar else "short_blurb_en") or T("Regional & local context guide","دليل سياقي إقليمي ومحلي")
                     else:
-                        blurb=td.get("short_blurb_ar" if ar else "short_blurb_en") or T(f"{n_ent} verified listings",f"{n_ent} إدراجاً موثّقاً")
+                        blurb=fix_leading_count(td.get("short_blurb_ar" if ar else "short_blurb_en"),n_ent) or T(f"{n_ent} verified listings",f"{n_ent} إدراجاً موثّقاً")
                     tiles.append(tile(i,href,img,alt,T("Live","متاح الآن"),title,E(blurb),True))
                 else:
                     blurb=T(f"Not yet published for {name}",f"غير متاح بعد — {name}")
@@ -1954,7 +2004,7 @@ def mea_main():
                 img=TILE_BASE+slug+".webp"
                 if tslug in ctopics:
                     td=ctopics[tslug]
-                    blurb=td.get(f"short_blurb_{el}") or td.get("short_blurb_en","")
+                    blurb=fix_leading_count(td.get(f"short_blurb_{el}") or td.get("short_blurb_en",""),actual_topic_count(c_slug,tslug,td))
                     tiles.append(tile(i,f"{c_slug}/{tslug}.html",img,ttitle,S["live"],ttitle,E(blurb),True))
             tiles.append(tile(17,f"../{c_slug}-touristic-places.html",f"../assets/countries/{c_slug}.webp",cname,S["live"],"🏛 "+{"fr":"Lieux touristiques","tr":"Turistik yerler","ckb":"شوێنە گەشتیارییەکان"}.get(el,"Touristic places"),E(cname),True))
             hub_body=(
@@ -2424,6 +2474,7 @@ def apply_finedining_expand(root):
         h=open(fp,encoding='utf-8').read()
         if '2026-12-29' in h: continue
         h=h.replace('</tbody>','\n'.join(rs)+'\n</tbody>',1)
+        h=sync_finedining_counts(h,"en")
         open(fp,'w',encoding='utf-8').write(h)
 
 AR_CITY = {
@@ -2463,6 +2514,7 @@ def apply_finedining_expand_ar(root):
         h=open(fp,encoding='utf-8').read()
         if '2026-12-29' in h: continue
         h=h.replace('</tbody>','\n'.join(ar_expand_row(r) for r in rs)+'\n</tbody>',1)
+        h=sync_finedining_counts(h,"ar")
         open(fp,'w',encoding='utf-8').write(h)
 
 FD_TRANSLATIONS = {
@@ -2956,6 +3008,7 @@ def apply_finedining_expand_languages(root):
                 continue
             translated = [translated_expand_row(r, lang) for r in rs]
             h = h.replace('</tbody>', '\n'.join(translated) + '\n</tbody>', 1)
+            h = sync_finedining_counts(h, lang)
             with open(fp, 'w', encoding='utf-8') as f:
                 f.write(h)
 
