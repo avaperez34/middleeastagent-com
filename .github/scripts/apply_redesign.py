@@ -1679,7 +1679,7 @@ def mea_main():
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
           f'</div></section>\n'
         )
-        home+=open(os.path.join(ROOT,'assets','news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else ''
+        home=(open(os.path.join(ROOT,'assets','news-feed-section-ar.html' if ar else 'assets/news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else '')+home
         home+=open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read().replace('src="assets/reviews-board.js"',f'src="{r}assets/reviews-board.js"')
         home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
                   T(gcc_sub_en,gcc_sub_ar),
@@ -2094,7 +2094,14 @@ def mea_main():
     touristic_sitemap_names=[c[0]+"-touristic-places.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-touristic-places.html"))]
     for _tp in touristic_sitemap_names:
         page_lang_map[_tp]=["en"]
-    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+touristic_sitemap_names+[c[0]+"-places-of-worship.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-places-of-worship.html"))]+["news/"+os.path.basename(x) for x in sorted(__import__("glob").glob(os.path.join(ROOT,"news","*.html")))]+["data.html","photo-credits.html"]
+    for _c in COUNTRIES:
+        page_lang_map[_c[0]+"-places-of-worship.html"]=["en","ar"]
+    for _n in ["news/"+os.path.basename(x) for x in sorted(__import__("glob").glob(os.path.join(ROOT,"news","*.html")))]:
+        page_lang_map[_n]=["en"]
+    _worship_lang_names=[f"{_l}/{_c[0]}/places-of-worship.html" for _l in ["fr","tr","ckb"] for _c in COUNTRIES if os.path.exists(os.path.join(ROOT,_l,_c[0],"places-of-worship.html"))]
+    for _n in _worship_lang_names:
+        page_lang_map[_n]=["en"]
+    names=["index.html"]+[c[0]+".html" for c in COUNTRIES]+extra_sitemap_names+touristic_sitemap_names+[c[0]+"-places-of-worship.html" for c in COUNTRIES if os.path.exists(os.path.join(ROOT,c[0]+"-places-of-worship.html"))]+["news/"+os.path.basename(x) for x in sorted(__import__("glob").glob(os.path.join(ROOT,"news","*.html")))]+_worship_lang_names+["data.html","photo-credits.html"]
     def url(l,n):return "https://"+D+"/"+("" if l=="en" else l+"/")+("" if n=="index.html" else n)
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     total_pages=0
@@ -2102,7 +2109,7 @@ def mea_main():
         plangs=page_lang_map.get(n,["en","ar","fr","tr","ckb"])
         alts="".join(f'<xhtml:link rel="alternate" hreflang="{al}" href="{url(al,n)}"/>' for al in plangs)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",n)}"/>'
         for l in plangs:
-            sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-26</lastmod>{alts}</url>')
+            sm.append(f'<url><loc>{url(l,n)}</loc><lastmod>2026-12-31</lastmod>{alts}</url>')
             total_pages+=1
     sm.append("</urlset>")
     open(os.path.join(ROOT,"sitemap.xml"),"w",encoding="utf-8").write("\n".join(sm)+"\n")
