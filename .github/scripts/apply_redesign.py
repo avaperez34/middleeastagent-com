@@ -1679,7 +1679,7 @@ def mea_main():
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
           f'</div></section>\n'
         )
-        home=(open(os.path.join(ROOT,'assets','news-feed-section-ar.html' if ar else 'assets/news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else '')+home
+        home=(open(os.path.join(ROOT,'assets','news-feed-section-ar.html' if ar else 'news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else '')+home
         home+=open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read().replace('src="assets/reviews-board.js"',f'src="{r}assets/reviews-board.js"')
         home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
                   T(gcc_sub_en,gcc_sub_ar),
