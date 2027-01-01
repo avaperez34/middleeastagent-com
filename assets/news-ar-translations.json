@@ -1,0 +1,174 @@
+{
+  "_note": "Arabic translations for the MEA news box (assets/news-feed-section-ar.html and ar/index.html). The 8-hour news cron MUST write the Arabic box fully in Arabic: title, summary, country/topic label and source label for every card, reusing these translations for existing slugs and adding a new entry here for every new article. Never copy English titles into the Arabic box (Boby fail 2027-01-01). Article pages linked from the Arabic box are still English until Arabic article pages exist.",
+  "country_ar": {
+    "UAE": "الإمارات",
+    "Saudi Arabia": "السعودية",
+    "Qatar": "قطر",
+    "Kuwait": "الكويت",
+    "Oman": "عُمان",
+    "Bahrain": "البحرين",
+    "Egypt": "مصر",
+    "Jordan": "الأردن",
+    "Lebanon": "لبنان",
+    "Iraq": "العراق",
+    "Turkey": "تركيا",
+    "Morocco": "المغرب"
+  },
+  "topic_ar": {
+    "jobs": "وظائف",
+    "business": "أعمال",
+    "schools": "تعليم",
+    "health": "صحة",
+    "tourism": "سياحة",
+    "culture": "ثقافة",
+    "energy": "طاقة",
+    "transport": "نقل",
+    "property": "عقارات"
+  },
+  "articles": {
+    "uae-jobs-teaching-specialists-2027-01-01-0821": {
+      "title_en": "UAE Teaching Specialists Programme sets private-school career tracks",
+      "title_ar": "برنامج «أخصائيي التدريس» في الإمارات يرسم مسارات مهنية في التعليم الخاص",
+      "summary_ar": "تعرض البوابة الرسمية لحكومة الإمارات برنامج «أخصائيي التدريس» الذي يعدّ الكفاءات الإماراتية للتعليم الخاص، مع تدريب متقدم يُقدَّم بالتعاون مع كلية الإمارات …",
+      "source_ar": "البوابة الرسمية لحكومة الإمارات"
+    },
+    "saudi-arabia-business-business-weeks-2027-01-01-0821": {
+      "title_en": "Saudi Business Weeks reached about 27,000 beneficiaries in 2026",
+      "title_ar": "«أسابيع الأعمال السعودية» تصل إلى نحو 27,000 مستفيد في 2026",
+      "summary_ar": "غطّت مبادرة «أسابيع الأعمال السعودية» عشرة قطاعات خلال عام 2026، من الرياضة والابتكار إلى الصادرات والتعليم والرعاية الصحية، بحسب وكالة الأنباء السعودية. ونظّم…",
+      "source_ar": "وكالة الأنباء السعودية (واس)"
+    },
+    "qatar-schools-private-seats-11000-2027-01-01-0821": {
+      "title_en": "Qatar offers about 11,000 free or reduced-fee private school seats",
+      "title_ar": "قطر توفّر نحو 11,000 مقعد مجاني أو مخفّض الرسوم في المدارس الخاصة",
+      "summary_ar": "فتحت وزارة التربية والتعليم والتعليم العالي القطرية باب التقديم للنسخة الثانية من مشروع المسؤولية الاجتماعية، موفّرة نحو 11,000 مقعد مجاني أو مخفّض الرسوم…",
+      "source_ar": "وكالة الأنباء القطرية (قنا)"
+    },
+    "kuwait-health-older-adults-survey-2027-01-01-0821": {
+      "title_en": "Kuwait older-adults health survey to build baseline for ageing services",
+      "title_ar": "مسح صحي لكبار السن في الكويت لبناء خط أساس لخدمات الشيخوخة",
+      "summary_ar": "تصف وزارة الصحة الكويتية مسح صحة كبار السن، الذي يُجرى مع مؤسسة الكويت للتقدم العلمي، كوسيلة لتقييم الصحة والعافية والوضع الاجتماعي…",
+      "source_ar": "وزارة الصحة الكويتية"
+    },
+    "oman-tourism-wajmah-heritage-lodge-2027-01-01-0821": {
+      "title_en": "Oman Wajmah Heritage Lodge inaugurated in Al Rustaq",
+      "title_ar": "افتتاح «نُزل الوجمة التراثي» في ولاية الرستاق بعُمان",
+      "summary_ar": "أفادت وزارة الخارجية العُمانية بافتتاح «نُزل الوجمة التراثي» في ولاية الرستاق في 2 نوفمبر 2026، تحت رعاية وزير التراث والسياحة…",
+      "source_ar": "وزارة الخارجية العُمانية"
+    },
+    "bahrain-culture-ardha-unesco-2027-01-01-0821": {
+      "title_en": "Bahraini Ardha inscribed on UNESCO intangible heritage list in 2026",
+      "title_ar": "إدراج «العرضة البحرينية» في قائمة اليونسكو للتراث الثقافي غير المادي في 2026",
+      "summary_ar": "أدرجت اليونسكو «العرضة البحرينية» في القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية في عام 2026، ليرتفع مجموع البحرين إلى ثمانية عناصر مدرجة. والعرضة…",
+      "source_ar": "اليونسكو — التراث الثقافي غير المادي"
+    },
+    "egypt-energy-ehv-research-centre-2027-01-01-0821": {
+      "title_en": "Egypt plans upgrade of extra-high-voltage research centre",
+      "title_ar": "مصر تخطط لتطوير مركز أبحاث الجهد الفائق",
+      "summary_ar": "عرضت وزارة الكهرباء والطاقة المتجددة المصرية خططاً لتطوير مركز أبحاث الجهد الفائق التابع للشركة القابضة لكهرباء مصر باستخدام جزء من منحة…",
+      "source_ar": "وزارة الكهرباء والطاقة المتجددة المصرية"
+    },
+    "jordan-tourism-urdun-jannah-242000-2027-01-01-0821": {
+      "title_en": "Jordan domestic tourism programme passes 242,000 participants",
+      "title_ar": "برنامج «أردننا جنة» للسياحة الداخلية يتجاوز 242,000 مشارك",
+      "summary_ar": "استقطب برنامج «أردننا جنة» للسياحة الداخلية أكثر من 242,000 مشارك، متجاوزاً هدفه البالغ 220,000، بحسب وكالة الأنباء الأردنية. ويُدار البرنامج مع 143 شركة سفر وسياحة…",
+      "source_ar": "وكالة الأنباء الأردنية (بترا)"
+    },
+    "lebanon-schools-students-wellbeing-run-2027-01-01-0821": {
+      "title_en": "More than 200 Lebanon students run for wellbeing with UNESCO support",
+      "title_ar": "أكثر من 200 طالب لبناني يركضون من أجل العافية بدعم اليونسكو",
+      "summary_ar": "اجتمع أكثر من 200 طالب من مجتمعات متأثرة بالأزمات في أنحاء لبنان في بيروت للركض والتواصل وبناء العافية عبر الرياضة، بحسب اليونسكو. ويشارك الطلاب في…",
+      "source_ar": "اليونسكو"
+    },
+    "iraq-business-arbitration-week-2027-01-01-0821": {
+      "title_en": "Iraq arbitration week focuses on business confidence and dispute resolution",
+      "title_ar": "«أسبوع التحكيم العراقي» يركّز على ثقة الأعمال وتسوية المنازعات",
+      "summary_ar": "جمع «أسبوع التحكيم العراقي»، الذي عُقد من 28 نوفمبر إلى 2 ديسمبر 2026، خبراء وممثلين حكوميين وممارسين قانونيين وقادة أعمال ومهنيين شباباً…",
+      "source_ar": "برنامج الأمم المتحدة الإنمائي في العراق"
+    },
+    "turkey-transport-eastern-middle-corridor-railway-2027-01-01-0821": {
+      "title_en": "Türkiye eastern middle corridor railway project backed by €246.4 million financing",
+      "title_ar": "مشروع سكة حديد الممر الأوسط الشرقي في تركيا بدعم تمويل قدره 246.4 مليون يورو",
+      "summary_ar": "نشرت وزارة النقل والبنية التحتية التركية إشعاراً عاماً بالمشتريات لمشروع تطوير سكة حديد الممر الأوسط الشرقي في تركيا، بدعم يبلغ 246.4 مليون يورو…",
+      "source_ar": "وزارة النقل والبنية التحتية التركية — المديرية العامة لاستثمارات البنية التحتية"
+    },
+    "morocco-tourism-onmt-2026-action-plan-2027-01-01-0821": {
+      "title_en": "Morocco tourism board validates 2026 action plan after near 20 million visitors in 2025",
+      "title_ar": "مجلس المكتب الوطني المغربي للسياحة يصادق على خطة عمل 2026 بعد نحو 20 مليون زائر في 2025",
+      "summary_ar": "اجتمع مجلس المكتب الوطني المغربي للسياحة في 27 يناير 2026 لمراجعة نتائج 2025 والمصادقة على خطة عمل 2026 ومشروع ميزانيته، بحسب وزارة السياحة. واستقبل المغرب…",
+      "source_ar": "وزارة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامني المغربية"
+    },
+    "uae-property-abu-dhabi-rental-index-renewals-2027-01-01-0021": {
+      "title_en": "Abu Dhabi rental index to cap home renewal increases from 1 January 2027",
+      "title_ar": "مؤشر إيجاري في أبوظبي للحدّ من زيادات تجديد عقود السكن اعتباراً من 1 يناير 2027",
+      "summary_ar": "ستستخدم أبوظبي مؤشراً إيجارياً للحدّ من زيادات تجديد عقود السكن اعتباراً من 1 يناير 2027، بموجب إطار أطلقه مركز أبوظبي العقاري وسوق أبوظبي العالمي (ADGM) معاً…",
+      "source_ar": "المكتب الإعلامي لحكومة أبوظبي"
+    },
+    "saudi-arabia-health-quarterly-recognition-accreditations-2027-01-01-0021": {
+      "title_en": "Saudi health sector reports 40 accredited heart and stroke centres in fourth quarter",
+      "title_ar": "القطاع الصحي السعودي: 40 مركزاً معتمداً للقلب والسكتات الدماغية في الربع الرابع",
+      "summary_ar": "اختتمت وزارة الصحة السعودية الربع الرابع من 2026 مسلّطة الضوء على التقدير الدولي عبر المنظومة الصحية. فقد حصل أربعون مركزاً متخصصاً في علاج النوبات القلبية…",
+      "source_ar": "وزارة الصحة السعودية"
+    },
+    "qatar-transport-limousine-operating-permits-qr-2027-01-01-0021": {
+      "title_en": "Qatar starts issuing operating permits for licensed limousine vehicles",
+      "title_ar": "قطر تبدأ إصدار تصاريح تشغيل لمركبات الليموزين المرخّصة",
+      "summary_ar": "بدأت وزارة المواصلات القطرية إصدار تصاريح تشغيل للمركبات التي تديرها شركات ومنشآت الليموزين المرخّصة في 13 ديسمبر، بموجب لائحة النقل البري…",
+      "source_ar": "وكالة الأنباء القطرية (قنا)"
+    },
+    "kuwait-business-un-strategic-cooperation-framework-2027-01-01-0021": {
+      "title_en": "Kuwait and UN framework opens new phase for diversified, knowledge-based economy",
+      "title_ar": "إطار تعاون استراتيجي بين الكويت والأمم المتحدة يفتح مرحلة جديدة لاقتصاد متنوّع قائم على المعرفة",
+      "summary_ar": "يفتح توقيع إطار التعاون الاستراتيجي بين حكومة الكويت والأمم المتحدة مرحلة جديدة من التعاون لبرنامج الأمم المتحدة الإنمائي في الكويت، بحسب البرنامج. ويهدف إلى…",
+      "source_ar": "برنامج الأمم المتحدة الإنمائي في الكويت"
+    },
+    "oman-health-ai-security-workshop-healthcare-2027-01-01-0021": {
+      "title_en": "Oman health ministry runs AI security workshop for senior leaders",
+      "title_ar": "وزارة الصحة العُمانية تنظّم ورشة حول أمن الذكاء الاصطناعي في الرعاية الصحية للقيادات العليا",
+      "summary_ar": "عقدت وزارة الصحة العُمانية ورشة حول أمن الذكاء الاصطناعي في الرعاية الصحية في 27 ديسمبر 2026، نظّمها قسم أمن المعلومات الإلكترونية بالتعاون مع «أوتك»…",
+      "source_ar": "وزارة الصحة العُمانية"
+    },
+    "bahrain-energy-400kv-transmission-kuwait-fund-loans-2027-01-01-0021": {
+      "title_en": "Bahrain signs Kuwait Fund loans worth over KWD 30 million, including 400kV grid",
+      "title_ar": "البحرين توقّع قروضاً من الصندوق الكويتي بقيمة تفوق 30 مليون دينار كويتي، تشمل شبكة 400 كيلوفولت",
+      "summary_ar": "قالت وزارة المالية والاقتصاد الوطني البحرينية إن اتفاقيتي قرض بقيمة تفوق 30 مليون دينار كويتي وُقّعتا مع الصندوق الكويتي للتنمية الاقتصادية العربية. وقال وزير المالية…",
+      "source_ar": "وزارة المالية والاقتصاد الوطني البحرينية"
+    },
+    "egypt-tourism-visa-destinations-digital-payments-2027-01-01-0021": {
+      "title_en": "Egypt launches Visa Destinations initiative as tourism revenues reach about $18 billion",
+      "title_ar": "مصر تطلق مبادرة «Visa Destinations» مع بلوغ إيرادات السياحة نحو 18 مليار دولار",
+      "summary_ar": "أطلقت مصر مبادرة «Visa Destinations Egypt» عند أهرامات الجيزة للترويج للبلاد عبر منصة «فيزا» العالمية للسفر، بحسب وزارة التخطيط والتنمية الاقتصادية…",
+      "source_ar": "الهيئة العامة للاستعلامات المصرية"
+    },
+    "jordan-health-obesity-food-labels-2027-01-01-0021": {
+      "title_en": "Jordan plans front-of-pack food warnings after survey finds 32.9% of students overweight or obese",
+      "title_ar": "الأردن يخطط لتحذيرات غذائية على واجهة العبوات بعد مسح أظهر أن 32.9٪ من الطلاب يعانون زيادة الوزن أو السمنة",
+      "summary_ar": "كتب وزير الصحة الأردني إلى وزارتي الاقتصاد الرقمي والاتصال الحكومي وإلى هيئة المواصفات الوطنية مقترحاً عملاً مشتركاً بشأن العلامات الغذائية غير الصحية…",
+      "source_ar": "وكالة الأنباء الأردنية (بترا)"
+    },
+    "lebanon-health-primary-care-centres-2027-01-01-0021": {
+      "title_en": "Lebanon primary healthcare centres to receive equipment under Japan, UNICEF and health ministry agreement",
+      "title_ar": "مراكز الرعاية الصحية الأولية في لبنان ستتلقى معدات بموجب اتفاق بين اليابان واليونيسف ووزارة الصحة",
+      "summary_ar": "وقّعت اليابان، عبر وكالتها للتعاون الدولي (JICA)، اتفاقاً مع وزارة الصحة العامة اللبنانية واليونيسف لتعزيز الرعاية الصحية الأولية للأطفال،…",
+      "source_ar": "اليونيسف في لبنان"
+    },
+    "iraq-health-antimicrobial-resistance-surveillance-2027-01-01-0021": {
+      "title_en": "Iraq expands antimicrobial resistance surveillance to more than 145 human health sites",
+      "title_ar": "العراق يوسّع ترصّد مقاومة مضادات الميكروبات إلى أكثر من 145 موقعاً صحياً بشرياً",
+      "summary_ar": "يوسّع العراق استجابته لمقاومة مضادات الميكروبات بربط صحة الإنسان والحيوان والبيئة ضمن نهج «الصحة الواحدة»، بحسب منظمة الصحة العالمية…",
+      "source_ar": "منظمة الصحة العالمية — المكتب الإقليمي لشرق المتوسط"
+    },
+    "turkey-culture-unesco-intangible-heritage-2027-01-01-0021": {
+      "title_en": "Türkiye reaches 36 UNESCO intangible heritage elements after three multinational inscriptions",
+      "title_ar": "تركيا تصل إلى 36 عنصراً في قائمة اليونسكو للتراث غير المادي بعد ثلاثة إدراجات متعددة الجنسيات",
+      "summary_ar": "تقول وزارة الخارجية التركية إن ثلاثة ملفات ترشيح متعددة الجنسيات شاركت فيها البلاد أُدرجت في القائمة التمثيلية لليونسكو للتراث الثقافي غير المادي للإنسانية…",
+      "source_ar": "وزارة الخارجية التركية"
+    },
+    "morocco-health-reform-technical-commissions-2027-01-01-0021": {
+      "title_en": "Morocco sets up national and local technical commissions to drive health system reform",
+      "title_ar": "المغرب ينشئ لجاناً تقنية وطنية ومحلية لدفع إصلاح المنظومة الصحية",
+      "summary_ar": "ترأس رئيس الحكومة المغربية اجتماعاً في الرباط في 16 ديسمبر 2026 خُصّص لوضع القطاع الصحي والتنفيذ الفوري لإصلاح المنظومة الصحية الوطنية. وقد…",
+      "source_ar": "رئاسة الحكومة المغربية (cg.gov.ma)"
+    }
+  }
+}
