@@ -3245,7 +3245,7 @@ def apply_visible_header_bar(root):
            ("https://infinitle.com/partners.html", "Partners"),
            ("https://infinitle.com/advertise.html", "Media kit"),
            ("https://infinitle.com/briefing.html", "Briefing request"),
-           ("https://ghost.infinitle.com/preview.html", "Ghost — coming soon")]
+           ("https://ghost.infinitle.com/preview.html", "Ghost (private beta)")]
     for base, dirs, files in os.walk(root):
         dirs[:] = [d for d in dirs if d not in (".git", ".github", "notrack", "node_modules", "assets")]
         for name in files:
@@ -3298,7 +3298,7 @@ def apply_visible_header_bar(root):
             navm = re.search(r'<nav\b[^>]*class="nav"[^>]*>(.*?)</nav>', header, re.S | re.I)
             if navm:
                 menu_items = navm.group(1)
-            biz_items = "".join('<a href="%s">%s</a>' % (u, E(t)) for u, t in biz)
+            biz_items = "".join('<a href="%s">%s</a>' % (u, E({'en': 'Ghost (private beta)', 'ar': 'Ghost (نسخة تجريبية خاصة)', 'fr': 'Ghost (bêta privée)', 'tr': 'Ghost (özel beta)', 'ckb': 'Ghost (وەشانی تاقیکردنەوەی تایبەت)'}.get(lang, t) if t == "Ghost (private beta)" else t)) for u, t in biz)
             bar = ("<!--inf-visible-bar:start-->"
                    '<nav class="inf-visible-bar" aria-label="Infinitle">'
                    '<details><summary aria-label="%s">🌐 %s ▾</summary>'
@@ -3591,6 +3591,39 @@ def apply_ghost_black_sweep(root):
                 open(_fp, "w", encoding="utf-8").write(_nh)
 
 
+def remove_unavailable_outbound_links(root):
+    """Unlink hijacked, suspended, parked or for-sale websites; keep each entry."""
+    from urllib.parse import urlparse as _up
+    _domains = ['lesiroccorestaurant.com', 'theemptyquarter.com', 'astermedicalcentre.com', 'superyachtegypt.com', 'lebanesehouse-restaurant.com', 'alkamilpower.com', 'lebiderya.com', 'almuheettech.com', 'urgupinncavehotel.com']
+    _labels = {'en': 'No verified website', 'ar': 'لا يوجد موقع موثّق', 'fr': 'Aucun site web vérifié', 'tr': 'Doğrulanmış web sitesi yok', 'ckb': 'ماڵپەڕی پشتڕاستکراوە نییە'}
+
+    def _replace(m, lang):
+        _a = re.search(r'href="([^"]+)"', m.group(1), re.I)
+        if not _a:
+            return m.group(0)
+        _host = (_up(_a.group(1).replace("&amp;", "&")).hostname or "").lower()
+        if any(_host == d or _host.endswith("." + d) for d in _domains):
+            return _labels.get(lang, _labels["en"])
+        return m.group(0)
+
+    for _base, _dirs, _names in os.walk(root):
+        _dirs[:] = [d for d in _dirs if d not in (".git", ".github", "notrack", "node_modules")]
+        for _name in _names:
+            if not _name.endswith(".html") or _name.startswith("google"):
+                continue
+            _p = os.path.join(_base, _name)
+            with open(_p, encoding="utf-8", errors="replace") as _fh:
+                _h = _fh.read()
+            if not any(d in _h.lower() for d in _domains):
+                continue
+            _rel = os.path.relpath(_p, root).replace(os.sep, "/")
+            _lang = _rel.split("/")[0]
+            _new = re.sub(r'<a\b([^>]*)>(.*?)</a>', lambda m: _replace(m, _lang), _h, flags=re.S | re.I)
+            if _new != _h:
+                with open(_p, "w", encoding="utf-8") as _fh:
+                    _fh.write(_new)
+
+
 if __name__ == "__main__":
     _sync_mea_network_counts()
     mea_main()
@@ -3617,6 +3650,7 @@ if __name__ == "__main__":
     apply_footer_coverage(ROOT)
     apply_ghost_icons_sweep(ROOT)
     apply_visible_header_bar(ROOT)
+    remove_unavailable_outbound_links(ROOT)
     apply_ghost_black_sweep(ROOT)
     # The news-feed partial is published under /assets/. Its links are written relative
     # (news/...), so if the partial itself is crawled they resolve to /assets/news/...

@@ -7,7 +7,7 @@ var ts=document.createElement('select');ts.setAttribute('aria-label',ar?'الم�
 function topics(){ts.innerHTML='';Object.keys(d[cs.value].topics).forEach(function(t){var o=document.createElement('option');o.value=t;o.textContent=ar?(arTopics[t]||t.replace(/-/g,' ')):t.replace(/-/g,' ');ts.appendChild(o)})}
 var list=document.createElement('ol');list.className='rb-list';
 function render(){var items=d[cs.value].topics[ts.value]||[];var n=items.length>=10?10:items.length>=5?5:items.length>=3?3:items.length;
-list.innerHTML=items.slice(0,n).map(function(x){return '<li><a href="'+x.url+'" rel="noopener">'+x.name+'</a> — '+x.detail+' <small>('+x.source+')</small></li>'}).join('')||(ar?'<li>جمع التقييمات الموثّقة قيد التقدم لهذا الموضوع والدولة.</li>':'<li>Verified reviews collection in progress for this topic and country.</li>');
+list.innerHTML=items.slice(0,n).map(function(x){return '<li>'+(x.url?'<a href="'+x.url+'" rel="noopener">'+x.name+'</a>':'<span>'+x.name+'</span>')+' — '+x.detail+' <small>('+x.source+')</small></li>'}).join('')||(ar?'<li>جمع التقييمات الموثّقة قيد التقدم لهذا الموضوع والدولة.</li>':'<li>Verified reviews collection in progress for this topic and country.</li>');
 el.querySelector('.rb-count').textContent=n?(ar?('أفضل '+n+' إدراجات موثّقة'):('Top '+n+' verified listings')):(ar?'لا إدراجات موثّقة بعد':'No verified listings yet');}
 cs.onchange=function(){topics();render()};ts.onchange=render;topics();
 el.querySelector('.rb-controls').append(cs,ts);el.appendChild(list);render();});})();
