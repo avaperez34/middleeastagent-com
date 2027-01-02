@@ -1872,7 +1872,7 @@ def mea_main():
           f'<figure><img src="{r}assets/countries/uae.webp" alt="{T("Dubai skyline and Burj Khalifa","أفق دبي وبرج خليفة")}" width="600" height="400" fetchpriority="high"></figure>'
           f'</div></section>\n'
         )
-        home=(open(os.path.join(ROOT,'assets','news-feed-section-ar.html' if ar else 'news-feed-section.html'),encoding='utf-8').read().replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else '')+(f'<a href="places-of-worship.html" style="display:flex;align-items:center;gap:12px;max-width:1100px;margin:10px auto;padding:14px 16px;background:#000;color:#fff;border:2px solid #fbbf24;border-radius:14px;text-decoration:none;box-sizing:border-box"><span style="font-size:28px;line-height:1" aria-hidden="true">🕌⛪🕍</span><span style="flex:1"><strong style="display:block;font-size:18px;line-height:1.25">{T("Places of worship &amp; prayer times","أماكن العبادة وأوقات الصلاة")}</strong><span style="display:block;color:#dbe4f0;font-size:13px;margin-top:2px">{T("Mosques, churches &amp; synagogues · capital prayer times · 2027 religious events — 12 country guides","مساجد وكنائس ومعابد يهودية · أوقات الصلاة في العواصم · المناسبات الدينية 2027 — أدلة 12 دولة")}</span></span><span style="font-size:22px;color:#fbbf24;font-weight:700" aria-hidden="true">{T("→","←")}</span></a>')+home
+        home=(open(os.path.join(ROOT,'assets','news-feed-section-ar.html' if ar else 'news-feed-section.html'),encoding='utf-8').read().replace('href="/news/','href="news/').replace('href="news/','href="'+r+'news/') if os.path.exists(os.path.join(ROOT,'assets','news-feed-section.html')) else '')+(f'<a href="places-of-worship.html" style="display:flex;align-items:center;gap:12px;max-width:1100px;margin:10px auto;padding:14px 16px;background:#000;color:#fff;border:2px solid #fbbf24;border-radius:14px;text-decoration:none;box-sizing:border-box"><span style="font-size:28px;line-height:1" aria-hidden="true">🕌⛪🕍</span><span style="flex:1"><strong style="display:block;font-size:18px;line-height:1.25">{T("Places of worship &amp; prayer times","أماكن العبادة وأوقات الصلاة")}</strong><span style="display:block;color:#dbe4f0;font-size:13px;margin-top:2px">{T("Mosques, churches &amp; synagogues · capital prayer times · 2027 religious events — 12 country guides","مساجد وكنائس ومعابد يهودية · أوقات الصلاة في العواصم · المناسبات الدينية 2027 — أدلة 12 دولة")}</span></span><span style="font-size:22px;color:#fbbf24;font-weight:700" aria-hidden="true">{T("→","←")}</span></a>')+home
         home+=open(os.path.join(ROOT,'assets','reviews-board-section.html'),encoding='utf-8').read().replace('src="assets/reviews-board.js"',f'src="{r}assets/reviews-board.js"')
         home+=sec("countries",T("Explore","استكشف"),T("Gulf Cooperation Council","دول مجلس التعاون الخليجي"),
                   T(gcc_sub_en,gcc_sub_ar),
@@ -3618,3 +3618,14 @@ if __name__ == "__main__":
     apply_ghost_icons_sweep(ROOT)
     apply_visible_header_bar(ROOT)
     apply_ghost_black_sweep(ROOT)
+    # The news-feed partial is published under /assets/. Its links are written relative
+    # (news/...), so if the partial itself is crawled they resolve to /assets/news/...
+    # which does not exist. Store them root-absolute; the homepage builder above
+    # converts /news/ back to news/ before adding the language prefix.
+    for _np in ("assets/news-feed-section.html", "assets/news-feed-section-ar.html"):
+        _npp = os.path.join(ROOT, _np)
+        if os.path.isfile(_npp):
+            _s = open(_npp, encoding="utf-8").read()
+            _s2 = _s.replace('href="news/', 'href="/news/').replace('href="../news/', 'href="/news/')
+            if _s2 != _s:
+                open(_npp, "w", encoding="utf-8").write(_s2)
